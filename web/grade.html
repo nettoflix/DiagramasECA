@@ -311,7 +311,8 @@ details.mais > div { display: flex; flex-direction: column; gap: 7px; }
   </main>
 </div>
 
-<script src="grade.js"></script>
+<!-- ?v=: muda a cada versão de grade.js, para o navegador não usar uma cópia velha junto com esta página -->
+<script src="grade.js?v=2026-12-09c"></script>
 <script>
 'use strict';
 const PASTA = '../files/turmas/';
@@ -464,7 +465,7 @@ function diagnosticar(ds, op) {
   const rapido = o => Grade.combinar(ds, Object.assign({}, o, { melhores: 1, limite: 20000 })).total > 0;
   const obrig = ds.filter(d => d.obrigatoria);
   // pares de obrigatórias que nunca cabem juntas
-  gerado.choques = Grade.choquesFixos(obrig, op);
+  gerado.choques = Grade.choquesFixos ? Grade.choquesFixos(obrig, op) : [];
   // tornar uma obrigatória opcional resolve?
   if (!(gerado.semTurma || []).some(x => x.obrigatoria))
     obrig.forEach(d => {
