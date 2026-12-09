@@ -16,8 +16,8 @@ carregado pelo botão).
 | `index.html` | A página, com os dados padrão embutidos (gerados por `gerar_dados.py`). |
 | `editor.html` | Editor de currículo em formulário: lê e grava um `disciplinas.txt` sem precisar mexer no texto. |
 | `enfases.js` | Lê as ênfases (`../files/enfases/`) e calcula o progresso de cada uma. Testado por `../.github/testar_enfases.js`. |
-| `historico.js` | Lê o texto do histórico do CAGR e da declaração do CAPG (pós) e devolve as disciplinas com nota, situação e semestre. Ainda não é usado pela página (vem com a importação do PDF). Testado por `../.github/testar_historico.js`. |
-| `classificador.js` | Transforma o que `historico.js` leu numa proposta de progresso (caixas, optativas, não reconhecidas) e a soma ao progresso atual. Ainda não é usado pela página. Testado por `../.github/testar_classificador.js`. |
+| `historico.js` | Lê o texto do histórico do CAGR e da declaração do CAPG (pós) e devolve as disciplinas com nota, situação e semestre. Usado pelo *Importar do PDF…*. Testado por `../.github/testar_historico.js`. |
+| `classificador.js` | Transforma o que `historico.js` leu numa proposta de progresso (caixas, optativas, não reconhecidas) e a soma ao progresso atual. Usado pelo *Importar do PDF…*. Testado por `../.github/testar_classificador.js`. |
 | `curriculo.js` | Lê e escreve um `disciplinas.txt` (inclusive o rol de optativas e as equivalências), monta a grade como o app Qt e chama o roteador. Testado por `../.github/testar_curriculo.js`. |
 | `roteador.js` | Calcula as linhas entre as disciplinas. É o mesmo arquivo usado pelo app Qt. |
 | `gerar_dados.py` | Embute os dados padrão (e o texto de `disciplinas.txt`, para o editor) em `index.html`. |
@@ -180,8 +180,9 @@ também `versao` no fim dele, para a página descartar as linhas guardadas.
 ## Rol de optativas e equivalências
 
 Um currículo de `../files/curriculos/` pode ter, depois das fases, três
-seções opcionais. Elas ainda não mudam o que a página mostra: preparam a
-lista de optativas e a importação do histórico (veja
+seções opcionais. Elas não aparecem no fluxograma: são usadas pela
+importação do histórico (*Importar do PDF…*) e, depois, pela lista de
+optativas do painel de horas (veja
 [`../docs/plano_importacao.md`](../docs/plano_importacao.md), quando
 estiver no `master`).
 
@@ -224,6 +225,48 @@ DAS5948 = EAS5948
 Os ECA 1991 e 2024 já têm as três seções, extraídas do PDF do currículo
 no CAGR por `../ferramentas/extrair_curriculo.py` (veja
 [`../ferramentas/README.md`](../ferramentas/README.md)).
+
+## Importar do PDF
+
+Botão discreto **Importar do PDF…**, ao lado de *Importar progresso…*
+(que é outra coisa: lê o `.json` exportado pela própria página).
+Preencher à mão continua sendo o caminho principal.
+
+1. Escolha o PDF do histórico (CAGR → Histórico Escolar) e/ou a
+   declaração de disciplina isolada do CAPG. Dá para escolher os dois de
+   uma vez.
+2. O PDF é lido **no próprio navegador**, com o pdf.js 4.10 (baixado da
+   CDN jsDelivr só na primeira vez que o botão é usado). O arquivo não é
+   enviado a nenhum servidor: dá para conferir na aba Rede do navegador.
+   Sem internet na primeira vez, o pdf.js não carrega e a página avisa.
+3. Abre a janela de revisão, sempre com o aviso **"A leitura do PDF pode
+   cometer erros. Confira antes de aplicar."**:
+   - números: quantas na grade, optativas (h/a), para decidir, não contam;
+   - avisos, como histórico de outro currículo, com o botão para abrir o
+     currículo do histórico (a página recarrega; importe de novo);
+   - **Marcar no fluxograma**: uma linha por caixa, com a equivalência
+     visível (`DAS5412 ← DAS5411`), "já marcada" e "⚠ pré-requisito
+     quebrado" quando for o caso. Desmarque o que não quiser;
+   - **Optativas encontradas**: com tipo, h/a, motivo (rol, ênfase, pós) e
+     a etiqueta "pós". Vão para a lista de optativas cursadas (a mesma do
+     painel de ênfases); por enquanto não somam nas caixas de optativa;
+   - **Não reconhecidas**: o aluno escolhe optativa livre,
+     profissionalizante ou "não conta" (a sugestão vem marcada no nome da
+     opção). **Aplicar só funciona depois de decidir todas**;
+   - **Em curso** e **Não contam** (reprovações, FI, ENADE): só para
+     conferir, recolhidas.
+4. **Aplicar** soma ao progresso atual (`Classificador.mesclar`): nada é
+   desmarcado. *Substituir o progresso atual* (desmarcado por padrão)
+   apaga o progresso deste currículo antes. Disciplina aprovada sem o
+   pré-requisito marcado entra como pré-requisito quebrado, como no
+   Ctrl+clique.
+
+O código fica em `index.html`, no bloco "importar do PDF"; a leitura e as
+regras estão em `historico.js` e `classificador.js`, com testes no Node.
+A janela usa o currículo do arquivo aberto (`Curriculo.ler(extra.texto)`),
+porque o `DADOS` embutido não tem o rol nem as equivalências. Um arquivo
+carregado pelo botão *Carregar currículo…* também funciona, mas sem
+ênfases.
 
 ## Ênfases
 
@@ -290,10 +333,10 @@ dela e de pelo menos 18 créditos em disciplinas dela (Art. 7º).
 
 ## Leitura do histórico e da declaração do CAPG
 
-`historico.js` é a primeira peça da importação do PDF (Parte C do plano).
-**A página ainda não o usa**: o botão "Importar do PDF…" e a tela de
-revisão são a Parte E, e o classificador (o que vira caixa, optativa ou
-"não reconhecida") é a Parte D.
+`historico.js` é a primeira peça da importação do PDF (Parte C do plano):
+lê o texto. O classificador (Parte D) decide o que fazer com cada
+disciplina, e o botão *Importar do PDF…* (Parte E, seção seguinte) junta
+tudo na página.
 
 - Recebe o **texto** do PDF, não o arquivo. Quem abrir o PDF (pdf.js, no
   navegador) passa os itens de cada página por
@@ -348,7 +391,7 @@ const { estado, relatorio } = Classificador.mesclar(estadoAtual, p, curriculo, e
   Caixa marcada sem os pré-requisitos ou sem o "Pré CH" vira pré-requisito
   quebrado. Se já havia horas nas caixas de optativa e vieram optativas
   com nome, avisa para não contar duas vezes.
-- `escolhas` vem da tela de revisão (Parte E):
+- `escolhas` vem da janela de revisão do *Importar do PDF…*:
   `{ignorar: [códigos], naoReconhecidas: {código: 'prof' | 'livre'}}`.
   Não reconhecida sem escolha não entra.
 

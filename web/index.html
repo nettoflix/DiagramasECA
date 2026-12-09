@@ -415,7 +415,7 @@ button.ativa { border-color: var(--aberta); color: var(--aberta); }
 .menu-disc button.md-quebra { color: var(--destaque); font-weight: 600; }
 .menu-disc kbd { float: right; font: 500 11px "IBM Plex Mono", ui-monospace, monospace; color: var(--suave); }
 .dica { color: var(--suave); font-size: 12px; margin-left: auto; text-align: right; line-height: 1.25; }
-@media (max-width: 1100px) { .dica { display: none; } #carregar { margin-left: auto; } }
+@media (max-width: 1100px) { .dica { display: none; } #carregar { margin-left: auto; } .ferramentas { flex-wrap: wrap; row-gap: 6px; } }
 
 @media (max-width: 640px) {
   .ferramentas { flex-wrap: wrap; }
@@ -483,6 +483,54 @@ button.ativa { border-color: var(--aberta); color: var(--aberta); }
 @media (prefers-reduced-motion: reduce) {
   .enf-seta { transition: none; }
 }
+/* ---------- importar do PDF ---------- */
+button.discreto { border-color: transparent; background: none; color: var(--suave); font-size: 13px; padding-inline: 6px; }
+button.discreto:hover { border-color: var(--borda); color: var(--tinta); }
+dialog.importacao {
+  width: min(760px, calc(100vw - 24px));
+  max-height: calc(100vh - 32px);
+  box-sizing: border-box;
+  padding: 0;
+  color: var(--tinta);
+  background: var(--superficie);
+  border: 1px solid var(--borda);
+  border-radius: 10px;
+  box-shadow: 0 12px 40px rgb(0 0 0 / 0.3);
+}
+dialog.importacao::backdrop { background: rgb(0 0 0 / 0.45); }
+.importacao form { display: flex; flex-direction: column; max-height: calc(100vh - 34px); margin: 0; }
+.imp-topo { padding: 14px 18px 8px; border-bottom: 1px solid var(--borda); }
+.imp-topo h2 { margin: 0; font-size: 18px; }
+.imp-aviso {
+  margin: 8px 0 6px; padding: 6px 10px; border-radius: 6px; font-weight: 600;
+  background: color-mix(in srgb, var(--destaque) 16%, transparent); border: 1px solid var(--destaque);
+}
+.imp-origem { margin: 0; color: var(--suave); font-size: 12.5px; }
+.imp-numeros { display: flex; flex-wrap: wrap; gap: 4px 18px; margin-top: 6px; font-size: 13px; }
+.imp-numeros strong { font-family: "IBM Plex Mono", ui-monospace, monospace; }
+.imp-corpo { overflow-y: auto; padding: 8px 18px; }
+.imp-avisos { margin: 4px 0 8px; padding-inline-start: 18px; color: var(--suave); font-size: 13px; }
+.imp-avisos li { margin-block: 2px; }
+.imp-secao { margin-block: 6px; }
+.imp-secao summary { cursor: pointer; font-weight: 700; padding-block: 4px; }
+.imp-n { font: 500 12px "IBM Plex Mono", ui-monospace, monospace; color: var(--suave); }
+.imp-lista { list-style: none; margin: 2px 0 6px; padding: 0; display: flex; flex-direction: column; gap: 2px; font-size: 13px; }
+.imp-lista label { display: flex; gap: 8px; align-items: baseline; cursor: pointer; }
+.imp-lista .imp-marca { flex: none; margin: 0; translate: 0 2px; }
+.imp-cod { font: 500 12px "IBM Plex Mono", ui-monospace, monospace; color: var(--suave); }
+.imp-meta { color: var(--suave); }
+.imp-tag { margin-inline-start: 6px; padding: 0 5px; border: 1px solid var(--borda); border-radius: 4px; font-size: 11px; color: var(--suave); white-space: nowrap; }
+.imp-tag.imp-quebra { border-color: var(--destaque); color: var(--destaque); }
+.imp-decidir { display: flex; flex-wrap: wrap; gap: 6px 12px; align-items: center; justify-content: space-between; padding-block: 2px; }
+.imp-escolha { font: inherit; color: var(--tinta); background: var(--superficie); border: 1px solid var(--borda); border-radius: 6px; padding: 3px 6px; }
+.imp-info { color: var(--suave); }
+.imp-nota { margin: 2px 0 6px; color: var(--suave); font-size: 12.5px; }
+.imp-acoes { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; padding: 10px 18px 14px; border-top: 1px solid var(--borda); }
+.imp-acoes label { font-size: 13px; color: var(--suave); display: inline-flex; gap: 6px; align-items: center; }
+.imp-falta { color: var(--destaque); font-size: 13px; }
+.imp-acoes .imp-espaco { flex: 1; }
+.imp-acoes button[value="aplicar"] { border-color: var(--aberta); background: var(--aberta); color: #fff; font-weight: 700; }
+.imp-acoes button:disabled { opacity: 0.5; cursor: not-allowed; }
 </style>
 </head>
 <body>
@@ -533,6 +581,8 @@ button.ativa { border-color: var(--aberta); color: var(--aberta); }
     <button id="exportar" type="button" title="Baixar o progresso deste currículo (disciplinas concluídas, horas de optativas e quebras de pré-requisito) num arquivo .json">Exportar progresso</button>
     <button id="importar" type="button" title="Abrir um arquivo .json exportado antes, para restaurar o progresso (substitui o atual)">Importar progresso…</button>
     <input id="arquivo-progresso" type="file" accept=".json,application/json" hidden>
+    <button id="importar-pdf" type="button" class="discreto" title="Ler o histórico do CAGR ou a declaração de disciplina isolada do CAPG (PDF) e propor o que marcar. A leitura pode cometer erros: você confere antes de aplicar. O PDF não sai do seu navegador.">Importar do PDF…</button>
+    <input id="arquivo-pdf" type="file" accept=".pdf,application/pdf" multiple hidden>
     <button id="limpar" type="button">Limpar progresso</button>
   </div>
 </header>
@@ -597,12 +647,33 @@ button.ativa { border-color: var(--aberta); color: var(--aberta); }
   </div>
 </section>
 
+<dialog class="importacao" id="imp" aria-labelledby="imp-titulo">
+  <form method="dialog">
+    <div class="imp-topo">
+      <h2 id="imp-titulo">Importar do PDF</h2>
+      <p class="imp-aviso" role="note">⚠ A leitura do PDF pode cometer erros. Confira antes de aplicar.</p>
+      <p class="imp-origem" id="imp-origem"></p>
+      <div class="imp-numeros" id="imp-numeros"></div>
+    </div>
+    <div class="imp-corpo" id="imp-corpo"></div>
+    <div class="imp-acoes">
+      <label title="Apaga o progresso atual deste currículo antes de aplicar"><input type="checkbox" id="imp-substituir"> Substituir o progresso atual</label>
+      <span class="imp-falta" id="imp-falta" aria-live="polite"></span>
+      <span class="imp-espaco"></span>
+      <button value="cancelar" formnovalidate>Cancelar</button>
+      <button value="aplicar" id="imp-aplicar">Aplicar</button>
+    </div>
+  </form>
+</dialog>
+
 <script>
 const DADOS = /*DADOS-INICIO*/{"largura":3108,"altura":2033,"caixa":[159,109],"grupos":[{"id":"informatica","nome":"Informática","cor":"#b9a5e6"},{"id":"controle","nome":"Controle","cor":"#76c9bd"},{"id":"automacao","nome":"Automação","cor":"#f3b75c"},{"id":"mecanica","nome":"Mecânica","cor":"#e79b87"},{"id":"eletrica","nome":"Elétrica","cor":"#efdb6c"},{"id":"fisica_calculo","nome":"Física e Cálculo","cor":"#9dc0e7"}],"disciplinas":[{"id":"DAS_5334","codigo":"DAS5334","nome":"Introdução à Informática para Automação","fase":1,"x":9,"y":265,"pre":[],"ha":72,"ob":true,"preCH":0,"grupos":["informatica"]},{"id":"DAS_5412","codigo":"DAS5412","nome":"Introdução à Engenharia de Controle e Automação","fase":1,"x":9,"y":430,"pre":[],"ha":72,"ob":true,"preCH":0,"grupos":["controle","automacao"]},{"id":"ECZ_5102","codigo":"ECZ5102","nome":"Conservação de Recursos Naturais","fase":1,"x":9,"y":595,"pre":[],"ha":36,"ob":true,"preCH":0,"grupos":[]},{"id":"EGR_5606","codigo":"EGR5606","nome":"Desenho Técnico para Automação","fase":1,"x":9,"y":760,"pre":[],"ha":72,"ob":true,"preCH":0,"grupos":[]},{"id":"MTM_3110","codigo":"MTM3110","nome":"Cálculo 1","fase":1,"x":9,"y":925,"pre":[],"ha":72,"ob":true,"preCH":0,"grupos":["fisica_calculo"]},{"id":"FSC_5101","codigo":"FSC5101","nome":"Física 1","fase":1,"x":9,"y":1090,"pre":[],"ha":72,"ob":true,"preCH":0,"grupos":["fisica_calculo"]},{"id":"EEL_5105","codigo":"EEL5105","nome":"Circuitos e Técnicas Digitais","fase":2,"x":319,"y":265,"pre":["DAS_5334"],"ha":90,"ob":true,"preCH":0,"grupos":["eletrica"]},{"id":"DAS_5102","codigo":"DAS5102","nome":"Fundamentos da Estrutura da Informação","fase":2,"x":319,"y":430,"pre":["DAS_5334"],"ha":72,"ob":true,"preCH":0,"grupos":["informatica"]},{"id":"MTM_3121","codigo":"MTM3121","nome":"Álgebra Linear","fase":2,"x":319,"y":1090,"pre":[],"ha":72,"ob":true,"preCH":0,"grupos":["fisica_calculo"]},{"id":"MTM_3120","codigo":"MTM3120","nome":"Cálculo 2","fase":2,"x":319,"y":1255,"pre":["MTM_3110"],"ha":72,"ob":true,"preCH":0,"grupos":["fisica_calculo"]},{"id":"FSC_5002","codigo":"FSC5002","nome":"Física 2","fase":2,"x":319,"y":1420,"pre":["FSC_5101","MTM_3110"],"ha":72,"ob":true,"preCH":0,"grupos":["fisica_calculo"]},{"id":"FSC_5122","codigo":"FSC5122","nome":"Física Experimental","fase":2,"x":319,"y":1585,"pre":["FSC_5101"],"ha":54,"ob":true,"preCH":0,"grupos":["fisica_calculo"]},{"id":"DAS_5332","codigo":"DAS5332","nome":"Arquit. e Prog. de Sist. Microcontrolados","fase":3,"x":629,"y":265,"pre":["EEL_5105"],"ha":72,"ob":true,"preCH":0,"grupos":["informatica"]},{"id":"DAS_5210","codigo":"DAS5210","nome":"Introdução ao Controle de Processos","fase":3,"x":629,"y":925,"pre":["DAS_5412","FSC_5101","MTM_3110"],"ha":54,"ob":true,"preCH":0,"grupos":["controle"]},{"id":"MTM_3131","codigo":"MTM3131","nome":"Equações Diferenciais Ordinárias","fase":3,"x":629,"y":1090,"pre":["MTM_3120","MTM_3121"],"ha":72,"ob":true,"preCH":0,"grupos":["fisica_calculo"]},{"id":"MTM_3103","codigo":"MTM3103","nome":"Cálculo 3","fase":3,"x":629,"y":1255,"pre":["MTM_3120"],"ha":72,"ob":true,"preCH":0,"grupos":["fisica_calculo"]},{"id":"FSC_5113","codigo":"FSC5113","nome":"Física 3","fase":3,"x":629,"y":1420,"pre":["FSC_5002"],"ha":72,"ob":true,"preCH":0,"grupos":["fisica_calculo"]},{"id":"ECV_5215","codigo":"ECV5215","nome":"Mecânica dos Sólidos 1","fase":3,"x":629,"y":1585,"pre":["FSC_5002","MTM_3120"],"ha":90,"ob":true,"preCH":0,"grupos":["mecanica"]},{"id":"DAS_5307","codigo":"DAS5307","nome":"Sistemas de Automação Discreta","fase":4,"x":939,"y":265,"pre":["DAS_5412","EEL_5105"],"ha":72,"ob":true,"preCH":0,"grupos":["automacao"]},{"id":"DAS_5308","codigo":"DAS5308","nome":"Programação de Sist. Automatizados","fase":4,"x":939,"y":595,"pre":["DAS_5102","DAS_5332"],"ha":72,"ob":true,"preCH":0,"grupos":["informatica"]},{"id":"DAS_5103","codigo":"DAS5103","nome":"Cálc. Numérico para Controle e Automação","fase":4,"x":939,"y":760,"pre":["DAS_5102","MTM_3110","MTM_3121"],"ha":72,"ob":true,"preCH":0,"grupos":["fisica_calculo"]},{"id":"DAS_5214","codigo":"DAS5214","nome":"Sinais e Sistemas Lineares","fase":4,"x":939,"y":1255,"pre":["DAS_5210","MTM_3131"],"ha":108,"ob":true,"preCH":0,"grupos":["controle"]},{"id":"EEL_7540","codigo":"EEL7540","nome":"Circuitos Elétricos para Automação","fase":4,"x":939,"y":1420,"pre":["FSC_5113","MTM_3131"],"ha":72,"ob":true,"preCH":0,"grupos":["eletrica"]},{"id":"INE_5108","codigo":"INE5108","nome":"Estatística e Probabilidade","fase":4,"x":939,"y":1750,"pre":["MTM_3110"],"ha":54,"ob":true,"preCH":0,"grupos":["fisica_calculo"]},{"id":"DAS_5203","codigo":"DAS5203","nome":"Modelagem e Contr. de Sist. a Eventos Discr.","fase":5,"x":1249,"y":430,"pre":["DAS_5307"],"ha":90,"ob":true,"preCH":0,"grupos":["automacao"]},{"id":"DAS_5320","codigo":"DAS5320","nome":"Metodologia para Desenv. de Sistemas","fase":5,"x":1249,"y":595,"pre":["DAS_5308"],"ha":54,"ob":true,"preCH":0,"grupos":["informatica"]},{"id":"EMC_5425","codigo":"EMC5425","nome":"Fenômenos de Transportes","fase":5,"x":1249,"y":925,"pre":["FSC_5002","MTM_3103"],"ha":72,"ob":true,"preCH":0,"grupos":["mecanica"]},{"id":"DAS_5109","codigo":"DAS5109","nome":"Modelagem e Simulação de Processos","fase":5,"x":1249,"y":1090,"pre":["DAS_5214","EEL_7540"],"ha":72,"ob":true,"preCH":0,"grupos":["controle"]},{"id":"EEL_7550","codigo":"EEL7550","nome":"Eletrônica Aplicada","fase":5,"x":1249,"y":1255,"pre":["EEL_7540"],"ha":72,"ob":true,"preCH":0,"grupos":["eletrica"]},{"id":"EMC_5235","codigo":"EMC5235","nome":"Metrologia Industrial","fase":5,"x":1249,"y":1585,"pre":["EEL_7540"],"ha":72,"ob":true,"preCH":0,"grupos":["mecanica"]},{"id":"CNM_7820","codigo":"CNM7820","nome":"Aspectos Econômicos e Sociais da Automação","fase":6,"x":1559,"y":430,"pre":[],"ha":36,"ob":true,"preCH":0,"grupos":[]},{"id":"DAS_5314","codigo":"DAS5314","nome":"Redes de Comp. para Automação","fase":6,"x":1559,"y":595,"pre":["DAS_5307","DAS_5308"],"ha":72,"ob":true,"preCH":0,"grupos":["informatica"]},{"id":"EPS_2351","codigo":"EPS2351","nome":"Gerenciamento de Projetos","fase":6,"x":1559,"y":760,"pre":["ECZ_5102","INE_5108"],"ha":72,"ob":true,"preCH":0,"grupos":[]},{"id":"EMC_5467","codigo":"EMC5467","nome":"Aci. Hidráulic. e Pneum. para Automação","fase":6,"x":1559,"y":925,"pre":["DAS_5214","DAS_5307","EMC_5425"],"ha":54,"ob":true,"preCH":0,"grupos":["mecanica"]},{"id":"DAS_5120","codigo":"DAS5120","nome":"Sistemas de Controle","fase":6,"x":1559,"y":1090,"pre":["DAS_5109"],"ha":108,"ob":true,"preCH":0,"grupos":["controle"]},{"id":"EEL_5193","codigo":"EEL5193","nome":"Máquinas e Acionamentos Elétricos","fase":6,"x":1559,"y":1420,"pre":["EEL_7540"],"ha":54,"ob":true,"preCH":0,"grupos":["eletrica"]},{"id":"DAS_5151","codigo":"DAS5151","nome":"Instrumentação em Controle","fase":6,"x":1559,"y":1585,"pre":["DAS_5109","EEL_7550","EMC_5235"],"ha":72,"ob":true,"preCH":0,"grupos":["controle"]},{"id":"EMC_5258","codigo":"EMC5258","nome":"Introdução à Automação da Manufatura","fase":7,"x":1869,"y":265,"pre":["DAS_5307"],"ha":108,"ob":true,"preCH":0,"grupos":["mecanica"]},{"id":"DAS_5105","codigo":"DAS5105","nome":"Projeto Integrador","fase":7,"x":1869,"y":760,"pre":["DAS_5109","DAS_5203","DAS_5320","EEL_7550","EPS_2351"],"ha":108,"ob":true,"preCH":0,"grupos":["controle","automacao"]},{"id":"DAS_5142","codigo":"DAS5142","nome":"Sistemas Dinâmicos","fase":7,"x":1869,"y":1090,"pre":["DAS_5120"],"ha":72,"ob":true,"preCH":0,"grupos":["controle"]},{"id":"EMC_5251","codigo":"EMC5251","nome":"Introdução à Robótica Industrial","fase":7,"x":1869,"y":1255,"pre":["DAS_5214"],"ha":72,"ob":true,"preCH":0,"grupos":["mecanica"]},{"id":"EEL_5354","codigo":"EEL5354","nome":"Eletrotécnica para Automação","fase":7,"x":1869,"y":1420,"pre":["EEL_5193","EEL_7540"],"ha":72,"ob":true,"preCH":0,"grupos":["eletrica"]},{"id":"DAS_5318","codigo":"DAS5318","nome":"Avaliação de Desemp. de Processos de Sist. Organizacionais","fase":7,"x":1869,"y":1750,"pre":["DAS_5203","INE_5108"],"ha":72,"ob":true,"preCH":0,"grupos":["automacao"]},{"id":"DAS_5502","codigo":"DAS5502","nome":"Estágio em Controle e Automação","fase":8,"x":2179,"y":430,"pre":["DAS_5105"],"ha":216,"ob":true,"preCH":0,"grupos":["controle","automacao"]},{"id":"DAS_5402","codigo":"DAS5402","nome":"Ética e Aspectos de Seg. em Sist. de Controle e Automação","fase":8,"x":2179,"y":1585,"pre":[],"ha":36,"ob":true,"preCH":2300,"grupos":[]},{"id":"OPT_PROF8","codigo":"","nome":"Optativas Profissionalizantes","fase":8,"x":2179,"y":1750,"pre":[],"ha":144,"ob":false,"preCH":0,"grupos":[]},{"id":"EPS_7076","codigo":"EPS7076","nome":"Gestão Econômica e de Investimentos","fase":8,"x":2179,"y":1915,"pre":[],"ha":54,"ob":true,"preCH":900,"grupos":[]},{"id":"OPT_PROF16","codigo":"","nome":"Optativas Profissionalizantes (16)","fase":9,"x":2489,"y":1420,"pre":[],"ha":288,"ob":false,"preCH":0,"grupos":[]},{"id":"OPT_LIVR","codigo":"","nome":"Optativas Livres","fase":9,"x":2489,"y":1585,"pre":[],"ha":36,"ob":false,"preCH":0,"grupos":[]},{"id":"DAS_5512","codigo":"DAS5512","nome":"Projeto de Fim de Curso","fase":10,"x":2799,"y":430,"pre":["DAS_5502"],"ha":360,"ob":true,"preCH":3000,"grupos":["controle","automacao"]},{"id":"DAS_5300","codigo":"DAS5300","nome":"Ações de Extensão","fase":10,"x":2799,"y":1585,"pre":[],"ha":216,"ob":true,"preCH":0,"grupos":[]}],"linhas":[{"de":"DAS_5334","para":"EEL_5105","pts":[[170,319],[316,319]]},{"de":"DAS_5334","para":"DAS_5102","pts":[[170,319],[299,319],[299,466],[316,466]]},{"de":"DAS_5412","para":"DAS_5210","pts":[[170,484],[257,484],[257,943],[626,943]]},{"de":"DAS_5412","para":"DAS_5307","pts":[[170,484],[257,484],[257,402],[891,402],[891,355],[936,355]]},{"de":"ECZ_5102","para":"EPS_2351","pts":[[170,649],[215,649],[215,732],[1159,732],[1159,796],[1556,796]]},{"de":"MTM_3110","para":"MTM_3120","pts":[[170,979],[271,979],[271,1309],[316,1309]]},{"de":"MTM_3110","para":"FSC_5002","pts":[[170,979],[271,979],[271,1456],[316,1456]]},{"de":"MTM_3110","para":"DAS_5210","pts":[[170,979],[626,979]]},{"de":"MTM_3110","para":"DAS_5103","pts":[[170,979],[581,979],[581,814],[936,814]]},{"de":"MTM_3110","para":"INE_5108","pts":[[170,979],[271,979],[271,1804],[936,1804]]},{"de":"FSC_5101","para":"FSC_5002","pts":[[170,1144],[229,1144],[229,1492],[316,1492]]},{"de":"FSC_5101","para":"FSC_5122","pts":[[170,1144],[229,1144],[229,1639],[316,1639]]},{"de":"FSC_5101","para":"DAS_5210","pts":[[170,1144],[229,1144],[229,1015],[626,1015]]},{"de":"EEL_5105","para":"DAS_5332","pts":[[480,319],[626,319]]},{"de":"EEL_5105","para":"DAS_5307","pts":[[480,319],[553,319],[553,237],[863,237],[863,283],[936,283]]},{"de":"DAS_5102","para":"DAS_5308","pts":[[480,484],[553,484],[553,667],[936,667]]},{"de":"DAS_5102","para":"DAS_5103","pts":[[480,484],[553,484],[553,778],[936,778]]},{"de":"MTM_3121","para":"MTM_3131","pts":[[480,1126],[626,1126]]},{"de":"MTM_3121","para":"DAS_5103","pts":[[480,1126],[553,1126],[553,1062],[849,1062],[849,850],[936,850]]},{"de":"MTM_3120","para":"MTM_3131","pts":[[480,1327],[567,1327],[567,1162],[626,1162]]},{"de":"MTM_3120","para":"MTM_3103","pts":[[480,1327],[567,1327],[567,1309],[626,1309]]},{"de":"MTM_3120","para":"ECV_5215","pts":[[480,1327],[567,1327],[567,1675],[626,1675]]},{"de":"FSC_5002","para":"FSC_5113","pts":[[480,1474],[626,1474]]},{"de":"FSC_5002","para":"ECV_5215","pts":[[480,1474],[609,1474],[609,1603],[626,1603]]},{"de":"FSC_5002","para":"EMC_5425","pts":[[480,1474],[609,1474],[609,1557],[1145,1557],[1145,997],[1246,997]]},{"de":"DAS_5332","para":"DAS_5308","pts":[[790,319],[849,319],[849,631],[936,631]]},{"de":"DAS_5210","para":"DAS_5214","pts":[[790,979],[919,979],[919,1273],[936,1273]]},{"de":"MTM_3131","para":"DAS_5214","pts":[[790,1144],[835,1144],[835,1345],[936,1345]]},{"de":"MTM_3131","para":"EEL_7540","pts":[[790,1144],[835,1144],[835,1456],[936,1456]]},{"de":"MTM_3103","para":"EMC_5425","pts":[[790,1309],[877,1309],[877,961],[1246,961]]},{"de":"FSC_5113","para":"EEL_7540","pts":[[790,1492],[936,1492]]},{"de":"DAS_5307","para":"DAS_5203","pts":[[1100,319],[1201,319],[1201,484],[1246,484]]},{"de":"DAS_5307","para":"DAS_5314","pts":[[1100,319],[1539,319],[1539,613],[1556,613]]},{"de":"DAS_5307","para":"EMC_5467","pts":[[1100,319],[1201,319],[1201,897],[1483,897],[1483,943],[1556,943]]},{"de":"DAS_5307","para":"EMC_5258","pts":[[1100,319],[1866,319]]},{"de":"DAS_5308","para":"DAS_5320","pts":[[1100,649],[1246,649]]},{"de":"DAS_5308","para":"DAS_5314","pts":[[1100,649],[1229,649],[1229,567],[1511,567],[1511,685],[1556,685]]},{"de":"DAS_5214","para":"DAS_5109","pts":[[1100,1309],[1201,1309],[1201,1108],[1246,1108]]},{"de":"DAS_5214","para":"EMC_5467","pts":[[1100,1309],[1201,1309],[1201,1076],[1469,1076],[1469,1015],[1556,1015]]},{"de":"DAS_5214","para":"EMC_5251","pts":[[1100,1309],[1201,1309],[1201,1227],[1849,1227],[1849,1291],[1866,1291]]},{"de":"EEL_7540","para":"DAS_5109","pts":[[1100,1474],[1229,1474],[1229,1180],[1246,1180]]},{"de":"EEL_7540","para":"EEL_7550","pts":[[1100,1474],[1229,1474],[1229,1327],[1246,1327]]},{"de":"EEL_7540","para":"EMC_5235","pts":[[1100,1474],[1229,1474],[1229,1639],[1246,1639]]},{"de":"EEL_7540","para":"EEL_5193","pts":[[1100,1474],[1229,1474],[1229,1392],[1539,1392],[1539,1474],[1556,1474]]},{"de":"EEL_7540","para":"EEL_5354","pts":[[1100,1474],[1229,1474],[1229,1392],[1779,1392],[1779,1456],[1866,1456]]},{"de":"INE_5108","para":"EPS_2351","pts":[[1100,1822],[1173,1822],[1173,832],[1556,832]]},{"de":"INE_5108","para":"DAS_5318","pts":[[1100,1822],[1866,1822]]},{"de":"DAS_5203","para":"DAS_5105","pts":[[1410,484],[1483,484],[1483,388],[1807,388],[1807,796],[1866,796]]},{"de":"DAS_5203","para":"DAS_5318","pts":[[1410,484],[1483,484],[1483,388],[1807,388],[1807,1786],[1866,1786]]},{"de":"DAS_5320","para":"DAS_5105","pts":[[1410,649],[1483,649],[1483,732],[1849,732],[1849,778],[1866,778]]},{"de":"EMC_5425","para":"EMC_5467","pts":[[1410,979],[1556,979]]},{"de":"DAS_5109","para":"DAS_5120","pts":[[1410,1144],[1525,1144],[1525,1162],[1556,1162]]},{"de":"DAS_5109","para":"DAS_5151","pts":[[1410,1144],[1525,1144],[1525,1603],[1556,1603]]},{"de":"DAS_5109","para":"DAS_5105","pts":[[1410,1144],[1525,1144],[1525,1062],[1737,1062],[1737,832],[1866,832]]},{"de":"EEL_7550","para":"DAS_5151","pts":[[1410,1309],[1483,1309],[1483,1639],[1556,1639]]},{"de":"EEL_7550","para":"DAS_5105","pts":[[1410,1309],[1765,1309],[1765,850],[1866,850]]},{"de":"EMC_5235","para":"DAS_5151","pts":[[1410,1675],[1556,1675]]},{"de":"EPS_2351","para":"DAS_5105","pts":[[1720,814],[1866,814]]},{"de":"DAS_5120","para":"DAS_5142","pts":[[1720,1144],[1866,1144]]},{"de":"EEL_5193","para":"EEL_5354","pts":[[1720,1492],[1866,1492]]},{"de":"DAS_5105","para":"DAS_5502","pts":[[2030,814],[2103,814],[2103,484],[2176,484]]},{"de":"DAS_5502","para":"DAS_5512","pts":[[2340,484],[2796,484]]}],"texto":"# Disciplinas do curso (currículo 20241, conferido com curriculoECA.PDF).\n# Fonte única dos dados: o app Qt lê este arquivo ao abrir, e os scripts\n# web/gerar_dados.py e gerador_linhas/route.py também.\n#\n# Formato\n#   [Fase N]   abre a fase N (vira a coluna N do fluxograma). Cada linha\n#              seguinte, até a próxima [Fase], é uma disciplina dessa fase.\n#\n#   CÓDIGO | Nome | campo: valor | campo: valor | ...\n#\n#   CÓDIGO     identificador único (usado em \"pre:\" e no progresso salvo da\n#              versão web; mudar um código apaga o progresso dela ali).\n#   Nome       texto da caixa; também é a chave das linhas em files/saved.txt.\n#   Campos (em qualquer ordem):\n#     ha: 72          horas-aula (obrigatório)\n#     linha: 3        linha da grade dentro da fase (1 = logo abaixo do título).\n#                     Sem \"linha:\", vai para a linha seguinte à da disciplina\n#                     anterior da mesma fase. As posições precisam bater com\n#                     as linhas desenhadas em files/saved.txt.\n#     pre: A, B       pré-requisitos (códigos, separados por vírgula)\n#     grupos: a, b    grupos temáticos, declarados em [Grupos] (dois ou mais =\n#                     caixa dividida em faixas diagonais)\n#     preCH: 2300     horas-aula obrigatórias concluídas exigidas (\"Pré CH\")\n#     optativa        não conta para as horas obrigatórias\n#\n#   [Grupos]   (opcional) declara os grupos temáticos, um por linha, na\n#              ordem em que aparecem na legenda \"Colorir por: Grupo\":\n#\n#   ID | Nome exibido | cor: #rrggbb\n#\n#   ID         o que as disciplinas usam em \"grupos:\" (letras sem acento,\n#              números, _ ou -).\n#   Nome       texto da legenda (sem ele, usa o ID).\n#   cor        opcional; sem ela, o grupo recebe a próxima cor de uma paleta\n#              fixa. Sem a seção, o modo \"Grupo\" não aparece.\n#\n# Linhas vazias e as que começam com # são ignoradas.\n#\n# Sem mexer no texto: o botão \"Editar currículo\" da versão web abre este\n# arquivo num formulário e baixa o .txt pronto (web/editor.html). Ele\n# mantém os comentários do topo, mas perde os do meio do arquivo.\n#\n# Grupos: códigos corrigidos em relação à anotação original: ECV5115 ->\n# ECV5215, FS5113 -> FSC5113, EMC5151 -> EMC5251, EEL5314 -> EEL5354,\n# DAS6505 -> DAS5105 (Projeto Integrador, em controle e em automação).\n#\n# DAS5300 (Ações de Extensão, 216 h/a obrigatórias) não tem fase no\n# currículo; fica na 10ª. São no mínimo 216 h/a em ações de extensão\n# (I - Projetos, II - Eventos, III - Cursos), das quais 108 em Projetos.\n\n[Grupos]\ninformatica    | Informática      | cor: #b9a5e6\ncontrole       | Controle         | cor: #76c9bd\nautomacao      | Automação        | cor: #f3b75c\nmecanica       | Mecânica         | cor: #e79b87\neletrica       | Elétrica         | cor: #efdb6c\nfisica_calculo | Física e Cálculo | cor: #9dc0e7\n\n[Fase 1]\nDAS_5334   | Introdução à Informática para Automação                    | ha: 72  | grupos: informatica\nDAS_5412   | Introdução à Engenharia de Controle e Automação            | ha: 72  | grupos: controle, automacao\nECZ_5102   | Conservação de Recursos Naturais                           | ha: 36\nEGR_5606   | Desenho Técnico para Automação                             | ha: 72\nMTM_3110   | Cálculo 1                                                  | ha: 72  | grupos: fisica_calculo\nFSC_5101   | Física 1                                                   | ha: 72  | grupos: fisica_calculo\n\n[Fase 2]\nEEL_5105   | Circuitos e Técnicas Digitais                              | linha: 1  | ha: 90  | pre: DAS_5334 | grupos: eletrica\nDAS_5102   | Fundamentos da Estrutura da Informação                     | linha: 2  | ha: 72  | pre: DAS_5334 | grupos: informatica\nMTM_3121   | Álgebra Linear                                             | linha: 6  | ha: 72  | grupos: fisica_calculo\nMTM_3120   | Cálculo 2                                                  | linha: 7  | ha: 72  | pre: MTM_3110 | grupos: fisica_calculo\nFSC_5002   | Física 2                                                   | linha: 8  | ha: 72  | pre: FSC_5101, MTM_3110 | grupos: fisica_calculo\nFSC_5122   | Física Experimental                                        | linha: 9  | ha: 54  | pre: FSC_5101 | grupos: fisica_calculo\n\n[Fase 3]\nDAS_5332   | Arquit. e Prog. de Sist. Microcontrolados                  | linha: 1  | ha: 72  | pre: EEL_5105 | grupos: informatica\nDAS_5210   | Introdução ao Controle de Processos                        | linha: 5  | ha: 54  | pre: DAS_5412, FSC_5101, MTM_3110 | grupos: controle\nMTM_3131   | Equações Diferenciais Ordinárias                           | linha: 6  | ha: 72  | pre: MTM_3120, MTM_3121 | grupos: fisica_calculo\nMTM_3103   | Cálculo 3                                                  | linha: 7  | ha: 72  | pre: MTM_3120 | grupos: fisica_calculo\nFSC_5113   | Física 3                                                   | linha: 8  | ha: 72  | pre: FSC_5002 | grupos: fisica_calculo\nECV_5215   | Mecânica dos Sólidos 1                                     | linha: 9  | ha: 90  | pre: FSC_5002, MTM_3120 | grupos: mecanica\n\n[Fase 4]\nDAS_5307   | Sistemas de Automação Discreta                             | linha: 1  | ha: 72  | pre: DAS_5412, EEL_5105 | grupos: automacao\nDAS_5308   | Programação de Sist. Automatizados                         | linha: 3  | ha: 72  | pre: DAS_5102, DAS_5332 | grupos: informatica\nDAS_5103   | Cálc. Numérico para Controle e Automação                   | linha: 4  | ha: 72  | pre: DAS_5102, MTM_3110, MTM_3121 | grupos: fisica_calculo\nDAS_5214   | Sinais e Sistemas Lineares                                 | linha: 7  | ha: 108 | pre: DAS_5210, MTM_3131 | grupos: controle\nEEL_7540   | Circuitos Elétricos para Automação                         | linha: 8  | ha: 72  | pre: FSC_5113, MTM_3131 | grupos: eletrica\nINE_5108   | Estatística e Probabilidade                                | linha: 10 | ha: 54  | pre: MTM_3110 | grupos: fisica_calculo\n\n[Fase 5]\nDAS_5203   | Modelagem e Contr. de Sist. a Eventos Discr.               | linha: 2  | ha: 90  | pre: DAS_5307 | grupos: automacao\nDAS_5320   | Metodologia para Desenv. de Sistemas                       | linha: 3  | ha: 54  | pre: DAS_5308 | grupos: informatica\nEMC_5425   | Fenômenos de Transportes                                   | linha: 5  | ha: 72  | pre: FSC_5002, MTM_3103 | grupos: mecanica\nDAS_5109   | Modelagem e Simulação de Processos                         | linha: 6  | ha: 72  | pre: DAS_5214, EEL_7540 | grupos: controle\nEEL_7550   | Eletrônica Aplicada                                        | linha: 7  | ha: 72  | pre: EEL_7540 | grupos: eletrica\nEMC_5235   | Metrologia Industrial                                      | linha: 9  | ha: 72  | pre: EEL_7540 | grupos: mecanica\n\n[Fase 6]\nCNM_7820   | Aspectos Econômicos e Sociais da Automação                 | linha: 2  | ha: 36\nDAS_5314   | Redes de Comp. para Automação                              | linha: 3  | ha: 72  | pre: DAS_5307, DAS_5308 | grupos: informatica\nEPS_2351   | Gerenciamento de Projetos                                  | linha: 4  | ha: 72  | pre: ECZ_5102, INE_5108\nEMC_5467   | Aci. Hidráulic. e Pneum. para Automação                    | linha: 5  | ha: 54  | pre: DAS_5214, DAS_5307, EMC_5425 | grupos: mecanica\nDAS_5120   | Sistemas de Controle                                       | linha: 6  | ha: 108 | pre: DAS_5109 | grupos: controle\nEEL_5193   | Máquinas e Acionamentos Elétricos                          | linha: 8  | ha: 54  | pre: EEL_7540 | grupos: eletrica\nDAS_5151   | Instrumentação em Controle                                 | linha: 9  | ha: 72  | pre: DAS_5109, EEL_7550, EMC_5235 | grupos: controle\n\n[Fase 7]\nEMC_5258   | Introdução à Automação da Manufatura                       | linha: 1  | ha: 108 | pre: DAS_5307 | grupos: mecanica\nDAS_5105   | Projeto Integrador                                         | linha: 4  | ha: 108 | pre: DAS_5109, DAS_5203, DAS_5320, EEL_7550, EPS_2351 | grupos: controle, automacao\nDAS_5142   | Sistemas Dinâmicos                                         | linha: 6  | ha: 72  | pre: DAS_5120 | grupos: controle\nEMC_5251   | Introdução à Robótica Industrial                           | linha: 7  | ha: 72  | pre: DAS_5214 | grupos: mecanica\nEEL_5354   | Eletrotécnica para Automação                               | linha: 8  | ha: 72  | pre: EEL_5193, EEL_7540 | grupos: eletrica\nDAS_5318   | Avaliação de Desemp. de Processos de Sist. Organizacionais | linha: 10 | ha: 72  | pre: DAS_5203, INE_5108 | grupos: automacao\n\n[Fase 8]\nDAS_5502   | Estágio em Controle e Automação                            | linha: 2  | ha: 216 | pre: DAS_5105 | grupos: controle, automacao\nDAS_5402   | Ética e Aspectos de Seg. em Sist. de Controle e Automação  | linha: 9  | ha: 36  | preCH: 2300\nOPT_PROF8  | Optativas Profissionalizantes                              | linha: 10 | ha: 144 | optativa\nEPS_7076   | Gestão Econômica e de Investimentos                        | linha: 11 | ha: 54  | preCH: 900\n\n[Fase 9]\nOPT_PROF16 | Optativas Profissionalizantes (16)                         | linha: 8  | ha: 288 | optativa\nOPT_LIVR   | Optativas Livres                                           | linha: 9  | ha: 36  | optativa\n\n[Fase 10]\nDAS_5512   | Projeto de Fim de Curso                                    | linha: 2  | ha: 360 | preCH: 3000 | pre: DAS_5502 | grupos: controle, automacao\nDAS_5300   | Ações de Extensão                                          | linha: 9  | ha: 216\n"}/*DADOS-FIM*/;
 </script>
 <script src="roteador.js"></script>
 <script src="curriculo.js"></script>
 <script src="enfases.js"></script>
+<script src="historico.js"></script>
+<script src="classificador.js"></script>
 <script>
 // desenha o fluxograma a partir de DADOS (o embutido acima ou o de um
 // currículo escolhido); extra: o que o carregador no fim da página descobriu
@@ -665,6 +736,7 @@ function iniciar(DADOS, extra) {
   let listaOpt = [];
   try { listaOpt = lerListaOpt(JSON.parse(localStorage.getItem(CHAVE_LISTA_OPT) || '[]')); } catch (e) {}
   let atualizarEnfases = () => {};   // definida no painel de ênfases
+  let enfasesCarregadas = null;     // idem; usada pela importação do PDF
   const salvar = () => {
     try {
       localStorage.setItem(CHAVE_LISTA_OPT, JSON.stringify(listaOpt));
@@ -1460,6 +1532,222 @@ function iniciar(DADOS, extra) {
       + (removidas.length ? ` Sem pré-requisito aqui: ${listar(removidas)}.` : ''));
   });
 
+  // ---------- importar do PDF (histórico do CAGR e declaração do CAPG) ----------
+  // Lê o PDF no próprio navegador com o pdf.js (baixado da CDN só na primeira
+  // vez que o botão é usado), passa o texto por Historico.ler(), monta a
+  // proposta com Classificador.classificar() e mostra a janela de revisão.
+  // Nada é aplicado sem o aluno conferir; o PDF não sai do navegador.
+  {
+    const PDFJS = 'https://cdn.jsdelivr.net/npm/pdfjs-dist@4.10.38/build/';
+    let pdfjs = null;
+    const carregarPdfJs = async () => {
+      if (!pdfjs) {
+        const m = await import(PDFJS + 'pdf.min.mjs');
+        m.GlobalWorkerOptions.workerSrc = PDFJS + 'pdf.worker.min.mjs';
+        pdfjs = m;
+      }
+      return pdfjs;
+    };
+    async function textoDoPdf(arquivo) {
+      const lib = await carregarPdfJs();
+      const doc = await lib.getDocument({ data: new Uint8Array(await arquivo.arrayBuffer()) }).promise;
+      const partes = [];
+      for (let n = 1; n <= doc.numPages; n++) {
+        const c = await (await doc.getPage(n)).getTextContent();
+        partes.push(Historico.linhasDoPdfJs(c.items));
+      }
+      doc.destroy();
+      return partes.join('\n');
+    }
+
+    const inPdf = document.getElementById('arquivo-pdf');
+    const dlg = document.getElementById('imp');
+    const elCorpo = document.getElementById('imp-corpo');
+    const btAplicar = document.getElementById('imp-aplicar');
+    const elFalta = document.getElementById('imp-falta');
+    const elSubst = document.getElementById('imp-substituir');
+    let atual = null;   // {proposta, curriculo}
+
+    document.getElementById('importar-pdf').addEventListener('click', () => inPdf.click());
+    inPdf.addEventListener('change', async () => {
+      const arquivos = [...inPdf.files];
+      inPdf.value = '';
+      if (!arquivos.length) return;
+      if (typeof Historico === 'undefined' || typeof Classificador === 'undefined') {
+        mensagem('A importação do PDF não carregou (historico.js ou classificador.js).');
+        return;
+      }
+      mensagem('Lendo o PDF…');
+      const leituras = [];
+      for (const a of arquivos) {
+        let texto;
+        try { texto = await textoDoPdf(a); }
+        catch (e) {
+          mensagem(pdfjs ? `Não deu para ler ${a.name} como PDF.`
+            : 'Não deu para carregar o leitor de PDF (pdf.js). Confira a conexão com a internet.');
+          return;
+        }
+        const l = Historico.ler(texto);
+        if (!l.documento) { mensagem(`${a.name} não parece o histórico do CAGR nem a declaração do CAPG.`); return; }
+        leituras.push(l);
+      }
+      // o currículo do arquivo aberto: o DADOS embutido não tem o rol nem as equivalências
+      const curriculo = Curriculo.ler(extra.texto || '');
+      if (curriculo.erros.length) { mensagem('Não deu para ler o currículo aberto.'); return; }
+      const m = /_(\d{5})\.txt$/i.exec(extra.nomeArquivo || '');
+      const proposta = Classificador.classificar(leituras, curriculo, enfasesCarregadas,
+                                                 { curriculoAberto: m ? m[1] : null });
+      atual = { proposta, curriculo };
+      mostrar(proposta, curriculo, arquivos.map(a => a.name));
+    });
+
+    const el = (tag, props, ...filhos) => {
+      const e = Object.assign(document.createElement(tag), props || {});
+      for (const f of filhos) if (f !== null && f !== undefined && f !== false) e.append(f);
+      return e;
+    };
+    const nomeCaixa = id => (porId.get(id) || {}).nome || id;
+    const codCaixa = id => (porId.get(id) || {}).codigo || id;
+    const estadoAtual = () => ({ feitas: [...feitas], cursadas: Object.fromEntries(cursadas),
+                                 quebradas: [...quebradas], lista: listaOpt });
+
+    function secao(titulo, n, aberta, ...conteudo) {
+      const d = el('details', { className: 'imp-secao', open: aberta });
+      d.append(el('summary', {}, `${titulo} `, el('span', { className: 'imp-n' }, String(n))), ...conteudo);
+      return d;
+    }
+    function linha(codigo, marcado, desabilitado, ...texto) {
+      const cb = el('input', { type: 'checkbox', checked: marcado, disabled: !!desabilitado });
+      cb.className = 'imp-marca';
+      cb.dataset.codigo = codigo;
+      return el('li', {}, el('label', {}, cb, el('span', { className: 'imp-txt' }, ...texto)));
+    }
+
+    function mostrar(p, curriculo, nomes) {
+      elCorpo.replaceChildren();
+      elSubst.checked = false;
+      const fmtH = h => h ? `${fmt(h)} h/a` : '? h/a';
+      // as quebras que a aplicação criaria (com tudo marcado)
+      const previa = Classificador.mesclar(estadoAtual(), p, curriculo).relatorio;
+      const quebra = new Set(previa.quebras);
+      const ja = new Set(previa.jaMarcadas);
+      const naLista = new Set(listaOpt.map(o => o.codigo));
+
+      document.getElementById('imp-origem').textContent = `Lido de ${nomes.join(' e ')}`
+        + (p.curriculoDoHistorico ? ` · currículo do histórico: ${p.curriculoDoHistorico.slice(0, 4)}/${p.curriculoDoHistorico.slice(4)}` : '');
+      const horasOpt = p.optativas.reduce((t, o) => t + (o.ha || 0), 0);
+      const ignoradas = p.ignoradas.length;
+      document.getElementById('imp-numeros').replaceChildren(
+        el('span', {}, el('strong', {}, String(p.caixas.length)), ' na grade'),
+        el('span', {}, el('strong', {}, String(p.optativas.length)), ` optativas (${fmt(horasOpt)} h/a)`),
+        el('span', {}, el('strong', {}, String(p.naoReconhecidas.length)), ' para decidir'),
+        el('span', {}, el('strong', {}, String(ignoradas)), ' não contam'));
+
+      // avisos, com o botão de trocar de currículo quando for o caso
+      const avisos = el('ul', { className: 'imp-avisos' });
+      p.avisos.forEach(a => avisos.append(el('li', {}, a)));
+      const outro = p.curriculoDoHistorico && extra.lista
+        && extra.lista.find(c => c.arquivo.endsWith('_' + p.curriculoDoHistorico + '.txt'));
+      if (outro && extra.nomeArquivo !== outro.arquivo) {
+        const bt = el('button', { type: 'button', textContent: `Abrir ${outro.nome}` });
+        bt.title = 'Trocar para o currículo do histórico (a página recarrega; depois importe o PDF de novo)';
+        bt.addEventListener('click', () => {
+          dlg.close();
+          const sel = document.getElementById('curriculo');
+          sel.value = 'lista:' + outro.arquivo;
+          sel.dispatchEvent(new Event('change', { bubbles: true }));
+        });
+        avisos.append(el('li', {}, 'Para usar o currículo do histórico: ', bt));
+      }
+      if (avisos.children.length) elCorpo.append(avisos);
+
+      if (p.caixas.length) {
+        const ul = el('ul', { className: 'imp-lista' });
+        p.caixas.forEach(c => {
+          const equiv = c.via === 'equivalencia' ? `${codCaixa(c.id)} ← ${c.codigo}` : c.codigo;
+          ul.append(linha(c.codigo, true, ja.has(c.id),
+            el('span', { className: 'imp-cod' }, equiv), ` ${nomeCaixa(c.id)}`,
+            el('span', { className: 'imp-meta' }, ` · ${c.semestre}`),
+            ja.has(c.id) ? el('span', { className: 'imp-tag' }, 'já marcada') : null,
+            quebra.has(c.id) ? el('span', { className: 'imp-tag imp-quebra', title: 'Aprovada sem o pré-requisito (ou o Pré CH) marcado: entra como pré-requisito quebrado' }, '⚠ pré-requisito quebrado') : null));
+        });
+        elCorpo.append(secao('Marcar no fluxograma', p.caixas.length, true, ul));
+      }
+      if (p.optativas.length) {
+        const ul = el('ul', { className: 'imp-lista' });
+        p.optativas.forEach(o => ul.append(linha(o.codigo, true, naLista.has(o.codigo),
+          el('span', { className: 'imp-cod' }, o.equivalente ? `${o.equivalente} ← ${o.codigo}` : o.codigo), ` ${o.nome}`,
+          el('span', { className: 'imp-meta' }, ` · ${o.tipo === 'prof' ? 'profissionalizante' : 'livre'} · ${fmtH(o.ha)} · ${o.motivo} · ${o.semestre}`),
+          o.origem === 'pos' ? el('span', { className: 'imp-tag' }, 'pós') : null,
+          naLista.has(o.codigo) ? el('span', { className: 'imp-tag' }, 'já na lista') : null)));
+        elCorpo.append(secao('Optativas encontradas', p.optativas.length, true, ul,
+          el('p', { className: 'imp-nota' }, 'Vão para a lista de optativas cursadas (aparecem no painel de ênfases). '
+            + 'Por enquanto, as horas das caixas de optativa continuam sendo informadas na caixa.')));
+      }
+      if (p.naoReconhecidas.length) {
+        const ul = el('ul', { className: 'imp-lista' });
+        p.naoReconhecidas.forEach(n => {
+          const sel = el('select', { className: 'imp-escolha' });
+          sel.dataset.codigo = n.codigo;
+          sel.append(el('option', { value: '', textContent: 'Escolha…' }),
+                     el('option', { value: 'livre', textContent: 'Optativa livre' + (n.sugestao === 'livre' ? ' (sugestão)' : '') }),
+                     el('option', { value: 'prof', textContent: 'Optativa profissionalizante' + (n.sugestao === 'prof' ? ' (sugestão)' : '') }),
+                     el('option', { value: 'nao', textContent: 'Não conta' }));
+          sel.addEventListener('change', conferir);
+          ul.append(el('li', { className: 'imp-decidir' },
+            el('span', { className: 'imp-txt' }, el('span', { className: 'imp-cod' }, n.codigo), ` ${n.nome}`,
+              el('span', { className: 'imp-meta' }, ` · ${fmtH(n.ha)} · ${n.semestre} · ${n.porque}`)), sel));
+        });
+        elCorpo.append(secao('Não reconhecidas: escolha o que são', p.naoReconhecidas.length, true, ul));
+      }
+      if (p.emCurso.length)
+        elCorpo.append(secao('Em curso (não marca nada)', p.emCurso.length, false,
+          el('ul', { className: 'imp-lista imp-info' }, ...p.emCurso.map(x => el('li', {}, el('span', { className: 'imp-cod' }, x.codigo), ` ${x.nome} · ${x.semestre}`)))));
+      if (ignoradas)
+        elCorpo.append(secao('Não contam (reprovações, FI, ENADE)', ignoradas, false,
+          el('ul', { className: 'imp-lista imp-info' }, ...p.ignoradas.map(x => el('li', {}, el('span', { className: 'imp-cod' }, x.codigo), ` ${x.nome} · ${x.semestre} · ${x.motivo}`)))));
+      if (!p.caixas.length && !p.optativas.length && !p.naoReconhecidas.length)
+        elCorpo.append(el('p', {}, 'Nenhuma disciplina aprovada foi encontrada.'));
+      conferir();
+      dlg.showModal();
+    }
+
+    // Aplicar só depois de decidir todas as não reconhecidas
+    function conferir() {
+      const faltam = [...elCorpo.querySelectorAll('.imp-escolha')].filter(s => !s.value).length;
+      btAplicar.disabled = faltam > 0;
+      elFalta.textContent = faltam ? `Falta decidir ${faltam} disciplina${faltam === 1 ? '' : 's'}.` : '';
+    }
+
+    dlg.addEventListener('close', () => {
+      if (dlg.returnValue !== 'aplicar' || !atual) { atual = null; return; }
+      const { proposta, curriculo } = atual;
+      atual = null;
+      const ignorar = [...elCorpo.querySelectorAll('.imp-marca')].filter(c => !c.checked && !c.disabled).map(c => c.dataset.codigo);
+      const escolhas = { ignorar, naoReconhecidas: {} };
+      elCorpo.querySelectorAll('.imp-escolha').forEach(s => { if (s.value === 'prof' || s.value === 'livre') escolhas.naoReconhecidas[s.dataset.codigo] = s.value; });
+      const substituir = elSubst.checked;
+      const base = substituir ? { feitas: [], cursadas: {}, quebradas: [], lista: [] } : estadoAtual();
+      const { estado, relatorio } = Classificador.mesclar(base, proposta, curriculo, escolhas);
+      feitas = new Set(estado.feitas.filter(id => porId.has(id)));
+      cursadas.clear();
+      for (const [id, h] of Object.entries(estado.cursadas)) if (porId.has(id)) cursadas.set(id, h);
+      // caixa de optativa com código, marcada pela importação: completa
+      for (const id of relatorio.novasCaixas) { const d = porId.get(id); if (d && !d.ob) cursadas.set(id, d.ha); }
+      quebradas.clear();
+      estado.quebradas.forEach(id => feitas.has(id) && quebradas.add(id));
+      listaOpt = estado.lista;
+      fecharPainel(false);
+      fecharMenu(false);
+      salvar();
+      atualizar();
+      mensagem(`Importado: ${relatorio.novasCaixas.length} disciplina${relatorio.novasCaixas.length === 1 ? '' : 's'} marcada${relatorio.novasCaixas.length === 1 ? '' : 's'}`
+        + `, ${relatorio.novasOptativas.length} optativa${relatorio.novasOptativas.length === 1 ? '' : 's'} na lista`
+        + (relatorio.quebras.length ? `, ${relatorio.quebras.length} com pré-requisito quebrado` : '') + '.'
+        + (relatorio.avisos.length ? ' ' + relatorio.avisos.join(' ') : ''));
+    });
+  }
+
   // ---------- ponteiro: clique, arrasto e pinça ----------
   const ponteiros = new Map();
   let arrasto = null;
@@ -1723,7 +2011,7 @@ function iniciar(DADOS, extra) {
       const r = Enfases.ler(texto);
       if (r.erros.length) console.warn('Ênfases:', r.erros);
       if (!r.enfases.length) return;
-      enfases = r.enfases;
+      enfases = enfasesCarregadas = r.enfases;
       elSec.hidden = false;
       atualizarEnfases();
     })();

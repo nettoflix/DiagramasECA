@@ -37,6 +37,11 @@ a lista: veja [Mandar o currículo do seu curso](#mandar-o-currículo-do-seu-cur
   fica verde com borda tracejada laranja e ⚠, e a linha do pré-requisito que
   falta fica tracejada. Desmarcar um pré-requisito não a desmarca; para
   desfazer, clique nela de novo.
+- **Importar do histórico** (opcional). *Importar do PDF…* lê o PDF do
+  histórico do CAGR e a declaração de disciplina isolada do CAPG no
+  próprio navegador (o arquivo não é enviado a lugar nenhum) e propõe o
+  que marcar. A leitura pode errar: você confere numa janela antes de
+  aplicar, e nada é desmarcado.
 - **Acompanhar as ênfases** (ECA). Embaixo do fluxograma, um painel com
   uma aba por ênfase mostra as disciplinas dela; marque à mão as que já
   cursou e veja os créditos (de 18) e as obrigatórias que faltam.
