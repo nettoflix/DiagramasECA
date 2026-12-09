@@ -31,6 +31,14 @@ carregado pelo botão).
   Segurança (2.300), Gestão Econômica e de Investimentos (900) e Projeto
   de Fim de Curso (3.000). Optativas não entram nessa soma. As horas vêm
   de `ha:`/`preCH:` em `../files/disciplinas.txt`.
+- Optativas: clicar num bloco optativo (`optativa` no `disciplinas.txt`)
+  abre um painel para informar as horas já cursadas, em créditos (1 crédito
+  = 18 h/a) ou em horas-aula, com campo, controle deslizante e os atalhos
+  *Zerar* e *Completo*. O bloco só conta como concluído quando completo.
+  O cabeçalho mostra três medidas: a barra das horas obrigatórias, a barra
+  das horas optativas e o total do curso (soma das duas, em h/a e %). As
+  horas parciais ficam em `fluxograma-eca:optativas:v1` (mais o sufixo do
+  currículo); o progresso antigo, com o bloco marcado, vira o bloco completo.
 - Passar o mouse numa disciplina destaca os pré-requisitos e os
   dependentes dela.
 - Zoom:

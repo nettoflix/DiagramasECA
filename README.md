@@ -40,6 +40,13 @@ a lista: veja [Mandar o currículo do seu curso](#mandar-o-currículo-do-seu-cur
   | Gestão Econômica e de Investimentos (EPS7076) | 900 h/a |
   | Projeto de Fim de Curso (DAS5512) | 3.000 h/a |
 
+- **Optativas aos poucos.** Clicar num bloco de optativas (Profissionalizantes,
+  Livres...) abre um painel para informar quanto já foi cursado, em créditos
+  (1 crédito = 18 h/a) ou em horas-aula. A caixa mostra uma barrinha com o
+  andamento e só fica verde quando o bloco está completo. O cabeçalho tem
+  uma barra para as optativas e o **total do curso** (obrigatórias +
+  optativas, em h/a e em %).
+
 - **Ver as áreas do curso.** No modo *Grupo*, as disciplinas são coloridas
   por área: Informática, Controle, Automação, Mecânica, Elétrica e Física e
   Cálculo. Disciplinas de duas áreas aparecem com a caixa dividida na

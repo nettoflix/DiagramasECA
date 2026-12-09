@@ -35,6 +35,7 @@
   --s-aberta: #2563eb;
   --s-aberta-borda: #1a47b8;
   --s-bloq: #e4e8ec;
+  --opt: #7c4dcc;
   color-scheme: light;
 }
 @media (prefers-color-scheme: dark) {
@@ -64,6 +65,7 @@
     --s-aberta: #2f6df0;
     --s-aberta-borda: #7aa2ff;
     --s-bloq: #232c36;
+    --opt: #a985ee;
     color-scheme: dark;
   }
 }
@@ -93,6 +95,7 @@
   --s-aberta: #2f6df0;
   --s-aberta-borda: #7aa2ff;
   --s-bloq: #232c36;
+  --opt: #a985ee;
   color-scheme: dark;
 }
 
@@ -132,10 +135,13 @@ h1 {
 }
 .progresso {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  gap: 10px;
+  gap: 4px 16px;
   font-variant-numeric: tabular-nums;
 }
+.medida { display: inline-flex; align-items: center; gap: 8px; }
+.total-curso { padding-left: 14px; border-left: 1px solid var(--borda); }
 .progresso strong { font-family: "IBM Plex Mono", ui-monospace, monospace; font-size: 13px; }
 .trilho {
   width: 120px;
@@ -151,6 +157,7 @@ h1 {
   background: var(--feita);
   transition: width 200ms ease-out;
 }
+.trilho #barra-opt { background: var(--opt); }
 .legenda {
   display: flex;
   flex-wrap: wrap;
@@ -302,6 +309,12 @@ button.ativa { border-color: var(--aberta); color: var(--aberta); }
 #mapa.modo-grupo .disc.fora rect.veu { opacity: 0.85; }
 #mapa.modo-grupo .disc.fora rect.caixa { stroke: var(--bloq-borda); }
 #mapa.modo-grupo .disc.fora text { fill: var(--bloq-texto); }
+/* optativas: barrinha com as horas já cursadas do bloco */
+.disc .opt-trilho { fill: rgb(0 0 0 / 0.14); }
+.disc .opt-cheio { fill: var(--texto-caixa); transition: width 150ms; }
+#mapa.modo-situacao .disc.feita .opt-trilho, #mapa.modo-situacao .disc.aberta .opt-trilho { fill: rgb(255 255 255 / 0.3); }
+#mapa.modo-situacao .disc.feita .opt-cheio, #mapa.modo-situacao .disc.aberta .opt-cheio { fill: #ffffff; }
+#mapa.modo-situacao .disc.bloq .opt-cheio { fill: var(--bloq-texto); }
 .disc rect.anel { fill: none; stroke: var(--foco); stroke-width: 3; opacity: 0; }
 .disc:focus-visible rect.anel { opacity: 1; }
 #mapa.focando .disc.rel rect.caixa { stroke: var(--destaque); }
@@ -334,6 +347,41 @@ button.ativa { border-color: var(--aberta); color: var(--aberta); }
   transition: opacity 180ms;
 }
 .msg.visivel { opacity: 1; }
+.painel-opt {
+  position: absolute;
+  z-index: 5;
+  width: 300px;
+  max-width: calc(100% - 16px);
+  box-sizing: border-box;
+  background: var(--superficie);
+  border: 1px solid var(--borda);
+  border-radius: 8px;
+  box-shadow: 0 8px 24px rgb(0 0 0 / 0.18);
+  padding: 12px;
+}
+.painel-opt form { margin: 0; }
+.po-titulo { margin: 0; font-size: 15px; font-weight: 700; line-height: 1.25; }
+.po-sub { margin: 2px 0 10px; color: var(--suave); font-size: 13px; }
+.po-linha { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.po-linha label { font-size: 13px; }
+.po-linha input {
+  width: 80px;
+  min-height: 30px;
+  box-sizing: border-box;
+  padding: 3px 6px;
+  font: 500 13px "IBM Plex Mono", ui-monospace, monospace;
+  color: var(--tinta);
+  background: var(--superficie);
+  border: 1px solid var(--borda);
+  border-radius: 6px;
+}
+.po-linha input:focus-visible, #po-faixa:focus-visible { outline: 2px solid var(--foco); outline-offset: 1px; }
+#po-faixa { display: block; width: 100%; margin: 10px 0 4px; accent-color: var(--opt); }
+.po-equiv { margin: 0 0 10px; color: var(--suave); font-size: 12px; font-variant-numeric: tabular-nums; }
+.po-equiv.excede { color: var(--destaque); }
+.po-acoes { display: flex; gap: 6px; }
+.po-acoes .po-espaco { flex: 1; }
+.po-acoes .po-ok { background: var(--tinta); color: var(--barra); border-color: var(--tinta); font-weight: 600; }
 .dica { color: var(--suave); font-size: 12px; margin-left: auto; text-align: right; line-height: 1.25; }
 @media (max-width: 1100px) { .dica { display: none; } #carregar { margin-left: auto; } }
 
@@ -345,7 +393,7 @@ button.ativa { border-color: var(--aberta); color: var(--aberta); }
   .dica { display: none; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .lig, .disc rect.caixa, .trilho span, .msg { transition: none; }
+  .lig, .disc rect.caixa, .disc .opt-cheio, .trilho span, .msg { transition: none; }
   .disc.tremer { animation: none; }
 }
 </style>
@@ -358,8 +406,11 @@ button.ativa { border-color: var(--aberta); color: var(--aberta); }
       <select id="curriculo" title="Escolher o currículo (a lista vem de files/curriculos/lista.txt)"></select>
     </label>
     <div class="progresso" aria-live="polite">
-      <div class="trilho" aria-hidden="true"><span id="barra"></span></div>
-      <span><strong id="feitas">0</strong> de <strong id="total">0</strong> concluídas · <strong id="abertas">0</strong> disponíveis · <strong id="horas">0</strong> de <strong id="horas-total">0</strong> h/a obrigatórias</span>
+      <span class="medida"><span class="trilho" aria-hidden="true"><span id="barra"></span></span>
+        <span><strong id="feitas">0</strong> de <strong id="total">0</strong> concluídas · <strong id="abertas">0</strong> disponíveis · <strong id="horas">0</strong> de <strong id="horas-total">0</strong> h/a obrigatórias</span></span>
+      <span class="medida" id="medida-opt"><span class="trilho" aria-hidden="true"><span id="barra-opt"></span></span>
+        <span><strong id="horas-opt">0</strong> de <strong id="horas-opt-total">0</strong> h/a optativas</span></span>
+      <span class="medida total-curso" id="medida-total"><span>Total do curso: <strong id="horas-curso">0</strong> de <strong id="horas-curso-total">0</strong> h/a · <strong id="pct-curso">0%</strong></span></span>
     </div>
     <p class="credito"><span class="aviso-curriculo" id="aviso-curriculo" title="Os dados são transcrições dos currículos publicados no CAGR. Confira sempre lá antes da matrícula.">Não oficial, confira no CAGR</span> · feito por <a href="https://www.instagram.com/nettinhoflix/?__d=11" target="_blank" rel="noopener">Nettoflix</a></p>
   </div>
@@ -387,7 +438,7 @@ button.ativa { border-color: var(--aberta); color: var(--aberta); }
     <button id="mais" type="button" aria-label="Aumentar zoom" title="Aumentar zoom (+)">+</button>
     <span class="sep" aria-hidden="true"></span>
     <div class="fases" id="fases" role="group" aria-label="Focar numa fase"></div>
-    <span class="dica">Clique numa disciplina para marcar · arraste para mover · roda ou pinça para zoom · Shift+clique nas fases: intervalo</span>
+    <span class="dica">Clique numa disciplina para marcar (optativas: informe horas ou créditos) · arraste para mover · roda ou pinça para zoom · Shift+clique nas fases: intervalo</span>
     <button id="carregar" type="button" title="Abrir um arquivo disciplinas.txt (o formato está descrito no cabeçalho de files/disciplinas.txt)">Carregar currículo…</button>
     <input id="arquivo" type="file" accept=".txt,text/plain" hidden>
     <button id="editar" type="button" title="Abrir o currículo mostrado no editor, para mudar disciplinas, fases e pré-requisitos sem mexer no texto">Editar currículo</button>
@@ -403,6 +454,29 @@ button.ativa { border-color: var(--aberta); color: var(--aberta); }
   </svg>
   <div class="aviso">
     <div class="msg" id="msg" role="status" aria-live="polite"></div>
+  </div>
+  <div class="painel-opt" id="painel-opt" role="dialog" aria-labelledby="po-titulo" hidden>
+    <form id="po-form" novalidate>
+      <p class="po-titulo" id="po-titulo"></p>
+      <p class="po-sub" id="po-sub"></p>
+      <div class="po-linha">
+        <label for="po-valor">Já cursei</label>
+        <input id="po-valor" type="number" min="0" step="any" inputmode="decimal">
+        <div class="segmentado" role="group" aria-label="Unidade">
+          <button type="button" data-unid="cr" aria-pressed="true">créditos</button>
+          <button type="button" data-unid="ha" aria-pressed="false">h/a</button>
+        </div>
+      </div>
+      <input id="po-faixa" type="range" min="0" aria-label="Horas-aula já cursadas">
+      <p class="po-equiv" id="po-equiv" aria-live="polite"></p>
+      <div class="po-acoes">
+        <button type="button" data-po="zero">Zerar</button>
+        <button type="button" data-po="tudo">Completo</button>
+        <span class="po-espaco"></span>
+        <button type="button" data-po="cancelar">Cancelar</button>
+        <button type="submit" class="po-ok">Salvar</button>
+      </div>
+    </form>
   </div>
 </main>
 
@@ -439,14 +513,45 @@ function iniciar(DADOS, extra) {
     const salvo = JSON.parse(localStorage.getItem(CHAVE) || '[]');
     salvo.map(id => MIGRAR[id] || id).forEach(id => porId.has(id) && feitas.add(id));
   } catch (e) { /* armazenamento indisponível: começa vazio */ }
-  const salvar = () => { try { localStorage.setItem(CHAVE, JSON.stringify([...feitas])); } catch (e) {} };
+  // optativas (blocos como "Optativas Profissionalizantes"): dá para informar
+  // parte das horas do bloco; o bloco só conta como concluído quando completo
+  const OPTATIVAS = DADOS.disciplinas.filter(d => !d.ob);
+  const HA_CREDITO = 18;  // 1 crédito = 18 horas-aula
+  const CHAVE_OPT = 'fluxograma-eca:optativas:v1' + extra.chaveProgresso;  // {id: h/a cursadas}
+  const cursadas = new Map();
+  {
+    let salvoOpt = {};
+    try { salvoOpt = JSON.parse(localStorage.getItem(CHAVE_OPT) || '{}') || {}; } catch (e) {}
+    for (const d of OPTATIVAS) {
+      // progresso de antes desta opção: bloco marcado = bloco completo
+      const h = Math.min(d.ha, Math.max(0, d.id in salvoOpt ? +salvoOpt[d.id] || 0 : feitas.has(d.id) ? d.ha : 0));
+      if (h) cursadas.set(d.id, h);
+      if (h >= d.ha) feitas.add(d.id); else feitas.delete(d.id);
+    }
+  }
+  const salvar = () => {
+    try {
+      localStorage.setItem(CHAVE, JSON.stringify([...feitas]));
+      localStorage.setItem(CHAVE_OPT, JSON.stringify(Object.fromEntries(cursadas)));
+    } catch (e) {}
+  };
   // horas-aula obrigatórias concluídas ("Pré CH" do currículo conta só obrigatórias)
   const horasOb = () => DADOS.disciplinas.reduce((t, d) => t + (d.ob && feitas.has(d.id) ? d.ha : 0), 0);
   const TOTAL_OB = DADOS.disciplinas.reduce((t, d) => t + (d.ob ? d.ha : 0), 0);
+  const horasOpt = () => OPTATIVAS.reduce((t, d) => t + (cursadas.get(d.id) || 0), 0);
+  const TOTAL_OPT = OPTATIVAS.reduce((t, d) => t + d.ha, 0);
   // quanto falta para a exigência de carga horária (sem contar a própria disciplina)
   const faltamHoras = d => d.preCH ? Math.max(0, d.preCH - (horasOb() - (d.ob && feitas.has(d.id) ? d.ha : 0))) : 0;
   const aberta = d => d.pre.every(p => feitas.has(p)) && faltamHoras(d) === 0;
-  const fmt = n => n.toLocaleString('pt-BR');
+  const fmt = n => n.toLocaleString('pt-BR', { maximumFractionDigits: 2 });
+  const creditos = h => fmt(h / HA_CREDITO) + (h === HA_CREDITO ? ' crédito' : ' créditos');
+  const pct = (a, b) => b ? fmt(Math.floor(1000 * a / b) / 10) + '%' : '0%';
+  // "DAS5334 · 72 h/a"; optativa em andamento: "54/144 h/a · optativa"
+  const textoCod = d => {
+    const h = cursadas.get(d.id) || 0;
+    return (d.codigo ? d.codigo + ' · ' : '') + (!d.ob && h && h < d.ha ? `${h}/${d.ha}` : d.ha) + ' h/a'
+      + (d.ob ? '' : ' · optativa');
+  };
 
   // ---------- geometria da cena ----------
   const colX = new Map();
@@ -579,8 +684,12 @@ function iniciar(DADOS, extra) {
       el('rect', { class: 'anel', x: d.x - 4, y: d.y - 4, width: BW + 8, height: BH + 8, rx: 6 }, g);
       const topoNome = d.y + 26;
       const c = el('text', { class: 'cod', x: d.x + BW / 2, y: d.y + 19, 'text-anchor': 'middle' }, g);
-      c.textContent = (d.codigo ? d.codigo + ' · ' : '') + d.ha + ' h/a' + (d.ob ? '' : ' · optativa');
-      const baseNome = d.preCH ? d.y + BH - 22 : d.y + BH - 8;
+      c.textContent = textoCod(d);
+      if (!d.ob) {
+        el('rect', { class: 'opt-trilho', x: d.x + 12, y: d.y + BH - 14, width: BW - 24, height: 5, rx: 2.5 }, g);
+        el('rect', { class: 'opt-cheio', x: d.x + 12, y: d.y + BH - 14, width: 0, height: 5, rx: 2.5 }, g);
+      }
+      const baseNome = d.preCH ? d.y + BH - 22 : d.ob ? d.y + BH - 8 : d.y + BH - 18;
       if (d.preCH) {
         const r = el('text', { class: 'cod req', x: d.x + BW / 2, y: d.y + BH - 10, 'text-anchor': 'middle' }, g);
         r.textContent = 'requer ' + fmt(d.preCH) + ' h/a';
@@ -600,7 +709,7 @@ function iniciar(DADOS, extra) {
         s.textContent = ln;
       });
       el('title', {}, g).textContent = d.nome + (d.codigo ? ` (${d.codigo})` : '') + ` · ${d.ha} horas-aula`
-        + (d.ob ? '' : ' (optativa)') + (d.preCH ? ` · exige ${fmt(d.preCH)} h/a obrigatórias concluídas` : '')
+        + (d.ob ? '' : ` (optativa, ${creditos(d.ha)}) · clique para informar quanto já cursou`) + (d.preCH ? ` · exige ${fmt(d.preCH)} h/a obrigatórias concluídas` : '')
         + (d.grupos.length ? ' · grupo: ' + d.grupos.map(g => NOME_GRUPO[g]).join(' + ') : '');
       grupos.set(d.id, g);
     }
@@ -613,6 +722,16 @@ function iniciar(DADOS, extra) {
   document.getElementById('total').textContent = DADOS.disciplinas.length;
   document.getElementById('horas-total').textContent = fmt(TOTAL_OB);
   const elHoras = document.getElementById('horas');
+  const elBarraOpt = document.getElementById('barra-opt');
+  const elHorasOpt = document.getElementById('horas-opt');
+  const elMedidaOpt = document.getElementById('medida-opt');
+  const elHorasCurso = document.getElementById('horas-curso');
+  const elPctCurso = document.getElementById('pct-curso');
+  const elMedidaTotal = document.getElementById('medida-total');
+  document.getElementById('horas-opt-total').textContent = fmt(TOTAL_OPT);
+  document.getElementById('horas-curso-total').textContent = fmt(TOTAL_OB + TOTAL_OPT);
+  // currículo sem optativas: o total seria igual às obrigatórias
+  elMedidaOpt.hidden = elMedidaTotal.hidden = !TOTAL_OPT;
 
   function atualizar() {
     let nAbertas = 0;
@@ -627,14 +746,29 @@ function iniciar(DADOS, extra) {
       g.classList.toggle('fora', modo === 'grupo' && foco !== null && !d.grupos.includes(foco));
       g.querySelector('rect.caixa').setAttribute('fill', modo === 'grupo' ? preenchimento(d.grupos)
         : feita ? 'var(--s-feita)' : ab ? 'var(--s-aberta)' : 'var(--s-bloq)');
-      g.setAttribute('aria-pressed', feita);
-      g.setAttribute('aria-label', `${d.nome}, ${d.fase}ª fase, ${feita ? 'concluída' : ab ? 'disponível' : 'bloqueada'}`);
+      let parcial = '';
+      if (d.ob) g.setAttribute('aria-pressed', feita);
+      else {
+        const h = cursadas.get(d.id) || 0;
+        g.querySelector('.opt-cheio').setAttribute('width', (BW - 24) * h / d.ha);
+        g.querySelector('.cod').textContent = textoCod(d);
+        if (h && !feita) parcial = `, ${fmt(h)} de ${fmt(d.ha)} horas-aula cursadas`;
+        g.setAttribute('aria-haspopup', 'dialog');
+      }
+      g.setAttribute('aria-label', `${d.nome}, ${d.fase}ª fase, ${feita ? 'concluída' : ab ? 'disponível' : 'bloqueada'}${parcial}`);
     }
     ligs.forEach(p => p.classList.toggle('feita', feitas.has(p.dataset.de)));
     elFeitas.textContent = feitas.size;
     elAbertas.textContent = nAbertas;
-    elBarra.style.width = (100 * horasOb() / TOTAL_OB) + '%';
-    elHoras.textContent = fmt(horasOb());
+    const ob = horasOb(), op = horasOpt();
+    elBarra.style.width = (TOTAL_OB ? 100 * ob / TOTAL_OB : 0) + '%';
+    elHoras.textContent = fmt(ob);
+    elBarraOpt.style.width = (TOTAL_OPT ? 100 * op / TOTAL_OPT : 0) + '%';
+    elHorasOpt.textContent = fmt(op);
+    elMedidaOpt.title = `${creditos(op)} de ${creditos(TOTAL_OPT)} optativos (1 crédito = ${HA_CREDITO} h/a)`;
+    elHorasCurso.textContent = fmt(ob + op);
+    elPctCurso.textContent = pct(ob + op, TOTAL_OB + TOTAL_OPT);
+    elMedidaTotal.title = `${fmt(ob)} h/a obrigatórias + ${fmt(op)} h/a optativas`;
   }
 
   const elMsg = document.getElementById('msg');
@@ -648,20 +782,45 @@ function iniciar(DADOS, extra) {
   const listar = nomes => nomes.length === 1 ? nomes[0]
     : nomes.slice(0, -1).join(', ') + ' e ' + nomes[nomes.length - 1];
 
-  function alternar(id) {
-    const d = porId.get(id);
-    if (feitas.has(id)) {
-      feitas.delete(id);
-      // desmarca em cascata quem dependia desta disciplina
-      const removidas = [];
-      let mudou = true;
-      while (mudou) {
-        mudou = false;
-        for (const x of [...feitas]) {
-          if (!aberta(porId.get(x))) { feitas.delete(x); removidas.push(porId.get(x).nome); mudou = true; }
+  // desmarca em cascata quem deixou de ter pré-requisito ou carga horária
+  // (optativas também perdem as horas informadas)
+  function cascata() {
+    const removidas = [];
+    let mudou = true;
+    while (mudou) {
+      mudou = false;
+      for (const d of DADOS.disciplinas) {
+        if ((feitas.has(d.id) || cursadas.has(d.id)) && !aberta(d)) {
+          feitas.delete(d.id);
+          cursadas.delete(d.id);
+          removidas.push(d.nome);
+          mudou = true;
         }
       }
-      if (removidas.length) mensagem(`Também desmarcadas (pré-requisito ou carga horária): ${listar(removidas)}.`);
+    }
+    return removidas;
+  }
+  const avisoCascata = removidas => removidas.length
+    ? ` Também desmarcadas (pré-requisito ou carga horária): ${listar(removidas)}.` : '';
+
+  // horas já cursadas de um bloco optativo (0 a d.ha)
+  function definirCursadas(d, h) {
+    h = Math.round(Math.min(d.ha, Math.max(0, h)));
+    if (h) cursadas.set(d.id, h); else cursadas.delete(d.id);
+    if (h >= d.ha) feitas.add(d.id); else feitas.delete(d.id);
+    const removidas = cascata();
+    salvar();
+    atualizar();
+    return removidas;
+  }
+
+  function alternar(id) {
+    const d = porId.get(id);
+    if (!d.ob && aberta(d)) { abrirPainel(d); return; }
+    if (feitas.has(id)) {
+      feitas.delete(id);
+      const removidas = cascata();
+      if (removidas.length) mensagem(avisoCascata(removidas).trim());
     } else if (aberta(d)) {
       feitas.add(id);
     } else {
@@ -695,6 +854,112 @@ function iniciar(DADOS, extra) {
     // linhas destacadas por cima das demais
     ligs.filter(p => p.classList.contains('rel')).forEach(p => gLig.appendChild(p));
   }
+
+  // ---------- painel das optativas (horas ou créditos já cursados) ----------
+  const palco = document.querySelector('.palco');
+  const painel = document.getElementById('painel-opt');
+  const poForm = document.getElementById('po-form');
+  const poValor = document.getElementById('po-valor');
+  const poFaixa = document.getElementById('po-faixa');
+  const poEquiv = document.getElementById('po-equiv');
+  const botoesUnid = [...painel.querySelectorAll('[data-unid]')];
+  const CHAVE_UNID = 'fluxograma-eca:unidade-optativas:v1';
+  let unid = 'cr';
+  try { if (localStorage.getItem(CHAVE_UNID) === 'ha') unid = 'ha'; } catch (e) {}
+  let poDisc = null;
+  const emUnid = h => unid === 'cr' ? h / HA_CREDITO : h;
+  const valorCampo = h => String(Math.round(emUnid(h) * 100) / 100);
+  // o que está no campo, em h/a (sem limitar ao tamanho do bloco)
+  function lerValor() {
+    const v = parseFloat(String(poValor.value).replace(',', '.'));
+    return isNaN(v) ? 0 : Math.max(0, Math.round(unid === 'cr' ? v * HA_CREDITO : v));
+  }
+  function mostrarEquiv() {
+    const h = lerValor(), d = poDisc;
+    const conta = Math.min(h, d.ha);
+    poEquiv.classList.toggle('excede', h > d.ha);
+    poEquiv.textContent = h > d.ha
+      ? `O bloco tem ${fmt(d.ha)} h/a (${creditos(d.ha)}); o que passar disso não conta.`
+      : `${fmt(conta)} h/a = ${creditos(conta)} · ${pct(conta, d.ha)} do bloco`
+        + (conta < d.ha ? ` · faltam ${creditos(d.ha - conta)}` : ' · concluído');
+  }
+  function definirUnid(u) {
+    const h = lerValor();
+    unid = u;
+    try { localStorage.setItem(CHAVE_UNID, u); } catch (e) {}
+    botoesUnid.forEach(b => b.setAttribute('aria-pressed', b.dataset.unid === u));
+    poValor.step = 'any';
+    poValor.max = valorCampo(poDisc.ha);
+    poValor.setAttribute('aria-label', `Já cursei, em ${u === 'cr' ? 'créditos' : 'horas-aula'}`);
+    poValor.value = valorCampo(h);
+    mostrarEquiv();
+  }
+  function posicionarPainel(d) {
+    const r = grupos.get(d.id).querySelector('rect.caixa').getBoundingClientRect();
+    const p = palco.getBoundingClientRect();
+    const w = painel.offsetWidth, h = painel.offsetHeight, m = 8;
+    let left, top = r.top - p.top;
+    if (r.right - p.left + 10 + w <= p.width - m) left = r.right - p.left + 10;   // à direita da caixa
+    else if (r.left - p.left - 10 - w >= m) left = r.left - p.left - 10 - w;      // à esquerda
+    else {                                                                        // abaixo (ou acima)
+      left = r.left - p.left + r.width / 2 - w / 2;
+      top = r.bottom - p.top + 10;
+      if (top + h > p.height - m) top = r.top - p.top - h - 10;
+    }
+    painel.style.left = Math.max(m, Math.min(left, p.width - w - m)) + 'px';
+    painel.style.top = Math.max(m, Math.min(top, p.height - h - m)) + 'px';
+  }
+  function abrirPainel(d) {
+    poDisc = d;
+    document.getElementById('po-titulo').textContent = d.nome;
+    document.getElementById('po-sub').textContent =
+      `Bloco de ${fmt(d.ha)} h/a (${creditos(d.ha)}). Quanto você já cursou?`;
+    poFaixa.max = d.ha;
+    poFaixa.step = d.ha % HA_CREDITO === 0 ? HA_CREDITO : 1;
+    poFaixa.value = cursadas.get(d.id) || 0;
+    poValor.value = '';
+    painel.hidden = false;
+    definirUnid(unid);
+    poValor.value = valorCampo(cursadas.get(d.id) || 0);
+    mostrarEquiv();
+    posicionarPainel(d);
+    poValor.focus();
+    poValor.select();
+  }
+  function fecharPainel(devolverFoco) {
+    if (painel.hidden) return;
+    painel.hidden = true;
+    const d = poDisc;
+    poDisc = null;
+    if (devolverFoco && d) grupos.get(d.id).focus({ preventScroll: true });
+  }
+  function salvarPainel(h) {
+    const d = poDisc;
+    const passou = h > d.ha;
+    fecharPainel(true);
+    const removidas = definirCursadas(d, h);
+    const conta = cursadas.get(d.id) || 0;
+    mensagem(`${d.nome}: ${conta >= d.ha ? 'concluída' : `${fmt(conta)} de ${fmt(d.ha)} h/a (${creditos(conta)})`}.`
+      + (passou ? ` O excedente não conta.` : '') + avisoCascata(removidas));
+  }
+  poValor.addEventListener('input', () => { poFaixa.value = Math.min(lerValor(), poDisc.ha); mostrarEquiv(); });
+  poFaixa.addEventListener('input', () => { poValor.value = valorCampo(+poFaixa.value); mostrarEquiv(); });
+  botoesUnid.forEach(b => b.addEventListener('click', () => definirUnid(b.dataset.unid)));
+  poForm.addEventListener('submit', ev => { ev.preventDefault(); salvarPainel(lerValor()); });
+  painel.addEventListener('click', ev => {
+    const acao = ev.target.closest('[data-po]');
+    if (!acao) return;
+    if (acao.dataset.po === 'zero') salvarPainel(0);
+    else if (acao.dataset.po === 'tudo') salvarPainel(poDisc.ha);
+    else fecharPainel(true);
+  });
+  painel.addEventListener('keydown', ev => {
+    if (ev.key === 'Escape') { ev.preventDefault(); fecharPainel(true); }
+  });
+  // clicar fora fecha sem salvar
+  document.addEventListener('pointerdown', ev => {
+    if (!painel.hidden && !painel.contains(ev.target)) fecharPainel(false);
+  }, true);
 
   // ---------- câmera (viewBox) ----------
   const cam = { cx: 0, cy: 0, s: 1 };
@@ -836,6 +1101,8 @@ function iniciar(DADOS, extra) {
     btLimpar.classList.remove('confirmar');
     btLimpar.textContent = 'Limpar progresso';
     feitas.clear();
+    cursadas.clear();
+    fecharPainel(false);
     salvar();
     atualizar();
     mensagem('Progresso apagado.');
@@ -891,6 +1158,7 @@ function iniciar(DADOS, extra) {
   mapa.addEventListener('pointercancel', soltar);
   mapa.addEventListener('wheel', ev => {
     ev.preventDefault();
+    fecharPainel(false);  // o painel não acompanha o zoom
     const unidade = ev.deltaMode === 1 ? 33 : ev.deltaMode === 2 ? 400 : 1;
     zoomEm(ev.clientX, ev.clientY, Math.exp(-ev.deltaY * unidade * 0.0015));
   }, { passive: false });
@@ -911,13 +1179,14 @@ function iniciar(DADOS, extra) {
   gDisc.addEventListener('focusin', ev => { const g = ev.target.closest('.disc'); if (g) focar(g.dataset.id); });
   gDisc.addEventListener('focusout', () => focar(null));
   document.addEventListener('keydown', ev => {
-    if (ev.target.closest && ev.target.closest('input, textarea')) return;
+    if (ev.target.closest && ev.target.closest('input, textarea, .painel-opt')) return;
     if (ev.key === '0') verTudo();
     else if (ev.key === '+' || ev.key === '=') zoomCentro(1.25);
     else if (ev.key === '-') zoomCentro(1 / 1.25);
   });
 
   new ResizeObserver(() => {
+    if (poDisc) posicionarPainel(poDisc);
     if (autoAjuste) verTudo(false);
     else { cam.s = Math.max(cam.s, sMin()); aplicar(); }
   }).observe(mapa);
