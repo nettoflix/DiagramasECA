@@ -252,7 +252,7 @@ button.ativa { border-color: var(--aberta); color: var(--aberta); }
   font-variant-numeric: tabular-nums;
 }
 .sep { width: 1px; align-self: stretch; background: var(--borda); margin-inline: 4px; }
-#limpar, #carregar, #editar { color: var(--suave); }
+#limpar, #carregar, #editar, #exportar, #importar { color: var(--suave); }
 #limpar.confirmar { color: #fff; background: #b8322a; border-color: #b8322a; }
 
 .palco { position: relative; flex: 1; min-height: 0; }
@@ -475,6 +475,9 @@ button.ativa { border-color: var(--aberta); color: var(--aberta); }
     <button id="carregar" type="button" title="Abrir um arquivo disciplinas.txt (o formato está descrito no cabeçalho de files/disciplinas.txt)">Carregar currículo…</button>
     <input id="arquivo" type="file" accept=".txt,text/plain" hidden>
     <button id="editar" type="button" title="Abrir o currículo mostrado no editor, para mudar disciplinas, fases e pré-requisitos sem mexer no texto">Editar currículo</button>
+    <button id="exportar" type="button" title="Baixar o progresso deste currículo (disciplinas concluídas, horas de optativas e quebras de pré-requisito) num arquivo .json">Exportar progresso</button>
+    <button id="importar" type="button" title="Abrir um arquivo .json exportado antes, para restaurar o progresso (substitui o atual)">Importar progresso…</button>
+    <input id="arquivo-progresso" type="file" accept=".json,application/json" hidden>
     <button id="limpar" type="button">Limpar progresso</button>
   </div>
 </header>
@@ -1270,6 +1273,99 @@ function iniciar(DADOS, extra) {
     salvar();
     atualizar();
     mensagem('Progresso apagado.');
+  });
+
+  // ---------- exportar e importar o progresso ----------
+  // arquivo .json com o progresso deste currículo: legível (códigos, nomes,
+  // resumo das horas) e reimportável aqui ou em outro navegador
+  document.getElementById('exportar').addEventListener('click', () => {
+    const ob = horasOb(), op = horasOpt();
+    const dados = {
+      formato: 'fluxograma-progresso',
+      versao: 1,
+      exportadoEm: new Date().toISOString(),
+      curriculo: extra.rotulo,
+      resumo: {
+        disciplinasConcluidas: feitas.size,
+        totalDisciplinas: DADOS.disciplinas.length,
+        horasObrigatorias: ob,
+        totalHorasObrigatorias: TOTAL_OB,
+        horasOptativas: op,
+        totalHorasOptativas: TOTAL_OPT,
+        horasCurso: ob + op,
+        totalHorasCurso: TOTAL_OB + TOTAL_OPT,
+        percentualCurso: TOTAL_OB + TOTAL_OPT ? Math.floor(1000 * (ob + op) / (TOTAL_OB + TOTAL_OPT)) / 10 : 0,
+        preRequisitosQuebrados: DADOS.disciplinas.filter(quebrada).length,
+      },
+      concluidas: DADOS.disciplinas.filter(d => feitas.has(d.id)).map(d => ({
+        id: d.id, codigo: d.codigo, nome: d.nome, fase: d.fase, ha: d.ha,
+        ...(d.ob ? {} : { optativa: true }), ...(quebradas.has(d.id) ? { preRequisitoQuebrado: true } : {}),
+      })),
+      optativas: OPTATIVAS.filter(d => cursadas.has(d.id)).map(d => ({
+        id: d.id, nome: d.nome, horas: cursadas.get(d.id), total: d.ha,
+        creditos: cursadas.get(d.id) / HA_CREDITO, totalCreditos: d.ha / HA_CREDITO,
+        ...(quebradas.has(d.id) ? { preRequisitoQuebrado: true } : {}),
+      })),
+    };
+    const nome = 'progresso-' + extra.rotulo.normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+      .replace(/[^\w]+/g, '-').replace(/^-|-$/g, '').toLowerCase() + '-' + dados.exportadoEm.slice(0, 10) + '.json';
+    const url = URL.createObjectURL(new Blob([JSON.stringify(dados, null, 2) + '\n'], { type: 'application/json' }));
+    const a = Object.assign(document.createElement('a'), { href: url, download: nome });
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+    mensagem(`Progresso exportado: ${nome}.`);
+  });
+
+  const inProgresso = document.getElementById('arquivo-progresso');
+  document.getElementById('importar').addEventListener('click', () => inProgresso.click());
+  inProgresso.addEventListener('change', async () => {
+    const arquivo = inProgresso.files[0];
+    inProgresso.value = '';
+    if (!arquivo) return;
+    let dados;
+    try {
+      dados = JSON.parse(await arquivo.text());
+      if (!dados || dados.formato !== 'fluxograma-progresso' || !Array.isArray(dados.concluidas)) throw new Error();
+    } catch (e) {
+      mensagem(`${arquivo.name} não é um progresso exportado por esta página.`);
+      return;
+    }
+    const temProgresso = feitas.size || cursadas.size;
+    const outro = dados.curriculo && dados.curriculo !== extra.rotulo;
+    if ((temProgresso || outro) && !confirm(
+      (outro ? `Este arquivo é do currículo "${dados.curriculo}", e o aberto é "${extra.rotulo}". `
+             + 'Só as disciplinas que existem nos dois serão importadas.\n\n' : '')
+      + (temProgresso ? 'O progresso atual deste currículo será substituído pelo do arquivo. Continuar?' : 'Continuar?'))) return;
+
+    const idDe = x => { const id = typeof x === 'string' ? x : x && x.id; return MIGRAR[id] || id; };
+    let ignoradas = 0;
+    feitas.clear();
+    cursadas.clear();
+    quebradas.clear();
+    for (const x of dados.concluidas) {
+      const d = porId.get(idDe(x));
+      if (!d) { ignoradas++; continue; }
+      if (d.ob) feitas.add(d.id); else cursadas.set(d.id, d.ha);
+      if (x.preRequisitoQuebrado) quebradas.add(d.id);
+    }
+    for (const x of Array.isArray(dados.optativas) ? dados.optativas : []) {
+      const d = porId.get(idDe(x));
+      if (!d || d.ob) { ignoradas++; continue; }
+      const h = Math.round(Math.min(d.ha, Math.max(0, +x.horas || 0)));
+      if (h) cursadas.set(d.id, h);
+      if (x.preRequisitoQuebrado && h) quebradas.add(d.id);
+    }
+    for (const d of OPTATIVAS) if ((cursadas.get(d.id) || 0) >= d.ha) feitas.add(d.id);
+    const removidas = cascata();   // o que ficou sem pré-requisito neste currículo
+    fecharPainel(false);
+    fecharMenu(false);
+    salvar();
+    atualizar();
+    mensagem(`Progresso importado de ${arquivo.name}: ${feitas.size} disciplinas concluídas.`
+      + (ignoradas ? ` ${ignoradas} ignorada${ignoradas === 1 ? '' : 's'} (não existe${ignoradas === 1 ? '' : 'm'} neste currículo).` : '')
+      + (removidas.length ? ` Sem pré-requisito aqui: ${listar(removidas)}.` : ''));
   });
 
   // ---------- ponteiro: clique, arrasto e pinça ----------

@@ -69,6 +69,10 @@ a lista: veja [Mandar o currículo do seu curso](#mandar-o-currículo-do-seu-cur
   - pinça ou roda do mouse para zoom, e arrastar para mover.
 
 O progresso fica salvo **só no seu navegador**: sem login e sem servidor.
+Para guardar uma cópia ou levar para outro navegador/aparelho, use
+**Exportar progresso** (baixa um `.json` com as disciplinas concluídas, as
+horas de optativas, as quebras de pré-requisito e um resumo das horas) e,
+no outro lugar, **Importar progresso…**.
 
 - **Escolher o currículo.** A lista *Currículo* traz os currículos de
   `files/curriculos/lista.txt` (para acrescentar um, coloque o `.txt` na

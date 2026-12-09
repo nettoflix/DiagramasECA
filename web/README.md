@@ -57,6 +57,13 @@ carregado pelo botão).
 - Arrastar move o mapa.
 - O progresso fica salvo no próprio navegador (`localStorage`): cada
   pessoa tem o seu, sem servidor.
+- *Exportar progresso* baixa o progresso do currículo aberto num `.json`
+  (`formato: "fluxograma-progresso"`): resumo das horas (obrigatórias,
+  optativas, total e %), disciplinas concluídas com código, nome, fase e
+  h/a, horas parciais das optativas e quebras de pré-requisito.
+  *Importar progresso…* lê esse arquivo e substitui o progresso atual
+  (pede confirmação). Se o arquivo for de outro currículo, só entram as
+  disciplinas que existem nos dois.
 
 ## Publicar para todo mundo (GitHub Pages)
 
