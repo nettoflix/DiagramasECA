@@ -218,7 +218,8 @@ h1 {
 .credito a:focus-visible { outline: 2px solid var(--foco); outline-offset: 2px; }
 .ferramentas {
   display: flex;
-  align-items: center;
+  flex-wrap: wrap;      /* sem espaço: os botões descem para a linha de baixo, */
+  align-items: center;  /* em vez de espremer os botões das fases */
   gap: 6px;
   min-width: 0;
 }
@@ -438,8 +439,10 @@ button.ativa { border-color: var(--aberta); color: var(--aberta); }
 .menu-disc button:hover, .menu-disc button:focus-visible { background: var(--chao); border-color: transparent; outline: none; }
 .menu-disc button.md-quebra { color: var(--destaque); font-weight: 600; }
 .menu-disc kbd { float: right; font: 500 11px "IBM Plex Mono", ui-monospace, monospace; color: var(--suave); }
-.dica { color: var(--suave); font-size: 12px; margin-left: auto; text-align: right; line-height: 1.25; }
-@media (max-width: 1100px) { .dica { display: none; } #carregar { margin-left: auto; } .ferramentas { flex-wrap: wrap; row-gap: 6px; } }
+.dica { flex: 1 1 240px; color: var(--suave); font-size: 12px; margin-left: auto; text-align: right; line-height: 1.25; }
+@media (min-width: 641px) { .fases { flex: 0 0 auto; } }
+@media (max-width: 1700px) { .dica { display: none; } #carregar { margin-left: auto; } }
+.ferramentas { row-gap: 6px; }
 
 @media (max-width: 640px) {
   .ferramentas { flex-wrap: wrap; }
