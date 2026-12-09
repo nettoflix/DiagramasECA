@@ -67,7 +67,7 @@ h1 { margin: 0; font-size: 20px; font-weight: 700; white-space: nowrap; }
 
 /* corpo */
 .corpo { flex: 1; min-height: 0; display: grid; grid-template-columns: 360px minmax(0, 1fr); }
-aside { border-right: 1px solid var(--borda); background: var(--superficie); overflow: auto; padding: 12px; display: flex; flex-direction: column; gap: 12px; }
+aside { border-right: 1px solid var(--borda); background: var(--chao); overflow: auto; padding: 12px; display: flex; flex-direction: column; gap: 12px; }
 main { overflow: auto; padding: 12px 16px; display: flex; flex-direction: column; gap: 8px; }
 h2 { margin: 0 0 6px; font-size: 12px; font-weight: 600; color: var(--suave); text-transform: uppercase; letter-spacing: .05em; display: flex; justify-content: space-between; align-items: center; gap: 8px; min-height: 22px; }
 
@@ -130,14 +130,19 @@ h2 { margin: 0 0 6px; font-size: 12px; font-weight: 600; color: var(--suave); te
 .modo { display: inline-flex; border: 1px solid var(--borda); border-radius: 7px; overflow: hidden; }
 .modo button { border: 0; border-radius: 0; min-height: 28px; background: var(--superficie); }
 .modo button[aria-pressed="true"] { background: var(--foco); color: #fff; font-weight: 600; }
-.rest { display: flex; flex-direction: column; gap: 7px; font-size: 13px; }
-.rest label { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
-.rest .linha { display: flex; align-items: center; gap: 3px; flex-wrap: wrap; }
-.rest .linha > span:first-child { min-width: 62px; color: var(--suave); }
-.rest input.num { width: 52px; padding: 1px 4px; min-height: 26px; }
-.rest input.txt { flex: 1; min-width: 140px; padding: 1px 6px; min-height: 26px; }
-.chip { min-height: 24px; padding: 0 6px; font-size: 12.5px; border-radius: 12px; }
-.chip[aria-pressed="true"] { border: 1.5px solid var(--foco); background: color-mix(in srgb, var(--foco) 14%, var(--superficie)); font-weight: 600; }
+.rest { display: flex; flex-direction: column; gap: 10px; font-size: 13.5px; }
+.rest label { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.rest .linha { display: flex; align-items: center; gap: 4px; flex-wrap: wrap; }
+.rest .linha > span:first-child { min-width: 84px; color: var(--tinta); font-weight: 600; }
+.rest .dica-campo { color: var(--suave); font-size: 12px; }
+.rest input.num, .rest select { width: 56px; padding: 1px 4px; min-height: 28px; background: var(--chao); }
+.rest select { width: auto; padding: 1px 6px; }
+.rest input.txt { flex: 1; min-width: 140px; padding: 1px 8px; min-height: 28px; background: var(--chao); }
+.chip { min-height: 28px; padding: 0 9px; font-size: 13px; border-radius: 14px; background: var(--chao); color: var(--suave); }
+.chip:hover { color: var(--tinta); }
+.chip[aria-pressed="true"] { border-color: var(--foco); background: var(--foco); color: #fff; font-weight: 600; }
+#restricoes { background: var(--superficie); border: 1px solid var(--borda); border-radius: 10px; padding: 12px; }
+#restricoes h2 { color: var(--tinta); font-size: 13px; margin-bottom: 10px; }
 .rest h3 { margin: 4px 0 0; font-size: 12px; font-weight: 600; color: var(--suave); text-transform: uppercase; letter-spacing: .05em; }
 .obr { min-height: 24px; width: 26px; padding: 0; border-color: transparent; background: none; color: var(--suave); font-size: 19px; line-height: 1; font-family: system-ui, sans-serif; }
 .obr[aria-pressed="true"] { color: var(--foco); }
@@ -192,7 +197,8 @@ details summary { cursor: pointer; color: var(--suave); font-size: 13px; padding
 #ajuda dd { margin: 0; }
 #ajuda .rodape-ajuda { margin-top: 12px; font-size: 12.5px; color: var(--suave); }
 #ajuda .fechar { float: right; }
-details.mais > summary { font-size: 13px; color: var(--suave); padding: 2px 0; }
+details.mais { border-top: 1px solid var(--borda); padding-top: 8px; }
+details.mais > summary { font-size: 13.5px; color: var(--foco); font-weight: 600; padding: 2px 0; }
 details.mais[open] > summary { margin-bottom: 6px; }
 details.mais > div { display: flex; flex-direction: column; gap: 7px; }
 .leg-obr { font-size: 12px; color: var(--suave); margin: 4px 0 0; }
@@ -254,10 +260,13 @@ details.mais > div { display: flex; flex-direction: column; gap: 7px; }
           <button class="chip" data-turno="manha" aria-pressed="false">Manhã</button><button class="chip" data-turno="tarde" aria-pressed="false">Tarde</button><button class="chip" data-turno="noite" aria-pressed="false">Noite</button></div>
         <div class="linha" id="r-dias"><span>Dias livres</span>
           <button class="chip" data-dia="2" aria-pressed="false">Seg</button><button class="chip" data-dia="3" aria-pressed="false">Ter</button><button class="chip" data-dia="4" aria-pressed="false">Qua</button><button class="chip" data-dia="5" aria-pressed="false">Qui</button><button class="chip" data-dia="6" aria-pressed="false">Sex</button><button class="chip" data-dia="7" aria-pressed="false">Sáb</button></div>
+        <div class="linha"><span>Aulas por dia</span>
+          <select id="r-maxdia" aria-label="Máximo de aulas por dia">
+            <option value="">sem limite</option><option value="4">até 4</option><option value="5">até 5</option><option value="6">até 6</option><option value="7">até 7</option><option value="8">até 8</option><option value="10">até 10</option>
+          </select><span class="dica-campo">1 aula = 50 min</span></div>
         <details class="mais" id="r-mais">
           <summary id="r-mais-titulo">Mais opções</summary>
           <div>
-            <div class="linha"><span>Por dia</span> no máximo <input id="r-maxdia" class="num" type="number" min="1" max="14" placeholder="—" aria-label="Máximo de aulas por dia"> aulas</div>
             <label><input id="r-vaga" type="checkbox"> Só turmas com vaga</label>
             <label title="Turmas reservadas a outro curso ficam de fora"><input id="r-meu" type="checkbox"> Só turmas do meu curso</label>
             <input id="r-curso" class="txt" list="r-cursos" placeholder="curso, como aparece no CAGR" aria-label="Meu curso">
@@ -354,6 +363,8 @@ function carregarEstado() {
   estado.modo = estado.modo === 'gerar' ? 'gerar' : 'montar';
   if (estado.aba !== 'minha' && estado.aba !== 'pegar') estado.aba = plano().disciplinas.length ? 'minha' : 'pegar';
   estado.restricoes = Object.assign(restricoesPadrao(), estado.restricoes || {});
+  // o campo antigo de número começava em 1 (nada cabe); só valem os valores da lista
+  if (![4, 5, 6, 7, 8, 10].includes(estado.restricoes.maxDia)) estado.restricoes.maxDia = null;
 }
 function salvar() { try { localStorage.setItem(chave(), JSON.stringify(estado)); } catch (e) { /* cheio ou bloqueado */ } }
 
@@ -512,7 +523,7 @@ function desenhar() {
   $('modo-gerar').setAttribute('aria-pressed', String(gerar));
   $('restricoes').hidden = !gerar;
   $('leg-obr').hidden = !gerar || !plano().disciplinas.length;
-  const r = estado.restricoes, ativas = [r.maxDia, r.soComVaga, r.soMeuCurso, r.evitar.trim()].filter(Boolean).length;
+  const r = estado.restricoes, ativas = [r.soComVaga, r.soMeuCurso, r.evitar.trim()].filter(Boolean).length;
   $('r-mais-titulo').textContent = 'Mais opções' + (ativas ? ` (${ativas} ativa${ativas === 1 ? '' : 's'})` : '');
   desenharAbas();
   $('usar').hidden = !gerar || !atual();
