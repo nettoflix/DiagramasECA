@@ -1,0 +1,177 @@
+# Texto anonimizado de um Histórico Síntese de Graduação do CAGR, na
+# ordem de leitura do PDF (pdftotext -raw). Notas e índices fictícios;
+# sem nome, documentos, matrícula nem código de autenticidade.
+HISTÓRICO SÍNTESE DE GRADUAÇÃO
+ENGENHARIA DE CONTROLE E AUTOMAÇÃO
+1991/1
+Curso:
+Currículo:
+220
+Semestre 2022/2
+H/A
+Disciplina Nota Fr Tipo
+Metodologia para Desenvolvimento de Sistemas 54
+8.5 FS Ob
+DAS5312 Rv
+Introdução à Informática para Automação 72
+6.0 FS Ob
+DAS5334 Rv
+Introdução à Engenharia de Controle e Automação 72
+9.0 FS Ob
+DAS5411 Rv
+Desenho Técnico para Automação 72
+7.5 FS Ob
+EGR5606 Rv
+Física I 72
+10.0 FS Ob
+FSC5101 Rv
+Física Experimental I 54
+7.0 FS Ob
+FSC5122 Rv
+Pré-Cálculo 72
+8.5 FS
+MTM3100 Rv
+Cálculo 1 72
+6.0 FS Ob
+MTM3110 Rv
+Geometria Analítica 72
+9.0 FS Ob
+MTM3111 Rv
+IA - 7,00 7,00 IAP - 7,00 H/A (total = aprov = )
+0 0
+IAA -
+Semestre 2023/1
+H/A
+Disciplina Nota Fr Tipo
+Fundamentos da Estrutura da Informação 72
+7.5 FS Ob
+DAS5102
+Conservação de Recursos Naturais 36
+0.0 FI Ob
+ECZ5102
+Física II 72
+10.0 FS Ob
+FSC5002
+Cálculo 2 72
+7.0 FS Ob
+MTM3120
+Álgebra Linear 72
+8.5 FS Ob
+MTM3121
+IA - 7,00 7,00 IAP - 7,00 H/A (total = aprov = )
+0 0
+IAA -
+Semestre 2023/2
+H/A
+Disciplina Nota Fr Tipo
+Introdução ao Controle de Processos 54
+6.0 FS Ob
+DAS5210
+Circuitos e Técnicas Digitais 90
+9.0 FS Ob
+EEL5105
+Física III 72
+4.5 FS Ob
+FSC5113
+Equações Diferenciais Ordinárias 72
+7.5 FS Ob
+MTM3131
+ENADE - REGULAR
+ZZD0082
+IA - 7,00 7,00 IAP - 7,00 H/A (total = aprov = )
+0 0
+IAA -
+Semestre 2024/1
+H/A
+Disciplina Nota Fr Tipo
+Sinais e Sistemas Lineares 108
+10.0 FS Ob
+DAS5214
+Arquitetura e Programação de Sistemas Microcontrolados 72
+7.0 FS Ob
+DAS5332
+IA - 7,00 7,00 IAP - 7,00 H/A (total = aprov = )
+0 0
+IAA -
+Semestre 2024/2
+H/A
+Disciplina Nota Fr Tipo
+Cálculo Numérico para Controle e Automação 72
+8.5 FS Ob
+DAS5103
+Sistemas de Automação Discreta 72
+6.0 FS Ob
+DAS5307
+Programação de Sistemas Automatizados 72
+9.0 FS Ob
+DAS5308
+Mecânica dos Sólidos I 90
+7.5 FS Ob
+ECV5215
+IA - 7,00 7,00 IAP - 7,00 H/A (total = aprov = )
+0 0
+IAA -
+Semestre 2025/1
+H/A
+Disciplina Nota Fr Tipo
+Introdução à Automação da Manufatura 108
+3.0 FS Ob
+EMC5258
+Gestão Econômica e de Investimentos 54
+10.0 FS Ob
+EPS7076
+Física III 72
+7.0 FS Ob
+FSC5113
+Estatística e Probabilidade para Ciências Exatas 54
+0.0 FI Ob
+INE5108
+IA - 7,00 7,00 IAP - 7,00 H/A (total = aprov = )
+0 0
+IAA -
+Semestre 2025/2
+H/A
+Disciplina Nota Fr Tipo
+Modelagem e Controle de Sistemas a Eventos Discretos 90
+8.5 FS Ob
+DAS5203
+Circuitos Elétricos para Automação 72
+6.0 FS Ob
+EEL7540
+Estatística e Probabilidade para Ciências Exatas 54
+9.0 FS Ob
+INE5108
+IA - 7,00 7,00 IAP - 7,00 H/A (total = aprov = )
+0 0
+IAA -
+Semestre 2026/1
+H/A
+Disciplina Nota Fr Tipo
+Aspectos Econômicos e Sociais da Automação 36
+4.5 FS Ob
+CNM7820
+Modelagem e Simulação de Processos 72
+7.5 FS Ob
+DAS5109
+Redes de Computadores para Automação 72
+10.0 FS Ob
+DAS5314
+Conservação de Recursos Naturais 36
+7.0 FS Ob
+ECZ5102
+Eletrônica Aplicada 72
+8.5 FS Ob
+EEL7550
+IA - 7,00 7,00 IAP - 7,00 H/A (total = aprov = )
+0 0
+IAA -
+Semestre 2026/2
+H/A
+Disciplina Nota Fr Tipo
+Metrologia Industrial 72
+6.0 FS Ob
+EMC5235
+IA - 7,00 7,00 IAP - 7,00 H/A (total = aprov = )
+0 0
+IAA -
+Prazo máximo para integralização curricular: 18

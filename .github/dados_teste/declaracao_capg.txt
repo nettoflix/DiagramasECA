@@ -1,0 +1,47 @@
+# Texto anonimizado de uma Declaração de disciplina isolada do CAPG
+# (pós-graduação), na ordem de leitura do PDF (pdftotext -raw). Notas
+# fictícias; sem nome, CPF, professores nem código de autenticidade.
+Universidade Federal de Santa Catarina
+Pró-Reitoria de Pós-Graduação
+DECLARAÇÃO
+Certificamos que <ALUNO>, CPF <CPF>, cursou, como aluno(a) em disciplina
+isolada, a(s) seguinte(s) disciplina(s) registrada(s) no Sistema Acadêmico de Pós-Graduação:
+DISCIPLINAS
+- Créd. -
+Freq. Professor
+Período Letivo: 2025/1
+Avaliação
+Disciplina T TP P
+FS 2
+DAS410066 8.5
+Controle Preditivo PROFESSOR FICTICIO
+Disciplina do Programa de Pós-Graduação em Engenharia de Automação e Sistemas.
+<ementa omitida>
+- Créd. -
+Freq. Professor
+Período Letivo: 2025/2
+Avaliação
+Disciplina T TP P
+FS 2
+DAS410112 9.0
+Modelagem, Operação e Controle de Sistemas de
+Energia Renovável
+PROFESSOR FICTICIO
+Disciplina do Programa de Pós-Graduação em Engenharia de Automação e Sistemas.
+<ementa omitida>
+Conc. Conceito
+Freq. Frequência
+Créd. Créditos, onde:
+T = Teórico
+TP = Teórico-Prático
+P = Prático
+Legenda
+Descrição Valor
+Conceito
+Escala de Equivalência dos Conceitos:
+É considerado aprovado na disciplina se obtém Frequência Suficiente (FS) e nota igual ou superior a 7.
+I INCOMPLETO, sem direito a créditos 0
+SeTIC - Secretaria de Governança Eletrônica e Tecnologia da Informação e Comunicação
+1
+Página: 1 de
+

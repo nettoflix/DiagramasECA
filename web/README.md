@@ -16,6 +16,7 @@ carregado pelo botão).
 | `index.html` | A página, com os dados padrão embutidos (gerados por `gerar_dados.py`). |
 | `editor.html` | Editor de currículo em formulário: lê e grava um `disciplinas.txt` sem precisar mexer no texto. |
 | `enfases.js` | Lê as ênfases (`../files/enfases/`) e calcula o progresso de cada uma. Testado por `../.github/testar_enfases.js`. |
+| `historico.js` | Lê o texto do histórico do CAGR e da declaração do CAPG (pós) e devolve as disciplinas com nota, situação e semestre. Ainda não é usado pela página (vem com a importação do PDF). Testado por `../.github/testar_historico.js`. |
 | `curriculo.js` | Lê e escreve um `disciplinas.txt` (inclusive o rol de optativas e as equivalências), monta a grade como o app Qt e chama o roteador. Testado por `../.github/testar_curriculo.js`. |
 | `roteador.js` | Calcula as linhas entre as disciplinas. É o mesmo arquivo usado pelo app Qt. |
 | `gerar_dados.py` | Embute os dados padrão (e o texto de `disciplinas.txt`, para o editor) em `index.html`. |
@@ -285,6 +286,54 @@ dela e de pelo menos 18 créditos em disciplinas dela (Art. 7º).
   formato e uma linha em `lista.txt`.
 - `../.github/testar_enfases.js` confere os arquivos (formato, currículos
   que existem, `grad:` que está no rol de optativas) no GitHub Actions.
+
+## Leitura do histórico e da declaração do CAPG
+
+`historico.js` é a primeira peça da importação do PDF (Parte C do plano).
+**A página ainda não o usa**: o botão "Importar do PDF…" e a tela de
+revisão são a Parte E, e o classificador (o que vira caixa, optativa ou
+"não reconhecida") é a Parte D.
+
+- Recebe o **texto** do PDF, não o arquivo. Quem abrir o PDF (pdf.js, no
+  navegador) passa os itens de cada página por
+  `Historico.linhasDoPdfJs(itens)` e o resultado para `Historico.ler()`.
+  O PDF não sai do navegador.
+- Reconhece sozinho o documento: o "Histórico Síntese de Graduação" do
+  CAGR ou a "Declaração" de disciplina isolada do CAPG.
+- Devolve `{documento, curriculo, curso, registros, avisos}`. Cada
+  registro tem `codigo, nome, semestre, nota, ha, creditos, frequencia,
+  tipo, revalidada, situacao, origem` (o formato completo está no topo
+  de `historico.js`).
+- `situacao`: `aprovada` (graduação: FS e nota ≥ 6,0; pós: FS e nota ≥ 7),
+  `reprovada`, `em curso` (sem nota no último semestre) ou `ignorada`
+  (ENADE e outros códigos `ZZ`).
+- **Não lê dados pessoais**: nome, CPF, RG, matrícula e nascimento ficam
+  de fora do resultado (um teste confere).
+- **Ordem do texto:** a ordem de leitura do PDF (a do pdf.js e a do
+  `pdftotext -raw`). As quebras de linha não importam: o leitor vai
+  palavra por palavra, e o código de cada disciplina fecha o registro. A
+  ordem de layout (`pdftotext -layout`) não serve, porque o histórico tem
+  duas colunas de semestres; nesse caso aparecem avisos.
+- Conferido com os PDFs reais no navegador, com o pdf.js 4.10: as 38
+  disciplinas do histórico e as 2 da declaração saem iguais ao
+  `pdftotext -raw`.
+
+### Testes e dados de teste
+
+- `../.github/testar_historico.js` usa os textos de
+  `../.github/dados_teste/`: um histórico e uma declaração **anonimizados**
+  (sem nome, documentos, matrícula, professores e códigos de
+  autenticidade; notas trocadas por valores fictícios que mantêm aprovado
+  ou reprovado). Nunca coloque um PDF ou texto com dados pessoais no
+  repositório.
+- Os casos cobertos: reprovou e depois passou, FI e depois aprovada,
+  semestre revalidado, Pré-Cálculo sem tipo, ENADE, código antigo,
+  optativa e extracurso, disciplina em curso, nome em duas linhas no
+  CAPG, professor grudado no nome, duas disciplinas no mesmo período, as
+  quebras de linha do pdf.js e documento desconhecido.
+- Se a UFSC mudar o layout do documento: gere o texto com
+  `pdftotext -raw -enc UTF-8 documento.pdf saida.txt`, anonimize como os
+  arquivos de `dados_teste/` e acrescente um teste.
 
 ## Atualizar os dados padrão
 
