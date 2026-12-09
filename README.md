@@ -154,7 +154,7 @@ dados:
 | `files/linhas.json` | Cache das linhas calculadas, junto com a entrada que as gerou (posições e pré-requisitos). O app recalcula sozinho quando algo muda. |
 | `files/saved.txt` | Progresso salvo pelo app desktop (as linhas gravadas nele não são mais lidas). |
 | `gerador_linhas/` | Versão original do gerador de linhas, em Python, com a explicação detalhada do método. Veja [`gerador_linhas/README.md`](gerador_linhas/README.md). |
-| `docs/` | Imagens deste README. |
+| `docs/` | Imagens deste README e o [plano de trabalho](docs/plano_importacao.md) das próximas funções: lista de optativas, ênfases do curso, importação do histórico (CAGR) e da declaração da pós (CAPG), e de onde vem cada dado. |
 
 ### Fluxo de dados
 
@@ -166,6 +166,13 @@ files/disciplinas.txt ──► app Qt: monta a grade ──► web/roteador.js 
                                          ▼
                                   web/index.html
 ```
+
+### Próximos passos
+
+O que vem a seguir, quem faz cada parte e de onde vêm os dados está em
+[`docs/plano_importacao.md`](docs/plano_importacao.md). Em resumo:
+marcar à mão continua sendo o principal; ler o PDF do histórico é um
+atalho discreto, com revisão antes de aplicar.
 
 ## Atualizar o currículo
 
