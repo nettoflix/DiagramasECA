@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Montar grade · Fluxograma ECA</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans+Condensed:wght@500;600;700&display=swap">
+<style>
+/* Mesmas cores do fluxograma (index.html), claro e escuro pelo sistema. */
+:root {
+  --chao: #e9edf1; --superficie: #ffffff; --tinta: #15202b; --suave: #5a6774;
+  --borda: #cbd3db; --foco: #2a60d0; --barra: #f7f9fa; --erro: #b3261e;
+  --risco: #9aa5b1; --vazio: #f3f5f7;
+  /* cores das disciplinas: fundo e texto */
+  --c0f: #e4e0fb; --c0t: #3a2f86; --c1f: #d9f2e8; --c1t: #0b5a43; --c2f: #fbe3d9; --c2t: #7a2e12;
+  --c3f: #fae1ea; --c3t: #7a2342; --c4f: #dcebfb; --c4t: #17457a; --c5f: #f8efc8; --c5t: #6a5208;
+  --c6f: #e2f0d2; --c6t: #3b5d14; --c7f: #f1def6; --c7t: #66237a; --c8f: #d8f1f5; --c8t: #12596a;
+  --c9f: #efe6dc; --c9t: #5e4228;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --chao: #0f151b; --superficie: #18212a; --tinta: #e4e9ee; --suave: #93a0ad;
+    --borda: #2b3642; --foco: #6f9bf2; --barra: #141b22; --erro: #f2867c;
+    --risco: #4b5764; --vazio: #1c252f;
+    --c0f: #352f66; --c0t: #dcd7ff; --c1f: #154a3a; --c1t: #c4f0de; --c2f: #5a2a18; --c2t: #ffd8c8;
+    --c3f: #5a2236; --c3t: #ffd3e2; --c4f: #1d3d63; --c4t: #cfe3ff; --c5f: #4d3f0d; --c5t: #f8e7a8;
+    --c6f: #2f4a14; --c6t: #d6efb8; --c7f: #4d2259; --c7t: #f0d3fa; --c8f: #134a55; --c8t: #c6eef5;
+    --c9f: #4a3626; --c9t: #f0dcc8;
+    color-scheme: dark;
+  }
+}
+[hidden] { display: none !important; }
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+body {
+  margin: 0; background: var(--chao); color: var(--tinta);
+  font: 500 14px/1.4 "IBM Plex Sans Condensed", "Arial Narrow", "Roboto Condensed", system-ui, sans-serif;
+  display: flex; flex-direction: column;
+}
+.mono, .cod { font-family: "IBM Plex Mono", ui-monospace, monospace; font-size: 12px; }
+.suave { color: var(--suave); }
+button, select, input {
+  font: inherit; color: var(--tinta); background: var(--superficie);
+  border: 1px solid var(--borda); border-radius: 6px; min-height: 30px;
+}
+button { padding: 4px 10px; cursor: pointer; }
+button:hover { border-color: var(--suave); }
+button:disabled { opacity: .45; cursor: default; }
+:focus-visible { outline: 2px solid var(--foco); outline-offset: 1px; }
+button.leve { border-color: transparent; background: none; color: var(--suave); }
+button.leve:hover { color: var(--tinta); border-color: var(--borda); }
+a { color: var(--foco); }
+
+/* topo */
+header {
+  display: flex; align-items: center; gap: 8px 14px; flex-wrap: wrap;
+  padding: 8px 16px; background: var(--barra); border-bottom: 1px solid var(--borda);
+}
+h1 { margin: 0; font-size: 20px; font-weight: 700; white-space: nowrap; }
+.planos { display: flex; gap: 4px; align-items: center; flex-wrap: wrap; }
+.planos button[aria-pressed="true"] { border: 1.5px solid var(--foco); font-weight: 600; }
+.combos { display: inline-flex; align-items: center; gap: 6px; margin-left: auto; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.combos strong { font-weight: 600; }
+
+/* corpo */
+.corpo { flex: 1; min-height: 0; display: grid; grid-template-columns: 340px minmax(0, 1fr); }
+aside { border-right: 1px solid var(--borda); background: var(--superficie); overflow: auto; padding: 12px; display: flex; flex-direction: column; gap: 12px; }
+main { overflow: auto; padding: 12px 16px; display: flex; flex-direction: column; gap: 8px; }
+h2 { margin: 0 0 6px; font-size: 12px; font-weight: 600; color: var(--suave); text-transform: uppercase; letter-spacing: .05em; display: flex; justify-content: space-between; }
+
+/* busca */
+.busca { position: relative; }
+.busca input { width: 100%; padding: 4px 10px; }
+.resultados { list-style: none; margin: 4px 0 0; padding: 0; border: 1px solid var(--borda); border-radius: 6px; max-height: 320px; overflow: auto; background: var(--superficie); position: absolute; left: 0; right: 0; z-index: 5; box-shadow: 0 6px 18px rgb(0 0 0 / .15); }
+.resultados li { padding: 5px 8px; cursor: pointer; display: flex; gap: 8px; align-items: baseline; }
+.resultados li[aria-selected="true"], .resultados li:hover { background: var(--vazio); }
+.resultados li.ja { color: var(--suave); }
+.resultados .n { margin-left: auto; color: var(--suave); font-size: 12px; white-space: nowrap; }
+
+/* escolhidas */
+.escolhidas { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 4px; }
+.esc { border: 1px solid var(--borda); border-radius: 8px; }
+.esc.fora { border-color: var(--erro); }
+.esc-cab { display: flex; align-items: center; gap: 6px; padding: 4px 4px 4px 8px; }
+.esc-cab .abrir { flex: 1; min-width: 0; text-align: left; border: 0; background: none; padding: 2px 0; display: flex; gap: 6px; align-items: baseline; }
+.esc-cab .nome { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.esc-cab .info { margin-left: auto; color: var(--suave); font-size: 12px; white-space: nowrap; }
+.cor { width: 12px; height: 12px; border-radius: 3px; flex: none; border: 1px solid rgb(0 0 0 / .12); }
+.aviso { color: var(--erro); font-size: 12.5px; padding: 0 8px 6px 26px; }
+.turmas { border-top: 1px dashed var(--borda); padding: 4px 6px 6px; display: flex; flex-direction: column; gap: 2px; }
+.turmas .acoes { display: flex; gap: 6px; font-size: 12px; padding: 2px 2px 4px; }
+.turmas .acoes button { min-height: 24px; padding: 0 6px; font-size: 12px; }
+.tu { display: grid; grid-template-columns: 18px auto 1fr; gap: 0 6px; padding: 3px 4px; border-radius: 5px; font-size: 12.5px; align-items: baseline; cursor: pointer; }
+.tu:hover { background: var(--vazio); }
+.tu.atual { outline: 1.5px solid var(--foco); }
+.tu.cancelada { opacity: .5; }
+.tu input { margin: 0; align-self: center; }
+.tu .det { grid-column: 2 / 4; color: var(--suave); font-size: 12px; line-height: 1.3; }
+.tu .vagas { text-align: right; color: var(--suave); white-space: nowrap; }
+.tu .vagas.zero { color: var(--erro); }
+.marca { display: inline-block; font-size: 11px; padding: 0 5px; border-radius: 4px; background: var(--vazio); color: var(--suave); margin-right: 3px; }
+.vazio-lista { color: var(--suave); font-size: 13px; }
+
+/* grade semanal */
+.semana { display: grid; grid-template-columns: 48px repeat(6, minmax(70px, 1fr)); gap: 2px; user-select: none; }
+.semana .dia { text-align: center; color: var(--suave); font-size: 12.5px; padding-bottom: 2px; }
+.semana .hora { text-align: right; padding-right: 4px; color: var(--suave); font-family: "IBM Plex Mono", ui-monospace, monospace; font-size: 11.5px; line-height: 34px; }
+.semana .hora.quebra, .semana .cel.quebra { margin-top: 8px; }
+.cel { height: 34px; border-radius: 4px; background: var(--vazio); position: relative; padding: 2px 5px; overflow: hidden; font-size: 12px; line-height: 1.2; cursor: crosshair; }
+.cel .s { display: block; font-size: 11px; opacity: .85; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.cel.risc { background: repeating-linear-gradient(45deg, var(--risco) 0 2px, transparent 2px 7px), var(--vazio); }
+.cel.ocupada.risc { box-shadow: inset 0 0 0 2px var(--erro); }
+.cel.choque { box-shadow: inset 0 0 0 2px var(--erro); }
+.cel .previa { position: absolute; inset: 0; border: 2px dashed var(--suave); border-radius: 4px; pointer-events: none; }
+.rodape { display: flex; gap: 6px 16px; flex-wrap: wrap; align-items: center; color: var(--suave); font-size: 13px; }
+.rodape .dir { margin-left: auto; display: flex; gap: 6px; }
+.legenda-risco { display: inline-flex; gap: 6px; align-items: center; }
+.legenda-risco i { width: 14px; height: 14px; border-radius: 3px; background: repeating-linear-gradient(45deg, var(--risco) 0 2px, transparent 2px 7px), var(--vazio); }
+.sem-hora { font-size: 13px; color: var(--suave); }
+.estado { padding: 40px; color: var(--suave); }
+.nota-dados { font-size: 12px; color: var(--suave); }
+
+@media (max-width: 860px) {
+  .corpo { grid-template-columns: 1fr; }
+  aside { border-right: 0; border-bottom: 1px solid var(--borda); max-height: 45vh; }
+  .combos { margin-left: 0; }
+}
+</style>
+</head>
+<body>
+<header>
+  <h1>Montar grade</h1>
+  <select id="semestre" title="Semestre e campus (turmas da página pública do CAGR)"></select>
+  <div class="planos" id="planos" role="group" aria-label="Planos"></div>
+  <div class="combos" aria-live="polite">
+    <button id="ant" class="leve" title="Combinação anterior (←)" aria-label="Combinação anterior">‹</button>
+    <span id="combo-txt">—</span>
+    <button id="prox" class="leve" title="Próxima combinação (→)" aria-label="Próxima combinação">›</button>
+  </div>
+  <a href="index.html" title="Voltar ao fluxograma">← Fluxograma</a>
+</header>
+
+<div class="corpo">
+  <aside>
+    <section>
+      <div class="busca">
+        <input id="busca" type="search" placeholder="Código ou nome da disciplina" autocomplete="off"
+               role="combobox" aria-expanded="false" aria-controls="resultados" aria-label="Buscar disciplina">
+        <ul id="resultados" class="resultados" role="listbox" hidden></ul>
+      </div>
+    </section>
+    <section>
+      <h2><span>Escolhidas</span><span id="creditos"></span></h2>
+      <ul id="escolhidas" class="escolhidas"></ul>
+      <p id="vazio" class="vazio-lista">Busque uma disciplina pelo código ou pelo nome. Cada uma ganha uma cor; clique nela para ver e escolher as turmas.</p>
+    </section>
+    <p class="nota-dados" id="nota-dados"></p>
+  </aside>
+
+  <main>
+    <div id="estado" class="estado">Carregando as turmas…</div>
+    <div id="semana" class="semana" hidden></div>
+    <div id="sem-hora" class="sem-hora" hidden></div>
+    <div class="rodape" id="rodape" hidden>
+      <span id="medidas"></span>
+      <span class="legenda-risco"><i></i>não posso (clique ou arraste na grade; a turma que estiver ali sai da combinação)</span>
+      <span class="dir">
+        <button id="limpar-risco" class="leve" hidden>Limpar riscos</button>
+        <button id="copiar" title="Copiar código da disciplina e turma, um por linha">Copiar turmas</button>
+      </span>
+    </div>
+  </main>
+</div>
+
+<script src="grade.js"></script>
+<script>
+'use strict';
+const PASTA = '../files/turmas/';
+const CORES = 10;
+const $ = id => document.getElementById(id);
+const el = (tag, attrs, ...filhos) => {
+  const e = document.createElement(tag);
+  for (const k in attrs || {}) {
+    if (k === 'class') e.className = attrs[k];
+    else if (k.startsWith('on')) e.addEventListener(k.slice(2), attrs[k]);
+    else if (attrs[k] !== undefined && attrs[k] !== false) e.setAttribute(k, attrs[k] === true ? '' : attrs[k]);
+  }
+  for (const f of filhos.flat()) if (f !== null && f !== undefined && f !== false) e.append(f);
+  return e;
+};
+
+let turmas = null;      // Grade.lerTurmas(...)
+let arquivo = '';       // '20271_FLO.json'
+let estado = null;      // salvo no localStorage, por arquivo
+let combos = { combinacoes: [], total: 0 };
+let abertas = new Set();  // disciplinas com a lista de turmas aberta
+let previa = null;      // turma sob o mouse (mostra tracejada na grade)
+
+const chave = () => 'fluxograma-eca:grade:v1:' + arquivo.replace('.json', '');
+const plano = () => estado.planos[estado.plano];
+
+function novoEstado() { return { planos: [{ nome: 'Plano 1', disciplinas: [], combinacao: 0 }], plano: 0, riscados: [] }; }
+function carregarEstado() {
+  try { estado = JSON.parse(localStorage.getItem(chave())); } catch (e) { estado = null; }
+  if (!estado || !Array.isArray(estado.planos) || !estado.planos.length) estado = novoEstado();
+  estado.plano = Math.min(Math.max(0, estado.plano | 0), estado.planos.length - 1);
+  estado.riscados = estado.riscados || [];
+}
+function salvar() { try { localStorage.setItem(chave(), JSON.stringify(estado)); } catch (e) { /* cheio ou bloqueado */ } }
+
+// ---------- dados ----------
+async function baixar(caminho) {
+  const r = await fetch(caminho, { cache: 'no-cache' });
+  if (!r.ok) throw new Error(caminho + ': ' + r.status);
+  return r.text();
+}
+function rotuloArquivo(a) {
+  const m = /^(\d{4})(\d)_([A-Z]{3})\.json$/.exec(a);
+  return m ? `${m[1]}/${m[2]} · ${m[3]}` : a;
+}
+async function iniciar() {
+  let lista;
+  try {
+    lista = (await baixar(PASTA + 'lista.txt')).split(/\r?\n/).map(l => l.trim()).filter(l => l && !l.startsWith('#'));
+  } catch (e) {
+    $('estado').textContent = 'Não consegui ler a lista de turmas (files/turmas/lista.txt). Abra a página por um servidor (veja o README).';
+    return;
+  }
+  const sel = $('semestre');
+  lista.forEach(a => sel.append(el('option', { value: a }, rotuloArquivo(a))));
+  const ultimo = localStorage.getItem('fluxograma-eca:grade:arquivo');
+  sel.value = lista.includes(ultimo) ? ultimo : lista[0];
+  sel.addEventListener('change', () => abrirArquivo(sel.value));
+  await abrirArquivo(sel.value);
+}
+async function abrirArquivo(a) {
+  $('estado').hidden = false; $('estado').textContent = 'Carregando as turmas…';
+  $('semana').hidden = $('rodape').hidden = true;
+  try {
+    turmas = Grade.lerTurmas(await baixar(PASTA + a));
+  } catch (e) {
+    $('estado').textContent = 'Não consegui ler ' + a + '.';
+    return;
+  }
+  arquivo = a;
+  localStorage.setItem('fluxograma-eca:grade:arquivo', a);
+  carregarEstado();
+  abertas = new Set();
+  $('estado').hidden = true;
+  $('nota-dados').textContent = `Turmas de ${rotuloArquivo(a)} lidas da página pública do CAGR em ${turmas.data}. ` +
+    'Vagas mudam durante a matrícula: confira no CAGR antes de pedir. Ideia e formato dos dados: MatrUFSC.';
+  recombinar(true);
+}
+
+// ---------- combinações ----------
+function discEscolhidas() {
+  return plano().disciplinas.map(p => {
+    const d = turmas.disciplinas[p.codigo];
+    if (!d) return null;
+    const marcadas = p.turmas ? d.turmas.filter(t => p.turmas.includes(t.codigo)) : d.turmas;
+    return { codigo: d.codigo, creditos: d.creditos, turmas: marcadas, obrigatoria: false };
+  }).filter(Boolean);
+}
+function assinatura(c) { return c ? c.escolha.map(e => e.codigo + ':' + e.grupo.casas.join('.')).sort().join('|') : ''; }
+function recombinar(manterIndice) {
+  const antes = assinatura(combos.combinacoes[plano().combinacao]);
+  const ds = discEscolhidas();
+  combos = ds.length ? Grade.combinar(ds, {
+    maximo: true, outrosCursos: true, bloqueados: estado.riscados, melhores: 5000,
+  }) : { combinacoes: [], total: 0, semTurma: [] };
+  let i = plano().combinacao | 0;
+  if (!manterIndice) {
+    const j = combos.combinacoes.findIndex(c => assinatura(c) === antes);
+    i = j >= 0 ? j : 0;
+  }
+  plano().combinacao = Math.min(Math.max(0, i), Math.max(0, combos.combinacoes.length - 1));
+  salvar();
+  desenhar();
+}
+const atual = () => combos.combinacoes[plano().combinacao] || null;
+
+// ---------- desenho ----------
+function desenhar() {
+  desenharPlanos();
+  desenharEscolhidas();
+  desenharSemana();
+  const n = combos.combinacoes.length;
+  $('combo-txt').innerHTML = '';
+  $('combo-txt').append(n ? 'combinação ' : 'sem combinação', n ? el('strong', {}, String(plano().combinacao + 1)) : '', n ? ` de ${n}${combos.cortado ? '+' : ''}` : '');
+  $('ant').disabled = $('prox').disabled = n < 2;
+}
+
+function desenharPlanos() {
+  const box = $('planos');
+  box.innerHTML = '';
+  estado.planos.forEach((p, i) => {
+    box.append(el('button', {
+      'aria-pressed': String(i === estado.plano),
+      title: i === estado.plano ? 'Duplo clique para renomear' : 'Abrir ' + p.nome,
+      onclick: () => { if (i !== estado.plano) { estado.plano = i; abertas = new Set(); recombinar(true); } },
+      ondblclick: () => renomearPlano(i),
+    }, p.nome));
+  });
+  box.append(el('button', { class: 'leve', title: 'Novo plano (vazio)', 'aria-label': 'Novo plano', onclick: novoPlano }, '+'));
+  if (estado.planos.length > 1)
+    box.append(el('button', { class: 'leve', title: 'Apagar o plano aberto', 'aria-label': 'Apagar o plano aberto', onclick: apagarPlano }, '×'));
+}
+function novoPlano() {
+  let n = estado.planos.length + 1;
+  while (estado.planos.some(p => p.nome === 'Plano ' + n)) n++;
+  estado.planos.push({ nome: 'Plano ' + n, disciplinas: [], combinacao: 0 });
+  estado.plano = estado.planos.length - 1;
+  recombinar(true);
+}
+function renomearPlano(i) {
+  const nome = prompt('Nome do plano:', estado.planos[i].nome);
+  if (nome && nome.trim()) { estado.planos[i].nome = nome.trim().slice(0, 30); salvar(); desenharPlanos(); }
+}
+function apagarPlano() {
+  if (!confirm(`Apagar "${plano().nome}"?`)) return;
+  estado.planos.splice(estado.plano, 1);
+  estado.plano = Math.max(0, estado.plano - 1);
+  recombinar(true);
+}
+
+function corDe(p) { return { f: `var(--c${p.cor}f)`, t: `var(--c${p.cor}t)` }; }
+function proximaCor() {
+  const usadas = plano().disciplinas.map(p => p.cor);
+  for (let c = 0; c < CORES; c++) if (!usadas.includes(c)) return c;
+  return usadas.length % CORES;
+}
+
+function textoVagas(t) { return t.vagas ? `${t.saldo} de ${t.vagas} vagas` : 'sem vagas'; }
+function desenharEscolhidas() {
+  const ul = $('escolhidas');
+  ul.innerHTML = '';
+  const c = atual();
+  const fora = new Set(c ? c.fora : plano().disciplinas.map(p => p.codigo));
+  const semTurma = {};
+  (combos.semTurma || []).forEach(s => { semTurma[s.codigo] = s; });
+  let cred = 0;
+  plano().disciplinas.forEach((p, idx) => {
+    const d = turmas.disciplinas[p.codigo];
+    const cor = corDe(p);
+    if (!d) {
+      ul.append(el('li', { class: 'esc fora' }, el('div', { class: 'esc-cab' },
+        el('span', { class: 'cor', style: `background:${cor.f}` }), el('span', { class: 'cod' }, p.codigo),
+        el('span', { class: 'suave' }, 'sem turmas neste semestre'),
+        el('button', { class: 'leve', 'aria-label': 'Tirar ' + p.codigo, onclick: () => remover(idx) }, '×'))));
+      return;
+    }
+    const naGrade = c && c.escolha.find(e => e.codigo === d.codigo);
+    if (naGrade) cred += d.creditos;
+    const marcadas = p.turmas ? p.turmas.length : d.turmas.length;
+    const aberta = abertas.has(d.codigo);
+    const li = el('li', { class: 'esc' + (fora.has(d.codigo) ? ' fora' : '') },
+      el('div', { class: 'esc-cab' },
+        el('span', { class: 'cor', style: `background:${cor.f};border-color:${cor.t}` }),
+        el('button', { class: 'abrir', 'aria-expanded': String(aberta), title: d.nome,
+          onclick: () => { aberta ? abertas.delete(d.codigo) : abertas.add(d.codigo); desenharEscolhidas(); } },
+          el('span', { class: 'cod' }, d.codigo), el('span', { class: 'nome' }, d.nome),
+          el('span', { class: 'info' }, `${d.creditos} cr · ${marcadas}/${d.turmas.length} turmas`)),
+        el('button', { class: 'leve', title: 'Tirar da lista', 'aria-label': 'Tirar ' + d.codigo, onclick: () => remover(idx) }, '×')));
+    if (fora.has(d.codigo)) {
+      const s = semTurma[d.codigo];
+      const porque = s ? Object.keys(s.porque).join(', ') : '';
+      li.append(el('div', { class: 'aviso' }, s ? `Nenhuma turma serve${porque ? ' (' + porque + ')' : ''}.` : 'Não cabe nesta combinação: choca com as outras.'));
+    }
+    if (aberta) li.append(listaTurmas(p, d, naGrade));
+    ul.append(li);
+  });
+  $('vazio').hidden = plano().disciplinas.length > 0;
+  $('creditos').textContent = plano().disciplinas.length ? `${cred} créditos` : '';
+}
+function listaTurmas(p, d, naGrade) {
+  const box = el('div', { class: 'turmas' });
+  const marcar = todas => { p.turmas = todas ? null : []; recombinar(); };
+  box.append(el('div', { class: 'acoes' },
+    el('button', { onclick: () => marcar(true) }, 'Marcar todas'),
+    el('button', { onclick: () => marcar(false) }, 'Nenhuma'),
+    el('span', { class: 'suave' }, 'Só as marcadas entram nas combinações.')));
+  const atuais = naGrade ? naGrade.grupo.turmas.map(t => t.codigo) : [];
+  d.turmas.forEach(t => {
+    const on = !p.turmas || p.turmas.includes(t.codigo);
+    const cb = el('input', { type: 'checkbox', checked: on, 'aria-label': 'Usar a turma ' + t.codigo });
+    cb.addEventListener('change', () => {
+      const cur = p.turmas ? p.turmas.slice() : d.turmas.map(x => x.codigo);
+      p.turmas = cb.checked ? cur.concat(t.codigo) : cur.filter(x => x !== t.codigo);
+      if (p.turmas.length === d.turmas.length) p.turmas = null;
+      recombinar();
+    });
+    const marcas = [];
+    if (t.cancelada) marcas.push(el('span', { class: 'marca' }, 'cancelada'));
+    t.cursos.forEach(cu => marcas.push(el('span', { class: 'marca', title: 'Turma reservada a este curso' }, cu)));
+    const hs = t.horarios.length ? t.horarios.map(h => `${Grade.DIAS[h.dia]} ${Grade.HORARIOS[h.inicio].replace(/(\d\d)(\d\d)/, '$1:$2')} (${h.aulas}) ${h.sala}`).join(' · ') : 'sem horário na grade';
+    const row = el('label', { class: 'tu' + (atuais.includes(t.codigo) ? ' atual' : '') + (t.cancelada ? ' cancelada' : ''),
+      onmouseenter: () => { previa = t; desenharSemana(); }, onmouseleave: () => { previa = null; desenharSemana(); } },
+      cb, el('span', { class: 'cod' }, t.codigo),
+      el('span', { class: 'vagas' + (t.saldo <= 0 ? ' zero' : '') }, textoVagas(t)),
+      el('span', { class: 'det' }, marcas, hs, el('br'), t.professores.join(', ') || 'professor a definir'));
+    box.append(row);
+  });
+  return box;
+}
+
+function adicionar(codigo) {
+  if (plano().disciplinas.some(p => p.codigo === codigo)) return;
+  plano().disciplinas.push({ codigo, cor: proximaCor(), turmas: null });
+  recombinar();
+}
+function remover(idx) {
+  abertas.delete(plano().disciplinas[idx].codigo);
+  plano().disciplinas.splice(idx, 1);
+  recombinar();
+}
+
+// grade semanal
+const DIAS = [2, 3, 4, 5, 6, 7];
+function desenharSemana() {
+  const box = $('semana');
+  box.hidden = false; $('rodape').hidden = false;
+  box.innerHTML = '';
+  box.append(el('div'));
+  DIAS.forEach(d => box.append(el('div', { class: 'dia' }, Grade.DIAS[d])));
+  const ocup = {};   // casa -> [{codigo, sala, cor}]
+  const c = atual();
+  const corPor = {};
+  plano().disciplinas.forEach(p => { corPor[p.codigo] = corDe(p); });
+  if (c) c.escolha.forEach(e => e.grupo.horarios.forEach(h => h.casas.forEach(k => {
+    const t = e.grupo.turmas[0];
+    (ocup[k] = ocup[k] || []).push({ codigo: e.codigo, sala: e.grupo.turmas.length > 1 ? e.grupo.turmas.length + ' turmas' : h.sala, turma: t.codigo });
+  })));
+  const prev = new Set(previa ? previa.casas : []);
+  const risc = new Set(estado.riscados);
+  Grade.HORARIOS.forEach((hh, i) => {
+    const quebra = i === 5 || i === 10;
+    box.append(el('div', { class: 'hora' + (quebra ? ' quebra' : '') }, hh.slice(0, 2) + ':' + hh.slice(2)));
+    DIAS.forEach(d => {
+      const k = Grade.casa(d, i);
+      const o = ocup[k];
+      const cls = ['cel'];
+      if (quebra) cls.push('quebra');
+      if (risc.has(k)) cls.push('risc');
+      let style;
+      const filhos = [];
+      if (o) {
+        cls.push('ocupada');
+        if (o.length > 1) cls.push('choque');
+        const cor = corPor[o[0].codigo];
+        style = `background:${cor.f};color:${cor.t}`;
+        filhos.push(o[0].codigo, el('span', { class: 's' }, o[0].sala));
+      }
+      if (prev.has(k)) filhos.push(el('span', { class: 'previa' }));
+      box.append(el('div', { class: cls.join(' '), style, 'data-casa': k, title: (o ? `${o[0].codigo} · turma ${o[0].turma}. ` : '') + 'Clique ou arraste para marcar "não posso"' }, filhos));
+    });
+  });
+  // sem horário (estágio, TCC) e medidas
+  const semHora = c ? c.escolha.filter(e => !e.grupo.casas.length).map(e => e.codigo) : [];
+  $('sem-hora').hidden = !semHora.length;
+  $('sem-hora').textContent = semHora.length ? 'Sem horário na grade: ' + semHora.join(', ') : '';
+  if (c) {
+    const m = c.medidas;
+    $('medidas').textContent = `${m.creditos} créditos · ${c.motivos.join(' · ')}`;
+  } else {
+    $('medidas').textContent = plano().disciplinas.length ? (combos.motivo || 'Nenhuma combinação.') : '';
+  }
+  $('copiar').disabled = !c;
+  $('limpar-risco').hidden = !estado.riscados.length;
+}
+
+// riscar "não posso": clique ou arraste nos horários vazios
+let arrasto = null;
+$('semana').addEventListener('pointerdown', ev => {
+  const cel = ev.target.closest('.cel');
+  if (!cel || ev.button !== 0) return;
+  const k = +cel.dataset.casa;
+  arrasto = { riscar: !estado.riscados.includes(k), casas: new Set() };
+  pintar(cel);
+  ev.preventDefault();
+});
+$('semana').addEventListener('pointerover', ev => { if (arrasto) { const cel = ev.target.closest('.cel'); if (cel) pintar(cel); } });
+window.addEventListener('pointerup', () => {
+  if (!arrasto) return;
+  const { riscar, casas } = arrasto;
+  arrasto = null;
+  const s = new Set(estado.riscados);
+  casas.forEach(k => riscar ? s.add(k) : s.delete(k));
+  estado.riscados = [...s].sort((a, b) => a - b);
+  recombinar();
+});
+function pintar(cel) {
+  arrasto.casas.add(+cel.dataset.casa);
+  cel.classList.toggle('risc', arrasto.riscar);
+}
+$('limpar-risco').addEventListener('click', () => { estado.riscados = []; recombinar(); });
+
+// navegação entre combinações
+function mover(passo) {
+  const n = combos.combinacoes.length;
+  if (n < 2) return;
+  plano().combinacao = (plano().combinacao + passo + n) % n;
+  salvar();
+  desenhar();
+}
+$('ant').addEventListener('click', () => mover(-1));
+$('prox').addEventListener('click', () => mover(1));
+document.addEventListener('keydown', ev => {
+  if (ev.target.closest('input, select, textarea')) return;
+  if (ev.key === 'ArrowLeft') mover(-1);
+  if (ev.key === 'ArrowRight') mover(1);
+});
+
+// copiar turmas
+$('copiar').addEventListener('click', async () => {
+  const c = atual();
+  if (!c) return;
+  const linhas = c.escolha.map(e => {
+    const ts = e.grupo.turmas.map(t => t.codigo);
+    return `${e.codigo} ${ts[0]}${ts.length > 1 ? '  (ou ' + ts.slice(1).join(', ') + ')' : ''}`;
+  });
+  try { await navigator.clipboard.writeText(linhas.join('\n')); $('copiar').textContent = 'Copiado'; }
+  catch (e) { prompt('Copie as turmas:', linhas.join(' | ')); }
+  setTimeout(() => { $('copiar').textContent = 'Copiar turmas'; }, 1500);
+});
+
+// busca
+let achados = [], sel = -1;
+const busca = $('busca'), res = $('resultados');
+function mostrarResultados() {
+  res.innerHTML = '';
+  achados = turmas ? Grade.buscar(turmas, busca.value, 40) : [];
+  res.hidden = !achados.length;
+  busca.setAttribute('aria-expanded', String(!res.hidden));
+  achados.forEach((d, i) => {
+    const ja = plano().disciplinas.some(p => p.codigo === d.codigo);
+    res.append(el('li', { role: 'option', id: 'r' + i, 'aria-selected': String(i === sel), class: ja ? 'ja' : '',
+      onmousedown: ev => { ev.preventDefault(); escolher(i); } },
+      el('span', { class: 'cod' }, d.codigo), el('span', {}, d.nome),
+      el('span', { class: 'n' }, ja ? 'já na lista' : `${d.creditos} cr · ${d.turmas.length} turma${d.turmas.length === 1 ? '' : 's'}`)));
+  });
+  if (sel >= 0) busca.setAttribute('aria-activedescendant', 'r' + sel); else busca.removeAttribute('aria-activedescendant');
+}
+function escolher(i) {
+  const d = achados[i];
+  if (!d) return;
+  adicionar(d.codigo);
+  busca.value = ''; sel = -1; mostrarResultados();
+  busca.focus();
+}
+busca.addEventListener('input', () => { sel = -1; mostrarResultados(); });
+busca.addEventListener('focus', mostrarResultados);
+busca.addEventListener('blur', () => { res.hidden = true; busca.setAttribute('aria-expanded', 'false'); });
+busca.addEventListener('keydown', ev => {
+  if (ev.key === 'ArrowDown') { sel = Math.min(achados.length - 1, sel + 1); mostrarResultados(); ev.preventDefault(); }
+  else if (ev.key === 'ArrowUp') { sel = Math.max(-1, sel - 1); mostrarResultados(); ev.preventDefault(); }
+  else if (ev.key === 'Enter') { escolher(sel >= 0 ? sel : 0); ev.preventDefault(); }
+  else if (ev.key === 'Escape') { busca.value = ''; sel = -1; mostrarResultados(); }
+});
+
+iniciar();
+</script>
+</body>
+</html>
