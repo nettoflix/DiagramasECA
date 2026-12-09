@@ -184,8 +184,8 @@ body.lateral-fechada .lateral { display: none; }
 }
 .legenda .rotulo { color: var(--tinta); }
 .leg { display: flex; flex-direction: column; align-items: flex-start; gap: 5px; }
-.legenda .leg { display: flex; align-items: flex-start; }
-.legenda #leg-grupo { flex-flow: row wrap; gap: 5px 6px; }
+.legenda-canto .leg { display: flex; align-items: flex-start; }
+.legenda-canto #leg-grupo { flex-flow: row wrap; gap: 5px 6px; }
 .leg > span { display: inline-flex; align-items: center; gap: 6px; }
 .leg .nota { font-size: 12px; }
 .segmentado { display: inline-flex; }
@@ -195,8 +195,8 @@ body.lateral-fechada .lateral { display: none; }
 .segmentado button[aria-pressed="true"] { background: var(--tinta); color: var(--barra); border-color: var(--tinta); }
 .chip { display: inline-flex; align-items: center; gap: 6px; min-height: 26px; padding: 2px 8px; font-size: 13px; color: var(--suave); }
 .chip[aria-pressed="true"] { color: var(--tinta); border-color: var(--tinta); box-shadow: inset 0 0 0 1px var(--tinta); }
-.legenda span { display: inline-flex; align-items: center; gap: 6px; }
-.legenda i {
+.legenda-canto span { display: inline-flex; align-items: center; gap: 6px; }
+.legenda-canto i {
   width: 14px;
   height: 10px;
   border-radius: 2px;
@@ -236,9 +236,50 @@ body.lateral-fechada .lateral { display: none; }
 }
 .credito a:hover { color: var(--feita); }
 .credito a:focus-visible { outline: 2px solid var(--foco); outline-offset: 2px; }
-.zoom-linha { display: flex; align-items: center; gap: 4px; }
-.zoom-linha .rotulo { margin-right: auto; }
-.zoom-linha #menos, .zoom-linha #mais { width: 32px; padding: 0; }
+/* legenda e zoom: no canto de baixo do mapa, por cima dele */
+.canto {
+  position: absolute;
+  right: 16px;
+  bottom: calc(12px + env(safe-area-inset-bottom, 0px));
+  z-index: 4;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 8px;
+  width: 230px;
+  max-width: calc(100% - 32px);
+  pointer-events: none;
+}
+.canto > * { pointer-events: auto; }
+.legenda-canto {
+  box-sizing: border-box;
+  max-height: 50vh;
+  overflow-y: auto;
+  padding: 6px 10px 8px;
+  background: var(--superficie);
+  border: 1px solid var(--borda);
+  border-radius: 8px;
+  box-shadow: 0 4px 16px rgb(0 0 0 / 0.12);
+  color: var(--suave);
+  font-size: 12.5px;
+}
+.legenda-canto summary { cursor: pointer; color: var(--tinta); font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; }
+.legenda-canto[open] summary { margin-bottom: 6px; }
+.legenda-canto:not([open]) { padding-block: 6px; }
+.zoom-canto .zoom-num { flex: 1; }
+.zoom-canto {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  padding: 3px;
+  background: var(--superficie);
+  border: 1px solid var(--borda);
+  border-radius: 8px;
+  box-shadow: 0 4px 16px rgb(0 0 0 / 0.12);
+}
+.zoom-canto button { border-color: transparent; background: none; min-width: 30px; padding-inline: 6px; }
+.zoom-canto button:hover { border-color: var(--borda); }
+.zoom-canto #tudo { display: inline-flex; align-items: center; gap: 5px; }
 .fases { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 4px; }
 .fases button { padding-inline: 0; }
 .acoes { display: flex; flex-direction: column; gap: 4px; }
@@ -330,7 +371,7 @@ button.ativa { border-color: var(--aberta); color: var(--aberta); }
 .lig.quebrada { stroke: var(--destaque); stroke-dasharray: 10 8; }
 #mapa.modo-situacao .disc.quebra .check { opacity: 1; fill: #ffffff; }
 #mapa.modo-grupo .disc.quebra .check { opacity: 1; fill: #16202a; }
-.legenda i.leg-quebra { background: var(--s-feita); box-sizing: border-box; border: 2px dashed var(--destaque); }
+.legenda-canto i.leg-quebra { background: var(--s-feita); box-sizing: border-box; border: 2px dashed var(--destaque); }
 /* optativas: barrinha com as horas já cursadas do bloco */
 .disc .opt-trilho { fill: rgb(0 0 0 / 0.14); }
 .disc .opt-cheio { fill: var(--texto-caixa); transition: width 150ms; }
@@ -350,7 +391,7 @@ button.ativa { border-color: var(--aberta); color: var(--aberta); }
 .aviso {
   position: absolute;
   left: 16px;
-  right: 16px;
+  right: 240px;   /* deixa o canto direito para o zoom */
   bottom: calc(12px + env(safe-area-inset-bottom, 0px));
   display: flex;
   justify-content: space-between;
@@ -492,7 +533,14 @@ button.ativa { border-color: var(--aberta); color: var(--aberta); }
   body[data-aba="arquivo"] .lateral .credito { display: block; }
   .lateral #enf-abrir, .dica { display: none; }
   .sec button, .fases button { min-height: 40px; }
-  .zoom-linha #menos, .zoom-linha #mais { width: 40px; }
+  /* zoom em coluna, só ícones: ocupa pouco do mapa */
+  .canto { right: 10px; bottom: 10px; width: auto; max-width: calc(100% - 20px); align-items: flex-end; }
+  .legenda-canto[open] { width: 230px; max-width: 100%; }
+  .zoom-canto { flex-direction: column-reverse; }
+  .zoom-canto button { width: 40px; min-height: 40px; padding: 0; justify-content: center; }
+  .zoom-canto #tudo span { display: none; }
+  .zoom-canto .zoom-num { min-width: 0; font-size: 11px; }
+  .aviso { right: 64px; }
 
   .abas {
     display: flex;
@@ -675,24 +723,6 @@ dialog.importacao::backdrop { background: rgb(0 0 0 / 0.45); }
         <button type="button" id="modo-situacao" aria-pressed="true">Situação</button>
         <button type="button" id="modo-grupo" aria-pressed="false">Grupo</button>
       </div>
-      <span id="leg-situacao" class="leg">
-        <span><i style="background: var(--s-feita)"></i>Concluída ✓</span>
-        <span><i style="background: var(--s-aberta)"></i>Disponível para cursar</span>
-        <span><i style="background: var(--s-bloq); box-shadow: inset 0 0 0 1.5px var(--bloq-borda)"></i>Bloqueada</span>
-        <span title="Ctrl+clique (⌘+clique no Mac) ou botão direito numa disciplina bloqueada"><i class="leg-quebra"></i>Pré-requisito quebrado</span>
-      </span>
-      <span id="leg-grupo" class="leg" hidden>
-        <!-- um botão por grupo e as combinações: gerados a partir de DADOS.grupos -->
-        <span class="sem-grupo"><i style="background: var(--g-sem)"></i>Sem grupo</span>
-        <span class="nota">clique num grupo para destacá-lo · ✓ concluída · esmaecida = bloqueada · tracejada = pré-requisito quebrado</span>
-      </span>
-    </div>
-    <div class="zoom-linha">
-      <span class="rotulo">Zoom</span>
-      <button id="menos" type="button" aria-label="Diminuir zoom" title="Diminuir zoom (−)">−</button>
-      <span class="zoom-num" id="zoom">100%</span>
-      <button id="mais" type="button" aria-label="Aumentar zoom" title="Aumentar zoom (+)">+</button>
-      <button id="tudo" type="button" title="Mostrar todas as fases (0)">Ver tudo</button>
     </div>
     <span class="rotulo">Fases</span>
     <div class="fases" id="fases" role="group" aria-label="Focar numa fase"></div>
@@ -723,6 +753,28 @@ dialog.importacao::backdrop { background: rgb(0 0 0 / 0.45); }
     <g id="g-lig"></g>
     <g id="g-disc"></g>
   </svg>
+  <div class="canto">
+  <details class="legenda-canto" id="legenda-canto" open>
+    <summary>Legenda</summary>
+    <span id="leg-situacao" class="leg">
+      <span><i style="background: var(--s-feita)"></i>Concluída ✓</span>
+      <span><i style="background: var(--s-aberta)"></i>Disponível para cursar</span>
+      <span><i style="background: var(--s-bloq); box-shadow: inset 0 0 0 1.5px var(--bloq-borda)"></i>Bloqueada</span>
+      <span title="Ctrl+clique (⌘+clique no Mac) ou botão direito numa disciplina bloqueada"><i class="leg-quebra"></i>Pré-requisito quebrado</span>
+    </span>
+    <span id="leg-grupo" class="leg" hidden>
+      <!-- um botão por grupo e as combinações: gerados a partir de DADOS.grupos -->
+      <span class="sem-grupo"><i style="background: var(--g-sem)"></i>Sem grupo</span>
+      <span class="nota">clique num grupo para destacá-lo · ✓ concluída · esmaecida = bloqueada · tracejada = pré-requisito quebrado</span>
+    </span>
+  </details>
+  <div class="zoom-canto" role="group" aria-label="Zoom">
+    <button id="menos" type="button" aria-label="Diminuir zoom" title="Diminuir zoom (−)">−</button>
+    <span class="zoom-num" id="zoom">100%</span>
+    <button id="mais" type="button" aria-label="Aumentar zoom" title="Aumentar zoom (+)">+</button>
+    <button id="tudo" type="button" aria-label="Ver tudo" title="Mostrar todas as fases (0)"><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path d="M3 7.5V3h4.5 M12.5 3H17v4.5 M17 12.5V17h-4.5 M7.5 17H3v-4.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Ver tudo</span></button>
+  </div>
+  </div>
   <div class="aviso">
     <div class="msg" id="msg" role="status" aria-live="polite"></div>
   </div>
@@ -2238,6 +2290,8 @@ function iniciar(DADOS, extra) {
     const abaEnf = abas.find(b => b.dataset.aba === 'enfases');
     const btEnf = document.getElementById('enf-abrir');
     const FOLHAS = ['progresso', 'vista', 'arquivo'];
+    // no celular a legenda começa recolhida, para não cobrir o mapa
+    if (celular.matches) document.getElementById('legenda-canto').open = false;
 
     const lateral = aberto => {
       document.body.classList.toggle('lateral-fechada', !aberto);
