@@ -148,7 +148,7 @@ das chaves que já existem, sem mudar nada nelas.
 | G1 | `ferramentas/baixar_turmas.py`, `files/turmas/` e `.github/workflows/turmas.yml` (todo dia às 3h) | baixa FLO 2027/1 completo, sem diferença entre o total do CAGR e o lido; **feito** |
 | G5 | `web/grade.js`: ler turmas e horários, conflito, combinar, pontuar | testes no Node (`.github/testar_grade.js`) no GitHub Actions; **feito** |
 | G2 | `web/grade.html`: busca, escolhidas, turmas, grade semanal, combinações, planos | dá para montar a grade à mão como no MatrUFSC; **feito** (riscar vale também em cima de uma aula: a turma sai da combinação) |
-| G3 | ligação com o fluxograma: sugeridas, botão nas duas páginas | as disponíveis aparecem sozinhas |
+| G3 | ligação com o fluxograma: sugeridas, botão nas duas páginas | as disponíveis aparecem sozinhas; **feito** (`index.html` grava `fluxograma-eca:para-grade:v1`; botão "Montar grade do semestre →" no painel Progresso) |
 | G4 | gerador com restrições e sugestões | as 5 melhores aparecem com o porquê |
 | G6 | copiar códigos, exportar, documentação, Actions para atualizar as turmas | README atualizado |
 

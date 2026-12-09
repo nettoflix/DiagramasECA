@@ -102,7 +102,18 @@ h2 { margin: 0 0 6px; font-size: 12px; font-weight: 600; color: var(--suave); te
 .tu .vagas { text-align: right; color: var(--suave); white-space: nowrap; }
 .tu .vagas.zero { color: var(--erro); }
 .marca { display: inline-block; font-size: 11px; padding: 0 5px; border-radius: 4px; background: var(--vazio); color: var(--suave); margin-right: 3px; }
-.vazio-lista { color: var(--suave); font-size: 13px; }
+.vazio-lista { color: var(--suave); font-size: 13px; margin: 0; }
+
+/* sugeridas pelo fluxograma */
+.sug { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; }
+.sug button { width: 100%; text-align: left; border: 0; background: none; border-radius: 5px; padding: 3px 6px; display: grid; grid-template-columns: auto 1fr auto; gap: 0 6px; align-items: baseline; min-height: 26px; }
+.sug button:hover { background: var(--vazio); }
+.sug .nome { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.sug .mais { color: var(--foco); font-weight: 600; }
+.sug .sub { grid-column: 2 / 4; color: var(--suave); font-size: 12px; }
+h2 .mini { min-height: 22px; padding: 0 6px; font-size: 12px; text-transform: none; letter-spacing: 0; }
+details summary { cursor: pointer; color: var(--suave); font-size: 13px; padding: 4px 0; }
+.sug-busca { width: 100%; margin: 2px 0 4px; padding: 2px 8px; min-height: 26px; font-size: 13px; }
 
 /* grade semanal */
 .semana { display: grid; grid-template-columns: 48px repeat(6, minmax(70px, 1fr)); gap: 2px; user-select: none; }
@@ -151,6 +162,17 @@ h2 { margin: 0 0 6px; font-size: 12px; font-weight: 600; color: var(--suave); te
                role="combobox" aria-expanded="false" aria-controls="resultados" aria-label="Buscar disciplina">
         <ul id="resultados" class="resultados" role="listbox" hidden></ul>
       </div>
+    </section>
+    <section id="sugestoes">
+      <h2><span>Sugeridas pelo fluxograma</span><button id="sug-todas" class="leve mini" title="Adicionar todas as disponíveis que têm turma">+ todas</button></h2>
+      <p id="sug-vazio" class="vazio-lista"></p>
+      <ul id="sug-lista" class="sug"></ul>
+      <p id="sug-nota" class="nota-dados" hidden></p>
+      <details id="sug-opt" hidden>
+        <summary id="sug-opt-titulo">Optativas do rol com turma</summary>
+        <input id="sug-opt-busca" class="sug-busca" type="search" placeholder="Filtrar optativas" aria-label="Filtrar optativas">
+        <ul id="sug-opt-lista" class="sug"></ul>
+      </details>
     </section>
     <section>
       <h2><span>Escolhidas</span><span id="creditos"></span></h2>
@@ -285,6 +307,7 @@ const atual = () => combos.combinacoes[plano().combinacao] || null;
 // ---------- desenho ----------
 function desenhar() {
   desenharPlanos();
+  desenharSugestoes();
   desenharEscolhidas();
   desenharSemana();
   const n = combos.combinacoes.length;
@@ -405,6 +428,63 @@ function listaTurmas(p, d, naGrade) {
   });
   return box;
 }
+
+// ---------- sugeridas pelo fluxograma ----------
+// index.html grava em 'fluxograma-eca:para-grade:v1' o que está disponível no
+// currículo aberto lá (ponteGrade): disponíveis, quanto destravam, optativas do rol.
+function lerPonte() {
+  try { return JSON.parse(localStorage.getItem('fluxograma-eca:para-grade:v1') || 'null'); } catch (e) { return null; }
+}
+function itemSugestao(d, sub) {
+  return el('li', {}, el('button', { title: 'Adicionar ' + d.codigo, onclick: () => adicionar(d.codigo) },
+    el('span', { class: 'cod' }, d.codigo), el('span', { class: 'nome' }, d.nome), el('span', { class: 'mais', 'aria-hidden': 'true' }, '+'),
+    el('span', { class: 'sub' }, sub)));
+}
+function desenharSugestoes() {
+  const ponte = lerPonte();
+  const escolhidas = new Set(plano().disciplinas.map(p => p.codigo));
+  const lista = $('sug-lista'), nota = $('sug-nota'), vazio = $('sug-vazio');
+  lista.innerHTML = '';
+  if (!ponte) {
+    vazio.hidden = false;
+    vazio.innerHTML = '';
+    vazio.append('Abra o ', el('a', { href: 'index.html' }, 'fluxograma'), ' e marque o que já fez: as disciplinas disponíveis aparecem aqui.');
+    $('sug-todas').hidden = nota.hidden = $('sug-opt').hidden = true;
+    return;
+  }
+  const comTurma = ponte.disponiveis.filter(d => turmas.disciplinas[d.codigo]);
+  const semTurma = ponte.disponiveis.filter(d => !turmas.disciplinas[d.codigo]);
+  const faltam = comTurma.filter(d => !escolhidas.has(d.codigo))
+    .sort((a, b) => (a.fase - b.fase) || (b.destrava - a.destrava));
+  faltam.forEach(d => lista.append(itemSugestao(turmas.disciplinas[d.codigo],
+    `${d.fase}ª fase · ${turmas.disciplinas[d.codigo].creditos} cr` + (d.destrava ? ` · destrava ${d.destrava}` : '') + (d.quebrada ? ' · pré-requisito quebrado' : ''))));
+  vazio.hidden = faltam.length > 0;
+  vazio.textContent = comTurma.length ? 'Todas as disponíveis já estão na lista.' : 'Nenhuma disciplina disponível tem turma neste semestre.';
+  $('sug-todas').hidden = faltam.length < 2;
+  nota.hidden = false;
+  nota.textContent = `Do fluxograma: ${ponte.curriculo}.` + (semTurma.length ? ` Disponíveis sem turma neste semestre: ${semTurma.map(d => d.codigo).join(', ')}.` : '');
+  // optativas do rol que têm turma
+  const opts = (ponte.optativas || []).filter(o => turmas.disciplinas[o.codigo] && !escolhidas.has(o.codigo));
+  $('sug-opt').hidden = !opts.length;
+  $('sug-opt-titulo').textContent = `Optativas do rol com turma (${opts.length})`;
+  const q = Grade.semAcento($('sug-opt-busca').value).trim();
+  const ol = $('sug-opt-lista');
+  ol.innerHTML = '';
+  opts.filter(o => !q || Grade.semAcento(o.codigo + ' ' + turmas.disciplinas[o.codigo].nome).includes(q))
+    .forEach(o => ol.append(itemSugestao(turmas.disciplinas[o.codigo],
+      `${o.tipo === 'prof' ? 'profissionalizante' : 'livre'} · ${turmas.disciplinas[o.codigo].creditos} cr · ${turmas.disciplinas[o.codigo].turmas.length} turma${turmas.disciplinas[o.codigo].turmas.length === 1 ? '' : 's'}`)));
+}
+$('sug-opt-busca').addEventListener('input', desenharSugestoes);
+$('sug-todas').addEventListener('click', () => {
+  const ponte = lerPonte();
+  if (!ponte) return;
+  ponte.disponiveis.filter(d => turmas.disciplinas[d.codigo] && !plano().disciplinas.some(p => p.codigo === d.codigo))
+    .forEach(d => plano().disciplinas.push({ codigo: d.codigo, cor: proximaCor(), turmas: null }));
+  recombinar();
+});
+// voltou do fluxograma (outra aba ou o botão voltar): relê as sugestões
+window.addEventListener('storage', ev => { if (turmas && ev.key === 'fluxograma-eca:para-grade:v1') desenharSugestoes(); });
+window.addEventListener('pageshow', () => { if (turmas) desenharSugestoes(); });
 
 function adicionar(codigo) {
   if (plano().disciplinas.some(p => p.codigo === codigo)) return;

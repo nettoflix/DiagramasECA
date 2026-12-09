@@ -242,6 +242,7 @@ body.lateral-fechada .lateral { display: none; }
 .fases { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 4px; }
 .fases button { padding-inline: 0; }
 .acoes { display: flex; flex-direction: column; gap: 4px; }
+.ir-grade { text-align: start; font-weight: 600; }
 .acoes button { text-align: start; }
 button {
   font: inherit;
@@ -664,6 +665,7 @@ dialog.importacao::backdrop { background: rgb(0 0 0 / 0.45); }
         <div class="med-sub"><strong id="horas-curso">0</strong> de <strong id="horas-curso-total">0</strong> h/a</div>
       </div>
     </div>
+    <button id="ir-grade" class="ir-grade" type="button" title="Abrir a página de montar a grade de horários do semestre, com as disciplinas disponíveis já sugeridas">Montar grade do semestre →</button>
   </section>
   <section class="sec" data-sec="vista" aria-labelledby="sec-vista">
     <h2 id="sec-vista">Visualização</h2>
@@ -1167,7 +1169,35 @@ function iniciar(DADOS, extra) {
     elPctTopo.textContent = elPctCurso.textContent;
     elBarraTopo.style.width = (TOTAL_OB + TOTAL_OPT ? 100 * (ob + op) / (TOTAL_OB + TOTAL_OPT) : 0) + '%';
     elMedidaTotal.title = `${fmt(ob)} h/a obrigatórias + ${fmt(op)} h/a optativas`;
+    ponteGrade();
   }
+
+  // Para a página de montar grade (grade.html): o que está disponível neste
+  // currículo agora, o que já foi feito, quanto cada disciplina destrava e o
+  // rol de optativas. Só lido por grade.html; nada aqui volta para o fluxograma.
+  const CHAVE_PONTE = 'fluxograma-eca:para-grade:v1';
+  function ponteGrade() {
+    const filhos = new Map();
+    for (const d of DADOS.disciplinas) for (const p of d.pre) (filhos.get(p) || filhos.set(p, []).get(p)).push(d.id);
+    const destrava = d => {
+      const visto = new Set(), pilha = [...(filhos.get(d.id) || [])];
+      while (pilha.length) { const x = pilha.pop(); if (!visto.has(x)) { visto.add(x); pilha.push(...(filhos.get(x) || [])); } }
+      return [...visto].filter(x => !feitas.has(x)).length;
+    };
+    const disponiveis = DADOS.disciplinas
+      .filter(d => d.ob && d.codigo && !feitas.has(d.id) && (aberta(d) || quebrada(d)))
+      .map(d => ({ codigo: d.codigo, nome: d.nome, fase: d.fase, ha: d.ha, destrava: destrava(d), quebrada: quebrada(d) }));
+    const cursadasLista = new Set(listaOpt.map(o => o.codigo));
+    const optativas = [...catalogo().values()].filter(o => !cursadasLista.has(o.codigo) && /^[A-Z]{3}\d{4}$/.test(o.codigo))
+      .map(o => ({ codigo: o.codigo, nome: o.nome, tipo: o.tipo }));
+    try {
+      localStorage.setItem(CHAVE_PONTE, JSON.stringify({
+        curriculo: extra.rotulo || '', quando: new Date().toISOString(), disponiveis, optativas,
+        feitas: DADOS.disciplinas.filter(d => feitas.has(d.id) && d.codigo).map(d => d.codigo).concat([...cursadasLista]),
+      }));
+    } catch (e) {}
+  }
+  document.getElementById('ir-grade').addEventListener('click', () => { ponteGrade(); location.href = 'grade.html'; });
 
   const elMsg = document.getElementById('msg');
   let tMsg;
