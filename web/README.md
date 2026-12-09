@@ -17,6 +17,7 @@ carregado pelo botão).
 | `editor.html` | Editor de currículo em formulário: lê e grava um `disciplinas.txt` sem precisar mexer no texto. |
 | `enfases.js` | Lê as ênfases (`../files/enfases/`) e calcula o progresso de cada uma. Testado por `../.github/testar_enfases.js`. |
 | `historico.js` | Lê o texto do histórico do CAGR e da declaração do CAPG (pós) e devolve as disciplinas com nota, situação e semestre. Usado pelo *Importar do PDF…*. Testado por `../.github/testar_historico.js`. |
+| `progresso.js` | Contas das optativas: distribui a lista de optativas cursadas pelas caixas de optativa (`horasOptativas`) e calcula o progresso de uma ênfase (`progressoEnfase`). Testado por `../.github/testar_progresso.js`. |
 | `classificador.js` | Transforma o que `historico.js` leu numa proposta de progresso (caixas, optativas, não reconhecidas) e a soma ao progresso atual. Usado pelo *Importar do PDF…*. Testado por `../.github/testar_classificador.js`. |
 | `curriculo.js` | Lê e escreve um `disciplinas.txt` (inclusive o rol de optativas e as equivalências), monta a grade como o app Qt e chama o roteador. Testado por `../.github/testar_curriculo.js`. |
 | `roteador.js` | Calcula as linhas entre as disciplinas. É o mesmo arquivo usado pelo app Qt. |
@@ -249,7 +250,8 @@ Preencher à mão continua sendo o caminho principal.
      quebrado" quando for o caso. Desmarque o que não quiser;
    - **Optativas encontradas**: com tipo, h/a, motivo (rol, ênfase, pós) e
      a etiqueta "pós". Vão para a lista de optativas cursadas (a mesma do
-     painel de ênfases); por enquanto não somam nas caixas de optativa;
+     painel de ênfases e do painel da caixa) e somam nas caixas de
+     optativa; a pós só soma depois de marcada como validada;
    - **Não reconhecidas**: o aluno escolhe optativa livre,
      profissionalizante ou "não conta" (a sugestão vem marcada no nome da
      opção). **Aplicar só funciona depois de decidir todas**;
@@ -267,6 +269,44 @@ A janela usa o currículo do arquivo aberto (`Curriculo.ler(extra.texto)`),
 porque o `DADOS` embutido não tem o rol nem as equivalências. Um arquivo
 carregado pelo botão *Carregar currículo…* também funciona, mas sem
 ênfases.
+
+## Lista de optativas cursadas
+
+Clicar numa caixa de optativa (*Optativas Profissionalizantes*, *Livres*,
+*Optativa Geral*) abre o painel de horas, agora com a lista das
+disciplinas que formam essas horas (Parte A do plano).
+
+- **Disciplinas cursadas**: código, nome, h/a e × para tirar. Mudanças na
+  lista valem na hora; *Salvar* é só para as outras horas.
+- **Adicionar**: digite o código ou o nome. A busca procura no rol de
+  optativas do currículo aberto e nas ênfases (as sugestões aparecem
+  enquanto digita). Se não achar, abre um cadastro à mão: código, nome,
+  h/a (créditos × 18), tipo e "da pós".
+- **Outras horas, sem detalhar**: o número que já existia. Quem só
+  informou horas não perde nada: horas do bloco = outras horas + horas da
+  lista que couberam nele.
+- Ao adicionar uma disciplina num bloco que já tinha outras horas, o
+  painel pergunta: "Você já tinha 72 h/a sem detalhar. Quer descontar
+  delas?".
+- **Pós**: entra com "Pós · validar" e não soma até marcar *validada*.
+  A mesma disciplina pela pós e pela graduação (`grad:` das ênfases)
+  entra uma vez só.
+
+Como a lista enche as caixas (`progresso.js`, `Progresso.horasOptativas`):
+
+- as profissionalizantes enchem os blocos com "prof" no nome ou no id, na
+  ordem das fases (`OPT_PROF8` antes de `OPT_PROF16`);
+- as livres enchem os outros blocos (`OPT_LIVR`, `OPT_GERAL`);
+- o que sobrar das profissionalizantes vai para os blocos livres;
+- uma disciplina pode se dividir entre dois blocos ("72 de 108 h/a"); o
+  que não couber em nenhum aparece como excedente e não conta;
+- bloco cheio fica concluído; bloco que recebe horas da lista sem estar
+  disponível ganha ⚠ (pré-requisito quebrado), como na importação.
+
+*Exportar progresso* guarda em `optativas[].horas` só as outras horas e
+acrescenta `horasDaLista` e `horasNoBloco`; a lista vai em
+`optativasLista`. Um arquivo da versão 1 (sem lista) continua valendo o
+bloco inteiro.
 
 ## Ênfases
 
@@ -291,9 +331,10 @@ dela e de pelo menos 18 créditos em disciplinas dela (Art. 7º).
   dá para desmarcar aqui.
 - Com o painel aberto, as caixas de optativa profissionalizante do
   fluxograma ganham borda tracejada roxa, para mostrar onde a ênfase entra.
-- **Ainda não soma nas horas das caixas de optativa.** Por enquanto, as
-  horas continuam sendo informadas na caixa. A soma vem com a lista de
-  disciplinas do painel de horas (Parte A do plano).
+- Marcar aqui põe a disciplina na lista de optativas cursadas, que soma
+  nas caixas de optativa (veja *Lista de optativas cursadas*). Disciplina
+  da pós entra como "a validar": vale para a ênfase, mas só soma nas horas
+  do curso depois de marcada como validada no painel da caixa.
 
 ### Onde fica salvo
 

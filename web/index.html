@@ -357,7 +357,7 @@ button.ativa { border-color: var(--aberta); color: var(--aberta); }
 .painel-opt {
   position: absolute;
   z-index: 5;
-  width: 300px;
+  width: 350px;
   max-width: calc(100% - 16px);
   box-sizing: border-box;
   background: var(--superficie);
@@ -387,6 +387,30 @@ button.ativa { border-color: var(--aberta); color: var(--aberta); }
 .po-equiv { margin: 0 0 10px; color: var(--suave); font-size: 12px; font-variant-numeric: tabular-nums; }
 .po-equiv.excede { color: var(--destaque); }
 .po-acoes { display: flex; gap: 6px; }
+/* lista de disciplinas do painel da optativa */
+.po-disc { border-bottom: 1px solid var(--borda); padding-bottom: 6px; margin-bottom: 10px; }
+.po-rotulo { margin: 0 0 4px; font-size: 13px; font-weight: 600; }
+.po-lista { list-style: none; margin: 0 0 4px; padding: 0; display: flex; flex-direction: column; gap: 3px; max-height: 190px; overflow-y: auto; }
+.po-lista li { display: flex; align-items: center; gap: 6px; font-size: 12.5px; }
+.po-lista .po-cod { flex: none; font: 500 11.5px "IBM Plex Mono", ui-monospace, monospace; color: var(--suave); }
+.po-lista .po-nome { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.po-lista .po-h { flex: none; color: var(--suave); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.po-lista .po-tag { flex: none; padding: 0 4px; border: 1px solid var(--destaque); border-radius: 4px; color: var(--destaque); font-size: 11px; white-space: nowrap; }
+.po-lista .po-val { flex: none; display: inline-flex; gap: 3px; align-items: center; font-size: 11px; color: var(--suave); white-space: nowrap; }
+.po-lista li.po-avalidar .po-nome, .po-lista li.po-avalidar .po-h { opacity: 0.75; }
+.po-lista button.po-tirar { flex: none; padding: 0 6px; line-height: 1.5; border-color: transparent; background: none; color: var(--suave); }
+.po-lista button.po-tirar:hover { color: var(--destaque); border-color: var(--borda); }
+.po-nota { margin: 0 0 6px; color: var(--suave); font-size: 12px; }
+.po-add, .pn-linha { display: flex; gap: 6px; margin-bottom: 6px; align-items: center; }
+.po-add input, .pn-linha input:not([type="checkbox"]), .pn-linha select {
+  flex: 1; min-width: 0; min-height: 28px; box-sizing: border-box; padding: 3px 6px;
+  font: inherit; font-size: 13px; color: var(--tinta); background: var(--superficie);
+  border: 1px solid var(--borda); border-radius: 6px;
+}
+.pn-linha #pn-codigo { flex: 0 0 96px; }
+.pn-linha #pn-ha { flex: 0 0 62px; }
+.pn-linha label { font-size: 12.5px; white-space: nowrap; }
+.po-desconto { margin: 0 0 6px; font-size: 12.5px; }
 .po-acoes .po-espaco { flex: 1; }
 .po-acoes .po-ok { background: var(--tinta); color: var(--barra); border-color: var(--tinta); font-weight: 600; }
 .menu-disc {
@@ -605,8 +629,32 @@ dialog.importacao::backdrop { background: rgb(0 0 0 / 0.45); }
     <form id="po-form" novalidate>
       <p class="po-titulo" id="po-titulo"></p>
       <p class="po-sub" id="po-sub"></p>
+      <div class="po-disc">
+        <p class="po-rotulo">Disciplinas cursadas</p>
+        <ul class="po-lista" id="po-lista"></ul>
+        <p class="po-nota" id="po-nota"></p>
+        <div class="po-add">
+          <input id="po-busca" list="po-sugestoes" autocomplete="off" placeholder="Código ou nome da disciplina" aria-label="Adicionar disciplina: código ou nome">
+          <button type="button" data-po="add">Adicionar</button>
+        </div>
+        <datalist id="po-sugestoes"></datalist>
+        <div id="po-novo" hidden>
+          <p class="po-nota">Não está no rol deste currículo nem nas ênfases. Cadastre à mão:</p>
+          <div class="pn-linha">
+            <input id="pn-codigo" placeholder="Código" aria-label="Código" autocomplete="off">
+            <input id="pn-nome" placeholder="Nome" aria-label="Nome" autocomplete="off">
+          </div>
+          <div class="pn-linha">
+            <input id="pn-ha" type="number" min="1" step="1" placeholder="h/a" aria-label="Horas-aula (créditos × 18)">
+            <select id="pn-tipo" aria-label="Tipo"><option value="prof">Profissionalizante</option><option value="livre">Livre</option></select>
+            <label><input type="checkbox" id="pn-pos"> da pós</label>
+            <button type="button" data-po="novo">Incluir</button>
+          </div>
+        </div>
+        <p class="po-desconto" id="po-desconto" hidden></p>
+      </div>
       <div class="po-linha">
-        <label for="po-valor">Já cursei</label>
+        <label for="po-valor">Outras horas, sem detalhar</label>
         <input id="po-valor" type="number" min="0" step="any" inputmode="decimal">
         <div class="segmentado" role="group" aria-label="Unidade">
           <button type="button" data-unid="cr" aria-pressed="true">créditos</button>
@@ -674,6 +722,7 @@ const DADOS = /*DADOS-INICIO*/{"largura":3108,"altura":2033,"caixa":[159,109],"g
 <script src="enfases.js"></script>
 <script src="historico.js"></script>
 <script src="classificador.js"></script>
+<script src="progresso.js"></script>
 <script>
 // desenha o fluxograma a partir de DADOS (o embutido acima ou o de um
 // currículo escolhido); extra: o que o carregador no fim da página descobriu
@@ -727,14 +776,31 @@ function iniciar(DADOS, extra) {
     JSON.parse(localStorage.getItem(CHAVE_QUEBRA) || '[]')
       .forEach(id => (feitas.has(id) || cursadas.has(id)) && quebradas.add(id));
   } catch (e) {}
-  // lista de optativas cursadas, uma por disciplina (plano, seção 4). Por
-  // enquanto só o painel de ênfases a preenche; ela ainda não soma nas
-  // caixas de optativa (isso vem com a lista do painel de horas).
+  // lista de optativas cursadas, uma por disciplina (plano, seção 4). Vem do
+  // painel da caixa de optativa, do painel de ênfases e da importação do PDF.
+  // Soma nas caixas de optativa junto com as "outras horas" (cursadas):
+  // Progresso.horasOptativas distribui a lista pelos blocos.
   const CHAVE_LISTA_OPT = 'fluxograma-eca:optativas-lista:v1' + extra.chaveProgresso;
   const lerListaOpt = v => (Array.isArray(v) ? v : [])
     .filter(x => x && typeof x.codigo === 'string' && /^[A-Z]{3}\d{4,7}$/.test(x.codigo));
   let listaOpt = [];
   try { listaOpt = lerListaOpt(JSON.parse(localStorage.getItem(CHAVE_LISTA_OPT) || '[]')); } catch (e) {}
+  let distLista = { porBloco: {}, distribuicao: [], excedente: 0, aValidar: [], semHoras: [] };
+  const horasLista = d => distLista.porBloco[d.id] || 0;
+  // horas do bloco: outras horas + as da lista que couberam nele
+  const horasBloco = d => Math.min(d.ha, (cursadas.get(d.id) || 0) + horasLista(d));
+  // refaz a distribuição da lista e o estado das caixas de optativa (bloco
+  // cheio = concluído; horas da lista num bloco ainda fechado = pré-requisito
+  // quebrado, como na importação: a disciplina foi cursada)
+  function sincronizarBlocos() {
+    distLista = Progresso.horasOptativas(listaOpt, Object.fromEntries(cursadas), DADOS);
+    for (const d of OPTATIVAS) {
+      const h = horasBloco(d);
+      if (h >= d.ha) feitas.add(d.id); else feitas.delete(d.id);
+      if (!h) quebradas.delete(d.id);
+      else if (horasLista(d) && !aberta(d)) quebradas.add(d.id);
+    }
+  }
   let atualizarEnfases = () => {};   // definida no painel de ênfases
   let enfasesCarregadas = null;     // idem; usada pela importação do PDF
   const salvar = () => {
@@ -748,7 +814,7 @@ function iniciar(DADOS, extra) {
   // horas-aula obrigatórias concluídas ("Pré CH" do currículo conta só obrigatórias)
   const horasOb = () => DADOS.disciplinas.reduce((t, d) => t + (d.ob && feitas.has(d.id) ? d.ha : 0), 0);
   const TOTAL_OB = DADOS.disciplinas.reduce((t, d) => t + (d.ob ? d.ha : 0), 0);
-  const horasOpt = () => OPTATIVAS.reduce((t, d) => t + (cursadas.get(d.id) || 0), 0);
+  const horasOpt = () => OPTATIVAS.reduce((t, d) => t + horasBloco(d), 0);
   const TOTAL_OPT = OPTATIVAS.reduce((t, d) => t + d.ha, 0);
   // quanto falta para a exigência de carga horária (sem contar a própria disciplina)
   const faltamHoras = d => d.preCH ? Math.max(0, d.preCH - (horasOb() - (d.ob && feitas.has(d.id) ? d.ha : 0))) : 0;
@@ -760,7 +826,7 @@ function iniciar(DADOS, extra) {
   const pct = (a, b) => b ? fmt(Math.floor(1000 * a / b) / 10) + '%' : '0%';
   // "DAS5334 · 72 h/a"; optativa em andamento: "54/144 h/a · optativa"
   const textoCod = d => {
-    const h = cursadas.get(d.id) || 0;
+    const h = horasBloco(d);
     return (d.codigo ? d.codigo + ' · ' : '') + (!d.ob && h && h < d.ha ? `${h}/${d.ha}` : d.ha) + ' h/a'
       + (d.ob ? '' : ' · optativa');
   };
@@ -948,6 +1014,7 @@ function iniciar(DADOS, extra) {
   elMedidaOpt.hidden = elMedidaTotal.hidden = !TOTAL_OPT;
 
   function atualizar() {
+    sincronizarBlocos();
     atualizarEnfases();
     let nAbertas = 0, nQuebras = 0;
     for (const d of DADOS.disciplinas) {
@@ -969,7 +1036,7 @@ function iniciar(DADOS, extra) {
       let parcial = '';
       if (d.ob) g.setAttribute('aria-pressed', feita);
       else {
-        const h = cursadas.get(d.id) || 0;
+        const h = horasBloco(d);
         g.querySelector('.opt-cheio').setAttribute('width', (BW - 24) * h / d.ha);
         g.querySelector('.cod').textContent = textoCod(d);
         if (h && !feita) parcial = `, ${fmt(h)} de ${fmt(d.ha)} horas-aula cursadas`;
@@ -1032,9 +1099,10 @@ function iniciar(DADOS, extra) {
 
   // horas já cursadas de um bloco optativo (0 a d.ha)
   function definirCursadas(d, h) {
-    h = Math.round(Math.min(d.ha, Math.max(0, h)));
-    if (h) cursadas.set(d.id, h); else { cursadas.delete(d.id); quebradas.delete(d.id); }
-    if (h >= d.ha) feitas.add(d.id); else feitas.delete(d.id);
+    // outras horas: só o que ainda cabe depois da lista
+    h = Math.round(Math.min(d.ha - horasLista(d), Math.max(0, h)));
+    if (h) cursadas.set(d.id, h); else cursadas.delete(d.id);
+    sincronizarBlocos();
     const removidas = cascata();
     salvar();
     atualizar();
@@ -1124,11 +1192,12 @@ function iniciar(DADOS, extra) {
     return isNaN(v) ? 0 : Math.max(0, Math.round(unid === 'cr' ? v * HA_CREDITO : v));
   }
   function mostrarEquiv() {
-    const h = lerValor(), d = poDisc;
-    const conta = Math.min(h, d.ha);
-    poEquiv.classList.toggle('excede', h > d.ha);
-    poEquiv.textContent = h > d.ha
-      ? `O bloco tem ${fmt(d.ha)} h/a (${creditos(d.ha)}); o que passar disso não conta.`
+    const h = lerValor(), d = poDisc, hl = horasLista(d), cabe = d.ha - hl;
+    const conta = Math.min(h, cabe) + hl;
+    poEquiv.classList.toggle('excede', h > cabe);
+    poEquiv.textContent = h > cabe
+      ? (hl ? `Com a lista, cabem só mais ${fmt(cabe)} h/a (${creditos(cabe)}); o que passar disso não conta.`
+            : `O bloco tem ${fmt(d.ha)} h/a (${creditos(d.ha)}); o que passar disso não conta.`)
       : `${fmt(conta)} h/a = ${creditos(conta)} · ${pct(conta, d.ha)} do bloco`
         + (conta < d.ha ? ` · faltam ${creditos(d.ha - conta)}` : ' · concluído');
   }
@@ -1138,7 +1207,7 @@ function iniciar(DADOS, extra) {
     try { localStorage.setItem(CHAVE_UNID, u); } catch (e) {}
     botoesUnid.forEach(b => b.setAttribute('aria-pressed', b.dataset.unid === u));
     poValor.step = 'any';
-    poValor.max = valorCampo(poDisc.ha);
+    poValor.max = valorCampo(Math.max(0, poDisc.ha - horasLista(poDisc)));
     poValor.setAttribute('aria-label', `Já cursei, em ${u === 'cr' ? 'créditos' : 'horas-aula'}`);
     poValor.value = valorCampo(h);
     mostrarEquiv();
@@ -1164,9 +1233,14 @@ function iniciar(DADOS, extra) {
     poQuebra = quebra && !aberta(d);
     document.getElementById('po-titulo').textContent = d.nome;
     document.getElementById('po-sub').textContent =
-      `Bloco de ${fmt(d.ha)} h/a (${creditos(d.ha)}). Quanto você já cursou?`
+      `Bloco de ${fmt(d.ha)} h/a (${creditos(d.ha)}). Liste as disciplinas ou só informe as horas.`
       + (poQuebra ? ` Pré-requisito quebrado (${pendencias(d, 'falta')}).` : '');
-    poFaixa.max = d.ha;
+    poFaixa.max = Math.max(0, d.ha - horasLista(d));
+    poNovo.hidden = true;
+    poDesconto.hidden = true;
+    poBusca.value = '';
+    preencherSugestoes();
+    renderLista();
     poFaixa.step = d.ha % HA_CREDITO === 0 ? HA_CREDITO : 1;
     poFaixa.value = cursadas.get(d.id) || 0;
     poValor.value = '';
@@ -1187,11 +1261,11 @@ function iniciar(DADOS, extra) {
   }
   function salvarPainel(h) {
     const d = poDisc;
-    const passou = h > d.ha;
+    const passou = h > d.ha - horasLista(d);
     if (poQuebra && h > 0) quebradas.add(d.id);
     fecharPainel(true);
     const removidas = definirCursadas(d, h);
-    const conta = cursadas.get(d.id) || 0;
+    const conta = horasBloco(d);
     mensagem(`${d.nome}: ${conta >= d.ha ? 'concluída' : `${fmt(conta)} de ${fmt(d.ha)} h/a (${creditos(conta)})`}.`
       + (passou ? ` O excedente não conta.` : '') + avisoCascata(removidas));
   }
@@ -1202,10 +1276,186 @@ function iniciar(DADOS, extra) {
   painel.addEventListener('click', ev => {
     const acao = ev.target.closest('[data-po]');
     if (!acao) return;
-    if (acao.dataset.po === 'zero') salvarPainel(0);
-    else if (acao.dataset.po === 'tudo') salvarPainel(poDisc.ha);
-    else fecharPainel(true);
+    const a = acao.dataset.po;
+    if (a === 'zero') salvarPainel(0);
+    else if (a === 'tudo') salvarPainel(poDisc.ha);
+    else if (a === 'add') buscar();
+    else if (a === 'novo') incluirNovo();
+    else if (a === 'cancelar') fecharPainel(true);
   });
+
+  // lista de disciplinas do painel: as que encheram este bloco, a pós ainda
+  // a validar e as sem horas (do mesmo tipo do bloco). Mudanças na lista
+  // valem na hora; "Salvar" é só para as outras horas.
+  const poLista = document.getElementById('po-lista');
+  const poNota = document.getElementById('po-nota');
+  const poBusca = document.getElementById('po-busca');
+  const poSug = document.getElementById('po-sugestoes');
+  const poNovo = document.getElementById('po-novo');
+  const poDesconto = document.getElementById('po-desconto');
+  const semAcento = t => t.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+  // onde procurar: o rol de optativas do currículo aberto e as ênfases
+  function catalogo() {
+    const m = new Map();
+    let c = null;
+    try { c = Curriculo.ler(extra.texto || ''); } catch (e) {}
+    for (const tipo of ['prof', 'livre'])
+      for (const o of (c && c.optativas && c.optativas[tipo]) || [])
+        if (!m.has(o.codigo)) m.set(o.codigo, { codigo: o.codigo, nome: o.nome, ha: o.ha, creditos: o.ha ? o.ha / HA_CREDITO : null, tipo, origem: 'grad' });
+    for (const e of enfasesCarregadas || [])
+      for (const d of e.disciplinas)
+        if (!m.has(d.codigo)) m.set(d.codigo, {
+          codigo: d.codigo, nome: d.nome, ha: d.creditos === null ? null : d.creditos * HA_CREDITO,
+          creditos: d.creditos, tipo: 'prof', origem: d.codigo.length > 7 ? 'pos' : 'grad' });
+    return m;
+  }
+  function preencherSugestoes() {
+    const naLista = new Set(listaOpt.flatMap(o => [...gemeas(o.codigo)]));
+    poSug.replaceChildren(...[...catalogo().values()].filter(o => !naLista.has(o.codigo))
+      .map(o => Object.assign(document.createElement('option'), { value: `${o.codigo} ${o.nome}` })));
+  }
+  function renderLista() {
+    const d = poDisc, prof = Progresso.tipoBloco(d) === 'prof';
+    const dist = new Map(distLista.distribuicao.map(x => [x.codigo, x]));
+    const mesmoTipo = o => (o.tipo === 'prof') === prof;
+    const linhas = [];
+    const novaLinha = (o, textoH, classe) => {
+      const li = document.createElement('li');
+      if (classe) li.className = classe;
+      const span = (cls, txt) => Object.assign(document.createElement('span'), { className: cls, textContent: txt });
+      li.append(span('po-cod', o.codigo), span('po-nome', o.nome || o.codigo), span('po-h', textoH));
+      li.querySelector('.po-nome').title = o.nome || o.codigo;
+      if (o.origem === 'pos') {
+        if (!o.validada) li.append(span('po-tag', 'Pós · validar'));
+        const lb = document.createElement('label');
+        lb.className = 'po-val';
+        lb.title = 'Marque quando a disciplina já tiver sido validada na graduação: só então soma nas horas do curso';
+        const cb = Object.assign(document.createElement('input'), { type: 'checkbox', checked: !!o.validada });
+        cb.dataset.validar = o.codigo;
+        lb.append(cb, 'validada');
+        li.append(lb);
+      }
+      const x = Object.assign(document.createElement('button'), { type: 'button', className: 'po-tirar', textContent: '×' });
+      x.dataset.tirar = o.codigo;
+      x.setAttribute('aria-label', `Tirar ${o.codigo} da lista`);
+      li.append(x);
+      linhas.push(li);
+    };
+    let aqui = 0, emOutros = 0;
+    for (const o of listaOpt) {
+      const x = dist.get(o.codigo);
+      if (x && x.blocos[d.id]) {
+        aqui += x.blocos[d.id];
+        novaLinha(o, x.blocos[d.id] < x.horas ? `${fmt(x.blocos[d.id])} de ${fmt(x.horas)} h/a` : `${fmt(x.horas)} h/a`);
+      } else if (x) emOutros++;
+      else if (mesmoTipo(o)) novaLinha(o, Progresso.conta(o) ? '? h/a' : `${fmt(Progresso.horasDe(o))} h/a`, 'po-avalidar');
+    }
+    poLista.replaceChildren(...linhas);
+    const partes = [];
+    if (aqui) partes.push(`${fmt(aqui)} h/a da lista neste bloco.`);
+    if (emOutros) partes.push(`Mais ${emOutros} disciplina${emOutros === 1 ? '' : 's'} da lista em outros blocos.`);
+    const nVal = distLista.aValidar.filter(mesmoTipo).length;
+    if (nVal) partes.push(`Pós a validar não soma (${nVal}).`);
+    if (distLista.excedente) partes.push(`${fmt(distLista.excedente)} h/a da lista não cabem nos blocos e não contam.`);
+    poNota.textContent = partes.length ? partes.join(' ') : 'Nenhuma disciplina na lista.';
+  }
+  function mudouLista() {
+    salvar();
+    atualizar();
+    if (!poDisc) return;
+    poFaixa.max = Math.max(0, poDisc.ha - horasLista(poDisc));
+    poValor.max = valorCampo(+poFaixa.max);
+    renderLista();
+    preencherSugestoes();
+    mostrarEquiv();
+    posicionarPainel(poDisc);
+  }
+  // a mesma disciplina pela pós e pela graduação (grad: das ênfases) conta uma vez
+  function gemeas(codigo) {
+    const r = new Set([codigo]);
+    for (const e of enfasesCarregadas || [])
+      for (const d of e.disciplinas)
+        if (d.grad && (d.codigo === codigo || d.grad === codigo)) { r.add(d.codigo); r.add(d.grad); }
+    return r;
+  }
+  function adicionar(o) {
+    const g = gemeas(o.codigo);
+    const ja = listaOpt.find(x => g.has(x.codigo));
+    if (ja) {
+      mensagem(ja.codigo === o.codigo ? `${o.codigo} já está na lista.`
+        : `${o.codigo} é a mesma disciplina que ${ja.codigo} (pós e graduação), que já está na lista: conta uma vez só.`);
+      return;
+    }
+    const outras = cursadas.get(poDisc.id) || 0;
+    listaOpt.push(Object.assign({}, o, o.origem === 'pos' ? { validada: false } : {}, { fonte: 'manual' }));
+    poBusca.value = '';
+    poNovo.hidden = true;
+    mudouLista();
+    mensagem(`${o.codigo} entrou na lista`
+      + (o.origem === 'pos' ? ' (pós: só soma depois de marcada como validada).' : Progresso.horasDe(o) ? '.' : ', mas sem horas: não soma.'));
+    const h = Progresso.conta(o) ? Progresso.horasDe(o) : 0;
+    if (!outras || !h) { poDesconto.hidden = true; return; }
+    const bt = Object.assign(document.createElement('button'), { type: 'button', textContent: `Descontar ${fmt(Math.min(h, outras))} h/a` });
+    bt.addEventListener('click', () => {
+      const resto = Math.max(0, (cursadas.get(poDisc.id) || 0) - h);
+      if (resto) cursadas.set(poDisc.id, resto); else cursadas.delete(poDisc.id);
+      poValor.value = valorCampo(resto);
+      poFaixa.value = resto;
+      poDesconto.hidden = true;
+      mudouLista();
+    });
+    poDesconto.replaceChildren(`Você já tinha ${fmt(outras)} h/a sem detalhar. Quer descontar delas? `, bt);
+    poDesconto.hidden = false;
+    posicionarPainel(poDisc);
+  }
+  function buscar() {
+    const t = poBusca.value.trim();
+    if (!t) { poBusca.focus(); return; }
+    const cat = catalogo();
+    const m = /^([A-Za-z]{3}\d{4,7})\b/.exec(t);
+    let achou = m && cat.get(m[1].toUpperCase());
+    if (!achou) {
+      const n = semAcento(t);
+      const cand = [...cat.values()].filter(o => semAcento(o.codigo + ' ' + o.nome).includes(n));
+      if (cand.length === 1) achou = cand[0];
+    }
+    if (achou) { adicionar(achou); return; }
+    poNovo.hidden = false;
+    document.getElementById('pn-codigo').value = m ? m[1].toUpperCase() : '';
+    document.getElementById('pn-nome').value = m ? t.slice(m[0].length).trim() : t;
+    document.getElementById('pn-tipo').value = Progresso.tipoBloco(poDisc);
+    document.getElementById('pn-pos').checked = false;
+    document.getElementById('pn-ha').value = '';
+    posicionarPainel(poDisc);
+    document.getElementById(m ? 'pn-ha' : 'pn-codigo').focus();
+  }
+  function incluirNovo() {
+    const codigo = document.getElementById('pn-codigo').value.trim().toUpperCase().replace(/\s+/g, '');
+    const ha = Math.round(+document.getElementById('pn-ha').value || 0);
+    if (!/^[A-Z]{3}\d{4,7}$/.test(codigo)) { mensagem('Código como DAS5131: três letras e os números.'); document.getElementById('pn-codigo').focus(); return; }
+    if (ha <= 0) { mensagem('Informe as horas-aula (créditos × 18).'); document.getElementById('pn-ha').focus(); return; }
+    const pos = document.getElementById('pn-pos').checked;
+    adicionar({ codigo, nome: document.getElementById('pn-nome').value.trim() || codigo, ha, creditos: ha / HA_CREDITO,
+                tipo: document.getElementById('pn-tipo').value, origem: pos ? 'pos' : 'grad' });
+  }
+  poLista.addEventListener('click', ev => {
+    const b = ev.target.closest('[data-tirar]');
+    if (!b) return;
+    listaOpt = listaOpt.filter(o => o.codigo !== b.dataset.tirar);
+    poDesconto.hidden = true;
+    mudouLista();
+    poBusca.focus();
+  });
+  poLista.addEventListener('change', ev => {
+    const cb = ev.target.closest('[data-validar]');
+    if (!cb) return;
+    const o = listaOpt.find(x => x.codigo === cb.dataset.validar);
+    if (o) o.validada = cb.checked;
+    mudouLista();
+  });
+  // Enter na busca ou no cadastro adiciona (não salva o formulário)
+  poBusca.addEventListener('keydown', ev => { if (ev.key === 'Enter') { ev.preventDefault(); buscar(); } });
+  poNovo.addEventListener('keydown', ev => { if (ev.key === 'Enter') { ev.preventDefault(); incluirNovo(); } });
   painel.addEventListener('keydown', ev => {
     if (ev.key === 'Escape') { ev.preventDefault(); fecharPainel(true); }
   });
@@ -1462,9 +1712,11 @@ function iniciar(DADOS, extra) {
         id: d.id, codigo: d.codigo, nome: d.nome, fase: d.fase, ha: d.ha,
         ...(d.ob ? {} : { optativa: true }), ...(quebradas.has(d.id) ? { preRequisitoQuebrado: true } : {}),
       })),
-      optativas: OPTATIVAS.filter(d => cursadas.has(d.id)).map(d => ({
-        id: d.id, nome: d.nome, horas: cursadas.get(d.id), total: d.ha,
-        creditos: cursadas.get(d.id) / HA_CREDITO, totalCreditos: d.ha / HA_CREDITO,
+      // horas: as "outras horas, sem detalhar" (o que a importação restaura);
+      // horasNoBloco = horas + horasDaLista (limitado ao tamanho do bloco)
+      optativas: OPTATIVAS.filter(d => horasBloco(d)).map(d => ({
+        id: d.id, nome: d.nome, horas: cursadas.get(d.id) || 0, horasDaLista: horasLista(d), horasNoBloco: horasBloco(d),
+        total: d.ha, creditos: horasBloco(d) / HA_CREDITO, totalCreditos: d.ha / HA_CREDITO,
         ...(quebradas.has(d.id) ? { preRequisitoQuebrado: true } : {}),
       })),
       optativasLista: listaOpt,
@@ -1509,7 +1761,9 @@ function iniciar(DADOS, extra) {
     for (const x of dados.concluidas) {
       const d = porId.get(idDe(x));
       if (!d) { ignoradas++; continue; }
-      if (d.ob) feitas.add(d.id); else cursadas.set(d.id, d.ha);
+      // optativa concluída: na versão 1 vale o bloco todo; na 2 as horas vêm
+      // de "optativas" e da lista
+      if (d.ob) feitas.add(d.id); else if (!Array.isArray(dados.optativasLista)) cursadas.set(d.id, d.ha);
       if (x.preRequisitoQuebrado) quebradas.add(d.id);
     }
     for (const x of Array.isArray(dados.optativas) ? dados.optativas : []) {
@@ -1522,6 +1776,7 @@ function iniciar(DADOS, extra) {
     for (const d of OPTATIVAS) if ((cursadas.get(d.id) || 0) >= d.ha) feitas.add(d.id);
     // versão 1 não tem a lista: a atual fica como está
     if (Array.isArray(dados.optativasLista)) listaOpt = lerListaOpt(dados.optativasLista);
+    sincronizarBlocos();
     const removidas = cascata();   // o que ficou sem pré-requisito neste currículo
     fecharPainel(false);
     fecharMenu(false);
@@ -1681,8 +1936,8 @@ function iniciar(DADOS, extra) {
           o.origem === 'pos' ? el('span', { className: 'imp-tag' }, 'pós') : null,
           naLista.has(o.codigo) ? el('span', { className: 'imp-tag' }, 'já na lista') : null)));
         elCorpo.append(secao('Optativas encontradas', p.optativas.length, true, ul,
-          el('p', { className: 'imp-nota' }, 'Vão para a lista de optativas cursadas (aparecem no painel de ênfases). '
-            + 'Por enquanto, as horas das caixas de optativa continuam sendo informadas na caixa.')));
+          el('p', { className: 'imp-nota' }, 'Vão para a lista de optativas cursadas: somam nas caixas de optativa e aparecem no painel de ênfases. '
+            + 'Disciplina da pós só soma depois de marcada como validada, no painel da caixa.')));
       }
       if (p.naoReconhecidas.length) {
         const ul = el('ul', { className: 'imp-lista' });
@@ -1876,7 +2131,7 @@ function iniciar(DADOS, extra) {
     const codigosNaGrade = () => new Set(DADOS.disciplinas.filter(d => feitas.has(d.id)).map(d => d.codigo));
     const fmtCr = c => c === null ? '?' : fmt(c) + (c === 1 ? ' crédito' : ' créditos');
 
-    function alternar(d) {
+    function alternarEnfase(d) {
       const cods = [d.codigo].concat(d.grad ? [d.grad] : []);
       if (listaOpt.some(x => cods.includes(x.codigo))) {
         listaOpt = listaOpt.filter(x => !cods.includes(x.codigo));
@@ -1915,7 +2170,7 @@ function iniciar(DADOS, extra) {
       if (d.grad) dica += ` · cursar ${d.grad}${pos ? ' (graduação)' : ''} também vale; conta uma vez só`;
       if (naGrade) { b.disabled = true; dica += ' · marcada no fluxograma'; }
       b.title = dica;
-      b.addEventListener('click', () => alternar(d));
+      b.addEventListener('click', () => alternarEnfase(d));
       li.append(b);
       return li;
     }
