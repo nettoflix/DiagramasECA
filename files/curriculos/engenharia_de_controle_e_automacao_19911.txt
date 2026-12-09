@@ -117,12 +117,12 @@ DAS5961 | Tópicos Avançados em Controle e Automação XI                      
 DAS5962 | Tópicos Avançados em Controle e Automação XII                       | ha: 72
 EAS5306 | Concorrência e Tempo Real                                           | ha: 36
 EAS5341 | Inteligência Artificial                                             | ha: 36
-EAS5901 | Tópicos Especiais em Controle: Introdução à Identificação e ao      | ha: 36
+EAS5901 | Tópicos Especiais em Controle: Introdução à Identificação e ao Controle Adaptativo | ha: 36
 EAS5921 | Automação Aplicada a Petróleo, Gás e Energias Renováveis            | ha: 36
 EAS5944 | Instrumentação Aplicada a Petróleo, Gás e Energias Renováveis       | ha: 36
-EAS5945 | Controle Avançado de Sistemas de Petróleo, Gás e Energias           | ha: 36
+EAS5945 | Controle Avançado de Sistemas de Petróleo, Gás e Energias Renováveis | ha: 36
 EAS5946 | Introdução à Engenharia de Petróleo e Gás                           | ha: 36
-EAS5947 | Introdução ao Controle de Sistemas de Petróleo, Gás e Energias      | ha: 36
+EAS5947 | Introdução ao Controle de Sistemas de Petróleo, Gás e Energias Renováveis | ha: 36
 EAS5948 | Seminários em Petróleo, Gás e Energias Renováveis                   | ha: 36
 EAS5951 | Tópicos Avançados em Controle e Automação I                         | ha: 36
 EAS5952 | Tópicos Avançados em Controle e Automação II                        | ha: 36

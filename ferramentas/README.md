@@ -90,3 +90,50 @@ O script usa `pdftotext -table`, que só o Xpdf 4 tem.
   aparece na grade do PDF valendo por uma caixa (ex.: `EAS5332`, que vale
   por `DAS5332`) vira `EAS5332 = DAS_5332`. No rol, viram
   `ANTIGO = CÓDIGO_DO_ROL`.
+
+## `extrair_enfases.py`
+
+Lê a planilha das ênfases do curso ECA e gera `files/enfases/eca.txt`
+(formato em
+[`../web/README.md`](../web/README.md#ênfases)).
+
+### Passo a passo
+
+1. Baixe a planilha em `.xlsx`. Ela é pública (link na página do curso);
+   o endereço de exportação é:
+
+   ```
+   https://docs.google.com/spreadsheets/d/14iL22DXqJFoTYjM_VhJO-B-F_flkfd6NkeOVFhQTes4/export?format=xlsx
+   ```
+
+2. Instale o openpyxl, se não tiver: `pip install openpyxl`.
+
+3. Veja o que sai (o relatório vai para a tela, com `# aviso:`):
+
+   ```
+   python ferramentas/extrair_enfases.py PLANILHA.xlsx --curriculo files/curriculos/engenharia_de_controle_e_automacao_20241.txt
+   ```
+
+4. Grave e revise:
+
+   ```
+   python ferramentas/extrair_enfases.py PLANILHA.xlsx --curriculo files/curriculos/engenharia_de_controle_e_automacao_20241.txt --gravar files/enfases/eca.txt
+   node .github/testar_enfases.js
+   ```
+
+5. O script reescreve o arquivo inteiro: **refaça à mão o bloco
+   "Revisão à mão"** do topo (o que veio dos avisos e o que foi
+   decidido), e abra um PR.
+
+### O que ele decide sozinho (e avisa)
+
+- Tipo `BE` na planilha = obrigatória da ênfase; `PE` = optativa da
+  ênfase. As outras linhas (grade-sugestão, totais) são ignoradas.
+- `grad:` de uma disciplina da pós: a optativa do rol do currículo com o
+  **mesmo nome** (sem acento e sem pontuação). Nome parecido não basta:
+  vira aviso, para decidir à mão.
+- Créditos em branco: os da mesma disciplina noutra ênfase, ou as h/a da
+  graduação ÷ 18. Sem nenhum dos dois, fica sem créditos ("?").
+- Linha com duas opções (`INE410121 / INE5443`): a primeira é o código, a
+  segunda vira `grad:`.
+

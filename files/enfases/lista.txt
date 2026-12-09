@@ -1,0 +1,6 @@
+# Ênfases por curso: uma linha por arquivo desta pasta.
+#   arquivo.txt | Nome do curso | curriculos: arquivo1.txt, arquivo2.txt
+# "curriculos:" lista os arquivos de files/curriculos/ que mostram o painel
+# de ênfases deste arquivo. Currículo que não aparece em nenhuma linha não
+# mostra o painel. Detalhes: web/README.md, seção "Ênfases".
+eca.txt | Engenharia de Controle e Automação | curriculos: engenharia_de_controle_e_automacao_20241.txt, engenharia_de_controle_e_automacao_19911.txt

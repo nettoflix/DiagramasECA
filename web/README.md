@@ -15,6 +15,7 @@ carregado pelo botão).
 |---|---|
 | `index.html` | A página, com os dados padrão embutidos (gerados por `gerar_dados.py`). |
 | `editor.html` | Editor de currículo em formulário: lê e grava um `disciplinas.txt` sem precisar mexer no texto. |
+| `enfases.js` | Lê as ênfases (`../files/enfases/`) e calcula o progresso de cada uma. Testado por `../.github/testar_enfases.js`. |
 | `curriculo.js` | Lê e escreve um `disciplinas.txt` (inclusive o rol de optativas e as equivalências), monta a grade como o app Qt e chama o roteador. Testado por `../.github/testar_curriculo.js`. |
 | `roteador.js` | Calcula as linhas entre as disciplinas. É o mesmo arquivo usado pelo app Qt. |
 | `gerar_dados.py` | Embute os dados padrão (e o texto de `disciplinas.txt`, para o editor) em `index.html`. |
@@ -60,10 +61,15 @@ carregado pelo botão).
 - *Exportar progresso* baixa o progresso do currículo aberto num `.json`
   (`formato: "fluxograma-progresso"`): resumo das horas (obrigatórias,
   optativas, total e %), disciplinas concluídas com código, nome, fase e
-  h/a, horas parciais das optativas e quebras de pré-requisito.
+  h/a, horas parciais das optativas e quebras de pré-requisito. Desde a
+  `versao: 2`, leva também `optativasLista` (as disciplinas marcadas no
+  painel de ênfases).
   *Importar progresso…* lê esse arquivo e substitui o progresso atual
   (pede confirmação). Se o arquivo for de outro currículo, só entram as
-  disciplinas que existem nos dois.
+  disciplinas que existem nos dois. Um arquivo da `versao: 1` (sem a
+  lista) mantém as disciplinas já marcadas nas ênfases.
+- Ênfases: nos currículos que têm ênfases, um painel embaixo do
+  fluxograma (veja a seção "Ênfases").
 
 ## Publicar para todo mundo (GitHub Pages)
 
@@ -216,6 +222,69 @@ DAS5948 = EAS5948
 Os ECA 1991 e 2024 já têm as três seções, extraídas do PDF do currículo
 no CAGR por `../ferramentas/extrair_curriculo.py` (veja
 [`../ferramentas/README.md`](../ferramentas/README.md)).
+
+## Ênfases
+
+A Portaria 01/2025/ECA criou 5 ênfases no curso de Engenharia de Controle
+e Automação. Para ter uma, o estudante precisa de todas as obrigatórias
+dela e de pelo menos 18 créditos em disciplinas dela (Art. 7º).
+
+### O painel
+
+- Fica embaixo do fluxograma, com uma aba por ênfase. Clicar em
+  **Ênfases** (ou numa aba) abre e recolhe o painel.
+- Cada aba mostra a barra de créditos (de 18), o contador de obrigatórias
+  e o que falta, e duas colunas: obrigatórias e optativas da ênfase.
+- **Cada disciplina é clicável** e marca ou desmarca à mão. A aba ganha
+  o número de créditos feitos (`6/18`) e um ✓ quando a ênfase fica
+  completa.
+- Disciplinas da pós têm a etiqueta "pós". As que têm `grad:` contam
+  também se o estudante cursou a equivalente da graduação, uma vez só.
+- "?" no lugar dos créditos: a planilha não informa; a disciplina não
+  soma.
+- Disciplina que é uma caixa marcada no fluxograma aparece marcada e não
+  dá para desmarcar aqui.
+- Com o painel aberto, as caixas de optativa profissionalizante do
+  fluxograma ganham borda tracejada roxa, para mostrar onde a ênfase entra.
+- **Ainda não soma nas horas das caixas de optativa.** Por enquanto, as
+  horas continuam sendo informadas na caixa. A soma vem com a lista de
+  disciplinas do painel de horas (Parte A do plano).
+
+### Onde fica salvo
+
+| Chave do `localStorage` | Conteúdo |
+|---|---|
+| `fluxograma-eca:optativas-lista:v1` + sufixo do currículo | lista de disciplinas optativas cursadas: `{codigo, nome, ha, creditos, tipo, origem, validada, fonte}` (contrato na seção 4 do plano) |
+| `fluxograma-eca:enfase-aba:v1` | aba aberta e se o painel está aberto (só visual) |
+| `fluxograma-eca:enfases:v1` | último arquivo de ênfases baixado, para abrir sem rede |
+
+*Limpar progresso* também apaga a lista.
+
+### De onde vêm os dados
+
+- `../files/enfases/lista.txt` diz qual arquivo vale para cada currículo
+  (`eca.txt | Nome | curriculos: a.txt, b.txt`). Currículo fora da lista
+  não mostra o painel, nem um arquivo carregado pelo botão.
+- `../files/enfases/eca.txt` tem as disciplinas, num bloco por ênfase:
+
+  ```
+  [Ênfase 1 | Controle e Otimização de Processos]
+  DAS5131   | Controle Multivariável | creditos: 4 | obrigatoria
+  DAS410066 | Controle Preditivo     | creditos: 2 | obrigatoria | grad: EAS5973
+  EAS410002 | Controle para Sistemas Eletrônicos de Potência
+  ```
+
+  `creditos:` é opcional (sem ele, "?"); `obrigatoria` marca a
+  obrigatória da ênfase; `grad:` é a disciplina da graduação que vale pela
+  mesma (a da pós validada, ou a outra opção da linha da planilha).
+- O arquivo é gerado da planilha das ênfases do curso por
+  `../ferramentas/extrair_enfases.py` (veja
+  [`../ferramentas/README.md`](../ferramentas/README.md)). O topo do
+  arquivo diz a versão da planilha e o que foi revisado à mão.
+- Para outro curso com ênfases: crie `files/enfases/<curso>.txt` no mesmo
+  formato e uma linha em `lista.txt`.
+- `../.github/testar_enfases.js` confere os arquivos (formato, currículos
+  que existem, `grad:` que está no rol de optativas) no GitHub Actions.
 
 ## Atualizar os dados padrão
 

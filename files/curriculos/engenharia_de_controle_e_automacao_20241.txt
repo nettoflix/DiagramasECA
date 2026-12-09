@@ -123,12 +123,12 @@ DAS5961 | Tópicos Avançados em Controle e Automação XI                      
 DAS5962 | Tópicos Avançados em Controle e Automação XII                                    | ha: 72
 EAS5306 | Concorrência e Tempo Real                                                        | ha: 36
 EAS5341 | Inteligência Artificial                                                          | ha: 36
-EAS5901 | Tópicos Especiais em Controle: Introdução à Identificação e ao                   | ha: 36
+EAS5901 | Tópicos Especiais em Controle: Introdução à Identificação e ao Controle Adaptativo | ha: 36
 EAS5921 | Automação Aplicada a Petróleo, Gás e Energias Renováveis                         | ha: 36
 EAS5944 | Instrumentação Aplicada a Petróleo, Gás e Energias Renováveis                    | ha: 36
-EAS5945 | Controle Avançado de Sistemas de Petróleo, Gás e Energias                        | ha: 36
+EAS5945 | Controle Avançado de Sistemas de Petróleo, Gás e Energias Renováveis             | ha: 36
 EAS5946 | Introdução à Engenharia de Petróleo e Gás                                        | ha: 36
-EAS5947 | Introdução ao Controle de Sistemas de Petróleo, Gás e Energias                   | ha: 36
+EAS5947 | Introdução ao Controle de Sistemas de Petróleo, Gás e Energias Renováveis        | ha: 36
 EAS5948 | Seminários em Petróleo, Gás e Energias Renováveis                                | ha: 36
 EAS5951 | Tópicos Avançados em Controle e Automação I                                      | ha: 36
 EAS5952 | Tópicos Avançados em Controle e Automação II                                     | ha: 36
@@ -138,7 +138,7 @@ EAS5955 | Tópicos Avançados em Controle e Automação V                       
 EAS5956 | Tópicos Avançados em Controle e Automação VI                                     | ha: 36
 EAS5957 | Tópicos Avançados em Controle e Automação VII                                    | ha: 36
 EAS5958 | Tópicos Avançados em Controle e Automação VIII                                   | ha: 36
-EAS5970 | Modelagem, Otimização e Controle de Sistemas de Energias                         | ha: 36
+EAS5970 | Modelagem, Otimização e Controle de Sistemas de Energias Renováveis              | ha: 36
 EAS5971 | Identificação de Sistemas                                                        | ha: 36
 EAS5972 | Controle de Processos Industriais                                                | ha: 36
 EAS5973 | Controle Preditivo                                                               | ha: 36
@@ -171,7 +171,7 @@ FSC7152 | Computação Quântica I                                              
 INE5413 | Grafos                                                                           | ha: 72
 INE5423 | Banco de Dados I                                                                 | ha: 72
 INE5443 | Reconhecimento de Padrões                                                        | ha: 72
-INE5455 | Testes de Software Aplicações não-convencionais. manipulação de dados, modelagem | ha: 72
+INE5455 | Testes de Software                                                               | ha: 72
 INE5600 | Bancos de Dados III                                                              | ha: 36
 INE5616 | Bancos de Dados II                                                               | ha: 72
 INE5633 | Sistemas Inteligentes                                                            | ha: 72

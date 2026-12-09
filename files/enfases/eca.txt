@@ -1,0 +1,98 @@
+# Ênfases do curso de Engenharia de Controle e Automação (UFSC).
+# Fonte: planilha das ênfases (V4 aprovada em: 16/09/2026)
+#   https://docs.google.com/spreadsheets/d/14iL22DXqJFoTYjM_VhJO-B-F_flkfd6NkeOVFhQTes4
+# Norma: Portaria 01/2025/ECA. Regra (Art. 7º): para ter a ênfase,
+#   todas as obrigatórias dela e pelo menos 18 créditos em disciplinas dela.
+# Gerado por ferramentas/extrair_enfases.py em 2026-12-09,
+#   com os nomes da graduação de engenharia_de_controle_e_automacao_20241.txt.
+#
+# Formato: um bloco por ênfase, "[Ênfase N | Nome]", e uma linha por
+# disciplina: CÓDIGO | Nome | creditos: N | obrigatoria | grad: CÓDIGO
+#   creditos:    créditos (1 crédito = 18 h/a); sem ele, a página mostra "?"
+#   obrigatoria: obrigatória da ênfase (sem ele, optativa da ênfase)
+#   grad:        disciplina da graduação equivalente (a mesma disciplina
+#                da pós validada, ou a outra opção da linha); conta uma vez só
+# Detalhes: web/README.md, seção "Ênfases".
+#
+# Revisão à mão (09/12/2026), a confirmar com a coordenação:
+#   - Sem créditos na planilha e sem equivalente na graduação (aparecem
+#     com "?"): EAS410002, DAS410109, EMC410070, EMC6601044.
+#   - Créditos que vieram das h/a da graduação (a planilha estava em
+#     branco): DAS410070, DAS410065, DAS5319, INE5643; e DAS410059 na
+#     ênfase 5, da ênfase 3.
+#   - Sem grad: por não haver optativa da graduação com o mesmo nome.
+#     Parecidas, mas não iguais: DAS410075 / EAS5921, DAS410107 / EAS5946
+#     e DAS410077 / EAS5948.
+
+[Ênfase 1 | Controle e Otimização de Processos]
+DAS5131   | Controle Multivariável                                              | creditos: 4 | obrigatoria
+DAS410112 | Modelagem, Otimização e Controle de Sistemas de Energias Renováveis | creditos: 2 | grad: EAS5970
+DAS410070 | Identificação de Sistemas                                           | creditos: 2 | grad: EAS5971
+DAS410069 | Controle de Processos Industriais                                   | creditos: 2 | grad: EAS5972
+DAS410066 | Controle Preditivo                                                  | creditos: 2 | obrigatoria | grad: EAS5973
+DAS410067 | Controle Robusto                                                    | creditos: 2 | grad: EAS5974
+DAS410073 | Controle Não-linear                                                 | creditos: 2 | grad: EAS5975
+DAS410048 | Otimização Convexa                                                  | creditos: 2 | obrigatoria | grad: EAS5976
+DAS410100 | Modelagem para Otimização                                           | creditos: 2 | grad: EAS5977
+DAS410049 | Programação Inteira                                                 | creditos: 2 | grad: EAS5978
+DAS410047 | Introdução a Algoritmos                                             | creditos: 2 | grad: EAS5979
+EAS410002 | Controle para Sistemas Eletrônicos de Potência
+INE5413   | Grafos                                                              | creditos: 4
+
+[Ênfase 2 | Automação e Indústria 4.0]
+DAS410075 | Automação Aplicada à Indústria de Petróleo e Gás             | creditos: 2 | obrigatoria
+EMC410228 | Automação de Máquinas                                        | creditos: 2
+DAS410043 | Sistemas a Eventos Discretos II                              | creditos: 2 | obrigatoria | grad: EAS5980
+DAS410099 | Verificação Formal                                           | creditos: 2 | grad: EAS5981
+EAS410001 | Segurança Cibernética para Sistemas de Automação             | creditos: 2
+DAS410040 | Fundamentos de Matemática Discreta para Controle e Automação | creditos: 2 | grad: EAS5982
+DAS5319   | Integração de Sistemas Industriais e Empresariais            | creditos: 4
+INE5423   | Banco de Dados I                                             | creditos: 4
+INE5616   | Bancos de Dados II                                           | creditos: 4
+INE5600   | Bancos de Dados III                                          | creditos: 2
+INE5643   | Data Warehouse                                               | creditos: 4
+INE5649   | Técnicas Estatísticas de Predição                            | creditos: 4
+INE5681   | Modelagem e Automação de Processos de Negócios               | creditos: 4
+INE5455   | Testes de Software                                           | creditos: 4
+DAS410103 | Conceitos Básicos de IoT e de Sistemas Distribuídos          | creditos: 2 | obrigatoria | grad: EAS5986
+DAS410110 | Introdução à Indústria 4.0                                   | creditos: 2
+DAS410109 | Modelos de Negócios para a Indústria 4.0
+DAS410114 | Relação Humano-Máquina em Sistemas Inteligentes              | creditos: 2 | grad: EAS5983
+
+[Ênfase 3 | Robótica e Sistemas Ciberfísicos]
+DAS410111  | Concorrência e Tempo Real                           | creditos: 2 | obrigatoria | grad: EAS5306
+DAS410056  | Projeto e Desenvolvimento de Sistemas Embarcados    | creditos: 2 | obrigatoria | grad: EAS5984
+DAS410065  | Robótica Móvel                                      | creditos: 2 | obrigatoria | grad: EAS5985
+DAS410103  | Conceitos Básicos de IoT e de Sistemas Distribuídos | creditos: 2 | grad: EAS5986
+DAS410099  | Verificação Formal                                  | creditos: 2 | grad: EAS5981
+EMC5123    | Mecanismos                                          | creditos: 3
+EMC5227    | Automação de Processos de Soldagem                  | creditos: 3
+EMC410039  | Análise de Mecanismos e Robôs                       | creditos: 2
+DAS410059  | Sistemas Multiagentes                               | creditos: 2 | grad: EAS5987
+EMC410070  | Cinemática e Estática de Mecanismos e Robôs
+EMC6601044 | TEPSM: Robôs Paralelos e Cooperativos
+EMC410196  | Síntese de Mecanismos e Robôs                       | creditos: 2
+
+[Ênfase 4 | Petróleo, Gás e Energias Renováveis]
+DAS410075 | Automação Aplicada à Indústria de Petróleo e Gás                            | creditos: 2 | obrigatoria
+DAS410107 | Fundamentos de Engenharia de Petróleo e Gás                                 | creditos: 2 | obrigatoria
+DAS410077 | Tópicos Especiais em Automação: Seminários para Indústria de Petróleo e Gás | creditos: 2
+DAS410112 | Modelagem, Otimização e Controle de Sistemas de Energias Renováveis         | creditos: 2 | obrigatoria | grad: EAS5970
+EEL510459 | Aproveitamento Térmico e Fotovoltaico da Energia Solar                      | creditos: 2
+EEL410270 | Sistemas Fotovoltaicos Conectados à Rede Elétrica                           | creditos: 2
+DAS410066 | Controle Preditivo                                                          | creditos: 2 | grad: EAS5973
+DAS410048 | Otimização Convexa                                                          | creditos: 2 | grad: EAS5976
+DAS410100 | Modelagem para Otimização                                                   | creditos: 2 | grad: EAS5977
+DAS410049 | Programação Inteira                                                         | creditos: 2 | grad: EAS5978
+DAS410047 | Introdução a Algoritmos                                                     | creditos: 2 | grad: EAS5979
+
+[Ênfase 5 | Inteligência Artificial]
+INE410121 | Visão Computacional / Reconhecimento de Padrões                     | creditos: 4 | grad: INE5443
+INE5633   | Sistemas Inteligentes                                               | creditos: 4
+INE5649   | Técnicas Estatísticas de Predição                                   | creditos: 4
+DAS410057 | Inteligência Artificial                                             | creditos: 2 | obrigatoria | grad: EAS5341
+DAS410058 | Aprendizado de Máquina                                              | creditos: 2 | obrigatoria | grad: EAS5988
+DAS410059 | Sistemas Multiagentes                                               | creditos: 2 | grad: EAS5987
+DAS410114 | Relação Humano-Máquina em Sistemas Inteligentes                     | creditos: 2 | grad: EAS5983
+DAS410116 | Inteligência Artificial Generativa                                  | creditos: 2 | obrigatoria | grad: EAS5989
+DAS410108 | Algoritmos Baseados em Dados para Problemas de Ciência e Engenharia | creditos: 2 | grad: EAS5990

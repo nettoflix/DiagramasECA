@@ -1,0 +1,121 @@
+/*
+ * Ênfases: lê files/enfases/<curso>.txt e files/enfases/lista.txt e calcula
+ * o progresso de cada ênfase. Usado pelo painel de ênfases de index.html e
+ * pelos testes (.github/testar_enfases.js).
+ *
+ * Formato de <curso>.txt (gerado por ferramentas/extrair_enfases.py):
+ *
+ *   # comentários
+ *   [Ênfase 1 | Controle e Otimização de Processos]
+ *   DAS5131   | Controle Multivariável | creditos: 4 | obrigatoria
+ *   DAS410066 | Controle Preditivo     | creditos: 2 | obrigatoria | grad: EAS5973
+ *   EAS410002 | Controle para Sistemas Eletrônicos de Potência
+ *
+ *   creditos:    créditos da disciplina (1 crédito = 18 h/a). Sem ele, a
+ *                disciplina aparece com "?" e não soma.
+ *   obrigatoria: obrigatória da ênfase (sem ele, optativa da ênfase).
+ *   grad:        a disciplina da graduação que vale por esta (a mesma
+ *                disciplina da pós, validada, ou a outra opção da linha).
+ *                Cursar qualquer uma das duas conta, e uma vez só.
+ *
+ * Regra (Portaria 01/2025/ECA, Art. 7º): a ênfase está completa com todas
+ * as obrigatórias dela e pelo menos 18 créditos em disciplinas dela.
+ *
+ * ES5, como curriculo.js, para rodar também no Node.
+ */
+var Enfases = (function () {
+    'use strict';
+
+    var CREDITOS_MINIMOS = 18;
+    var HA_CREDITO = 18;
+    var CODIGO = /^[A-Z]{3}\d{4}(\d{2,3})?$/;
+
+    function ler(texto) {
+        var enfases = [], erros = [], atual = null, vistos = {};
+        var linhas = texto.split(/\r?\n/);
+        function erro(n, msg) { erros.push('linha ' + n + ': ' + msg); }
+        for (var i = 0; i < linhas.length; i++) {
+            var n = i + 1, l = linhas[i].replace(/#.*$/, '').trim();
+            if (!l) continue;
+            var cab = /^\[\s*[ÊEêe]nfase\s+(\d+)\s*\|\s*([^\]]+?)\s*\]$/.exec(l);
+            if (cab) {
+                atual = {numero: +cab[1], nome: cab[2], disciplinas: []};
+                vistos = {};
+                enfases.push(atual);
+                continue;
+            }
+            if (l.charAt(0) === '[') { erro(n, 'título de ênfase inválido (esperado "[Ênfase N | Nome]"): ' + l); continue; }
+            if (!atual) { erro(n, 'disciplina antes do primeiro "[Ênfase N | Nome]"'); continue; }
+            var partes = l.split('|').map(function (p) { return p.trim(); });
+            var d = {codigo: partes[0], nome: partes[1] || '', creditos: null, obrigatoria: false, grad: null};
+            if (!CODIGO.test(d.codigo)) { erro(n, 'código inválido: ' + d.codigo); continue; }
+            if (!d.nome) erro(n, 'disciplina sem nome: ' + d.codigo);
+            if (vistos[d.codigo]) erro(n, 'disciplina repetida na ênfase ' + atual.numero + ': ' + d.codigo);
+            vistos[d.codigo] = true;
+            for (var k = 2; k < partes.length; k++) {
+                var p = partes[k], m;
+                if (p === 'obrigatoria' || p === 'obrigatória') d.obrigatoria = true;
+                else if ((m = /^creditos?:\s*(\d+(?:[.,]\d+)?)$/.exec(p))) d.creditos = +m[1].replace(',', '.');
+                else if ((m = /^grad:\s*(\S+)$/.exec(p))) {
+                    d.grad = m[1];
+                    if (!CODIGO.test(d.grad)) erro(n, 'código inválido em grad: ' + d.grad);
+                }
+                else if (p) erro(n, 'campo desconhecido: ' + p);
+            }
+            atual.disciplinas.push(d);
+        }
+        enfases.forEach(function (e) {
+            if (!e.disciplinas.length) erros.push('ênfase ' + e.numero + ' sem disciplinas');
+        });
+        return {enfases: enfases, erros: erros};
+    }
+
+    // files/enfases/lista.txt: "arquivo.txt | Nome | curriculos: a.txt, b.txt"
+    function lerLista(texto) {
+        var out = [];
+        texto.split(/\r?\n/).forEach(function (linha) {
+            var l = linha.replace(/#.*$/, '').trim();
+            if (!l) return;
+            var partes = l.split('|').map(function (p) { return p.trim(); });
+            var item = {arquivo: partes[0], nome: partes[1] || partes[0], curriculos: []};
+            for (var k = 2; k < partes.length; k++) {
+                var m = /^curriculos:\s*(.*)$/.exec(partes[k]);
+                if (m) item.curriculos = m[1].split(',').map(function (c) { return c.trim(); }).filter(Boolean);
+            }
+            if (/^[^\/\\]+\.txt$/i.test(item.arquivo)) out.push(item);
+        });
+        return out;
+    }
+
+    // qual arquivo de ênfases vale para este currículo (ou null)
+    function paraCurriculo(lista, arquivoCurriculo) {
+        for (var i = 0; i < lista.length; i++)
+            if (lista[i].curriculos.indexOf(arquivoCurriculo) >= 0) return lista[i];
+        return null;
+    }
+
+    // Progresso de uma ênfase. "cursou" diz se um código foi cursado
+    // (vem da lista de optativas e das caixas marcadas do fluxograma).
+    function progresso(enfase, cursou) {
+        var r = {creditos: 0, creditosDisponiveis: 0, obrigatorias: 0, obrigatoriasFeitas: 0,
+                 semCreditos: 0, feitas: [], minimo: CREDITOS_MINIMOS, completa: false};
+        enfase.disciplinas.forEach(function (d) {
+            var feita = cursou(d.codigo) || (d.grad ? cursou(d.grad) : false);
+            if (d.creditos === null) r.semCreditos++;
+            else r.creditosDisponiveis += d.creditos;
+            if (d.obrigatoria) r.obrigatorias++;
+            if (!feita) return;
+            r.feitas.push(d.codigo);
+            if (d.creditos !== null) r.creditos += d.creditos;
+            if (d.obrigatoria) r.obrigatoriasFeitas++;
+        });
+        r.completa = r.obrigatoriasFeitas === r.obrigatorias && r.creditos >= CREDITOS_MINIMOS;
+        return r;
+    }
+
+    return {ler: ler, lerLista: lerLista, paraCurriculo: paraCurriculo, progresso: progresso,
+            CREDITOS_MINIMOS: CREDITOS_MINIMOS, HA_CREDITO: HA_CREDITO};
+})();
+
+if (typeof module !== 'undefined' && module.exports)
+    module.exports = Enfases;
