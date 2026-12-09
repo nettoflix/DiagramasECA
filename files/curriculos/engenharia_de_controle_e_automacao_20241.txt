@@ -22,6 +22,14 @@
 # de Projetos) passou de optativa a obrigatória, e o Projeto Integrador
 # passou a exigi-la. EMC5467 passou a exigir também DAS5214. Entraram as
 # Ações de Extensão (DAS5300).
+#
+# Rol de optativas e equivalências (seções no fim do arquivo): geradas por
+# ferramentas/extrair_curriculo.py a partir do mesmo PDF do CAGR
+# (curriculoCurso?curso=220&curriculo=20241, baixado em 09/12/2026), com
+# os nomes cortados pela quebra de página corrigidos à mão. As
+# equivalências de códigos antigos do 19911 (DAS5411 -> DAS_5412 etc.,
+# as mesmas de MIGRAR em web/index.html) foram acrescentadas à mão; DAS5310
+# (36 h/a) não vale por DAS5318 (72 h/a) e ficou de fora.
 
 [Grupos]
 informatica    | Informática      | cor: #b9a5e6
@@ -101,3 +109,113 @@ OPT_LIVR   | Optativas Livres                                           | linha:
 [Fase 10]
 DAS_5512   | Projeto de Fim de Curso                                    | linha: 2  | ha: 360 | preCH: 3000 | pre: DAS_5502 | grupos: controle, automacao
 DAS_5300   | Ações de Extensão                                          | linha: 9  | ha: 216
+
+[Optativas Profissionalizantes]
+DAS5131 | Controle Multivariável                                                           | ha: 72
+DAS5319 | Integração de Sistemas Industriais e Empresariais                                | ha: 72
+DAS5341 | Inteligência Artificial Aplicada a Controle e Automação                          | ha: 72
+DAS5520 | Processamento de Sinais                                                          | ha: 72
+DAS5931 | Programa de Intercâmbio I
+DAS5932 | Programa de Intercâmbio II
+DAS5959 | Tópicos Avançados em Controle e Automação IX                                     | ha: 54
+DAS5960 | Tópicos Avançados em Controle e Automação X                                      | ha: 54
+DAS5961 | Tópicos Avançados em Controle e Automação XI                                     | ha: 72
+DAS5962 | Tópicos Avançados em Controle e Automação XII                                    | ha: 72
+EAS5306 | Concorrência e Tempo Real                                                        | ha: 36
+EAS5341 | Inteligência Artificial                                                          | ha: 36
+EAS5901 | Tópicos Especiais em Controle: Introdução à Identificação e ao                   | ha: 36
+EAS5921 | Automação Aplicada a Petróleo, Gás e Energias Renováveis                         | ha: 36
+EAS5944 | Instrumentação Aplicada a Petróleo, Gás e Energias Renováveis                    | ha: 36
+EAS5945 | Controle Avançado de Sistemas de Petróleo, Gás e Energias                        | ha: 36
+EAS5946 | Introdução à Engenharia de Petróleo e Gás                                        | ha: 36
+EAS5947 | Introdução ao Controle de Sistemas de Petróleo, Gás e Energias                   | ha: 36
+EAS5948 | Seminários em Petróleo, Gás e Energias Renováveis                                | ha: 36
+EAS5951 | Tópicos Avançados em Controle e Automação I                                      | ha: 36
+EAS5952 | Tópicos Avançados em Controle e Automação II                                     | ha: 36
+EAS5953 | Tópicos Avançados em Controle e Automação III                                    | ha: 36
+EAS5954 | Tópicos Avançados em Controle e Automação IV                                     | ha: 36
+EAS5955 | Tópicos Avançados em Controle e Automação V                                      | ha: 36
+EAS5956 | Tópicos Avançados em Controle e Automação VI                                     | ha: 36
+EAS5957 | Tópicos Avançados em Controle e Automação VII                                    | ha: 36
+EAS5958 | Tópicos Avançados em Controle e Automação VIII                                   | ha: 36
+EAS5970 | Modelagem, Otimização e Controle de Sistemas de Energias                         | ha: 36
+EAS5971 | Identificação de Sistemas                                                        | ha: 36
+EAS5972 | Controle de Processos Industriais                                                | ha: 36
+EAS5973 | Controle Preditivo                                                               | ha: 36
+EAS5974 | Controle Robusto                                                                 | ha: 36
+EAS5975 | Controle Não-Linear                                                              | ha: 36
+EAS5976 | Otimização Convexa                                                               | ha: 36
+EAS5977 | Modelagem para Otimização                                                        | ha: 36
+EAS5978 | Programação Inteira                                                              | ha: 36
+EAS5979 | Introdução a Algoritmos                                                          | ha: 36
+EAS5980 | Sistemas a Eventos Discretos II                                                  | ha: 36
+EAS5981 | Verificação Formal                                                               | ha: 36
+EAS5982 | Fundamentos de Matemática Discreta para Controle e Automação                     | ha: 36
+EAS5983 | Relação Humano-Máquina em Sistemas Inteligentes                                  | ha: 36
+EAS5984 | Projeto e Desenvolvimento de Sistemas Embarcados                                 | ha: 36
+EAS5985 | Robótica Móvel                                                                   | ha: 36
+EAS5986 | Conceitos Básicos de IoT e de Sistemas Distribuídos                              | ha: 36
+EAS5987 | Sistemas Multiagentes                                                            | ha: 36
+EAS5988 | Aprendizado de Máquina                                                           | ha: 36
+EAS5989 | Inteligência Artificial Generativa                                               | ha: 36
+EAS5990 | Algoritmos Baseados em Dados para Problemas de Ciência e Engenharia              | ha: 36
+EEL7125 | Instrumentação Biomédica                                                         | ha: 72
+EEL7307 | Introdução a Informática Médica                                                  | ha: 72
+EEL7324 | Engenharia Clínica para Uso Médico                                               | ha: 72
+EEL7885 | Fundamentos de Engenharia Biomédica                                              | ha: 72
+EGC5037 | Felicidade e Bem-Estar no Ambiente Acadêmico                                     | ha: 72
+EMC5123 | Mecanismos                                                                       | ha: 54
+EMC5219 | Tecnologia de Comando Numérico                                                   | ha: 72
+EMC5227 | Automação de Processos de Soldagem                                               | ha: 54
+FSC7152 | Computação Quântica I                                                            | ha: 72
+INE5413 | Grafos                                                                           | ha: 72
+INE5423 | Banco de Dados I                                                                 | ha: 72
+INE5443 | Reconhecimento de Padrões                                                        | ha: 72
+INE5455 | Testes de Software Aplicações não-convencionais. manipulação de dados, modelagem | ha: 72
+INE5600 | Bancos de Dados III                                                              | ha: 36
+INE5616 | Bancos de Dados II                                                               | ha: 72
+INE5633 | Sistemas Inteligentes                                                            | ha: 72
+INE5643 | Data Warehouse                                                                   | ha: 72
+INE5644 | Data Mining                                                                      | ha: 72
+INE5649 | Técnicas Estatísticas de Predição                                                | ha: 72
+INE5681 | Modelagem e Automação de Processos de Negócios                                   | ha: 72
+
+[Optativas Livres]
+ANT7003 | Relações Inter-étnicas                             | ha: 72
+EGR5037 | História e Evolução do Design                      | ha: 54
+LSB7244 | Língua Brasileira de Sinais - Libras I (PCC 18h-a) | ha: 72
+
+[Equivalências]
+CNM5111 = CNM_7820
+DAS5104 = DAS_5105
+DAS5114 = DAS_5214
+DAS5306 = EAS5306
+DAS5312 = DAS_5320
+DAS5316 = DAS5319
+DAS5401 = DAS_5402
+DAS5411 = DAS_5412
+DAS5501 = DAS_5502
+DAS5511 = DAS_5512
+DAS5901 = EAS5901
+DAS5921 = EAS5921
+DAS5944 = EAS5944
+DAS5945 = EAS5945
+DAS5946 = EAS5946
+DAS5947 = EAS5947
+DAS5948 = EAS5948
+EAS5142 = DAS_5142
+EAS5332 = DAS_5332
+EMC5236 = EMC_5235
+EPS5211 = EPS_7076
+INE5430 = DAS5341
+INE5432 = INE5616
+INE5613 = INE5423
+LSB7904 = LSB7244
+MTM3101 = MTM_3110
+MTM3102 = MTM_3131
+MTM3112 = MTM_3121
+MTM5801 = MTM_3110
+MTM5803 = MTM_3120
+MTM5804 = MTM_3103
+MTM5812 = MTM_3121
+MTM5814 = MTM_3131

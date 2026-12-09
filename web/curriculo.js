@@ -37,14 +37,37 @@ var Curriculo = (function () {
         return /^\d+$/.test(valor) ? parseInt(valor, 10) : null;
     }
 
+    // seções do rol de optativas e de equivalências (opcionais; só a versão
+    // web as lê; o app Qt e disciplinas.py não as conhecem, então não vão
+    // em files/disciplinas.txt)
+    var SECOES_EXTRA = {
+        'optativas profissionalizantes': 'prof',
+        'optativas livres': 'livre',
+        'equivalencias': 'equiv'
+    };
+    // código de disciplina do catálogo da UFSC: 3 letras + 4 dígitos
+    // (graduação) ou + 6 dígitos (pós), sem o "_" dos códigos da grade
+    var CODIGO_CATALOGO = /^[A-Z]{3}\d{4}(\d{2})?$/;
+
+    function semAcento(s) {
+        return s.toLowerCase().replace(/[áàâã]/g, 'a').replace(/[éê]/g, 'e').replace(/[í]/g, 'i')
+                .replace(/[óôõ]/g, 'o').replace(/[ú]/g, 'u').replace(/ç/g, 'c');
+    }
+
     /*
      * Retorna {disciplinas: [...], fases: [números com cabeçalho],
-     *          grupos: [{id, nome, cor}], erros: [...]}.
+     *          grupos: [{id, nome, cor}], erros: [...],
+     *          optativas: {prof: [...], livre: [...]}, equivalencias: [...]}.
      * Cada disciplina: {id, nome, fase, linha, ha, ob, preCH, pre, grupos}.
- * Também devolve cabecalho: os comentários do topo do arquivo, sem o "#".
+     * Cada optativa do rol: {codigo, nome, ha (ou null), pre: [códigos]}.
+     * Cada equivalência: {de: código antigo, para: id da grade ou código do rol}.
+     * Também devolve cabecalho: os comentários do topo do arquivo, sem o "#".
      */
     function ler(texto) {
         var disciplinas = [], fases = [], grupos = [], porGrupo = {}, erros = [];
+        var optativas = {prof: [], livre: []}, equivalencias = [];
+        var noRol = {}, equivDe = {}, numLinhaEquiv = [];
+        var secao = '';  // '' (fase ou nada), 'grupos', 'prof', 'livre' ou 'equiv'
         var emGrupos = false;  // dentro da seção [Grupos]
         var porId = {}, nomes = {}, ultimaLinha = {}, ocupado = {}, numLinhaDe = {};
         var fase = 0;
@@ -57,10 +80,49 @@ var Curriculo = (function () {
             if (noCabecalho && linha.charAt(0) === '#') cabecalho.push(linha.replace(/^# ?/, ''));
             if (!linha || linha.charAt(0) === '#') continue;
             noCabecalho = false;
-            if (/^\[\s*grupos\s*\]$/i.test(linha)) { emGrupos = true; continue; }
+            if (/^\[\s*grupos\s*\]$/i.test(linha)) { emGrupos = true; secao = 'grupos'; continue; }
+            var mx = /^\[\s*([^\]]+?)\s*\]$/.exec(linha);
+            if (mx && SECOES_EXTRA[semAcento(mx[1]).replace(/\s+/g, ' ')]) {
+                emGrupos = false;
+                secao = SECOES_EXTRA[semAcento(mx[1]).replace(/\s+/g, ' ')];
+                continue;
+            }
+            if (secao === 'prof' || secao === 'livre') {
+                // CÓDIGO | Nome | ha: N | pre: A, B   (ha e pre opcionais)
+                var co = linha.split('|').map(function (c) { return c.trim(); });
+                if (!CODIGO_CATALOGO.test(co[0]) || co.length < 2 || !co[1]) {
+                    erro(n, 'esperado "CÓDIGO | Nome | ha: N" no rol de optativas, com código como DAS5131');
+                    continue;
+                }
+                if (noRol[co[0]]) { erro(n, 'optativa repetida no rol: ' + co[0]); continue; }
+                var op = {codigo: co[0], nome: co[1], ha: null, pre: []}, opValida = true;
+                for (var io = 2; io < co.length; io++) {
+                    var po = co[io].indexOf(':');
+                    var cho = (po < 0 ? co[io] : co[io].slice(0, po)).trim(), vlo = po < 0 ? '' : co[io].slice(po + 1).trim();
+                    if (cho === 'ha' && numero(vlo) !== null) op.ha = numero(vlo);
+                    else if (cho === 'pre') op.pre = lista(vlo);
+                    else { erro(n, 'campo inválido no rol de optativas: ' + co[io]); opValida = false; }
+                }
+                if (!opValida) continue;
+                noRol[op.codigo] = secao;
+                optativas[secao].push(op);
+                continue;
+            }
+            if (secao === 'equiv') {
+                // CÓDIGO_ANTIGO = CÓDIGO_ATUAL   (o atual: id da grade ou código do rol)
+                var eq = /^([A-Z]{3}_?\d{4}(?:\d{2})?)\s*=\s*([A-Za-z0-9_]+)$/.exec(linha);
+                if (!eq) { erro(n, 'esperado "CÓDIGO_ANTIGO = CÓDIGO_ATUAL" em [Equivalências]'); continue; }
+                var de = eq[1].replace('_', '');
+                if (equivDe[de]) { erro(n, 'equivalência repetida para ' + de); continue; }
+                equivDe[de] = true;
+                equivalencias.push({de: de, para: eq[2]});
+                numLinhaEquiv.push(n);
+                continue;
+            }
             var m = /^\[\s*fase\s+(\d+)\s*\]$/i.exec(linha);
             if (m) {
                 emGrupos = false;
+                secao = '';
                 fase = parseInt(m[1], 10);
                 if (fase < 1) erro(n, 'fase deve ser 1 ou maior');
                 else if (fases.indexOf(fase) < 0) fases.push(fase);
@@ -149,7 +211,26 @@ var Curriculo = (function () {
                     erro(numLinhaDe[dj.id], 'o pré-requisito ' + pr.id + ' precisa estar numa fase anterior à ' + dj.fase);
             }
         }
+        // equivalências: o código atual tem de existir na grade (pelo id,
+        // DAS_5412, ou pelo código, DAS5412) ou no rol de optativas
+        var porCodigo = {};
+        for (var a = 0; a < disciplinas.length; a++) {
+            var cod = codigoDisciplina(disciplinas[a].id);
+            if (cod) porCodigo[cod] = disciplinas[a].id;
+        }
+        for (var e = 0; e < equivalencias.length; e++) {
+            var eqv = equivalencias[e], alvo = eqv.para;
+            if (porId[alvo]) eqv.para = alvo;
+            else if (porCodigo[alvo]) eqv.para = porCodigo[alvo];
+            else if (!noRol[alvo]) {
+                erro(numLinhaEquiv[e], 'equivalência para código que não está na grade nem no rol de optativas: ' + alvo);
+                continue;
+            }
+            if (porCodigo[eqv.de] || noRol[eqv.de])
+                erro(numLinhaEquiv[e], eqv.de + ' é um código atual do currículo; não pode ser o código antigo de uma equivalência');
+        }
         return {disciplinas: disciplinas, fases: fases, grupos: grupos, erros: erros,
+                optativas: optativas, equivalencias: equivalencias,
                 cabecalho: cabecalho.join('\n')};
     }
 
@@ -224,6 +305,35 @@ var Curriculo = (function () {
                 if (dj.ob === false) campos.push('optativa');
                 out.push(campos.join(' | ').replace(/\s+$/, ''));
             }
+            out.push('');
+        }
+
+        // rol de optativas e equivalências, depois das fases
+        var rol = lido.optativas || {}, titulos = {prof: 'Optativas Profissionalizantes', livre: 'Optativas Livres'};
+        ['prof', 'livre'].forEach(function (tipo) {
+            var ops = rol[tipo] || [];
+            if (!ops.length) return;
+            var wc = 0, wn = 0, wh = 0;
+            ops.forEach(function (o) {
+                wc = Math.max(wc, o.codigo.length);
+                wn = Math.max(wn, o.nome.length);
+                wh = Math.max(wh, o.ha === null || o.ha === undefined ? 0 : ('ha: ' + o.ha).length);
+            });
+            out.push('[' + titulos[tipo] + ']');
+            ops.forEach(function (o) {
+                var cs = [preencher(o.codigo, wc), preencher(o.nome, wn)];
+                if (o.ha !== null && o.ha !== undefined) cs.push(preencher('ha: ' + o.ha, wh));
+                if (o.pre && o.pre.length) cs.push('pre: ' + o.pre.join(', '));
+                out.push(cs.join(' | ').replace(/\s+$/, ''));
+            });
+            out.push('');
+        });
+        var eqs = lido.equivalencias || [];
+        if (eqs.length) {
+            var we = 0;
+            eqs.forEach(function (q) { we = Math.max(we, q.de.length); });
+            out.push('[Equivalências]');
+            eqs.forEach(function (q) { out.push(preencher(q.de, we) + ' = ' + q.para); });
             out.push('');
         }
         return out.join('\n');
@@ -301,7 +411,8 @@ var Curriculo = (function () {
             erros: [],
             dados: {largura: grade.largura, altura: grade.altura,
                     caixa: [GRADE.caixa, GRADE.caixa - GRADE.margemTopo],
-                    grupos: lido.grupos, disciplinas: disciplinas, linhas: rotas.linhas}
+                    grupos: lido.grupos, disciplinas: disciplinas, linhas: rotas.linhas,
+                    optativas: lido.optativas, equivalencias: lido.equivalencias}
         };
     }
 

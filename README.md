@@ -132,7 +132,8 @@ dados:
 |---|---|
 | `web/` | **Versão web**, a que os colegas usam. `index.html` com o currículo padrão embutido, a lista *Currículo* (lida de `files/curriculos/lista.txt`) e o botão *Carregar currículo…*, que monta o fluxograma a partir de qualquer `disciplinas.txt` (com `curriculo.js`). Veja [`web/README.md`](web/README.md). |
 | `files/curriculos/` | Os currículos da lista da versão web (um `.txt` cada) e `lista.txt`, com os que aparecem e o nome exibido. |
-| `.github/` | Formulário de issue para mandar um currículo e a verificação automática (`verificar_curriculos.js`, rodada pelo GitHub Actions a cada push que mexe nos currículos). |
+| `.github/` | Formulário de issue para mandar um currículo e a verificação automática (`verificar_curriculos.js` e os testes do leitor, `testar_curriculo.js`, rodados pelo GitHub Actions a cada push que mexe nos currículos). |
+| `ferramentas/` | Scripts para quem mantém os dados, como `extrair_curriculo.py` (rol de optativas e equivalências a partir do PDF do currículo no CAGR). Veja [`ferramentas/README.md`](ferramentas/README.md). |
 | `*.cpp`, `*.h`, `Diagramas2.pro` | **Aplicativo desktop** em Qt 5 (C++), a versão original. |
 | `files/disciplinas.txt` | **Fonte única dos dados do curso**, organizada por fase: disciplinas, posição na grade, pré-requisitos, horas-aula e grupos. O formato está descrito no cabeçalho do próprio arquivo. O app lê o arquivo ao abrir, e `disciplinas.py` o lê para os scripts Python. |
 | `web/roteador.js` | **Roteador das linhas** entre as disciplinas (roteamento ortogonal otimizado por simulated annealing). É o mesmo arquivo na versão web e no app Qt, que o executa com o `QJSEngine`. |
@@ -184,6 +185,13 @@ primeira visita, em vez de usar as embutidas.
 
 Os outros currículos da lista não precisam de nada disso: basta trocar o
 `.txt` em `files/curriculos/` e fazer push.
+
+Os currículos de `files/curriculos/` também podem ter o rol de optativas e
+as equivalências de códigos (seções `[Optativas Profissionalizantes]`,
+`[Optativas Livres]` e `[Equivalências]`, só da versão web). Para gerá-los
+do PDF do CAGR, use `ferramentas/extrair_curriculo.py`: veja
+[`ferramentas/README.md`](ferramentas/README.md). Essas seções não vão em
+`files/disciplinas.txt`, porque o app Qt não as lê.
 
 ## Aplicativo desktop (Qt)
 

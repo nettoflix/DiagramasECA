@@ -21,6 +21,13 @@
 # DAS5104 -> DAS5105, DAS5310 (36 h/a) -> DAS5318 (72), DAS5501 (288) ->
 # DAS5502 (216), DAS5511 (450) -> DAS5512 (360). Aqui EPS2351 é optativa
 # e não há Ações de Extensão (DAS5300).
+#
+# Rol de optativas e equivalências (seções no fim do arquivo): geradas por
+# ferramentas/extrair_curriculo.py a partir do mesmo PDF do CAGR
+# (curriculoCurso?curso=220&curriculo=19911, baixado em 09/12/2026), com
+# os nomes cortados pela quebra de página corrigidos à mão. Ficaram de
+# fora, por valerem por duas caixas da grade: MTM5163 (MTM3103 ou MTM3131)
+# e DAS5305 (DAS5307 ou DAS5308).
 
 [Grupos]
 informatica    | Informática      | cor: #b9a5e6
@@ -98,3 +105,144 @@ OPT_GERAL | Optativa Geral                                           | linha: 9 
 
 [Fase 10]
 DAS_5511  | Projeto de Fim de Curso                                  | linha: 2  | ha: 450 | preCH: 3000 | pre: DAS_5501 | grupos: controle, automacao
+
+[Optativas Profissionalizantes]
+DAS5131 | Controle Multivariável                                              | ha: 72
+DAS5319 | Integração de Sistemas Industriais e Empresariais                   | ha: 72
+DAS5341 | Inteligência Artificial Aplicada a Controle e Automação             | ha: 72
+DAS5520 | Processamento de Sinais                                             | ha: 72
+DAS5959 | Tópicos Avançados em Controle e Automação IX                        | ha: 54
+DAS5960 | Tópicos Avançados em Controle e Automação X                         | ha: 54
+DAS5961 | Tópicos Avançados em Controle e Automação XI                        | ha: 72
+DAS5962 | Tópicos Avançados em Controle e Automação XII                       | ha: 72
+EAS5306 | Concorrência e Tempo Real                                           | ha: 36
+EAS5341 | Inteligência Artificial                                             | ha: 36
+EAS5901 | Tópicos Especiais em Controle: Introdução à Identificação e ao      | ha: 36
+EAS5921 | Automação Aplicada a Petróleo, Gás e Energias Renováveis            | ha: 36
+EAS5944 | Instrumentação Aplicada a Petróleo, Gás e Energias Renováveis       | ha: 36
+EAS5945 | Controle Avançado de Sistemas de Petróleo, Gás e Energias           | ha: 36
+EAS5946 | Introdução à Engenharia de Petróleo e Gás                           | ha: 36
+EAS5947 | Introdução ao Controle de Sistemas de Petróleo, Gás e Energias      | ha: 36
+EAS5948 | Seminários em Petróleo, Gás e Energias Renováveis                   | ha: 36
+EAS5951 | Tópicos Avançados em Controle e Automação I                         | ha: 36
+EAS5952 | Tópicos Avançados em Controle e Automação II                        | ha: 36
+EAS5953 | Tópicos Avançados em Controle e Automação III                       | ha: 36
+EAS5954 | Tópicos Avançados em Controle e Automação IV                        | ha: 36
+EAS5955 | Tópicos Avançados em Controle e Automação V                         | ha: 36
+EAS5956 | Tópicos Avançados em Controle e Automação VI                        | ha: 36
+EAS5957 | Tópicos Avançados em Controle e Automação VII                       | ha: 36
+EAS5958 | Tópicos Avançados em Controle e Automação VIII                      | ha: 36
+EAS5970 | Modelagem, Otimização e Controle de Sistemas de Energias Renováveis | ha: 36
+EAS5971 | Identificação de Sistemas                                           | ha: 36
+EAS5972 | Controle de Processos Industriais                                   | ha: 36
+EAS5973 | Controle Preditivo                                                  | ha: 36
+EAS5974 | Controle Robusto                                                    | ha: 36
+EAS5975 | Controle Não-Linear                                                 | ha: 36
+EAS5976 | Otimização Convexa                                                  | ha: 36
+EAS5977 | Modelagem para Otimização                                           | ha: 36
+EAS5978 | Programação Inteira                                                 | ha: 36
+EAS5979 | Introdução a Algoritmos                                             | ha: 36
+EAS5980 | Sistemas a Eventos Discretos II                                     | ha: 36
+EAS5981 | Verificação Formal                                                  | ha: 36
+EAS5982 | Fundamentos de Matemática Discreta para Controle e Automação        | ha: 36
+EAS5983 | Relação Humano-Máquina em Sistemas Inteligentes                     | ha: 36
+EAS5984 | Projeto e Desenvolvimento de Sistemas Embarcados                    | ha: 36
+EAS5985 | Robótica Móvel                                                      | ha: 36
+EAS5986 | Conceitos Básicos de IoT e de Sistemas Distribuídos                 | ha: 36
+EAS5987 | Sistemas Multiagentes                                               | ha: 36
+EAS5988 | Aprendizado de Máquina                                              | ha: 36
+EAS5989 | Inteligência Artificial Generativa                                  | ha: 36
+EAS5990 | Algoritmos Baseados em Dados para Problemas de Ciência e Engenharia | ha: 36
+EEL7125 | Instrumentação Biomédica                                            | ha: 72
+EEL7307 | Introdução a Informática Médica                                     | ha: 72
+EEL7324 | Engenharia Clínica para Uso Médico                                  | ha: 72
+EEL7885 | Fundamentos de Engenharia Biomédica                                 | ha: 72
+EMC5123 | Mecanismos                                                          | ha: 54
+EMC5219 | Tecnologia de Comando Numérico                                      | ha: 72
+EMC5227 | Automação de Processos de Soldagem                                  | ha: 54
+EMC5246 | Administração de Operações de Manufatura                            | ha: 54
+EMC5260 | Tópicos Especiais em Automação Industrial                           | ha: 54
+EPS2351 | Gerenciamento de Projetos (EXT 18h-a)                               | ha: 72
+FSC7152 | Computação Quântica I                                               | ha: 72
+INE5413 | Grafos                                                              | ha: 72
+INE5423 | Banco de Dados I                                                    | ha: 72
+INE5443 | Reconhecimento de Padrões                                           | ha: 72
+INE5455 | Testes de Software                                                  | ha: 72
+INE5600 | Bancos de Dados III                                                 | ha: 36
+INE5616 | Bancos de Dados II                                                  | ha: 72
+INE5633 | Sistemas Inteligentes                                               | ha: 72
+INE5643 | Data Warehouse                                                      | ha: 72
+INE5644 | Data Mining                                                         | ha: 72
+INE5649 | Técnicas Estatísticas de Predição                                   | ha: 72
+INE5681 | Modelagem e Automação de Processos de Negócios                      | ha: 72
+
+[Optativas Livres]
+ANT7003 | Relações Inter-étnicas                            | ha: 72
+DAS5100 | Atividades Complementares                         | ha: 72
+DAS5931 | Programa de Intercâmbio I
+DAS5932 | Programa de Intercâmbio II
+EGC5037 | Felicidade e Bem-Estar no Ambiente Acadêmico      | ha: 72
+LSB7904 | Língua Brasileira de Sinais I (PCC 18horas- aula) | ha: 72
+
+[Equivalências]
+CEC1221 = INE_5108
+CEC5108 = INE_5108
+CNM5111 = CNM_7820
+DAS5105 = DAS_5104
+DAS5110 = DAS_5210
+DAS5112 = DAS_5210
+DAS5113 = DAS_5214
+DAS5114 = DAS_5214
+DAS5121 = DAS_5120
+DAS5141 = DAS_5142
+DAS5202 = DAS_5203
+DAS5306 = EAS5306
+DAS5313 = DAS_5310
+DAS5316 = DAS5319
+DAS5318 = DAS_5310
+DAS5320 = DAS_5312
+DAS5331 = DAS_5314
+DAS5401 = DAS_5402
+DAS5412 = DAS_5411
+DAS5901 = EAS5901
+DAS5921 = EAS5921
+DAS5944 = EAS5944
+DAS5945 = EAS5945
+DAS5946 = EAS5946
+DAS5947 = EAS5947
+DAS5948 = EAS5948
+EAS5142 = DAS_5142
+EAS5332 = DAS_5332
+EEL5106 = EEL_7550
+EEL5181 = DAS_5151
+EEL5191 = EEL_5193
+EEL5192 = EEL_5193
+EEL5346 = EEL_7550
+EEL5355 = EEL_5354
+EEL5901 = DAS_5511
+EEL5950 = DAS_5501
+EEL7020 = EEL_5105
+EEL7030 = DAS_5332
+EGR5604 = EGR_5606
+EMC5236 = EMC_5235
+EMC5255 = EMC_5258
+EPS5211 = EPS_7076
+FSC1101 = FSC_5101
+FSC5132 = FSC_5002
+FSC5133 = FSC_5113
+INE5207 = DAS_5103
+INE5208 = DAS_5334
+INE5212 = DAS_5102
+INE5430 = DAS5341
+INE5432 = INE5616
+INE5613 = INE5423
+MTM3101 = MTM_3110
+MTM3102 = MTM_3131
+MTM3112 = MTM_3121
+MTM5161 = MTM_3110
+MTM5245 = MTM_3121
+MTM5801 = MTM_3110
+MTM5803 = MTM_3120
+MTM5804 = MTM_3103
+MTM5812 = MTM_3121
+MTM5814 = MTM_3131

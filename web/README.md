@@ -15,7 +15,7 @@ carregado pelo botão).
 |---|---|
 | `index.html` | A página, com os dados padrão embutidos (gerados por `gerar_dados.py`). |
 | `editor.html` | Editor de currículo em formulário: lê e grava um `disciplinas.txt` sem precisar mexer no texto. |
-| `curriculo.js` | Lê e escreve um `disciplinas.txt`, monta a grade como o app Qt e chama o roteador. |
+| `curriculo.js` | Lê e escreve um `disciplinas.txt` (inclusive o rol de optativas e as equivalências), monta a grade como o app Qt e chama o roteador. Testado por `../.github/testar_curriculo.js`. |
 | `roteador.js` | Calcula as linhas entre as disciplinas. É o mesmo arquivo usado pelo app Qt. |
 | `gerar_dados.py` | Embute os dados padrão (e o texto de `disciplinas.txt`, para o editor) em `index.html`. |
 
@@ -151,6 +151,10 @@ fazer a própria versão.
 - As "Observações" são os comentários do topo do arquivo. Comentários no
   meio do arquivo se perdem ao salvar pelo editor, e as colunas são
   realinhadas.
+- O rol de optativas e as equivalências (veja a seção seguinte) ainda não
+  aparecem no formulário. O editor avisa quantas há, guarda as duas seções
+  como estão e as devolve no `.txt` baixado: editar pelo formulário não
+  apaga nada. Para mudá-las, edite o `.txt`.
 
 Para trocar o currículo oficial, baixe o `.txt`, substitua
 `../files/disciplinas.txt` e siga "Atualizar o currículo" no README
@@ -164,6 +168,54 @@ passa ao roteador as mesmas opções que o app (60 mil iterações, sementes 1, 
 O roteador usa um gerador aleatório com semente, então o resultado é o
 mesmo no navegador e no Qt. Ao mudar o método em `roteador.js`, mude
 também `versao` no fim dele, para a página descartar as linhas guardadas.
+
+## Rol de optativas e equivalências
+
+Um currículo de `../files/curriculos/` pode ter, depois das fases, três
+seções opcionais. Elas ainda não mudam o que a página mostra: preparam a
+lista de optativas e a importação do histórico (veja
+[`../docs/plano_importacao.md`](../docs/plano_importacao.md), quando
+estiver no `master`).
+
+```
+[Optativas Profissionalizantes]
+DAS5131 | Controle Multivariável | ha: 72 | pre: DAS5120
+DAS5931 | Programa de Intercâmbio I
+
+[Optativas Livres]
+LSB7244 | Língua Brasileira de Sinais - Libras I | ha: 72
+
+[Equivalências]
+DAS5411 = DAS_5412
+EAS5332 = DAS_5332
+DAS5948 = EAS5948
+```
+
+- **Rol de optativas:** `CÓDIGO | Nome`, com `ha:` e `pre:` opcionais. O
+  código é o do catálogo da UFSC: 3 letras e 4 dígitos (graduação) ou 6
+  dígitos (pós, como `DAS410066`), sem `_`. `pre:` é só informativo: pode
+  citar disciplinas que não estão no currículo e não é conferido.
+- **Equivalências:** `CÓDIGO_ANTIGO = CÓDIGO_ATUAL`, uma por linha. Quem
+  cursou o antigo conta como tendo cursado o atual. O atual é uma caixa da
+  grade (pelo id, `DAS_5412`, ou pelo código, `DAS5412`) ou uma optativa do
+  rol. O antigo não pode ser um código atual do mesmo currículo.
+- Os títulos das seções aceitam letras maiúsculas ou minúsculas e com ou
+  sem acento (`[Equivalencias]`).
+- `Curriculo.ler()` devolve `optativas: {prof: [...], livre: [...]}` e
+  `equivalencias: [{de, para}]` (com `para` já trocado pelo id da caixa,
+  quando é uma caixa). `Curriculo.gerar()` repassa os dois em `dados`.
+- **Só a versão web lê essas seções.** O app Qt (`widget.cpp`) e
+  `disciplinas.py` não as conhecem, então elas **não podem ir em
+  `../files/disciplinas.txt`**, que o app abre. Ficam só nos arquivos de
+  `../files/curriculos/`.
+- Erros apontados (pelo editor, pelo *Carregar currículo…* e pela
+  verificação do GitHub Actions): código fora do padrão, optativa repetida,
+  campo desconhecido, equivalência repetida, equivalência para um código
+  que não está na grade nem no rol.
+
+Os ECA 1991 e 2024 já têm as três seções, extraídas do PDF do currículo
+no CAGR por `../ferramentas/extrair_curriculo.py` (veja
+[`../ferramentas/README.md`](../ferramentas/README.md)).
 
 ## Atualizar os dados padrão
 

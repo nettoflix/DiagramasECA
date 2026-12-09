@@ -295,6 +295,7 @@ dialog h2 { margin-bottom: 4px; }
       <textarea id="cabecalho" data-k="cab" rows="5" spellcheck="true"
                 placeholder="Exemplo:&#10;Engenharia Elétrica (curso 235), currículo 20241, transcrito do PDF do currículo no CAGR em 30/09/2026. Não oficial: confira sempre no CAGR.&#10;&#10;Decisões: a disciplina X não tem fase no PDF; ficou na 10ª."></textarea>
     </label>
+    <p class="dica" id="extras" hidden></p>
   </section>
 
   <section class="cartao" id="cartao-grupos">
@@ -400,6 +401,9 @@ function deTexto(nome, texto) {
         uid: proxUid++, id: d.id, nome: d.nome, fase: d.fase, linha: String(d.linha),
         ha: String(d.ha), ob: d.ob, preCH: d.preCH ? String(d.preCH) : '', pre: d.pre.slice(), grupos: d.grupos.slice(),
       })),
+      // rol de optativas e equivalências: o formulário ainda não os edita,
+      // só os guarda para não se perderem ao baixar o .txt
+      optativas: l.optativas, equivalencias: l.equivalencias,
     },
     erros: l.erros,
   };
@@ -413,6 +417,7 @@ function paraTexto() {
       id: d.id.trim(), nome: d.nome.trim(), fase: d.fase, linha: parseInt(d.linha, 10) || 0,
       ha: d.ha.trim(), ob: d.ob, preCH: parseInt(d.preCH, 10) || 0, pre: d.pre, grupos: d.grupos,
     })),
+    optativas: est.optativas, equivalencias: est.equivalencias,
   });
 }
 function vazio() {
@@ -490,6 +495,11 @@ function render() {
 
   $('nome-arquivo').value = est.nome;
   $('cabecalho').value = est.cabecalho;
+  const rol = est.optativas || { prof: [], livre: [] }, nEq = (est.equivalencias || []).length;
+  const nRol = (rol.prof || []).length + (rol.livre || []).length;
+  $('extras').hidden = !nRol && !nEq;
+  $('extras').textContent = `Este arquivo também tem ${nRol} optativa(s) no rol e ${nEq} equivalência(s). `
+    + 'O formulário ainda não as mostra, mas elas são mantidas no .txt baixado. Para mudá-las, edite o .txt.';
   renderGrupos();
   renderFases();
   atualizar();

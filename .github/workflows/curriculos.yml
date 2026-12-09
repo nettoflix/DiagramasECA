@@ -2,9 +2,9 @@ name: Conferir currículos
 
 on:
   push:
-    paths: ['files/curriculos/**', 'files/disciplinas.txt', 'web/curriculo.js', '.github/verificar_curriculos.js']
+    paths: ['files/curriculos/**', 'files/disciplinas.txt', 'web/curriculo.js', '.github/verificar_curriculos.js', '.github/testar_curriculo.js']
   pull_request:
-    paths: ['files/curriculos/**', 'files/disciplinas.txt', 'web/curriculo.js', '.github/verificar_curriculos.js']
+    paths: ['files/curriculos/**', 'files/disciplinas.txt', 'web/curriculo.js', '.github/verificar_curriculos.js', '.github/testar_curriculo.js']
   workflow_dispatch:
 
 jobs:
@@ -16,3 +16,4 @@ jobs:
         with:
           node-version: 20
       - run: node .github/verificar_curriculos.js
+      - run: node .github/testar_curriculo.js
