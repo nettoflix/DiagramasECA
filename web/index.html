@@ -111,40 +111,56 @@ body {
   overflow: hidden;
 }
 
+/* ---------- topo: uma barra fina ---------- */
 .topo {
   background: var(--barra);
   border-bottom: 1px solid var(--borda);
-  padding-block: 10px 8px;
-  padding-inline: 16px;
+  padding: 8px 16px 8px 10px;
   display: flex;
-  flex-direction: column;
-  gap: 8px;
-}
-.linha-topo {
-  display: flex;
-  flex-wrap: wrap;
   align-items: center;
-  gap: 8px 20px;
+  gap: 8px 14px;
+  min-width: 0;
 }
+button.icone { display: inline-grid; place-items: center; padding: 0; width: 32px; height: 32px; border-color: transparent; background: none; color: var(--suave); }
+button.icone:hover { border-color: var(--borda); color: var(--tinta); }
 h1 {
   margin: 0;
   font-size: 20px;
   font-weight: 700;
   letter-spacing: 0.01em;
-  text-wrap: balance;
+  white-space: nowrap;
 }
-.progresso {
+.resumo-topo { display: inline-flex; align-items: center; gap: 8px; margin-left: auto; font-variant-numeric: tabular-nums; }
+.resumo-topo strong { font-family: "IBM Plex Mono", ui-monospace, monospace; font-size: 13px; }
+.resumo-topo .trilho { width: 72px; }
+#barra-topo { background: var(--tinta); }
+
+/* ---------- painel lateral (à esquerda do fluxograma) ---------- */
+.lateral {
+  flex: none;
+  width: 260px;
+  box-sizing: border-box;
+  overflow-y: auto;
+  background: var(--barra);
+  border-right: 1px solid var(--borda);
+  padding: 4px 14px 12px;
   display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 4px 16px;
-  font-variant-numeric: tabular-nums;
+  flex-direction: column;
+  scrollbar-width: thin;
 }
-.medida { display: inline-flex; align-items: center; gap: 8px; }
-.total-curso { padding-left: 14px; border-left: 1px solid var(--borda); }
+body.lateral-fechada .lateral { display: none; }
+.sec { padding-block: 10px 12px; border-bottom: 1px solid var(--borda); display: flex; flex-direction: column; gap: 8px; }
+.sec h2 { margin: 0; font-size: 12px; font-weight: 600; color: var(--suave); text-transform: uppercase; letter-spacing: 0.05em; }
+.sec .rotulo { color: var(--suave); font-size: 13px; }
+.progresso { display: flex; flex-direction: column; gap: 12px; font-variant-numeric: tabular-nums; }
+.medida { display: flex; flex-direction: column; gap: 4px; }
+.med-linha { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+.med-sub { color: var(--suave); font-size: 12.5px; line-height: 1.3; }
+.total-curso { padding-top: 10px; border-top: 1px dashed var(--borda); }
+.total-curso .med-linha strong { font-size: 15px; }
 .progresso strong { font-family: "IBM Plex Mono", ui-monospace, monospace; font-size: 13px; }
 .trilho {
-  width: 120px;
+  width: 100%;
   height: 6px;
   background: var(--bloq-fundo);
   border-radius: 3px;
@@ -160,14 +176,16 @@ h1 {
 .trilho #barra-opt { background: var(--opt); }
 .legenda {
   display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 4px 14px;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
   color: var(--suave);
   font-size: 13px;
 }
 .legenda .rotulo { color: var(--tinta); }
-.leg { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 4px 14px; }
+.leg { display: flex; flex-direction: column; align-items: flex-start; gap: 5px; }
+.legenda .leg { display: flex; align-items: flex-start; }
+.legenda #leg-grupo { flex-flow: row wrap; gap: 5px 6px; }
 .leg > span { display: inline-flex; align-items: center; gap: 6px; }
 .leg .nota { font-size: 12px; }
 .segmentado { display: inline-flex; }
@@ -187,8 +205,10 @@ h1 {
 
 
 .credito {
-  margin: 0 0 0 auto;
-  font-size: 13px;
+  margin: auto 0 0;
+  padding-top: 12px;
+  font-size: 12.5px;
+  line-height: 1.5;
   color: var(--suave);
 }
 .aviso-curriculo { white-space: nowrap; }
@@ -216,20 +236,13 @@ h1 {
 }
 .credito a:hover { color: var(--feita); }
 .credito a:focus-visible { outline: 2px solid var(--foco); outline-offset: 2px; }
-.ferramentas {
-  display: flex;
-  flex-wrap: wrap;      /* sem espaço: os botões descem para a linha de baixo, */
-  align-items: center;  /* em vez de espremer os botões das fases */
-  gap: 6px;
-  min-width: 0;
-}
-.fases {
-  display: flex;
-  gap: 4px;
-  overflow-x: auto;
-  min-width: 0;
-  scrollbar-width: thin;
-}
+.zoom-linha { display: flex; align-items: center; gap: 4px; }
+.zoom-linha .rotulo { margin-right: auto; }
+.zoom-linha #menos, .zoom-linha #mais { width: 32px; padding: 0; }
+.fases { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 4px; }
+.fases button { padding-inline: 0; }
+.acoes { display: flex; flex-direction: column; gap: 4px; }
+.acoes button { text-align: start; }
 button {
   font: inherit;
   color: var(--tinta);
@@ -439,17 +452,63 @@ button.ativa { border-color: var(--aberta); color: var(--aberta); }
 .menu-disc button:hover, .menu-disc button:focus-visible { background: var(--chao); border-color: transparent; outline: none; }
 .menu-disc button.md-quebra { color: var(--destaque); font-weight: 600; }
 .menu-disc kbd { float: right; font: 500 11px "IBM Plex Mono", ui-monospace, monospace; color: var(--suave); }
-.dica { flex: 1 1 240px; color: var(--suave); font-size: 12px; margin-left: auto; text-align: right; line-height: 1.25; }
-@media (min-width: 641px) { .fases { flex: 0 0 auto; } }
-@media (max-width: 1700px) { .dica { display: none; } #carregar { margin-left: auto; } }
-.ferramentas { row-gap: 6px; }
+.dica { margin: 0; color: var(--suave); font-size: 12px; line-height: 1.35; }
+#enf-abrir { align-self: stretch; }
 
+/* ---------- abas do rodapé e folhas (só no celular) ---------- */
+.abas { display: none; }
+.veu-folha { position: absolute; inset: 0; z-index: 6; background: rgb(0 0 0 / 0.35); }
 @media (max-width: 640px) {
-  .ferramentas { flex-wrap: wrap; }
-  .ferramentas .sep { display: none; }
-  .fases { order: 5; flex-basis: 100%; padding-bottom: 2px; }
+  .topo { padding: 6px 10px; gap: 8px; }
+  #lateral-alternar, .topo h1, .topo .escolha .rotulo { display: none; }
+  .topo .escolha { flex: 1; }
+  .topo .escolha select { width: 100%; min-height: 36px; }
+  .resumo-topo { margin-left: 0; }
+  .resumo-topo .trilho { display: none; }
+  .area .enfases { width: 100%; border-left: 0; }
 
-  .dica { display: none; }
+  /* o painel vira uma folha que sobe do rodapé, uma seção por aba */
+  .lateral {
+    display: none;
+    position: absolute;
+    left: 0; right: 0; bottom: 0;
+    z-index: 7;
+    width: auto;
+    max-height: 78%;
+    border-right: 0;
+    border-top: 1px solid var(--borda);
+    border-radius: 14px 14px 0 0;
+    box-shadow: 0 -8px 24px rgb(0 0 0 / 0.25);
+    padding: 6px 16px 16px;
+  }
+  .lateral::before { content: ""; flex: none; align-self: center; width: 36px; height: 4px; border-radius: 2px; background: var(--borda); margin-bottom: 4px; }
+  body[data-aba="progresso"] .lateral, body[data-aba="vista"] .lateral, body[data-aba="arquivo"] .lateral { display: flex; }
+  .lateral .sec { display: none; border-bottom: 0; }
+  body[data-aba="progresso"] .sec[data-sec="progresso"],
+  body[data-aba="vista"] .sec[data-sec="vista"],
+  body[data-aba="arquivo"] .sec[data-sec="arquivo"] { display: flex; }
+  .lateral .credito { display: none; }
+  body[data-aba="arquivo"] .lateral .credito { display: block; }
+  .lateral #enf-abrir, .dica { display: none; }
+  .sec button, .fases button { min-height: 40px; }
+  .zoom-linha #menos, .zoom-linha #mais { width: 40px; }
+
+  .abas {
+    display: flex;
+    background: var(--barra);
+    border-top: 1px solid var(--borda);
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+  .abas button {
+    flex: 1; min-width: 0;
+    display: flex; flex-direction: column; align-items: center; gap: 2px;
+    padding: 6px 0 5px; min-height: 52px;
+    border: 0; border-radius: 0; background: none;
+    color: var(--suave); font-size: 11.5px;
+  }
+  .abas button svg { width: 20px; height: 20px; }
+  .abas button[aria-pressed="true"] { color: var(--tinta); box-shadow: inset 0 2px 0 var(--tinta); }
+  .abas button[hidden] { display: none; }
 }
 @media (prefers-reduced-motion: reduce) {
   .lig, .disc rect.caixa, .disc .opt-cheio, .trilho span, .msg { transition: none; }
@@ -576,61 +635,86 @@ dialog.importacao::backdrop { background: rgb(0 0 0 / 0.45); }
 </head>
 <body>
 <header class="topo">
-  <div class="linha-topo">
-    <h1>Fluxograma</h1>
-    <label class="escolha"><span class="rotulo">Currículo</span>
-      <select id="curriculo" title="Escolher o currículo (a lista vem de files/curriculos/lista.txt)"></select>
-    </label>
-    <div class="progresso" aria-live="polite">
-      <span class="medida"><span class="trilho" aria-hidden="true"><span id="barra"></span></span>
-        <span><strong id="feitas">0</strong> de <strong id="total">0</strong> concluídas · <strong id="abertas">0</strong> disponíveis<span id="quebras-info" hidden> · <strong id="quebras">0</strong> com pré-requisito quebrado</span> · <strong id="horas">0</strong> de <strong id="horas-total">0</strong> h/a obrigatórias</span></span>
-      <span class="medida" id="medida-opt"><span class="trilho" aria-hidden="true"><span id="barra-opt"></span></span>
-        <span><strong id="horas-opt">0</strong> de <strong id="horas-opt-total">0</strong> h/a optativas</span></span>
-      <span class="medida total-curso" id="medida-total"><span>Total do curso: <strong id="horas-curso">0</strong> de <strong id="horas-curso-total">0</strong> h/a · <strong id="pct-curso">0%</strong></span></span>
-    </div>
-    <p class="credito"><span class="aviso-curriculo" id="aviso-curriculo" title="Os dados são transcrições dos currículos publicados no CAGR. Confira sempre lá antes da matrícula.">Não oficial, confira no CAGR</span> · feito por <a href="https://www.instagram.com/nettinhoflix/?__d=11" target="_blank" rel="noopener">Nettoflix</a></p>
-  </div>
-  <div class="legenda" aria-label="Legenda">
-    <span class="rotulo">Colorir por:</span>
-    <div class="segmentado" role="group" aria-label="Colorir por">
-      <button type="button" id="modo-situacao" aria-pressed="true">Situação</button>
-      <button type="button" id="modo-grupo" aria-pressed="false">Grupo</button>
-    </div>
-    <span id="leg-situacao" class="leg">
-      <span><i style="background: var(--s-feita)"></i>Concluída ✓</span>
-      <span><i style="background: var(--s-aberta)"></i>Disponível para cursar</span>
-      <span><i style="background: var(--s-bloq); box-shadow: inset 0 0 0 1.5px var(--bloq-borda)"></i>Bloqueada</span>
-      <span title="Ctrl+clique (⌘+clique no Mac) ou botão direito numa disciplina bloqueada"><i class="leg-quebra"></i>Pré-requisito quebrado</span>
-    </span>
-    <span id="leg-grupo" class="leg" hidden>
-      <!-- um botão por grupo e as combinações: gerados a partir de DADOS.grupos -->
-      <span class="sem-grupo"><i style="background: var(--g-sem)"></i>Sem grupo</span>
-      <span class="nota">clique num grupo para destacá-lo · ✓ concluída · esmaecida = bloqueada · tracejada = pré-requisito quebrado</span>
-    </span>
-  </div>
-  <div class="ferramentas">
-    <button id="tudo" type="button" title="Mostrar todas as fases (0)">Ver tudo</button>
-    <button id="menos" type="button" aria-label="Diminuir zoom" title="Diminuir zoom (−)">−</button>
-    <span class="zoom-num" id="zoom">100%</span>
-    <button id="mais" type="button" aria-label="Aumentar zoom" title="Aumentar zoom (+)">+</button>
-    <span class="sep" aria-hidden="true"></span>
-    <div class="fases" id="fases" role="group" aria-label="Focar numa fase"></div>
-    <button id="enf-abrir" type="button" aria-expanded="false" aria-controls="enfases" hidden
-            title="Ênfases do curso (Portaria 01/2025/ECA): abrir ou fechar a gaveta">Ênfases<span class="enf-bt-num" id="enf-bt-num"></span></button>
-    <span class="dica">Clique numa disciplina para marcar (optativas: informe horas ou créditos) · Ctrl+clique ou botão direito: quebrar pré-requisito · arraste para mover · roda ou pinça para zoom · Shift+clique nas fases: intervalo</span>
-    <button id="carregar" type="button" title="Abrir um arquivo disciplinas.txt (o formato está descrito no cabeçalho de files/disciplinas.txt)">Carregar currículo…</button>
-    <input id="arquivo" type="file" accept=".txt,text/plain" hidden>
-    <button id="editar" type="button" title="Abrir o currículo mostrado no editor, para mudar disciplinas, fases e pré-requisitos sem mexer no texto">Editar currículo</button>
-    <button id="exportar" type="button" title="Baixar o progresso deste currículo (disciplinas concluídas, horas de optativas e quebras de pré-requisito) num arquivo .json">Exportar progresso</button>
-    <button id="importar" type="button" title="Abrir um arquivo .json exportado antes, para restaurar o progresso (substitui o atual)">Importar progresso…</button>
-    <input id="arquivo-progresso" type="file" accept=".json,application/json" hidden>
-    <button id="importar-pdf" type="button" class="discreto" title="Ler o histórico do CAGR ou a declaração de disciplina isolada do CAPG (PDF) e propor o que marcar. A leitura pode cometer erros: você confere antes de aplicar. O PDF não sai do seu navegador.">Importar do PDF…</button>
-    <input id="arquivo-pdf" type="file" accept=".pdf,application/pdf" multiple hidden>
-    <button id="limpar" type="button">Limpar progresso</button>
-  </div>
+  <button id="lateral-alternar" class="icone" type="button" aria-expanded="true" aria-controls="lateral" aria-label="Mostrar ou esconder o painel" title="Mostrar ou esconder o painel">
+    <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><rect x="2.5" y="3.5" width="15" height="13" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M7.5 3.5v13" stroke="currentColor" stroke-width="1.5"/></svg>
+  </button>
+  <h1>Fluxograma</h1>
+  <label class="escolha"><span class="rotulo">Currículo</span>
+    <select id="curriculo" title="Escolher o currículo (a lista vem de files/curriculos/lista.txt)"></select>
+  </label>
+  <span class="resumo-topo" title="Total do curso (horas obrigatórias e optativas)"><span class="trilho" aria-hidden="true"><span id="barra-topo"></span></span><strong id="pct-topo">0%</strong></span>
 </header>
 
 <div class="area">
+<aside class="lateral" id="lateral" aria-label="Painel">
+  <section class="sec" data-sec="progresso" aria-labelledby="sec-progresso">
+    <h2 id="sec-progresso">Progresso</h2>
+    <div class="progresso" aria-live="polite">
+      <div class="medida">
+        <div class="med-linha"><span>Obrigatórias</span><span><strong id="feitas">0</strong> de <strong id="total">0</strong></span></div>
+        <span class="trilho" aria-hidden="true"><span id="barra"></span></span>
+        <div class="med-sub"><strong id="abertas">0</strong> disponíveis<span id="quebras-info" hidden> · <strong id="quebras">0</strong> com pré-requisito quebrado</span> · <strong id="horas">0</strong> de <strong id="horas-total">0</strong> h/a</div>
+      </div>
+      <div class="medida" id="medida-opt">
+        <div class="med-linha"><span>Optativas</span><span><strong id="horas-opt">0</strong> de <strong id="horas-opt-total">0</strong> h/a</span></div>
+        <span class="trilho" aria-hidden="true"><span id="barra-opt"></span></span>
+      </div>
+      <div class="medida total-curso" id="medida-total">
+        <div class="med-linha"><span>Total do curso</span><strong id="pct-curso">0%</strong></div>
+        <div class="med-sub"><strong id="horas-curso">0</strong> de <strong id="horas-curso-total">0</strong> h/a</div>
+      </div>
+    </div>
+  </section>
+  <section class="sec" data-sec="vista" aria-labelledby="sec-vista">
+    <h2 id="sec-vista">Visualização</h2>
+    <div class="legenda" aria-label="Legenda">
+      <span class="rotulo">Colorir por</span>
+      <div class="segmentado" role="group" aria-label="Colorir por">
+        <button type="button" id="modo-situacao" aria-pressed="true">Situação</button>
+        <button type="button" id="modo-grupo" aria-pressed="false">Grupo</button>
+      </div>
+      <span id="leg-situacao" class="leg">
+        <span><i style="background: var(--s-feita)"></i>Concluída ✓</span>
+        <span><i style="background: var(--s-aberta)"></i>Disponível para cursar</span>
+        <span><i style="background: var(--s-bloq); box-shadow: inset 0 0 0 1.5px var(--bloq-borda)"></i>Bloqueada</span>
+        <span title="Ctrl+clique (⌘+clique no Mac) ou botão direito numa disciplina bloqueada"><i class="leg-quebra"></i>Pré-requisito quebrado</span>
+      </span>
+      <span id="leg-grupo" class="leg" hidden>
+        <!-- um botão por grupo e as combinações: gerados a partir de DADOS.grupos -->
+        <span class="sem-grupo"><i style="background: var(--g-sem)"></i>Sem grupo</span>
+        <span class="nota">clique num grupo para destacá-lo · ✓ concluída · esmaecida = bloqueada · tracejada = pré-requisito quebrado</span>
+      </span>
+    </div>
+    <div class="zoom-linha">
+      <span class="rotulo">Zoom</span>
+      <button id="menos" type="button" aria-label="Diminuir zoom" title="Diminuir zoom (−)">−</button>
+      <span class="zoom-num" id="zoom">100%</span>
+      <button id="mais" type="button" aria-label="Aumentar zoom" title="Aumentar zoom (+)">+</button>
+      <button id="tudo" type="button" title="Mostrar todas as fases (0)">Ver tudo</button>
+    </div>
+    <span class="rotulo">Fases</span>
+    <div class="fases" id="fases" role="group" aria-label="Focar numa fase"></div>
+    <button id="enf-abrir" type="button" aria-expanded="false" aria-controls="enfases" hidden
+            title="Ênfases do curso (Portaria 01/2025/ECA): abrir ou fechar a gaveta">Ênfases<span class="enf-bt-num" id="enf-bt-num"></span></button>
+    <p class="dica">Clique numa disciplina para marcar (optativas: informe horas ou créditos). Ctrl+clique ou botão direito: quebrar pré-requisito. Arraste para mover; roda ou pinça para zoom. Shift+clique nas fases: intervalo.</p>
+  </section>
+  <section class="sec" data-sec="arquivo" aria-labelledby="sec-arquivo">
+    <h2 id="sec-arquivo">Arquivo</h2>
+    <div class="acoes">
+      <button id="importar-pdf" type="button" title="Ler o histórico do CAGR ou a declaração de disciplina isolada do CAPG (PDF) e propor o que marcar. A leitura pode cometer erros: você confere antes de aplicar. O PDF não sai do seu navegador.">Importar do PDF…</button>
+      <input id="arquivo-pdf" type="file" accept=".pdf,application/pdf" multiple hidden>
+      <button id="exportar" type="button" title="Baixar o progresso deste currículo (disciplinas concluídas, horas de optativas e quebras de pré-requisito) num arquivo .json">Exportar progresso</button>
+      <button id="importar" type="button" title="Abrir um arquivo .json exportado antes, para restaurar o progresso (substitui o atual)">Importar progresso…</button>
+      <input id="arquivo-progresso" type="file" accept=".json,application/json" hidden>
+      <button id="carregar" type="button" title="Abrir um arquivo disciplinas.txt (o formato está descrito no cabeçalho de files/disciplinas.txt)">Carregar currículo…</button>
+      <input id="arquivo" type="file" accept=".txt,text/plain" hidden>
+      <button id="editar" type="button" title="Abrir o currículo mostrado no editor, para mudar disciplinas, fases e pré-requisitos sem mexer no texto">Editar currículo</button>
+      <button id="limpar" type="button">Limpar progresso</button>
+    </div>
+  </section>
+  <p class="credito"><span class="aviso-curriculo" id="aviso-curriculo" title="Os dados são transcrições dos currículos publicados no CAGR. Confira sempre lá antes da matrícula.">Não oficial, confira no CAGR</span> · feito por <a href="https://www.instagram.com/nettinhoflix/?__d=11" target="_blank" rel="noopener">Nettoflix</a></p>
+</aside>
+<div class="veu-folha" id="veu-folha" hidden></div>
 <main class="palco">
   <svg id="mapa" role="application" aria-label="Mapa de disciplinas e pré-requisitos">
     <g id="g-cab"></g>
@@ -703,6 +787,13 @@ dialog.importacao::backdrop { background: rgb(0 0 0 / 0.45); }
   <p class="enf-nota" id="enf-nota"></p>
 </aside>
 </div>
+<nav class="abas" id="abas" aria-label="Seções">
+  <button type="button" data-aba="mapa" aria-pressed="true"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5l4.5-2 5 2 4.5-2v12l-4.5 2-5-2L3 17z M7.5 3v12 M12.5 5v12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>Mapa</button>
+  <button type="button" data-aba="progresso" aria-pressed="false"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 16V10 M8.5 16V5 M13 16v-7 M17 16V3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>Progresso</button>
+  <button type="button" data-aba="vista" aria-pressed="false"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="7.5" cy="8" r="1.3" fill="currentColor"/><circle cx="12.5" cy="8" r="1.3" fill="currentColor"/><circle cx="10" cy="12.8" r="1.3" fill="currentColor"/></svg>Visualizar</button>
+  <button type="button" data-aba="enfases" aria-pressed="false" hidden><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2 8l8-4 8 4-8 4z M5.5 9.8V14c2.8 2 6.2 2 9 0V9.8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>Ênfases</button>
+  <button type="button" data-aba="arquivo" aria-pressed="false"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="4.5" cy="10" r="1.5" fill="currentColor"/><circle cx="10" cy="10" r="1.5" fill="currentColor"/><circle cx="15.5" cy="10" r="1.5" fill="currentColor"/></svg>Mais</button>
+</nav>
 
 <dialog class="importacao" id="imp" aria-labelledby="imp-titulo">
   <form method="dialog">
@@ -1017,6 +1108,8 @@ function iniciar(DADOS, extra) {
   const elHorasCurso = document.getElementById('horas-curso');
   const elPctCurso = document.getElementById('pct-curso');
   const elMedidaTotal = document.getElementById('medida-total');
+  const elPctTopo = document.getElementById('pct-topo');
+  const elBarraTopo = document.getElementById('barra-topo');
   document.getElementById('horas-opt-total').textContent = fmt(TOTAL_OPT);
   document.getElementById('horas-curso-total').textContent = fmt(TOTAL_OB + TOTAL_OPT);
   // currículo sem optativas: o total seria igual às obrigatórias
@@ -1071,6 +1164,8 @@ function iniciar(DADOS, extra) {
     elMedidaOpt.title = `${creditos(op)} de ${creditos(TOTAL_OPT)} optativos (1 crédito = ${HA_CREDITO} h/a)`;
     elHorasCurso.textContent = fmt(ob + op);
     elPctCurso.textContent = pct(ob + op, TOTAL_OB + TOTAL_OPT);
+    elPctTopo.textContent = elPctCurso.textContent;
+    elBarraTopo.style.width = (TOTAL_OB + TOTAL_OPT ? 100 * (ob + op) / (TOTAL_OB + TOTAL_OPT) : 0) + '%';
     elMedidaTotal.title = `${fmt(ob)} h/a obrigatórias + ${fmt(op)} h/a optativas`;
   }
 
@@ -2099,6 +2194,61 @@ function iniciar(DADOS, extra) {
     if (autoAjuste) verTudo(false);
     else { cam.s = Math.max(cam.s, sMin()); aplicar(); }
   }).observe(mapa);
+
+  // ---------- painel lateral (computador) e abas do rodapé (celular) ----------
+  // No computador o painel fica à esquerda e pode ser recolhido. No celular
+  // (até 640 px) ele vira uma folha que sobe do rodapé: cada aba mostra uma
+  // seção dele; a aba Ênfases abre a gaveta de ênfases.
+  {
+    const CHAVE_LATERAL = 'fluxograma-eca:painel-lateral:v1';   // '0': recolhido; só visual
+    const celular = matchMedia('(max-width: 640px)');
+    const btLateral = document.getElementById('lateral-alternar');
+    const veu = document.getElementById('veu-folha');
+    const abas = [...document.querySelectorAll('#abas [data-aba]')];
+    const abaEnf = abas.find(b => b.dataset.aba === 'enfases');
+    const btEnf = document.getElementById('enf-abrir');
+    const FOLHAS = ['progresso', 'vista', 'arquivo'];
+
+    const lateral = aberto => {
+      document.body.classList.toggle('lateral-fechada', !aberto);
+      btLateral.setAttribute('aria-expanded', aberto);
+      try { localStorage.setItem(CHAVE_LATERAL, aberto ? '1' : '0'); } catch (e) {}
+    };
+    let lateralAberto = true;
+    try { lateralAberto = localStorage.getItem(CHAVE_LATERAL) !== '0'; } catch (e) {}
+    lateral(lateralAberto);
+    btLateral.addEventListener('click', () => lateral(document.body.classList.contains('lateral-fechada')));
+
+    const enfAberta = () => btEnf.getAttribute('aria-expanded') === 'true';
+    function aba(nome) {
+      if (nome === 'enfases' && !enfAberta()) btEnf.click();
+      if (nome !== 'enfases' && enfAberta() && celular.matches) btEnf.click();
+      document.body.dataset.aba = nome;
+      abas.forEach(b => b.setAttribute('aria-pressed', b.dataset.aba === nome));
+      veu.hidden = !(celular.matches && FOLHAS.includes(nome));
+    }
+    abas.forEach(b => b.addEventListener('click', () => {
+      const atual = document.body.dataset.aba;
+      aba(b.dataset.aba === atual && b.dataset.aba !== 'mapa' ? 'mapa' : b.dataset.aba);   // tocar de novo fecha
+    }));
+    veu.addEventListener('click', () => aba('mapa'));
+    document.addEventListener('keydown', ev => {
+      if (ev.key === 'Escape' && FOLHAS.includes(document.body.dataset.aba)) aba('mapa');
+    });
+    // escolher uma fase ou "Ver tudo" na folha: volta para o mapa, para ver o resultado
+    document.getElementById('fases').addEventListener('click', ev => { if (celular.matches && ev.target.closest('button')) aba('mapa'); });
+    document.getElementById('tudo').addEventListener('click', () => { if (celular.matches) aba('mapa'); });
+    // a aba Ênfases segue o botão da gaveta (só existe nos currículos com ênfases)
+    new MutationObserver(() => {
+      abaEnf.hidden = btEnf.hidden;
+      const nome = document.body.dataset.aba;
+      if (nome === 'enfases' && !enfAberta()) aba('mapa');
+      else if (nome !== 'enfases' && enfAberta() && celular.matches) aba('enfases');
+    }).observe(btEnf, { attributes: true, attributeFilter: ['hidden', 'aria-expanded'] });
+    abaEnf.hidden = btEnf.hidden;
+    celular.addEventListener('change', () => aba(enfAberta() && celular.matches ? 'enfases' : 'mapa'));
+    aba('mapa');
+  }
 
   // ---------- ênfases (painel embaixo do fluxograma) ----------
   // As ênfases vêm de ../files/enfases/: lista.txt diz qual arquivo vale para
