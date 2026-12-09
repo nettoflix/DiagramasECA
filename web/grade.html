@@ -66,7 +66,7 @@ h1 { margin: 0; font-size: 20px; font-weight: 700; white-space: nowrap; }
 .combos strong { font-weight: 600; }
 
 /* corpo */
-.corpo { flex: 1; min-height: 0; display: grid; grid-template-columns: 340px minmax(0, 1fr); }
+.corpo { flex: 1; min-height: 0; display: grid; grid-template-columns: 360px minmax(0, 1fr); }
 aside { border-right: 1px solid var(--borda); background: var(--superficie); overflow: auto; padding: 12px; display: flex; flex-direction: column; gap: 12px; }
 main { overflow: auto; padding: 12px 16px; display: flex; flex-direction: column; gap: 8px; }
 h2 { margin: 0 0 6px; font-size: 12px; font-weight: 600; color: var(--suave); text-transform: uppercase; letter-spacing: .05em; display: flex; justify-content: space-between; align-items: center; gap: 8px; min-height: 22px; }
@@ -81,11 +81,11 @@ h2 { margin: 0 0 6px; font-size: 12px; font-weight: 600; color: var(--suave); te
 .resultados .n { margin-left: auto; color: var(--suave); font-size: 12px; white-space: nowrap; }
 
 /* escolhidas */
-.escolhidas { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 4px; }
-.esc { border: 1px solid var(--borda); border-radius: 8px; }
-.esc.fora { border-color: var(--erro); }
-.esc-cab { display: flex; align-items: center; gap: 6px; padding: 4px 4px 4px 8px; }
-.esc-cab .abrir { flex: 1; min-width: 0; text-align: left; border: 0; background: none; padding: 2px 0; display: flex; gap: 6px; align-items: baseline; }
+.escolhidas { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.esc { border: 1px solid var(--borda); border-left-width: 6px; border-radius: 8px; background: var(--superficie); }
+.esc.fora { border-top-color: var(--erro); border-right-color: var(--erro); border-bottom-color: var(--erro); }
+.esc-cab { display: flex; align-items: center; gap: 8px; padding: 4px 4px 4px 10px; min-height: 40px; font-size: 14px; }
+.esc-cab .abrir { flex: 1; min-width: 0; text-align: left; border: 0; background: none; padding: 2px 0; display: flex; gap: 8px; align-items: baseline; }
 .esc-cab .nome { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .esc-cab .info { margin-left: auto; color: var(--suave); font-size: 12px; white-space: nowrap; display: none; }
 .esc-cab:hover .info, .esc-cab:focus-within .info { display: inline; }
@@ -107,12 +107,25 @@ h2 { margin: 0 0 6px; font-size: 12px; font-weight: 600; color: var(--suave); te
 
 /* sugeridas pelo fluxograma */
 .sug { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; }
-.sug button { width: 100%; text-align: left; border: 0; background: none; border-radius: 5px; padding: 3px 6px; display: grid; grid-template-columns: auto 1fr auto auto; gap: 0 6px; align-items: baseline; min-height: 26px; }
+.sug li { border-bottom: 1px solid var(--borda); }
+.sug li:last-child { border-bottom: 0; }
+.sug button { width: 100%; text-align: left; border: 0; background: none; border-radius: 0; padding: 6px 4px; display: grid; grid-template-columns: auto 1fr auto; gap: 1px 8px; align-items: center; min-height: 44px; font-size: 14px; }
 .sug button:hover { background: var(--vazio); }
 .sug .nome { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.sug .mais { color: var(--foco); font-weight: 600; }
-.sug .sub { color: var(--suave); font-size: 11.5px; white-space: nowrap; }
-h2 .mini { min-height: 22px; padding: 0 6px; font-size: 12px; text-transform: none; letter-spacing: 0; white-space: nowrap; flex: none; }
+.sug .mais { grid-row: 1 / 3; grid-column: 3; color: var(--foco); font-size: 12.5px; font-weight: 600; border: 1px solid var(--borda); border-radius: 6px; padding: 2px 8px; white-space: nowrap; }
+.sug button:hover .mais { border-color: var(--foco); }
+.sug .sub { grid-column: 2; color: var(--suave); font-size: 12px; white-space: nowrap; }
+.sug .sub:empty { display: none; }
+
+/* abas da coluna */
+.abas-col { display: flex; border-bottom: 1px solid var(--borda); margin: 0 -12px; padding: 0 12px; }
+.abas-col button { flex: 1; border: 0; border-bottom: 3px solid transparent; border-radius: 0; background: none; min-height: 40px; font-size: 14px; color: var(--suave); }
+.abas-col button[aria-selected="true"] { color: var(--tinta); font-weight: 600; border-bottom-color: var(--foco); }
+.abas-col .n { display: inline-block; min-width: 20px; margin-left: 4px; padding: 0 6px; border-radius: 10px; background: var(--vazio); font-size: 12px; font-weight: 600; }
+.painel-topo { display: flex; align-items: center; justify-content: space-between; gap: 8px; min-height: 30px; margin-bottom: 4px; color: var(--suave); font-size: 13px; }
+.painel-topo strong { color: var(--tinta); white-space: nowrap; }
+.painel-topo > span:last-child:not(:first-child) { text-align: right; font-size: 12px; }
+.mini, h2 .mini { min-height: 22px; padding: 0 6px; font-size: 12px; text-transform: none; letter-spacing: 0; white-space: nowrap; flex: none; }
 /* modo e restrições */
 .modo { display: inline-flex; border: 1px solid var(--borda); border-radius: 7px; overflow: hidden; }
 .modo button { border: 0; border-radius: 0; min-height: 28px; background: var(--superficie); }
@@ -252,8 +265,12 @@ details.mais > div { display: flex; flex-direction: column; gap: 7px; }
         </details>
       </div>
     </section>
-    <section id="sugestoes">
-      <h2><span>Sugeridas pelo fluxograma</span><button id="sug-todas" class="leve mini" title="Adicionar todas as disponíveis que têm turma">+ todas</button></h2>
+    <div class="abas-col" role="tablist" aria-label="Disciplinas">
+      <button role="tab" id="aba-pegar" aria-controls="sugestoes" aria-selected="true">Posso pegar<span class="n" id="n-pegar">0</span></button>
+      <button role="tab" id="aba-minha" aria-controls="painel-minha" aria-selected="false">Minha grade<span class="n" id="n-minha">0</span></button>
+    </div>
+    <section id="sugestoes" role="tabpanel" aria-labelledby="aba-pegar">
+      <div class="painel-topo"><span id="sug-titulo">Pré-requisitos cumpridos e turma no semestre</span><button id="sug-todas" class="mini" title="Adicionar todas as disponíveis que têm turma">+ todas</button></div>
       <p id="sug-vazio" class="vazio-lista"></p>
       <ul id="sug-lista" class="sug"></ul>
       <p id="sug-nota" class="nota-dados" hidden></p>
@@ -263,11 +280,11 @@ details.mais > div { display: flex; flex-direction: column; gap: 7px; }
         <ul id="sug-opt-lista" class="sug"></ul>
       </details>
     </section>
-    <section>
-      <h2><span>Escolhidas</span><span id="creditos"></span></h2>
+    <section id="painel-minha" role="tabpanel" aria-labelledby="aba-minha" hidden>
+      <div class="painel-topo"><strong id="creditos"></strong><span>clique para ver as turmas</span></div>
       <ul id="escolhidas" class="escolhidas"></ul>
       <p class="leg-obr" id="leg-obr" hidden><i class="bola"></i> obrigatória · <i class="bola vazia"></i> opcional</p>
-      <p id="vazio" class="vazio-lista">Busque uma disciplina pelo código ou pelo nome. Cada uma ganha uma cor; clique nela para ver e escolher as turmas.</p>
+      <p id="vazio" class="vazio-lista">Nada escolhido ainda. Adicione em "Posso pegar" ou pela busca.</p>
     </section>
   </aside>
 
@@ -331,6 +348,7 @@ function carregarEstado() {
   estado.plano = Math.min(Math.max(0, estado.plano | 0), estado.planos.length - 1);
   estado.riscados = estado.riscados || [];
   estado.modo = estado.modo === 'gerar' ? 'gerar' : 'montar';
+  if (estado.aba !== 'minha' && estado.aba !== 'pegar') estado.aba = plano().disciplinas.length ? 'minha' : 'pegar';
   estado.restricoes = Object.assign(restricoesPadrao(), estado.restricoes || {});
 }
 function salvar() { try { localStorage.setItem(chave(), JSON.stringify(estado)); } catch (e) { /* cheio ou bloqueado */ } }
@@ -466,9 +484,25 @@ function desenhar() {
   $('leg-obr').hidden = !gerar || !plano().disciplinas.length;
   const r = estado.restricoes, ativas = [r.maxDia, r.soComVaga, r.soMeuCurso, r.evitar.trim()].filter(Boolean).length;
   $('r-mais-titulo').textContent = 'Mais opções' + (ativas ? ` (${ativas} ativa${ativas === 1 ? '' : 's'})` : '');
-  $('sugestoes').hidden = gerar;
+  desenharAbas();
   $('usar').hidden = !gerar || !atual();
 }
+
+// abas da coluna: "Posso pegar" e "Minha grade"
+function desenharAbas() {
+  const aba = estado.aba === 'minha' ? 'minha' : 'pegar';
+  $('aba-pegar').setAttribute('aria-selected', String(aba === 'pegar'));
+  $('aba-minha').setAttribute('aria-selected', String(aba === 'minha'));
+  $('sugestoes').hidden = aba !== 'pegar';
+  $('painel-minha').hidden = aba !== 'minha';
+  $('n-minha').textContent = plano().disciplinas.length;
+}
+function abrirAba(a) { estado.aba = a; salvar(); desenharAbas(); }
+$('aba-pegar').addEventListener('click', () => abrirAba('pegar'));
+$('aba-minha').addEventListener('click', () => abrirAba('minha'));
+$('aba-pegar').parentElement.addEventListener('keydown', ev => {
+  if (ev.key === 'ArrowLeft' || ev.key === 'ArrowRight') { abrirAba(estado.aba === 'minha' ? 'pegar' : 'minha'); $(estado.aba === 'minha' ? 'aba-minha' : 'aba-pegar').focus(); }
+});
 
 // cartões das grades geradas, com uma miniatura da semana
 function desenharGeradas() {
@@ -566,8 +600,8 @@ function desenharEscolhidas() {
     const d = turmas.disciplinas[p.codigo];
     const cor = corDe(p);
     if (!d) {
-      ul.append(el('li', { class: 'esc fora' }, el('div', { class: 'esc-cab' },
-        el('span', { class: 'cor', style: `background:${cor.f}` }), el('span', { class: 'cod' }, p.codigo),
+      ul.append(el('li', { class: 'esc fora', style: `border-left-color:${cor.t}` }, el('div', { class: 'esc-cab' },
+        el('span', { class: 'cod' }, p.codigo),
         el('span', { class: 'suave' }, 'sem turmas neste semestre'),
         el('button', { class: 'leve', 'aria-label': 'Tirar ' + p.codigo, onclick: () => remover(idx) }, '×'))));
       return;
@@ -576,9 +610,8 @@ function desenharEscolhidas() {
     if (naGrade) cred += d.creditos;
     const marcadas = p.turmas ? p.turmas.length : d.turmas.length;
     const aberta = abertas.has(d.codigo);
-    const li = el('li', { class: 'esc' + (fora.has(d.codigo) ? ' fora' : '') },
+    const li = el('li', { class: 'esc' + (fora.has(d.codigo) ? ' fora' : ''), style: `border-left-color:${cor.t}` },
       el('div', { class: 'esc-cab' },
-        el('span', { class: 'cor', style: `background:${cor.f};border-color:${cor.t}` }),
         el('button', { class: 'abrir', 'aria-expanded': String(aberta), title: d.nome,
           onclick: () => { aberta ? abertas.delete(d.codigo) : abertas.add(d.codigo); desenharEscolhidas(); } },
           el('span', { class: 'cod' }, d.codigo), el('span', { class: 'nome' }, d.nome),
@@ -597,7 +630,8 @@ function desenharEscolhidas() {
     ul.append(li);
   });
   $('vazio').hidden = plano().disciplinas.length > 0;
-  $('creditos').textContent = plano().disciplinas.length ? `${cred} créditos` : '';
+  $('creditos').textContent = plano().disciplinas.length ? `${cred} créditos na grade` : '';
+  $('n-minha').textContent = plano().disciplinas.length;
 }
 function listaTurmas(p, d, naGrade) {
   const box = el('div', { class: 'turmas' });
@@ -642,7 +676,7 @@ function lerPonte() {
 function itemSugestao(d, sub, dica) {
   return el('li', {}, el('button', { title: `Adicionar ${d.codigo} ${d.nome}` + (dica ? '\n' + dica : ''), onclick: () => adicionar(d.codigo) },
     el('span', { class: 'cod' }, d.codigo), el('span', { class: 'nome' }, d.nome),
-    el('span', { class: 'sub' }, sub), el('span', { class: 'mais', 'aria-hidden': 'true' }, '+')));
+    el('span', { class: 'sub' }, sub), el('span', { class: 'mais', 'aria-hidden': 'true' }, '+ adicionar')));
 }
 function desenharSugestoes() {
   const ponte = lerPonte();
@@ -654,6 +688,7 @@ function desenharSugestoes() {
     vazio.innerHTML = '';
     vazio.append('Abra o ', el('a', { href: 'index.html' }, 'fluxograma'), ' e marque o que já fez: as disciplinas disponíveis aparecem aqui.');
     $('sug-todas').hidden = nota.hidden = $('sug-opt').hidden = true;
+    $('n-pegar').textContent = '–';
     return;
   }
   const comTurma = ponte.disponiveis.filter(d => turmas.disciplinas[d.codigo]);
@@ -663,12 +698,13 @@ function desenharSugestoes() {
   faltam.forEach(d => lista.append(itemSugestao(turmas.disciplinas[d.codigo],
     d.destrava ? `destrava ${d.destrava}` : '',
     `${d.fase}ª fase · ${turmas.disciplinas[d.codigo].creditos} créditos` + (d.quebrada ? ' · pré-requisito quebrado' : ''))));
+  $('n-pegar').textContent = faltam.length;
   vazio.hidden = faltam.length > 0;
   vazio.textContent = comTurma.length ? 'Todas as disponíveis já estão na lista.' : 'Nenhuma disciplina disponível tem turma neste semestre.';
   $('sug-todas').hidden = faltam.length < 2;
   nota.hidden = !semTurma.length;
   nota.textContent = semTurma.length ? `Sem turma neste semestre: ${semTurma.map(d => d.codigo).join(', ')}.` : '';
-  $('sugestoes').querySelector('h2 span').title = `Do fluxograma: ${ponte.curriculo}`;
+  $('sug-titulo').title = `Do fluxograma: ${ponte.curriculo}`;
   // optativas do rol que têm turma
   const opts = (ponte.optativas || []).filter(o => turmas.disciplinas[o.codigo] && !escolhidas.has(o.codigo));
   $('sug-opt').hidden = !opts.length;
