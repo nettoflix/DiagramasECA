@@ -21,6 +21,7 @@ carregado pelo botão).
 | `historico.js` | Lê o texto do histórico do CAGR e da declaração do CAPG (pós) e devolve as disciplinas com nota, situação e semestre. Usado pelo *Importar do PDF…*. Testado por `../.github/testar_historico.js`. |
 | `progresso.js` | Contas das optativas: distribui a lista de optativas cursadas pelas caixas de optativa (`horasOptativas`) e calcula o progresso de uma ênfase (`progressoEnfase`). Testado por `../.github/testar_progresso.js`. |
 | `classificador.js` | Transforma o que `historico.js` leu numa proposta de progresso (caixas, optativas, não reconhecidas) e a soma ao progresso atual. Usado pelo *Importar do PDF…*. Testado por `../.github/testar_classificador.js`. |
+| `grade.js` | Montagem da grade de horários (página `grade.html`, em construção): lê as turmas de `../files/turmas/`, acha conflitos, combina as turmas e dá nota a cada grade. Testado por `../.github/testar_grade.js`. Plano em `../docs/plano_grade.md`. |
 | `curriculo.js` | Lê e escreve um `disciplinas.txt` (inclusive o rol de optativas e as equivalências), monta a grade como o app Qt e chama o roteador. Testado por `../.github/testar_curriculo.js`. |
 | `roteador.js` | Calcula as linhas entre as disciplinas. É o mesmo arquivo usado pelo app Qt. |
 | `gerar_dados.py` | Embute os dados padrão (e o texto de `disciplinas.txt`, para o editor) em `index.html`. |
@@ -454,6 +455,23 @@ const { estado, relatorio } = Classificador.mesclar(estadoAtual, p, curriculo, e
 - Se a UFSC mudar o layout do documento: gere o texto com
   `pdftotext -raw -enc UTF-8 documento.pdf saida.txt`, anonimize como os
   arquivos de `dados_teste/` e acrescente um teste.
+
+## Turmas do semestre (para a grade de horários)
+
+`../files/turmas/<semestre>_<campus>.json` tem as turmas de um semestre
+(vagas, horários, salas, professores), no formato do
+[MatrUFSC](https://matrufsc.github.io/) com um campo a mais (as marcas do
+CAGR, como `[Cancelada]` ou `*CURSO` de turma reservada). Vem da página
+pública "Cadastro de Turmas" do CAGR, sem login:
+
+```
+python ferramentas/baixar_turmas.py                # semestre mais novo, Florianópolis
+python ferramentas/baixar_turmas.py 20271 FLO JOI  # semestre e campi
+```
+
+Florianópolis leva uns 2 minutos (110 páginas, meio segundo entre elas).
+O arquivo é uma foto: as vagas mudam durante a matrícula, então é só rodar
+de novo. `../files/turmas/lista.txt` diz quais arquivos existem.
 
 ## Atualizar os dados padrão
 

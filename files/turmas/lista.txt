@@ -1,0 +1,3 @@
+# Turmas baixadas por ferramentas/baixar_turmas.py (página pública do CAGR).
+# <semestre>_<campus>.json, o mais novo primeiro.
+20271_FLO.json
