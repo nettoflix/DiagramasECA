@@ -154,7 +154,7 @@ dados:
 | `files/linhas.json` | Cache das linhas calculadas, junto com a entrada que as gerou (posições e pré-requisitos). O app recalcula sozinho quando algo muda. |
 | `files/saved.txt` | Progresso salvo pelo app desktop (as linhas gravadas nele não são mais lidas). |
 | `gerador_linhas/` | Versão original do gerador de linhas, em Python, com a explicação detalhada do método. Veja [`gerador_linhas/README.md`](gerador_linhas/README.md). |
-| `docs/` | Imagens deste README e o [plano de trabalho](docs/plano_importacao.md) das próximas funções: lista de optativas, ênfases do curso, importação do histórico (CAGR) e da declaração da pós (CAPG), e de onde vem cada dado. |
+| `docs/` | Imagens deste README e o [plano de trabalho](docs/plano_importacao.md) das funções novas (já feitas): lista de optativas, ênfases do curso, importação do histórico (CAGR) e da declaração da pós (CAPG), e de onde vem cada dado. |
 
 ### Fluxo de dados
 
@@ -246,3 +246,7 @@ automático:
 
 Feito por **Nettoflix**. Encontrou um pré-requisito errado ou tem uma ideia?
 Abra uma *issue* aqui no GitHub ou me chame.
+
+Com contribuições de **Alison Tristão**
+([@AlisonTristao](https://github.com/AlisonTristao)): lista de optativas,
+ênfases e importação do histórico.

@@ -5,6 +5,19 @@ quem pega cada parte e o que precisa estar pronto para dar a parte por
 encerrada. Atualizado depois do commit `31d9bab` (importar/exportar
 progresso).
 
+> **Situação (dez/2026): todas as partes (A a F) foram feitas** na branch
+> `feat/curriculo-optativas`. O que mudou em relação ao texto abaixo,
+> depois de testar com o aluno:
+>
+> - o painel de ênfases não fica embaixo do fluxograma: virou uma
+>   **gaveta à direita**, aberta pelo botão *Ênfases* da barra, com um
+>   cartão por ênfase (o fluxograma mantém a altura toda);
+> - a disciplina da pós **soma direto** nas caixas de optativa, sem esperar
+>   a validação ("Pós · validar" saiu); o campo `validada` é ignorado;
+> - `mesclar` ficou em `web/classificador.js`, não em `progresso.js`.
+>
+> Como usar e como cada parte funciona: [`web/README.md`](../web/README.md).
+
 ## 0. O que já existe (dez/2026)
 
 Já está no `master` e o plano parte daqui:

@@ -1,6 +1,8 @@
 # Fluxograma de Currículos — versão web
 
-Feito por **Nettoflix** — <https://nettoflix.github.io/DiagramasECA/web/>
+Feito por **Nettoflix**, com contribuições de **Alison Tristão** (lista de
+optativas, ênfases e importação do histórico) —
+<https://nettoflix.github.io/DiagramasECA/web/>
 
 `index.html` é a versão web do app. A lista **Currículo**, no topo, mostra
 os currículos de `../files/curriculos/lista.txt`, e o padrão é Engenharia de
@@ -182,10 +184,9 @@ também `versao` no fim dele, para a página descartar as linhas guardadas.
 
 Um currículo de `../files/curriculos/` pode ter, depois das fases, três
 seções opcionais. Elas não aparecem no fluxograma: são usadas pela
-importação do histórico (*Importar do PDF…*) e, depois, pela lista de
-optativas do painel de horas (veja
-[`../docs/plano_importacao.md`](../docs/plano_importacao.md), quando
-estiver no `master`).
+importação do histórico (*Importar do PDF…*) e pela busca da lista de
+optativas do painel de horas (o porquê está no
+[plano de trabalho](../docs/plano_importacao.md)).
 
 ```
 [Optativas Profissionalizantes]
