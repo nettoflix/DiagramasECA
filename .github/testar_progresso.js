@@ -54,15 +54,15 @@ teste('"outras horas" ocupam o bloco antes da lista', () => {
   assert.deepStrictEqual(r.porBloco, { OPT_PROF8: 36, OPT_PROF16: 36, OPT_LIVR: 0 });
 });
 
-teste('pós a validar não soma; validada soma; sem horas não soma', () => {
+teste('pós soma direto (créditos x 18), mesmo marcada como não validada; sem horas não soma', () => {
   const r = Progresso.horasOptativas([
     opt('DAS410066', null, 'prof', { creditos: 2, origem: 'pos', validada: false }),
-    opt('DAS410112', null, 'prof', { creditos: 2, origem: 'pos', validada: true }),
+    opt('DAS410112', null, 'prof', { creditos: 2, origem: 'pos' }),
     opt('EAS410002', null, 'prof', { creditos: null }),
   ], {}, c24);
-  assert.deepStrictEqual(r.aValidar.map(o => o.codigo), ['DAS410066']);
+  assert.deepStrictEqual(r.aValidar, []);
   assert.deepStrictEqual(r.semHoras.map(o => o.codigo), ['EAS410002']);
-  assert.deepStrictEqual(r.porBloco.OPT_PROF8, 36);   // 2 créditos x 18
+  assert.deepStrictEqual(r.porBloco.OPT_PROF8, 72);   // 2 x (2 créditos x 18)
 });
 
 teste('currículo 1991: optativa geral aceita profissionalizante que sobrou', () => {
@@ -70,9 +70,9 @@ teste('currículo 1991: optativa geral aceita profissionalizante que sobrou', ()
   assert.deepStrictEqual(r.porBloco, { OPT_PROF8: 216, OPT_PROF9: 216, OPT_GERAL: 36 });
 });
 
-teste('progressoEnfase junta caixas marcadas e lista (pós a validar vale para a ênfase)', () => {
+teste('progressoEnfase junta caixas marcadas e lista', () => {
   const enf = Enfases.ler('[Ênfase 1 | Controle]\nDAS5131 | Controle Multivariável | creditos: 4 | obrigatoria\nDAS410066 | Controle Preditivo | creditos: 2 | grad: EAS5973\n').enfases[0];
-  const p = Progresso.progressoEnfase([opt('DAS410066', null, 'prof', { creditos: 2, origem: 'pos', validada: false })], ['DAS5131'], enf);
+  const p = Progresso.progressoEnfase([opt('DAS410066', null, 'prof', { creditos: 2, origem: 'pos' })], ['DAS5131'], enf);
   assert.strictEqual(p.creditos, 6);
   assert.strictEqual(p.obrigatoriasFeitas, 1);
   const q = Progresso.progressoEnfase([opt('EAS5973', 36, 'prof')], [], enf);

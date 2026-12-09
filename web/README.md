@@ -250,8 +250,8 @@ Preencher à mão continua sendo o caminho principal.
      quebrado" quando for o caso. Desmarque o que não quiser;
    - **Optativas encontradas**: com tipo, h/a, motivo (rol, ênfase, pós) e
      a etiqueta "pós". Vão para a lista de optativas cursadas (a mesma do
-     painel de ênfases e do painel da caixa) e somam nas caixas de
-     optativa; a pós só soma depois de marcada como validada;
+     gaveta de ênfases e do painel da caixa) e somam nas caixas de
+     optativa (as da pós também);
    - **Não reconhecidas**: o aluno escolhe optativa livre,
      profissionalizante ou "não conta" (a sugestão vem marcada no nome da
      opção). **Aplicar só funciona depois de decidir todas**;
@@ -288,7 +288,7 @@ disciplinas que formam essas horas (Parte A do plano).
 - Ao adicionar uma disciplina num bloco que já tinha outras horas, o
   painel pergunta: "Você já tinha 72 h/a sem detalhar. Quer descontar
   delas?".
-- **Pós**: entra com "Pós · validar" e não soma até marcar *validada*.
+- **Pós**: entra com a etiqueta "pós" e soma como qualquer optativa.
   A mesma disciplina pela pós e pela graduação (`grad:` das ênfases)
   entra uma vez só.
 
@@ -314,34 +314,35 @@ A Portaria 01/2025/ECA criou 5 ênfases no curso de Engenharia de Controle
 e Automação. Para ter uma, o estudante precisa de todas as obrigatórias
 dela e de pelo menos 18 créditos em disciplinas dela (Art. 7º).
 
-### O painel
+### A gaveta
 
-- Fica embaixo do fluxograma, com uma aba por ênfase. Clicar em
-  **Ênfases** (ou numa aba) abre e recolhe o painel.
-- Cada aba mostra a barra de créditos (de 18), o contador de obrigatórias
-  e o que falta, e duas colunas: obrigatórias e optativas da ênfase.
-- **Cada disciplina é clicável** e marca ou desmarca à mão. A aba ganha
-  o número de créditos feitos (`6/18`) e um ✓ quando a ênfase fica
-  completa.
+- O botão **Ênfases** da barra de ferramentas (com os créditos da ênfase
+  mais adiantada, `4/18`) abre e fecha uma gaveta à direita do
+  fluxograma. O fluxograma continua com a altura toda. Em tela estreita
+  (até 760 px) a gaveta fica por cima dele. × ou Esc fecham.
+- Cada ênfase é um cartão com o nome, os créditos (de 18), uma barrinha,
+  as obrigatórias feitas e o que falta. Clicar no cartão abre ou recolhe
+  a lista de disciplinas dele (obrigatórias e optativas da ênfase). A
+  ênfase completa ganha ✓ e a barra verde.
+- **Cada disciplina é clicável** e marca ou desmarca à mão.
 - Disciplinas da pós têm a etiqueta "pós". As que têm `grad:` contam
   também se o estudante cursou a equivalente da graduação, uma vez só.
 - "?" no lugar dos créditos: a planilha não informa; a disciplina não
   soma.
 - Disciplina que é uma caixa marcada no fluxograma aparece marcada e não
   dá para desmarcar aqui.
-- Com o painel aberto, as caixas de optativa profissionalizante do
+- Com a gaveta aberta, as caixas de optativa profissionalizante do
   fluxograma ganham borda tracejada roxa, para mostrar onde a ênfase entra.
 - Marcar aqui põe a disciplina na lista de optativas cursadas, que soma
-  nas caixas de optativa (veja *Lista de optativas cursadas*). Disciplina
-  da pós entra como "a validar": vale para a ênfase, mas só soma nas horas
-  do curso depois de marcada como validada no painel da caixa.
+  nas caixas de optativa (veja *Lista de optativas cursadas*), inclusive
+  as da pós.
 
 ### Onde fica salvo
 
 | Chave do `localStorage` | Conteúdo |
 |---|---|
-| `fluxograma-eca:optativas-lista:v1` + sufixo do currículo | lista de disciplinas optativas cursadas: `{codigo, nome, ha, creditos, tipo, origem, validada, fonte}` (contrato na seção 4 do plano) |
-| `fluxograma-eca:enfase-aba:v1` | aba aberta e se o painel está aberto (só visual) |
+| `fluxograma-eca:optativas-lista:v1` + sufixo do currículo | lista de disciplinas optativas cursadas: `{codigo, nome, ha, creditos, tipo, origem, semestre, fonte}` (o campo `validada` de versões anteriores é ignorado) (contrato na seção 4 do plano) |
+| `fluxograma-eca:enfase-aba:v1` | ênfase expandida e se a gaveta está aberta (só visual) |
 | `fluxograma-eca:enfases:v1` | último arquivo de ênfases baixado, para abrir sem rede |
 
 *Limpar progresso* também apaga a lista.

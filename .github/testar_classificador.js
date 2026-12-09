@@ -89,7 +89,7 @@ teste('disciplina de ênfase fora do rol vira profissionalizante; pós do CAPG v
     ['DAS410067', 'prof', 'pos', 'ênfase 1', 36, 2],
     ['EAS410999', 'prof', 'pos', 'pós-graduação', 36, 2],
   ]);
-  assert.strictEqual(p.optativas[1].validada, false);
+  assert.ok(!('validada' in p.optativas[1]), 'a pós soma direto, sem validada');
   assert.strictEqual(p.optativas[1].fonte, 'capg');
 });
 

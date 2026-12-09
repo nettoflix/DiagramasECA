@@ -11,8 +11,8 @@
  *                    (nunca mais que o tamanho do bloco)
  *
  * Regras da distribuição (horasOptativas):
- *   - só conta disciplina da graduação ou da pós já validada; a pós ainda
- *     não validada fica em aValidar;
+ *   - disciplina da pós soma como optativa, igual à da graduação (sem
+ *     esperar a validação); a etiqueta "pós" é só informação;
  *   - h/a da entrada: o campo ha; sem ele, créditos x 18; sem os dois,
  *     fica em semHoras e não soma;
  *   - bloco "profissionalizante" é o que tem "prof" no id ou no nome; os
@@ -37,7 +37,7 @@ var Progresso = (function () {
         if (o.creditos > 0) return Math.round(o.creditos * HA_CREDITO);
         return 0;
     }
-    function conta(o) { return o.origem !== 'pos' || o.validada === true; }
+    function conta() { return true; }   // a pós soma direto (pedido do aluno, dez/2026)
     function tipoBloco(d) { return /prof/i.test(d.id + ' ' + d.nome) ? 'prof' : 'livre'; }
 
     // lista: entradas da lista de optativas; outras: {OPT_id: h/a};
@@ -85,8 +85,7 @@ var Progresso = (function () {
     }
 
     // créditos e obrigatórias de uma ênfase com o que foi cursado: as caixas
-    // marcadas (códigos) e a lista de optativas (inclusive a pós a validar,
-    // que já vale para a ênfase)
+    // marcadas (códigos) e a lista de optativas
     function progressoEnfase(lista, feitas, enfase) {
         var E = typeof Enfases !== 'undefined' ? Enfases : require('./enfases.js');
         var cursou = {};

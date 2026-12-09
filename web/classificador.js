@@ -22,7 +22,7 @@
  *      optativa 'prof';
  *   3. está no rol de livres: optativa 'livre';
  *   4. está numa ênfase (o código ou o grad:): optativa 'prof';
- *   5. da pós (CAPG): optativa 'prof', origem 'pos', não validada;
+ *   5. da pós (CAPG): optativa 'prof', origem 'pos';
  *   6. nenhum dos anteriores: "não reconhecida", com uma sugestão tirada
  *      do tipo do histórico (Op -> prof; Ex, Ob de outro currículo ou sem
  *      tipo -> livre). Não entra no progresso até o aluno escolher.
@@ -133,7 +133,7 @@ var Classificador = (function () {
                 codigo: r.codigo, nome: r.nome, ha: ha,
                 creditos: r.creditos ? r.creditos : (ha ? ha / HA_CREDITO : null),
                 tipo: tipo, origem: pos ? 'pos' : 'grad'
-            }, pos ? {validada: false} : {}, {semestre: r.semestre, fonte: r.fonte, motivo: motivo}, extra || {}));
+            }, {semestre: r.semestre, fonte: r.fonte, motivo: motivo}, extra || {}));
         }
 
         unicos.forEach(function (u) {

@@ -398,7 +398,7 @@ button.ativa { border-color: var(--aberta); color: var(--aberta); }
 .po-lista .po-h { flex: none; color: var(--suave); white-space: nowrap; font-variant-numeric: tabular-nums; }
 .po-lista .po-tag { flex: none; padding: 0 4px; border: 1px solid var(--destaque); border-radius: 4px; color: var(--destaque); font-size: 11px; white-space: nowrap; }
 .po-lista .po-val { flex: none; display: inline-flex; gap: 3px; align-items: center; font-size: 11px; color: var(--suave); white-space: nowrap; }
-.po-lista li.po-avalidar .po-nome, .po-lista li.po-avalidar .po-h { opacity: 0.75; }
+.po-lista li.po-semh .po-nome, .po-lista li.po-semh .po-h { opacity: 0.75; }
 .po-lista button.po-tirar { flex: none; padding: 0 6px; line-height: 1.5; border-color: transparent; background: none; color: var(--suave); }
 .po-lista button.po-tirar:hover { color: var(--destaque); border-color: var(--borda); }
 .po-nota { margin: 0 0 6px; color: var(--suave); font-size: 12px; }
@@ -455,40 +455,49 @@ button.ativa { border-color: var(--aberta); color: var(--aberta); }
   .lig, .disc rect.caixa, .disc .opt-cheio, .trilho span, .msg { transition: none; }
   .disc.tremer { animation: none; }
 }
-/* ---------- painel de ênfases (embaixo do fluxograma) ---------- */
+/* ---------- gaveta de ênfases (à direita do fluxograma) ---------- */
+.area { position: relative; flex: 1; min-height: 0; display: flex; }
+.area .palco { min-width: 0; }
 .enfases {
-  background: var(--barra);
-  border-top: 1px solid var(--borda);
+  flex: none;
+  width: 360px;
+  box-sizing: border-box;
   display: flex;
   flex-direction: column;
-  max-height: 46vh;
+  background: var(--barra);
+  border-left: 1px solid var(--borda);
+  min-height: 0;
 }
-.enf-barra { display: flex; align-items: center; gap: 10px; padding: 6px 16px; overflow-x: auto; }
-.enf-barra > button { flex: none; font-weight: 700; }
-.enf-seta { display: inline-block; transition: transform 150ms; }
-.enfases.aberto .enf-seta { transform: rotate(90deg); }
-.enf-abas { display: flex; gap: 6px; }
-.enf-abas button { flex: none; display: inline-flex; align-items: center; gap: 6px; }
-.enf-abas button[aria-selected="true"] { border-color: var(--opt); color: var(--opt); }
-.enf-abas .enf-num { font: 500 11px "IBM Plex Mono", ui-monospace, monospace; color: var(--suave); }
-.enf-abas .enf-ok { color: var(--feita); font-weight: 700; }
-.enf-corpo { overflow-y: auto; overflow-x: hidden; padding: 4px 16px 12px; }
-.enf-item .enf-nome { min-width: 0; white-space: normal; overflow-wrap: anywhere; }
-.enf-resumo { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 20px; margin-block: 4px 10px; }
-.enf-resumo strong { font-family: "IBM Plex Mono", ui-monospace, monospace; font-size: 13px; }
-.enf-resumo .trilho span { background: var(--opt); }
-.enf-completa { color: var(--feita); font-weight: 700; }
-.enf-colunas { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 8px 24px; }
-.enf-colunas h3 { margin: 0 0 6px; font-size: 13px; color: var(--suave); text-transform: uppercase; letter-spacing: 0.04em; }
-.enf-colunas ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 4px; }
+.enf-topo { display: flex; align-items: center; gap: 8px; padding: 10px 12px 6px; }
+.enf-topo h2 { margin: 0; font-size: 16px; }
+.enf-topo .enf-fechar { margin-left: auto; padding: 0 8px; font-size: 18px; line-height: 1.4; border-color: transparent; background: none; color: var(--suave); }
+.enf-topo .enf-fechar:hover { border-color: var(--borda); color: var(--tinta); }
+.enf-lista { flex: 1; min-height: 0; overflow-y: auto; padding: 2px 12px 8px; display: flex; flex-direction: column; gap: 6px; }
+.enf-cartao { border: 1px solid var(--borda); border-radius: 8px; background: var(--superficie); }
+.enf-cartao.aberto { border: 2px solid var(--opt); }
+.enf-cab {
+  width: 100%; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 8px; align-items: baseline;
+  text-align: start; padding: 7px 10px; border: 0; background: none; white-space: normal; border-radius: 8px;
+}
+.enf-cab .enf-nomeEnf { font-weight: 700; line-height: 1.25; }
+.enf-cab .enf-num { font: 500 12px "IBM Plex Mono", ui-monospace, monospace; color: var(--suave); white-space: nowrap; }
+.enf-cab .enf-num.ok { color: var(--feita); font-weight: 700; }
+.enf-cab .enf-trilho { grid-column: 1 / -1; height: 5px; border-radius: 3px; background: var(--borda); overflow: hidden; }
+.enf-cab .enf-trilho span { display: block; height: 100%; background: var(--opt); }
+.enf-cartao.completa .enf-trilho span { background: var(--feita); }
+.enf-cab .enf-sub { grid-column: 1 / -1; color: var(--suave); font-size: 12px; font-weight: 500; }
+.enf-corpo { padding: 0 8px 8px; }
+.enf-corpo h3 { margin: 8px 2px 4px; font-size: 11.5px; color: var(--suave); text-transform: uppercase; letter-spacing: 0.04em; }
+.enf-corpo ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 3px; }
 .enf-item {
   width: 100%;
   display: grid;
-  grid-template-columns: 22px 84px minmax(0, 1fr) auto;
+  grid-template-columns: 18px minmax(0, 1fr) auto;
   align-items: center;
   gap: 8px;
   text-align: start;
-  padding: 5px 8px;
+  padding: 4px 7px;
+  white-space: normal;
 }
 .enf-item .enf-check {
   width: 16px; height: 16px; border-radius: 4px; box-sizing: border-box;
@@ -497,18 +506,23 @@ button.ativa { border-color: var(--aberta); color: var(--aberta); }
 }
 .enf-item[aria-pressed="true"] { border-color: var(--feita); }
 .enf-item[aria-pressed="true"] .enf-check { background: var(--feita); border-color: var(--feita); color: var(--sobre-feita); }
-.enf-item .enf-cod { font: 500 12px "IBM Plex Mono", ui-monospace, monospace; color: var(--suave); }
-.enf-item .enf-cr { font: 500 12px "IBM Plex Mono", ui-monospace, monospace; color: var(--suave); white-space: nowrap; }
+.enf-item .enf-txt { min-width: 0; line-height: 1.25; }
+.enf-item .enf-cod { display: block; font: 500 11px "IBM Plex Mono", ui-monospace, monospace; color: var(--suave); }
+.enf-item .enf-nome { overflow-wrap: anywhere; }
+.enf-item .enf-cr { font: 500 11.5px "IBM Plex Mono", ui-monospace, monospace; color: var(--suave); white-space: nowrap; }
 .enf-item .enf-tag {
-  margin-inline-start: 6px; padding: 0 5px; border-radius: 4px; font-size: 11px;
+  margin-inline-start: 5px; padding: 0 5px; border-radius: 4px; font-size: 11px;
   border: 1px solid var(--borda); color: var(--suave);
 }
 .enf-item:disabled { cursor: default; opacity: 0.85; }
-.enf-nota { margin: 10px 0 0; color: var(--suave); font-size: 12.5px; }
-/* com o painel aberto, as caixas de optativa profissionalizante ganham destaque */
+.enf-nota { margin: 0; padding: 6px 12px 10px; color: var(--suave); font-size: 12px; border-top: 1px solid var(--borda); }
+#enf-abrir[aria-expanded="true"] { border-color: var(--opt); color: var(--opt); }
+#enf-abrir .enf-bt-num { font: 500 11.5px "IBM Plex Mono", ui-monospace, monospace; color: var(--suave); margin-inline-start: 4px; }
+/* com a gaveta aberta, as caixas de optativa profissionalizante ganham destaque */
 #mapa .disc.enf-alvo rect.caixa { stroke: var(--opt); stroke-width: 4; stroke-dasharray: 10 5; }
-@media (prefers-reduced-motion: reduce) {
-  .enf-seta { transition: none; }
+/* tela estreita: a gaveta fica por cima do fluxograma */
+@media (max-width: 760px) {
+  .enfases { position: absolute; inset: 0 0 0 auto; width: min(100%, 360px); z-index: 6; box-shadow: -8px 0 24px rgb(0 0 0 / 0.25); }
 }
 /* ---------- importar do PDF ---------- */
 button.discreto { border-color: transparent; background: none; color: var(--suave); font-size: 13px; padding-inline: 6px; }
@@ -601,6 +615,8 @@ dialog.importacao::backdrop { background: rgb(0 0 0 / 0.45); }
     <button id="mais" type="button" aria-label="Aumentar zoom" title="Aumentar zoom (+)">+</button>
     <span class="sep" aria-hidden="true"></span>
     <div class="fases" id="fases" role="group" aria-label="Focar numa fase"></div>
+    <button id="enf-abrir" type="button" aria-expanded="false" aria-controls="enfases" hidden
+            title="Ênfases do curso (Portaria 01/2025/ECA): abrir ou fechar a gaveta">Ênfases<span class="enf-bt-num" id="enf-bt-num"></span></button>
     <span class="dica">Clique numa disciplina para marcar (optativas: informe horas ou créditos) · Ctrl+clique ou botão direito: quebrar pré-requisito · arraste para mover · roda ou pinça para zoom · Shift+clique nas fases: intervalo</span>
     <button id="carregar" type="button" title="Abrir um arquivo disciplinas.txt (o formato está descrito no cabeçalho de files/disciplinas.txt)">Carregar currículo…</button>
     <input id="arquivo" type="file" accept=".txt,text/plain" hidden>
@@ -614,6 +630,7 @@ dialog.importacao::backdrop { background: rgb(0 0 0 / 0.45); }
   </div>
 </header>
 
+<div class="area">
 <main class="palco">
   <svg id="mapa" role="application" aria-label="Mapa de disciplinas e pré-requisitos">
     <g id="g-cab"></g>
@@ -677,26 +694,15 @@ dialog.importacao::backdrop { background: rgb(0 0 0 / 0.45); }
   </div>
 </main>
 
-<section class="enfases" id="enfases" aria-label="Ênfases" hidden>
-  <div class="enf-barra">
-    <button id="enf-abrir" type="button" aria-expanded="false" aria-controls="enf-corpo"
-            title="Ênfases do curso (Portaria 01/2025/ECA): mostrar ou esconder o painel"><span class="enf-seta" aria-hidden="true">▸</span> Ênfases</button>
-    <div class="enf-abas" id="enf-abas" role="tablist" aria-label="Escolher a ênfase"></div>
+<aside class="enfases" id="enfases" aria-label="Ênfases" hidden>
+  <div class="enf-topo">
+    <h2>Ênfases</h2>
+    <button type="button" class="enf-fechar" id="enf-fechar" aria-label="Fechar a gaveta de ênfases" title="Fechar">×</button>
   </div>
-  <div class="enf-corpo" id="enf-corpo" role="tabpanel" hidden>
-    <div class="enf-resumo" aria-live="polite">
-      <span class="medida"><span class="trilho" aria-hidden="true"><span id="enf-barra-cr"></span></span>
-        <span><strong id="enf-cr">0</strong> de <strong id="enf-cr-min">18</strong> créditos na ênfase</span></span>
-      <span><strong id="enf-ob">0</strong> de <strong id="enf-ob-total">0</strong> obrigatórias da ênfase</span>
-      <span id="enf-estado"></span>
-    </div>
-    <div class="enf-colunas">
-      <div><h3>Obrigatórias da ênfase</h3><ul id="enf-obrig"></ul></div>
-      <div><h3>Optativas da ênfase</h3><ul id="enf-opt"></ul></div>
-    </div>
-    <p class="enf-nota" id="enf-nota"></p>
-  </div>
-</section>
+  <div class="enf-lista" id="enf-lista"></div>
+  <p class="enf-nota" id="enf-nota"></p>
+</aside>
+</div>
 
 <dialog class="importacao" id="imp" aria-labelledby="imp-titulo">
   <form method="dialog">
@@ -1287,8 +1293,8 @@ function iniciar(DADOS, extra) {
     else if (a === 'cancelar') fecharPainel(true);
   });
 
-  // lista de disciplinas do painel: as que encheram este bloco, a pós ainda
-  // a validar e as sem horas (do mesmo tipo do bloco). Mudanças na lista
+  // lista de disciplinas do painel: as que encheram este bloco e as sem horas
+  // (do mesmo tipo do bloco). Mudanças na lista
   // valem na hora; "Salvar" é só para as outras horas.
   const poLista = document.getElementById('po-lista');
   const poNota = document.getElementById('po-nota');
@@ -1328,16 +1334,7 @@ function iniciar(DADOS, extra) {
       const span = (cls, txt) => Object.assign(document.createElement('span'), { className: cls, textContent: txt });
       li.append(span('po-cod', o.codigo), span('po-nome', o.nome || o.codigo), span('po-h', textoH));
       li.querySelector('.po-nome').title = o.nome || o.codigo;
-      if (o.origem === 'pos') {
-        if (!o.validada) li.append(span('po-tag', 'Pós · validar'));
-        const lb = document.createElement('label');
-        lb.className = 'po-val';
-        lb.title = 'Marque quando a disciplina já tiver sido validada na graduação: só então soma nas horas do curso';
-        const cb = Object.assign(document.createElement('input'), { type: 'checkbox', checked: !!o.validada });
-        cb.dataset.validar = o.codigo;
-        lb.append(cb, 'validada');
-        li.append(lb);
-      }
+      if (o.origem === 'pos') li.append(span('po-val', 'pós'));
       const x = Object.assign(document.createElement('button'), { type: 'button', className: 'po-tirar', textContent: '×' });
       x.dataset.tirar = o.codigo;
       x.setAttribute('aria-label', `Tirar ${o.codigo} da lista`);
@@ -1351,14 +1348,12 @@ function iniciar(DADOS, extra) {
         aqui += x.blocos[d.id];
         novaLinha(o, x.blocos[d.id] < x.horas ? `${fmt(x.blocos[d.id])} de ${fmt(x.horas)} h/a` : `${fmt(x.horas)} h/a`);
       } else if (x) emOutros++;
-      else if (mesmoTipo(o)) novaLinha(o, Progresso.conta(o) ? '? h/a' : `${fmt(Progresso.horasDe(o))} h/a`, 'po-avalidar');
+      else if (mesmoTipo(o)) novaLinha(o, '? h/a', 'po-semh');
     }
     poLista.replaceChildren(...linhas);
     const partes = [];
     if (aqui) partes.push(`${fmt(aqui)} h/a da lista neste bloco.`);
     if (emOutros) partes.push(`Mais ${emOutros} disciplina${emOutros === 1 ? '' : 's'} da lista em outros blocos.`);
-    const nVal = distLista.aValidar.filter(mesmoTipo).length;
-    if (nVal) partes.push(`Pós a validar não soma (${nVal}).`);
     if (distLista.excedente) partes.push(`${fmt(distLista.excedente)} h/a da lista não cabem nos blocos e não contam.`);
     poNota.textContent = partes.length ? partes.join(' ') : 'Nenhuma disciplina na lista.';
   }
@@ -1390,12 +1385,12 @@ function iniciar(DADOS, extra) {
       return;
     }
     const outras = cursadas.get(poDisc.id) || 0;
-    listaOpt.push(Object.assign({}, o, o.origem === 'pos' ? { validada: false } : {}, { fonte: 'manual' }));
+    listaOpt.push(Object.assign({}, o, { fonte: 'manual' }));
     poBusca.value = '';
     poNovo.hidden = true;
     mudouLista();
     mensagem(`${o.codigo} entrou na lista`
-      + (o.origem === 'pos' ? ' (pós: só soma depois de marcada como validada).' : Progresso.horasDe(o) ? '.' : ', mas sem horas: não soma.'));
+      + (Progresso.horasDe(o) ? '.' : ', mas sem horas: não soma.'));
     const h = Progresso.conta(o) ? Progresso.horasDe(o) : 0;
     if (!outras || !h) { poDesconto.hidden = true; return; }
     const bt = Object.assign(document.createElement('button'), { type: 'button', textContent: `Descontar ${fmt(Math.min(h, outras))} h/a` });
@@ -1448,13 +1443,6 @@ function iniciar(DADOS, extra) {
     poDesconto.hidden = true;
     mudouLista();
     poBusca.focus();
-  });
-  poLista.addEventListener('change', ev => {
-    const cb = ev.target.closest('[data-validar]');
-    if (!cb) return;
-    const o = listaOpt.find(x => x.codigo === cb.dataset.validar);
-    if (o) o.validada = cb.checked;
-    mudouLista();
   });
   // Enter na busca ou no cadastro adiciona (não salva o formulário)
   poBusca.addEventListener('keydown', ev => { if (ev.key === 'Enter') { ev.preventDefault(); buscar(); } });
@@ -1939,8 +1927,8 @@ function iniciar(DADOS, extra) {
           o.origem === 'pos' ? el('span', { className: 'imp-tag' }, 'pós') : null,
           naLista.has(o.codigo) ? el('span', { className: 'imp-tag' }, 'já na lista') : null)));
         elCorpo.append(secao('Optativas encontradas', p.optativas.length, true, ul,
-          el('p', { className: 'imp-nota' }, 'Vão para a lista de optativas cursadas: somam nas caixas de optativa e aparecem no painel de ênfases. '
-            + 'Disciplina da pós só soma depois de marcada como validada, no painel da caixa.')));
+          el('p', { className: 'imp-nota' }, 'Vão para a lista de optativas cursadas: somam nas caixas de optativa (as da pós também) '
+            + 'e aparecem na gaveta de ênfases.')));
       }
       if (p.naoReconhecidas.length) {
         const ul = el('ul', { className: 'imp-lista' });
@@ -2123,9 +2111,9 @@ function iniciar(DADOS, extra) {
     const CHAVE_ENF_ABA = 'fluxograma-eca:enfase-aba:v1';   // {aba, aberto}: só visual
     const elSec = document.getElementById('enfases');
     const elAbrir = document.getElementById('enf-abrir');
-    const elAbas = document.getElementById('enf-abas');
-    const elCorpo = document.getElementById('enf-corpo');
+    const elLista = document.getElementById('enf-lista');
     let enfases = null;
+    // aba: ênfase expandida na gaveta (-1: nenhuma); aberto: gaveta aberta
     let vis = { aba: 0, aberto: false };
     try { vis = Object.assign(vis, JSON.parse(localStorage.getItem(CHAVE_ENF_ABA) || '{}')); } catch (e) {}
     const salvarVis = () => { try { localStorage.setItem(CHAVE_ENF_ABA, JSON.stringify(vis)); } catch (e) {} };
@@ -2133,6 +2121,7 @@ function iniciar(DADOS, extra) {
     // códigos cursados: a lista de optativas e as caixas marcadas do fluxograma
     const codigosNaGrade = () => new Set(DADOS.disciplinas.filter(d => feitas.has(d.id)).map(d => d.codigo));
     const fmtCr = c => c === null ? '?' : fmt(c) + (c === 1 ? ' crédito' : ' créditos');
+    const span = (cls, txt) => Object.assign(document.createElement('span'), { className: cls, textContent: txt });
 
     function alternarEnfase(d) {
       const cods = [d.codigo].concat(d.grad ? [d.grad] : []);
@@ -2143,7 +2132,7 @@ function iniciar(DADOS, extra) {
         listaOpt.push({
           codigo: d.codigo, nome: d.nome,
           ha: d.creditos === null ? null : d.creditos * HA_CREDITO, creditos: d.creditos,
-          tipo: 'prof', origem: pos ? 'pos' : 'grad', ...(pos ? { validada: false } : {}), fonte: 'manual',
+          tipo: 'prof', origem: pos ? 'pos' : 'grad', fonte: 'manual',
         });
       }
       salvar();
@@ -2157,17 +2146,13 @@ function iniciar(DADOS, extra) {
       b.className = 'enf-item';
       b.setAttribute('aria-pressed', feita);
       const pos = d.codigo.length > 7;
-      b.innerHTML = '<span class="enf-check" aria-hidden="true">✓</span><span class="enf-cod"></span>'
-        + '<span class="enf-nome"></span><span class="enf-cr"></span>';
-      b.querySelector('.enf-cod').textContent = d.codigo;
-      b.querySelector('.enf-nome').textContent = d.nome;
-      if (pos) {
-        const t = document.createElement('span');
-        t.className = 'enf-tag';
-        t.textContent = 'pós';
-        b.querySelector('.enf-nome').append(t);
-      }
-      b.querySelector('.enf-cr').textContent = fmtCr(d.creditos);
+      const txt = span('enf-txt', '');
+      const nome = span('enf-nome', d.nome);
+      if (pos) nome.append(span('enf-tag', 'pós'));
+      txt.append(span('enf-cod', d.codigo), nome);
+      const ck = span('enf-check', '✓');
+      ck.setAttribute('aria-hidden', 'true');
+      b.append(ck, txt, span('enf-cr', d.creditos === null ? '?' : fmt(d.creditos) + ' cr'));
       let dica = `${d.codigo} · ${d.nome} · `
         + (d.creditos === null ? 'créditos não informados na planilha (não somam)' : fmtCr(d.creditos));
       if (d.grad) dica += ` · cursar ${d.grad}${pos ? ' (graduação)' : ''} também vale; conta uma vez só`;
@@ -2178,78 +2163,73 @@ function iniciar(DADOS, extra) {
       return li;
     }
 
-    function desenharAbas(progressos) {
-      elAbas.replaceChildren(...enfases.map((e, i) => {
-        const b = document.createElement('button');
-        b.type = 'button';
-        b.setAttribute('role', 'tab');
-        b.setAttribute('aria-selected', i === vis.aba);
-        b.setAttribute('aria-controls', 'enf-corpo');
-        const p = progressos[i];
-        b.innerHTML = '<span class="enf-num"></span><span class="enf-txt"></span>';
-        b.querySelector('.enf-num').textContent = e.numero;
-        b.querySelector('.enf-txt').textContent = e.nome;
-        const selo = document.createElement('span');
-        if (p.completa) { selo.className = 'enf-ok'; selo.textContent = '✓'; }
-        else if (p.creditos) { selo.className = 'enf-num'; selo.textContent = `${fmt(p.creditos)}/${p.minimo}`; }
-        if (selo.textContent) b.append(selo);
-        b.title = `Ênfase ${e.numero}: ${e.nome} · ${fmt(p.creditos)} de ${p.minimo} créditos · `
-          + `${p.obrigatoriasFeitas} de ${p.obrigatorias} obrigatórias${p.completa ? ' · completa' : ''}`;
-        b.addEventListener('click', () => {
-          vis.aberto = !(vis.aberto && vis.aba === i);   // clicar na aba aberta recolhe o painel
-          vis.aba = i;
-          salvarVis();
-          atualizarEnfases();
-        });
-        return b;
-      }));
+    function cartao(e, i, p, tem, naGrade) {
+      const aberta = i === vis.aba;
+      const c = document.createElement('div');
+      c.className = 'enf-cartao' + (aberta ? ' aberto' : '') + (p.completa ? ' completa' : '');
+      const cab = document.createElement('button');
+      cab.type = 'button';
+      cab.className = 'enf-cab';
+      cab.setAttribute('aria-expanded', aberta);
+      const num = span('enf-num' + (p.completa ? ' ok' : ''), (p.completa ? '✓ ' : '') + `${fmt(p.creditos)}/${p.minimo}`);
+      const trilho = span('enf-trilho', '');
+      trilho.append(Object.assign(document.createElement('span'), { style: `width:${Math.min(100, 100 * p.creditos / p.minimo)}%` }));
+      const faltaOb = p.obrigatorias - p.obrigatoriasFeitas;
+      const sub = p.completa ? 'Ênfase completa' : `${p.obrigatoriasFeitas} de ${p.obrigatorias} obrigatórias · faltam ` + [
+        faltaOb ? `${faltaOb} obrigatória${faltaOb === 1 ? '' : 's'}` : '',
+        p.creditos < p.minimo ? fmtCr(p.minimo - p.creditos) : '',
+      ].filter(Boolean).join(' e ');
+      cab.append(span('enf-nomeEnf', `${e.numero} · ${e.nome}`), num, trilho, span('enf-sub', sub));
+      cab.title = `Ênfase ${e.numero}: ${e.nome} · ${fmt(p.creditos)} de ${p.minimo} créditos · `
+        + `${p.obrigatoriasFeitas} de ${p.obrigatorias} obrigatórias${p.completa ? ' · completa' : ''}`;
+      cab.addEventListener('click', () => {
+        vis.aba = aberta ? -1 : i;   // clicar na ênfase aberta recolhe
+        salvarVis();
+        atualizarEnfases();
+      });
+      c.append(cab);
+      if (aberta) {
+        const corpo = document.createElement('div');
+        corpo.className = 'enf-corpo';
+        const lin = d => item(d, tem(d.codigo) || (!!d.grad && tem(d.grad)),
+                              naGrade.has(d.codigo) || (!!d.grad && naGrade.has(d.grad)));
+        const ul = lista => { const u = document.createElement('ul'); u.append(...lista.map(lin)); return u; };
+        const h = t => Object.assign(document.createElement('h3'), { textContent: t });
+        corpo.append(h('Obrigatórias da ênfase'), ul(e.disciplinas.filter(d => d.obrigatoria)),
+                     h('Optativas da ênfase'), ul(e.disciplinas.filter(d => !d.obrigatoria)));
+        c.append(corpo);
+      }
+      return c;
     }
 
     atualizarEnfases = () => {
       if (!enfases) return;
-      if (!(vis.aba >= 0 && vis.aba < enfases.length)) vis.aba = 0;
+      if (!(vis.aba >= -1 && vis.aba < enfases.length)) vis.aba = 0;
       const naGrade = codigosNaGrade();
       const cursados = new Set([...naGrade, ...listaOpt.map(x => x.codigo)]);
       const tem = c => cursados.has(c);
       const progressos = enfases.map(e => Enfases.progresso(e, tem));
-      desenharAbas(progressos);
-      elSec.classList.toggle('aberto', !!vis.aberto);
+      // botão da barra: a ênfase mais adiantada
+      const melhor = progressos.reduce((m, p) => Math.max(m, p.creditos), 0);
+      document.getElementById('enf-bt-num').textContent = melhor ? `${fmt(melhor)}/${progressos[0].minimo}` : '';
       elAbrir.setAttribute('aria-expanded', !!vis.aberto);
-      elCorpo.hidden = !vis.aberto;
-      // caixas de optativa profissionalizante em destaque com o painel aberto
+      elSec.hidden = !vis.aberto;
+      // caixas de optativa profissionalizante em destaque com a gaveta aberta
       for (const d of OPTATIVAS)
         grupos.get(d.id).classList.toggle('enf-alvo', !!vis.aberto && /prof/i.test(d.id + ' ' + d.nome));
       if (!vis.aberto) return;
-
-      const e = enfases[vis.aba], p = progressos[vis.aba];
-      document.getElementById('enf-cr').textContent = fmt(p.creditos);
-      document.getElementById('enf-cr-min').textContent = p.minimo;
-      document.getElementById('enf-barra-cr').style.width = Math.min(100, 100 * p.creditos / p.minimo) + '%';
-      document.getElementById('enf-ob').textContent = p.obrigatoriasFeitas;
-      document.getElementById('enf-ob-total').textContent = p.obrigatorias;
-      const faltaOb = p.obrigatorias - p.obrigatoriasFeitas;
-      const elEstado = document.getElementById('enf-estado');
-      elEstado.className = p.completa ? 'enf-completa' : '';
-      elEstado.textContent = p.completa ? '✓ Ênfase completa' : 'Faltam ' + [
-        faltaOb ? `${faltaOb} obrigatória${faltaOb === 1 ? '' : 's'}` : '',
-        p.creditos < p.minimo ? fmtCr(p.minimo - p.creditos) : '',
-      ].filter(Boolean).join(' e ');
-      const lin = d => item(d, tem(d.codigo) || (!!d.grad && tem(d.grad)),
-                            naGrade.has(d.codigo) || (!!d.grad && naGrade.has(d.grad)));
-      document.getElementById('enf-obrig').replaceChildren(...e.disciplinas.filter(d => d.obrigatoria).map(lin));
-      document.getElementById('enf-opt').replaceChildren(...e.disciplinas.filter(d => !d.obrigatoria).map(lin));
+      const rolagem = elLista.scrollTop;
+      elLista.replaceChildren(...enfases.map((e, i) => cartao(e, i, progressos[i], tem, naGrade)));
+      elLista.scrollTop = rolagem;
       document.getElementById('enf-nota').textContent =
-        `Regra (Portaria 01/2025/ECA, Art. 7º): todas as obrigatórias da ênfase e pelo menos ${p.minimo} créditos `
-        + 'em disciplinas dela. Disciplina da pós conta mesmo antes de validada. "?": créditos não informados '
-        + 'na planilha (não somam). As marcadas aqui ainda não entram nas horas das caixas de optativa: informe '
-        + 'as horas clicando na caixa. Fonte: planilha das ênfases do curso; confira com a coordenação.';
+        `Regra: todas as obrigatórias e ${progressos[0].minimo} créditos (Portaria 01/2025/ECA, Art. 7º). `
+        + '"?": sem créditos na planilha. Confira com a coordenação.';
     };
 
-    elAbrir.addEventListener('click', () => {
-      vis.aberto = !vis.aberto;
-      salvarVis();
-      atualizarEnfases();
-    });
+    const abrirFechar = aberto => { vis.aberto = aberto; salvarVis(); atualizarEnfases(); };
+    elAbrir.addEventListener('click', () => abrirFechar(!vis.aberto));
+    document.getElementById('enf-fechar').addEventListener('click', () => { abrirFechar(false); elAbrir.focus(); });
+    elSec.addEventListener('keydown', ev => { if (ev.key === 'Escape') { abrirFechar(false); elAbrir.focus(); } });
 
     (async () => {
       const arquivoCurriculo = extra.carregado ? null : extra.nomeArquivo;
@@ -2270,7 +2250,7 @@ function iniciar(DADOS, extra) {
       if (r.erros.length) console.warn('Ênfases:', r.erros);
       if (!r.enfases.length) return;
       enfases = enfasesCarregadas = r.enfases;
-      elSec.hidden = false;
+      elAbrir.hidden = false;
       atualizarEnfases();
     })();
   }

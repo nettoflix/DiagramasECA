@@ -45,11 +45,11 @@ a lista: veja [Mandar o currículo do seu curso](#mandar-o-currículo-do-seu-cur
 - **Listar as optativas cursadas.** Clicar numa caixa de optativa abre o
   painel de horas com a lista das disciplinas (busca no rol do currículo
   e nas ênfases, ou cadastro à mão). A lista soma nas caixas, junto com
-  as horas informadas sem detalhar; disciplina da pós só soma depois de
-  validada.
-- **Acompanhar as ênfases** (ECA). Embaixo do fluxograma, um painel com
-  uma aba por ênfase mostra as disciplinas dela; marque à mão as que já
-  cursou e veja os créditos (de 18) e as obrigatórias que faltam.
+  as horas informadas sem detalhar; disciplina da pós soma também.
+- **Acompanhar as ênfases** (ECA). O botão *Ênfases* abre uma gaveta à
+  direita do fluxograma, com um cartão por ênfase e as disciplinas dela;
+  marque à mão as que já cursou e veja os créditos (de 18) e as
+  obrigatórias que faltam.
 - **Acompanhar a carga horária.** O cabeçalho soma as horas-aula
   obrigatórias concluídas. Três disciplinas exigem um mínimo de horas
   obrigatórias concluídas (o "Pré CH" do currículo):
@@ -146,7 +146,7 @@ dados:
 | `web/` | **Versão web**, a que os colegas usam. `index.html` com o currículo padrão embutido, a lista *Currículo* (lida de `files/curriculos/lista.txt`) e o botão *Carregar currículo…*, que monta o fluxograma a partir de qualquer `disciplinas.txt` (com `curriculo.js`). Veja [`web/README.md`](web/README.md). |
 | `files/curriculos/` | Os currículos da lista da versão web (um `.txt` cada) e `lista.txt`, com os que aparecem e o nome exibido. |
 | `.github/` | Formulário de issue para mandar um currículo e a verificação automática (`verificar_curriculos.js` e os testes `testar_curriculo.js`, `testar_enfases.js`, `testar_historico.js`, `testar_classificador.js` e `testar_progresso.js`, com textos anonimizados em `dados_teste/`, rodados pelo GitHub Actions a cada push que mexe nos currículos). |
-| `files/enfases/` | As ênfases de cada curso (`eca.txt`, gerado da planilha do curso) e `lista.txt`, que diz para quais currículos o painel de ênfases aparece. Formato em [`web/README.md`](web/README.md#ênfases). |
+| `files/enfases/` | As ênfases de cada curso (`eca.txt`, gerado da planilha do curso) e `lista.txt`, que diz para quais currículos a gaveta de ênfases aparece. Formato em [`web/README.md`](web/README.md#ênfases). |
 | `ferramentas/` | Scripts para quem mantém os dados: `extrair_curriculo.py` (rol de optativas e equivalências a partir do PDF do currículo no CAGR) e `extrair_enfases.py` (ênfases a partir da planilha do curso). Veja [`ferramentas/README.md`](ferramentas/README.md). |
 | `*.cpp`, `*.h`, `Diagramas2.pro` | **Aplicativo desktop** em Qt 5 (C++), a versão original. |
 | `files/disciplinas.txt` | **Fonte única dos dados do curso**, organizada por fase: disciplinas, posição na grade, pré-requisitos, horas-aula e grupos. O formato está descrito no cabeçalho do próprio arquivo. O app lê o arquivo ao abrir, e `disciplinas.py` o lê para os scripts Python. |
