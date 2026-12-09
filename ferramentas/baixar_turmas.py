@@ -25,7 +25,10 @@ Uso:
     python ferramentas/baixar_turmas.py                 # semestre mais novo, FLO
     python ferramentas/baixar_turmas.py 20271 FLO JOI   # semestre e campi
 Grava em files/turmas/<semestre>_<campus>.json e atualiza
-files/turmas/lista.txt. Espera meio segundo entre as páginas, para não pesar
+files/turmas/lista.txt. Só regrava o arquivo se alguma turma mudou (a data
+da coleta sozinha não conta) e nunca grava uma leitura incompleta (sai com
+erro). O GitHub Actions (.github/workflows/turmas.yml) roda isto todo dia à
+meia-noite de Brasília. Espera meio segundo entre as páginas, para não pesar
 no servidor da UFSC.
 """
 import html
@@ -148,7 +151,7 @@ def baixar(semestre, campus, cagr):
             disciplinas[cod] = [cod, ascii_maiusc(nome), nome, []]
             ordem.append(cod)
         disciplinas[cod][3].append(turma)
-    return {'DATA': datetime.now().strftime('%d/%m/%y - %H:%M'), campus: [disciplinas[c] for c in ordem]}, len(linhas)
+    return {'DATA': datetime.now().strftime('%d/%m/%y - %H:%M'), campus: [disciplinas[c] for c in ordem]}, len(linhas), n
 
 
 def main():
@@ -162,12 +165,24 @@ def main():
     semestres = cagr.abrir()
     semestre = semestre or max(semestres)
     os.makedirs(PASTA, exist_ok=True)
+    erro = False
     for campus in campi:
-        dados, n = baixar(semestre, campus, cagr)
-        if not n:
-            print('  nada lido; arquivo não gravado')
+        dados, n, esperado = baixar(semestre, campus, cagr)
+        if not n or n != esperado:
+            # Leitura incompleta (CAGR fora do ar, página mudou): não estraga o arquivo bom.
+            print(f'  ERRO: {n} turmas lidas de {esperado}; arquivo não gravado')
+            erro = True
             continue
         destino = os.path.join(PASTA, f'{semestre}_{campus}.json')
+        try:
+            with open(destino, encoding='utf-8') as f:
+                antigo = json.load(f)
+        except (OSError, ValueError):
+            antigo = {}
+        if antigo.get(campus) == dados[campus]:
+            # Só a data da coleta mudaria: deixa o arquivo como está (sem commit à toa).
+            print(f'  sem mudança desde {antigo.get("DATA")}; arquivo mantido')
+            continue
         with open(destino, 'w', encoding='utf-8') as f:
             json.dump(dados, f, ensure_ascii=False, separators=(',', ':'))
             f.write('\n')
@@ -178,6 +193,8 @@ def main():
         f.write('# Turmas baixadas por ferramentas/baixar_turmas.py (página pública do CAGR).\n')
         f.write('# <semestre>_<campus>.json, o mais novo primeiro.\n')
         f.write('\n'.join(arqs) + '\n')
+    if erro:
+        sys.exit(1)
 
 
 if __name__ == '__main__':

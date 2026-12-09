@@ -470,8 +470,10 @@ python ferramentas/baixar_turmas.py 20271 FLO JOI  # semestre e campi
 ```
 
 Florianópolis leva uns 2 minutos (110 páginas, meio segundo entre elas).
-O arquivo é uma foto: as vagas mudam durante a matrícula, então é só rodar
-de novo. `../files/turmas/lista.txt` diz quais arquivos existem.
+O GitHub Actions (`../.github/workflows/turmas.yml`) roda isso sozinho todo
+dia à meia-noite de Brasília (como o MatrUFSC faz) e só faz commit se alguma
+turma ou vaga mudou; uma leitura incompleta nunca substitui o arquivo bom.
+Para rodar na hora: aba Actions > turmas > Run workflow. `../files/turmas/lista.txt` diz quais arquivos existem.
 
 ## Atualizar os dados padrão
 

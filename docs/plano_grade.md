@@ -89,8 +89,9 @@ marcas  = "[Cancelada] *ENGENHARIA DE CONTROLE E AUTOMAÇÃO"   (pode ser "")
 
 - `files/turmas/lista.txt` diz quais arquivos existem (o mais novo primeiro).
 - Vagas mudam todo dia durante a matrícula: o arquivo é uma foto, com a data
-  em `DATA`. Atualizar é rodar o script de novo (depois, um GitHub Actions
-  semanal no período de matrícula).
+  em `DATA`. O GitHub Actions `.github/workflows/turmas.yml` roda o script
+  todo dia às 00:00 de Brasília (03:00 UTC) e faz commit só quando alguma
+  turma muda; dá para disparar à mão na aba Actions.
 
 ## 5. Estado salvo
 

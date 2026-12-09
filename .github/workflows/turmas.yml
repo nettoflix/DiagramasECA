@@ -1,0 +1,51 @@
+# Baixa as turmas do semestre mais novo (página pública do CAGR) todo dia à
+# meia-noite de Brasília e faz commit só se alguma turma ou vaga mudou.
+# Também dá para rodar à mão: aba Actions > turmas > Run workflow.
+name: turmas
+on:
+  schedule:
+    - cron: '0 3 * * *'   # 03:00 UTC = 00:00 em Brasília
+  workflow_dispatch:
+    inputs:
+      semestre:
+        description: 'Semestre (ex.: 20271). Vazio = o mais novo do CAGR.'
+        required: false
+        default: ''
+permissions:
+  contents: write
+concurrency:
+  group: turmas
+  cancel-in-progress: false
+jobs:
+  baixar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Baixar turmas (Florianópolis)
+        env:
+          SEMESTRE: ${{ inputs.semestre }}
+        run: |
+          if [ -n "$SEMESTRE" ] && ! echo "$SEMESTRE" | grep -Eq '^[0-9]{5}$'; then
+            echo "Semestre inválido: $SEMESTRE"; exit 1
+          fi
+          python ferramentas/baixar_turmas.py $SEMESTRE FLO
+      - name: Conferir o arquivo
+        run: node .github/testar_grade.js
+      - name: Commit se mudou
+        run: |
+          git add files/turmas
+          if git diff --cached --quiet; then
+            echo "Nenhuma turma mudou."
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898341+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Turmas atualizadas pelo CAGR ($(date -u -d '-3 hours' '+%d/%m/%Y'))"
+          git push
