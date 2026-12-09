@@ -257,6 +257,7 @@ button.ativa { border-color: var(--aberta); color: var(--aberta); }
 
 .palco { position: relative; flex: 1; min-height: 0; }
 #mapa {
+  -webkit-touch-callout: none;
   width: 100%;
   height: 100%;
   display: block;
@@ -309,6 +310,12 @@ button.ativa { border-color: var(--aberta); color: var(--aberta); }
 #mapa.modo-grupo .disc.fora rect.veu { opacity: 0.85; }
 #mapa.modo-grupo .disc.fora rect.caixa { stroke: var(--bloq-borda); }
 #mapa.modo-grupo .disc.fora text { fill: var(--bloq-texto); }
+/* pré-requisito quebrado: concluída à força, com borda tracejada laranja */
+#mapa .disc.quebra rect.caixa { stroke: var(--destaque); stroke-width: 4; stroke-dasharray: 9 6; }
+.lig.quebrada { stroke: var(--destaque); stroke-dasharray: 10 8; }
+#mapa.modo-situacao .disc.quebra .check { opacity: 1; fill: #ffffff; }
+#mapa.modo-grupo .disc.quebra .check { opacity: 1; fill: #16202a; }
+.legenda i.leg-quebra { background: var(--s-feita); box-sizing: border-box; border: 2px dashed var(--destaque); }
 /* optativas: barrinha com as horas já cursadas do bloco */
 .disc .opt-trilho { fill: rgb(0 0 0 / 0.14); }
 .disc .opt-cheio { fill: var(--texto-caixa); transition: width 150ms; }
@@ -382,6 +389,31 @@ button.ativa { border-color: var(--aberta); color: var(--aberta); }
 .po-acoes { display: flex; gap: 6px; }
 .po-acoes .po-espaco { flex: 1; }
 .po-acoes .po-ok { background: var(--tinta); color: var(--barra); border-color: var(--tinta); font-weight: 600; }
+.menu-disc {
+  position: absolute;
+  z-index: 6;
+  width: 270px;
+  max-width: calc(100% - 16px);
+  box-sizing: border-box;
+  background: var(--superficie);
+  border: 1px solid var(--borda);
+  border-radius: 8px;
+  box-shadow: 0 8px 24px rgb(0 0 0 / 0.18);
+  padding: 6px;
+}
+.md-titulo { margin: 4px 8px 0; font-size: 14px; font-weight: 700; line-height: 1.25; }
+.md-sub { margin: 2px 8px 6px; color: var(--suave); font-size: 12px; line-height: 1.3; }
+.menu-disc button {
+  display: block;
+  width: 100%;
+  text-align: left;
+  white-space: normal;
+  border-color: transparent;
+  background: none;
+}
+.menu-disc button:hover, .menu-disc button:focus-visible { background: var(--chao); border-color: transparent; outline: none; }
+.menu-disc button.md-quebra { color: var(--destaque); font-weight: 600; }
+.menu-disc kbd { float: right; font: 500 11px "IBM Plex Mono", ui-monospace, monospace; color: var(--suave); }
 .dica { color: var(--suave); font-size: 12px; margin-left: auto; text-align: right; line-height: 1.25; }
 @media (max-width: 1100px) { .dica { display: none; } #carregar { margin-left: auto; } }
 
@@ -407,7 +439,7 @@ button.ativa { border-color: var(--aberta); color: var(--aberta); }
     </label>
     <div class="progresso" aria-live="polite">
       <span class="medida"><span class="trilho" aria-hidden="true"><span id="barra"></span></span>
-        <span><strong id="feitas">0</strong> de <strong id="total">0</strong> concluídas · <strong id="abertas">0</strong> disponíveis · <strong id="horas">0</strong> de <strong id="horas-total">0</strong> h/a obrigatórias</span></span>
+        <span><strong id="feitas">0</strong> de <strong id="total">0</strong> concluídas · <strong id="abertas">0</strong> disponíveis<span id="quebras-info" hidden> · <strong id="quebras">0</strong> com pré-requisito quebrado</span> · <strong id="horas">0</strong> de <strong id="horas-total">0</strong> h/a obrigatórias</span></span>
       <span class="medida" id="medida-opt"><span class="trilho" aria-hidden="true"><span id="barra-opt"></span></span>
         <span><strong id="horas-opt">0</strong> de <strong id="horas-opt-total">0</strong> h/a optativas</span></span>
       <span class="medida total-curso" id="medida-total"><span>Total do curso: <strong id="horas-curso">0</strong> de <strong id="horas-curso-total">0</strong> h/a · <strong id="pct-curso">0%</strong></span></span>
@@ -424,11 +456,12 @@ button.ativa { border-color: var(--aberta); color: var(--aberta); }
       <span><i style="background: var(--s-feita)"></i>Concluída ✓</span>
       <span><i style="background: var(--s-aberta)"></i>Disponível para cursar</span>
       <span><i style="background: var(--s-bloq); box-shadow: inset 0 0 0 1.5px var(--bloq-borda)"></i>Bloqueada</span>
+      <span title="Ctrl+clique (⌘+clique no Mac) ou botão direito numa disciplina bloqueada"><i class="leg-quebra"></i>Pré-requisito quebrado</span>
     </span>
     <span id="leg-grupo" class="leg" hidden>
       <!-- um botão por grupo e as combinações: gerados a partir de DADOS.grupos -->
       <span class="sem-grupo"><i style="background: var(--g-sem)"></i>Sem grupo</span>
-      <span class="nota">clique num grupo para destacá-lo · ✓ concluída · esmaecida = bloqueada</span>
+      <span class="nota">clique num grupo para destacá-lo · ✓ concluída · esmaecida = bloqueada · tracejada = pré-requisito quebrado</span>
     </span>
   </div>
   <div class="ferramentas">
@@ -438,7 +471,7 @@ button.ativa { border-color: var(--aberta); color: var(--aberta); }
     <button id="mais" type="button" aria-label="Aumentar zoom" title="Aumentar zoom (+)">+</button>
     <span class="sep" aria-hidden="true"></span>
     <div class="fases" id="fases" role="group" aria-label="Focar numa fase"></div>
-    <span class="dica">Clique numa disciplina para marcar (optativas: informe horas ou créditos) · arraste para mover · roda ou pinça para zoom · Shift+clique nas fases: intervalo</span>
+    <span class="dica">Clique numa disciplina para marcar (optativas: informe horas ou créditos) · Ctrl+clique ou botão direito: quebrar pré-requisito · arraste para mover · roda ou pinça para zoom · Shift+clique nas fases: intervalo</span>
     <button id="carregar" type="button" title="Abrir um arquivo disciplinas.txt (o formato está descrito no cabeçalho de files/disciplinas.txt)">Carregar currículo…</button>
     <input id="arquivo" type="file" accept=".txt,text/plain" hidden>
     <button id="editar" type="button" title="Abrir o currículo mostrado no editor, para mudar disciplinas, fases e pré-requisitos sem mexer no texto">Editar currículo</button>
@@ -454,6 +487,11 @@ button.ativa { border-color: var(--aberta); color: var(--aberta); }
   </svg>
   <div class="aviso">
     <div class="msg" id="msg" role="status" aria-live="polite"></div>
+  </div>
+  <div class="menu-disc" id="menu-disc" role="menu" aria-labelledby="md-titulo" hidden>
+    <p class="md-titulo" id="md-titulo"></p>
+    <p class="md-sub" id="md-sub"></p>
+    <div id="md-itens"></div>
   </div>
   <div class="painel-opt" id="painel-opt" role="dialog" aria-labelledby="po-titulo" hidden>
     <form id="po-form" novalidate>
@@ -529,10 +567,20 @@ function iniciar(DADOS, extra) {
       if (h >= d.ha) feitas.add(d.id); else feitas.delete(d.id);
     }
   }
+  // pré-requisito quebrado: disciplinas marcadas à força (Ctrl+clique ou menu
+  // do botão direito) sem os pré-requisitos ou a carga horária; a cascata não
+  // as desmarca
+  const CHAVE_QUEBRA = 'fluxograma-eca:quebras:v1' + extra.chaveProgresso;
+  const quebradas = new Set();
+  try {
+    JSON.parse(localStorage.getItem(CHAVE_QUEBRA) || '[]')
+      .forEach(id => (feitas.has(id) || cursadas.has(id)) && quebradas.add(id));
+  } catch (e) {}
   const salvar = () => {
     try {
       localStorage.setItem(CHAVE, JSON.stringify([...feitas]));
       localStorage.setItem(CHAVE_OPT, JSON.stringify(Object.fromEntries(cursadas)));
+      localStorage.setItem(CHAVE_QUEBRA, JSON.stringify([...quebradas]));
     } catch (e) {}
   };
   // horas-aula obrigatórias concluídas ("Pré CH" do currículo conta só obrigatórias)
@@ -543,6 +591,8 @@ function iniciar(DADOS, extra) {
   // quanto falta para a exigência de carga horária (sem contar a própria disciplina)
   const faltamHoras = d => d.preCH ? Math.max(0, d.preCH - (horasOb() - (d.ob && feitas.has(d.id) ? d.ha : 0))) : 0;
   const aberta = d => d.pre.every(p => feitas.has(p)) && faltamHoras(d) === 0;
+  // marcada à força e os requisitos ainda não foram cumpridos
+  const quebrada = d => quebradas.has(d.id) && !aberta(d);
   const fmt = n => n.toLocaleString('pt-BR', { maximumFractionDigits: 2 });
   const creditos = h => fmt(h / HA_CREDITO) + (h === HA_CREDITO ? ' crédito' : ' créditos');
   const pct = (a, b) => b ? fmt(Math.floor(1000 * a / b) / 10) + '%' : '0%';
@@ -722,6 +772,8 @@ function iniciar(DADOS, extra) {
   document.getElementById('total').textContent = DADOS.disciplinas.length;
   document.getElementById('horas-total').textContent = fmt(TOTAL_OB);
   const elHoras = document.getElementById('horas');
+  const elQuebras = document.getElementById('quebras');
+  const elQuebrasInfo = document.getElementById('quebras-info');
   const elBarraOpt = document.getElementById('barra-opt');
   const elHorasOpt = document.getElementById('horas-opt');
   const elMedidaOpt = document.getElementById('medida-opt');
@@ -734,13 +786,18 @@ function iniciar(DADOS, extra) {
   elMedidaOpt.hidden = elMedidaTotal.hidden = !TOTAL_OPT;
 
   function atualizar() {
-    let nAbertas = 0;
+    let nAbertas = 0, nQuebras = 0;
     for (const d of DADOS.disciplinas) {
       const g = grupos.get(d.id);
       const feita = feitas.has(d.id);
-      const ab = !feita && aberta(d);
-      if (ab) nAbertas++;
+      const quebra = quebrada(d);
+      // optativa em andamento com pré-requisito quebrado aparece como disponível
+      const ab = !feita && (aberta(d) || quebra);
+      if (ab && !quebra) nAbertas++;
+      if (quebra) nQuebras++;
       g.classList.toggle('feita', feita);
+      g.classList.toggle('quebra', quebra);
+      g.querySelector('.check').textContent = quebra ? '⚠\uFE0E' : '✓';
       g.classList.toggle('aberta', ab);
       g.classList.toggle('bloq', !feita && !ab);
       g.classList.toggle('fora', modo === 'grupo' && foco !== null && !d.grupos.includes(foco));
@@ -755,9 +812,16 @@ function iniciar(DADOS, extra) {
         if (h && !feita) parcial = `, ${fmt(h)} de ${fmt(d.ha)} horas-aula cursadas`;
         g.setAttribute('aria-haspopup', 'dialog');
       }
-      g.setAttribute('aria-label', `${d.nome}, ${d.fase}ª fase, ${feita ? 'concluída' : ab ? 'disponível' : 'bloqueada'}${parcial}`);
+      g.setAttribute('aria-label', `${d.nome}, ${d.fase}ª fase, ${feita ? 'concluída' : ab ? 'disponível' : 'bloqueada'}${parcial}`
+        + (quebra ? ', com pré-requisito quebrado' : ''));
     }
-    ligs.forEach(p => p.classList.toggle('feita', feitas.has(p.dataset.de)));
+    ligs.forEach(p => {
+      p.classList.toggle('feita', feitas.has(p.dataset.de));
+      // linha de um pré-requisito que falta até uma disciplina marcada à força
+      p.classList.toggle('quebrada', !feitas.has(p.dataset.de) && quebrada(porId.get(p.dataset.para)));
+    });
+    elQuebras.textContent = nQuebras;
+    elQuebrasInfo.hidden = !nQuebras;
     elFeitas.textContent = feitas.size;
     elAbertas.textContent = nAbertas;
     const ob = horasOb(), op = horasOpt();
@@ -790,7 +854,7 @@ function iniciar(DADOS, extra) {
     while (mudou) {
       mudou = false;
       for (const d of DADOS.disciplinas) {
-        if ((feitas.has(d.id) || cursadas.has(d.id)) && !aberta(d)) {
+        if ((feitas.has(d.id) || cursadas.has(d.id)) && !aberta(d) && !quebradas.has(d.id)) {
           feitas.delete(d.id);
           cursadas.delete(d.id);
           removidas.push(d.nome);
@@ -806,7 +870,7 @@ function iniciar(DADOS, extra) {
   // horas já cursadas de um bloco optativo (0 a d.ha)
   function definirCursadas(d, h) {
     h = Math.round(Math.min(d.ha, Math.max(0, h)));
-    if (h) cursadas.set(d.id, h); else cursadas.delete(d.id);
+    if (h) cursadas.set(d.id, h); else { cursadas.delete(d.id); quebradas.delete(d.id); }
     if (h >= d.ha) feitas.add(d.id); else feitas.delete(d.id);
     const removidas = cascata();
     salvar();
@@ -814,22 +878,31 @@ function iniciar(DADOS, extra) {
     return removidas;
   }
 
+  // o que falta para a disciplina ficar disponível
+  function pendencias(d, verbo = 'conclua antes') {
+    const faltam = d.pre.filter(p => !feitas.has(p)).map(p => porId.get(p).nome);
+    const partes = [];
+    if (faltam.length) partes.push(`${verbo} ${listar(faltam)}`);
+    const fh = faltamHoras(d);
+    if (fh) partes.push(`faltam ${fmt(fh)} h/a obrigatórias (exige ${fmt(d.preCH)}, você tem ${fmt(horasOb())})`);
+    return partes.join('; ');
+  }
+  const ATALHO_QUEBRA = /Mac|iPhone|iPad/.test(navigator.platform) ? '⌘+clique' : 'Ctrl+clique';
+
   function alternar(id) {
     const d = porId.get(id);
-    if (!d.ob && aberta(d)) { abrirPainel(d); return; }
+    if (!d.ob && (aberta(d) || quebradas.has(id))) { abrirPainel(d, quebradas.has(id)); return; }
     if (feitas.has(id)) {
+      const eraQuebra = quebrada(d);
       feitas.delete(id);
+      quebradas.delete(id);
       const removidas = cascata();
-      if (removidas.length) mensagem(avisoCascata(removidas).trim());
+      if (removidas.length || eraQuebra)
+        mensagem(((eraQuebra ? `${d.nome} desmarcada (pré-requisito quebrado desfeito).` : '') + avisoCascata(removidas)).trim());
     } else if (aberta(d)) {
       feitas.add(id);
     } else {
-      const faltam = d.pre.filter(p => !feitas.has(p)).map(p => porId.get(p).nome);
-      const partes = [];
-      if (faltam.length) partes.push(`conclua antes ${listar(faltam)}`);
-      const fh = faltamHoras(d);
-      if (fh) partes.push(`faltam ${fmt(fh)} h/a obrigatórias (exige ${fmt(d.preCH)}, você tem ${fmt(horasOb())})`);
-      mensagem(`${d.nome} está bloqueada: ${partes.join('; ')}.`);
+      mensagem(`${d.nome} está bloqueada: ${pendencias(d)}. Para marcar mesmo assim, ${ATALHO_QUEBRA} ou botão direito → Quebrar pré-requisito.`);
       const g = grupos.get(id);
       g.classList.remove('tremer');
       void g.getBoundingClientRect();
@@ -838,6 +911,19 @@ function iniciar(DADOS, extra) {
     }
     salvar();
     atualizar();
+  }
+
+  // marca uma disciplina bloqueada mesmo assim (pré-requisito quebrado)
+  function forcar(id) {
+    const d = porId.get(id);
+    if (feitas.has(id) || cursadas.has(id) || aberta(d)) { alternar(id); return; }
+    if (!d.ob) { abrirPainel(d, true); return; }
+    const motivo = pendencias(d, 'faltava');
+    feitas.add(id);
+    quebradas.add(id);
+    salvar();
+    atualizar();
+    mensagem(`${d.nome} marcada com pré-requisito quebrado (${motivo}). Clique nela de novo para desmarcar.`);
   }
 
   // destaque de pré-requisitos e dependentes (mouse e teclado)
@@ -866,7 +952,7 @@ function iniciar(DADOS, extra) {
   const CHAVE_UNID = 'fluxograma-eca:unidade-optativas:v1';
   let unid = 'cr';
   try { if (localStorage.getItem(CHAVE_UNID) === 'ha') unid = 'ha'; } catch (e) {}
-  let poDisc = null;
+  let poDisc = null, poQuebra = false;
   const emUnid = h => unid === 'cr' ? h / HA_CREDITO : h;
   const valorCampo = h => String(Math.round(emUnid(h) * 100) / 100);
   // o que está no campo, em h/a (sem limitar ao tamanho do bloco)
@@ -909,11 +995,14 @@ function iniciar(DADOS, extra) {
     painel.style.left = Math.max(m, Math.min(left, p.width - w - m)) + 'px';
     painel.style.top = Math.max(m, Math.min(top, p.height - h - m)) + 'px';
   }
-  function abrirPainel(d) {
+  function abrirPainel(d, quebra = false) {
+    fecharMenu(false);
     poDisc = d;
+    poQuebra = quebra && !aberta(d);
     document.getElementById('po-titulo').textContent = d.nome;
     document.getElementById('po-sub').textContent =
-      `Bloco de ${fmt(d.ha)} h/a (${creditos(d.ha)}). Quanto você já cursou?`;
+      `Bloco de ${fmt(d.ha)} h/a (${creditos(d.ha)}). Quanto você já cursou?`
+      + (poQuebra ? ` Pré-requisito quebrado (${pendencias(d, 'falta')}).` : '');
     poFaixa.max = d.ha;
     poFaixa.step = d.ha % HA_CREDITO === 0 ? HA_CREDITO : 1;
     poFaixa.value = cursadas.get(d.id) || 0;
@@ -936,6 +1025,7 @@ function iniciar(DADOS, extra) {
   function salvarPainel(h) {
     const d = poDisc;
     const passou = h > d.ha;
+    if (poQuebra && h > 0) quebradas.add(d.id);
     fecharPainel(true);
     const removidas = definirCursadas(d, h);
     const conta = cursadas.get(d.id) || 0;
@@ -960,6 +1050,78 @@ function iniciar(DADOS, extra) {
   document.addEventListener('pointerdown', ev => {
     if (!painel.hidden && !painel.contains(ev.target)) fecharPainel(false);
   }, true);
+
+  // ---------- menu do botão direito (ou toque longo) ----------
+  const menu = document.getElementById('menu-disc');
+  const mdItens = document.getElementById('md-itens');
+  let mdDisc = null;
+  function abrirMenu(id, px, py) {
+    fecharPainel(false);
+    const d = porId.get(id);
+    mdDisc = d;
+    const feita = feitas.has(id), emAndamento = cursadas.has(id), ab = aberta(d);
+    document.getElementById('md-titulo').textContent = d.nome;
+    document.getElementById('md-sub').textContent = quebrada(d) ? `Pré-requisito quebrado: ${pendencias(d, 'falta')}.`
+      : feita ? 'Concluída.' : ab ? 'Disponível para cursar.' : `Bloqueada: ${pendencias(d)}.`;
+    const itens = [];
+    if (!d.ob) {
+      if (ab || quebradas.has(id)) itens.push(['Informar horas cursadas…', () => abrirPainel(d, quebradas.has(id))]);
+      else itens.push(['Quebrar pré-requisito e informar horas…', () => abrirPainel(d, true), 'md-quebra', ATALHO_QUEBRA]);
+      if (emAndamento) itens.push([quebradas.has(id) ? 'Zerar (desfazer quebra)' : 'Zerar horas', () => {
+        const removidas = definirCursadas(d, 0);
+        mensagem(`${d.nome}: horas zeradas.${avisoCascata(removidas)}`);
+      }]);
+    } else if (feita) {
+      itens.push([quebrada(d) ? 'Desfazer quebra (desmarcar)' : 'Desmarcar', () => alternar(id)]);
+    } else if (ab) {
+      itens.push(['Marcar como concluída', () => alternar(id)]);
+    } else {
+      itens.push(['Quebrar pré-requisito (marcar como concluída)', () => forcar(id), 'md-quebra', ATALHO_QUEBRA]);
+    }
+    mdItens.replaceChildren(...itens.map(([texto, acao, classe, atalho]) => {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.setAttribute('role', 'menuitem');
+      if (classe) b.className = classe;
+      b.textContent = texto;
+      if (atalho) { const k = document.createElement('kbd'); k.textContent = atalho; b.prepend(k); }
+      b.addEventListener('click', () => { fecharMenu(true); acao(); });
+      return b;
+    }));
+    menu.hidden = false;
+    const p = palco.getBoundingClientRect(), m = 8;
+    const w = menu.offsetWidth, h = menu.offsetHeight;
+    let left = px - p.left + 2, top = py - p.top + 2;
+    if (left + w > p.width - m) left = px - p.left - w - 2;
+    if (top + h > p.height - m) top = py - p.top - h - 2;
+    menu.style.left = Math.max(m, Math.min(left, p.width - w - m)) + 'px';
+    menu.style.top = Math.max(m, Math.min(top, p.height - h - m)) + 'px';
+    mdItens.querySelector('button').focus();
+  }
+  function fecharMenu(devolverFoco) {
+    if (menu.hidden) return;
+    menu.hidden = true;
+    const d = mdDisc;
+    mdDisc = null;
+    if (devolverFoco && d) grupos.get(d.id).focus({ preventScroll: true });
+  }
+  menu.addEventListener('keydown', ev => {
+    const bs = [...mdItens.querySelectorAll('button')];
+    const i = bs.indexOf(document.activeElement);
+    if (ev.key === 'Escape') { ev.preventDefault(); fecharMenu(true); }
+    else if (ev.key === 'ArrowDown') { ev.preventDefault(); bs[(i + 1) % bs.length].focus(); }
+    else if (ev.key === 'ArrowUp') { ev.preventDefault(); bs[(i - 1 + bs.length) % bs.length].focus(); }
+    else if (ev.key === 'Tab') fecharMenu(false);
+  });
+  document.addEventListener('pointerdown', ev => {
+    if (!menu.hidden && !menu.contains(ev.target)) fecharMenu(false);
+  }, true);
+  mapa.addEventListener('contextmenu', ev => {
+    ev.preventDefault();
+    const g = ev.target.closest('.disc');
+    if (arrasto) arrasto.menu = true;   // o pointerup deste clique não marca nada
+    if (g) abrirMenu(g.dataset.id, ev.clientX, ev.clientY);
+  });
 
   // ---------- câmera (viewBox) ----------
   const cam = { cx: 0, cy: 0, s: 1 };
@@ -1102,7 +1264,9 @@ function iniciar(DADOS, extra) {
     btLimpar.textContent = 'Limpar progresso';
     feitas.clear();
     cursadas.clear();
+    quebradas.clear();
     fecharPainel(false);
+    fecharMenu(false);
     salvar();
     atualizar();
     mensagem('Progresso apagado.');
@@ -1111,11 +1275,22 @@ function iniciar(DADOS, extra) {
   // ---------- ponteiro: clique, arrasto e pinça ----------
   const ponteiros = new Map();
   let arrasto = null;
+  let tToque = null;
   mapa.addEventListener('pointerdown', ev => {
+    if (ev.pointerType === 'mouse' && ev.button !== 0) return;  // botão direito: menu (contextmenu)
     ponteiros.set(ev.pointerId, { x: ev.clientX, y: ev.clientY });
     const alvo = ev.target.closest('.disc');
+    clearTimeout(tToque);
     if (ponteiros.size === 1) {
-      arrasto = { x: ev.clientX, y: ev.clientY, cx: cam.cx, cy: cam.cy, moveu: false, alvo: alvo && alvo.dataset.id };
+      arrasto = { x: ev.clientX, y: ev.clientY, cx: cam.cx, cy: cam.cy, moveu: false, alvo: alvo && alvo.dataset.id,
+                  forcar: ev.ctrlKey || ev.metaKey };
+      // toque longo numa disciplina abre o menu (onde o navegador não manda contextmenu)
+      if (ev.pointerType !== 'mouse' && alvo) {
+        const a = arrasto, x = ev.clientX, y = ev.clientY;
+        tToque = setTimeout(() => {
+          if (arrasto === a && !a.moveu && !a.menu) { a.menu = true; abrirMenu(a.alvo, x, y); }
+        }, 550);
+      }
     } else if (ponteiros.size === 2) {
       const [p, q] = [...ponteiros.values()];
       arrasto = { pinca: true, d0: Math.hypot(p.x - q.x, p.y - q.y), s0: cam.s, moveu: true };
@@ -1134,6 +1309,7 @@ function iniciar(DADOS, extra) {
     const dx = ev.clientX - arrasto.x, dy = ev.clientY - arrasto.y;
     if (!arrasto.moveu && Math.hypot(dx, dy) > 5) {
       arrasto.moveu = true;
+      clearTimeout(tToque);
       autoAjuste = false;
       cancelAnimationFrame(anim);
       mapa.classList.add('arrastando');
@@ -1147,7 +1323,9 @@ function iniciar(DADOS, extra) {
   const soltar = ev => {
     if (!ponteiros.has(ev.pointerId)) return;
     ponteiros.delete(ev.pointerId);
-    if (ev.type === 'pointerup' && arrasto && !arrasto.moveu && arrasto.alvo) alternar(arrasto.alvo);
+    clearTimeout(tToque);
+    if (ev.type === 'pointerup' && arrasto && !arrasto.moveu && !arrasto.menu && arrasto.alvo)
+      (arrasto.forcar ? forcar : alternar)(arrasto.alvo);
     if (ponteiros.size === 0) { arrasto = null; mapa.classList.remove('arrastando'); }
     else if (arrasto && arrasto.pinca) {
       const [p] = [...ponteiros.values()];
@@ -1158,7 +1336,8 @@ function iniciar(DADOS, extra) {
   mapa.addEventListener('pointercancel', soltar);
   mapa.addEventListener('wheel', ev => {
     ev.preventDefault();
-    fecharPainel(false);  // o painel não acompanha o zoom
+    fecharPainel(false);  // o painel e o menu não acompanham o zoom
+    fecharMenu(false);
     const unidade = ev.deltaMode === 1 ? 33 : ev.deltaMode === 2 ? 400 : 1;
     zoomEm(ev.clientX, ev.clientY, Math.exp(-ev.deltaY * unidade * 0.0015));
   }, { passive: false });
@@ -1174,12 +1353,20 @@ function iniciar(DADOS, extra) {
   // teclado
   gDisc.addEventListener('keydown', ev => {
     const g = ev.target.closest('.disc');
-    if (g && (ev.key === 'Enter' || ev.key === ' ')) { ev.preventDefault(); alternar(g.dataset.id); }
+    if (!g) return;
+    if (ev.key === 'Enter' || ev.key === ' ') {
+      ev.preventDefault();
+      (ev.ctrlKey || ev.metaKey ? forcar : alternar)(g.dataset.id);
+    } else if (ev.key === 'ContextMenu' || (ev.shiftKey && ev.key === 'F10')) {
+      ev.preventDefault();
+      const r = g.querySelector('rect.caixa').getBoundingClientRect();
+      abrirMenu(g.dataset.id, r.left + r.width / 2, r.top + r.height / 2);
+    }
   });
   gDisc.addEventListener('focusin', ev => { const g = ev.target.closest('.disc'); if (g) focar(g.dataset.id); });
   gDisc.addEventListener('focusout', () => focar(null));
   document.addEventListener('keydown', ev => {
-    if (ev.target.closest && ev.target.closest('input, textarea, .painel-opt')) return;
+    if (ev.target.closest && ev.target.closest('input, textarea, .painel-opt, .menu-disc')) return;
     if (ev.key === '0') verTudo();
     else if (ev.key === '+' || ev.key === '=') zoomCentro(1.25);
     else if (ev.key === '-') zoomCentro(1 / 1.25);

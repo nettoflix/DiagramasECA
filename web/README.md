@@ -25,6 +25,13 @@ carregado pelo botão).
   disciplina também desmarca, em cascata, as que dependem dela.
 - Clicar numa disciplina bloqueada mostra quais pré-requisitos faltam e,
   quando for o caso, quantas horas-aula obrigatórias ainda faltam.
+- Quebra de pré-requisito: Ctrl+clique (⌘+clique no Mac), botão direito →
+  *Quebrar pré-requisito*, toque longo (celular) ou Ctrl+Enter marca uma
+  disciplina bloqueada mesmo assim (inclusive o "Pré CH"). Ela fica verde com
+  borda tracejada laranja e ⚠, as linhas dos pré-requisitos que faltam ficam
+  tracejadas e o cabeçalho conta quantas há. A cascata não a desmarca; clicar
+  nela de novo desfaz. Em optativas, abre o painel de horas. Fica salvo em
+  `fluxograma-eca:quebras:v1` (mais o sufixo do currículo).
 - Carga horária: cada disciplina mostra as suas horas-aula (H/A). Três
   disciplinas também exigem um mínimo de horas-aula **obrigatórias**
   concluídas, que é o "Pré CH" do currículo 20241: Ética e Aspectos de

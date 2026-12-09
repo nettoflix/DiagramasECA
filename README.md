@@ -30,6 +30,13 @@ a lista: veja [Mandar o currículo do seu curso](#mandar-o-currículo-do-seu-cur
   - **cinza**: bloqueada.
 - **Saber o que falta.** Tocar numa disciplina bloqueada mostra quais
   pré-requisitos faltam e quantas horas-aula ainda são necessárias.
+- **Quebrar um pré-requisito.** Para marcar como concluída uma disciplina
+  bloqueada (por exemplo, cursada com quebra de pré-requisito), use
+  **Ctrl+clique** (⌘+clique no Mac), o **botão direito → Quebrar
+  pré-requisito**, um toque longo no celular ou Ctrl+Enter no teclado. Ela
+  fica verde com borda tracejada laranja e ⚠, e a linha do pré-requisito que
+  falta fica tracejada. Desmarcar um pré-requisito não a desmarca; para
+  desfazer, clique nela de novo.
 - **Acompanhar a carga horária.** O cabeçalho soma as horas-aula
   obrigatórias concluídas. Três disciplinas exigem um mínimo de horas
   obrigatórias concluídas (o "Pré CH" do currículo):
