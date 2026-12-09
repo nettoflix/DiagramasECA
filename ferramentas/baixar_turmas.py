@@ -28,7 +28,7 @@ Grava em files/turmas/<semestre>_<campus>.json e atualiza
 files/turmas/lista.txt. Só regrava o arquivo se alguma turma mudou (a data
 da coleta sozinha não conta) e nunca grava uma leitura incompleta (sai com
 erro). O GitHub Actions (.github/workflows/turmas.yml) roda isto todo dia à
-meia-noite de Brasília. Espera meio segundo entre as páginas, para não pesar
+3h da manhã (Brasília). Espera meio segundo entre as páginas, para não pesar
 no servidor da UFSC.
 """
 import html

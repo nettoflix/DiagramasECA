@@ -90,8 +90,16 @@ marcas  = "[Cancelada] *ENGENHARIA DE CONTROLE E AUTOMAÇÃO"   (pode ser "")
 - `files/turmas/lista.txt` diz quais arquivos existem (o mais novo primeiro).
 - Vagas mudam todo dia durante a matrícula: o arquivo é uma foto, com a data
   em `DATA`. O GitHub Actions `.github/workflows/turmas.yml` roda o script
-  todo dia às 00:00 de Brasília (03:00 UTC) e faz commit só quando alguma
+  todo dia às 3h da manhã de Brasília (06:00 UTC), quando quase ninguém usa o CAGR, e faz commit só quando alguma
   turma muda; dá para disparar à mão na aba Actions.
+
+### 4.1 Carga no CAGR
+
+A página pública responde a qualquer um, sem login. A coleta faz 110
+consultas, uma de cada vez, com meio segundo entre elas (uns 2 minutos),
+uma vez por dia de madrugada, e se identifica como `fluxograma-eca`. A
+página `grade.html` nunca consulta o CAGR: ela lê o `.json` do repositório.
+O MatrUFSC faz o mesmo tipo de coleta, todo dia às 01:00 de Brasília.
 
 ## 5. Estado salvo
 
@@ -137,8 +145,8 @@ das chaves que já existem, sem mudar nada nelas.
 
 | Parte | O que | Pronto quando |
 |---|---|---|
-| G1 | `ferramentas/baixar_turmas.py` e `files/turmas/` | baixa FLO 2027/1 completo, sem diferença entre o total do CAGR e o lido |
-| G5 | `web/grade.js`: ler turmas e horários, conflito, combinar, pontuar | testes no Node (`.github/testar_grade.js`) no GitHub Actions |
+| G1 | `ferramentas/baixar_turmas.py`, `files/turmas/` e `.github/workflows/turmas.yml` (todo dia às 3h) | baixa FLO 2027/1 completo, sem diferença entre o total do CAGR e o lido; **feito** |
+| G5 | `web/grade.js`: ler turmas e horários, conflito, combinar, pontuar | testes no Node (`.github/testar_grade.js`) no GitHub Actions; **feito** |
 | G2 | `web/grade.html`: busca, escolhidas, turmas, grade semanal, combinações, planos | dá para montar a grade à mão como no MatrUFSC |
 | G3 | ligação com o fluxograma: sugeridas, botão nas duas páginas | as disponíveis aparecem sozinhas |
 | G4 | gerador com restrições e sugestões | as 5 melhores aparecem com o porquê |

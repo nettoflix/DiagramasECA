@@ -1,10 +1,10 @@
 # Baixa as turmas do semestre mais novo (página pública do CAGR) todo dia à
-# meia-noite de Brasília e faz commit só se alguma turma ou vaga mudou.
+# 3h da manhã (Brasília) e faz commit só se alguma turma ou vaga mudou.
 # Também dá para rodar à mão: aba Actions > turmas > Run workflow.
 name: turmas
 on:
   schedule:
-    - cron: '0 3 * * *'   # 03:00 UTC = 00:00 em Brasília
+    - cron: '0 6 * * *'   # 06:00 UTC = 03:00 em Brasília
   workflow_dispatch:
     inputs:
       semestre:
