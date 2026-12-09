@@ -17,6 +17,7 @@ carregado pelo botão).
 | `editor.html` | Editor de currículo em formulário: lê e grava um `disciplinas.txt` sem precisar mexer no texto. |
 | `enfases.js` | Lê as ênfases (`../files/enfases/`) e calcula o progresso de cada uma. Testado por `../.github/testar_enfases.js`. |
 | `historico.js` | Lê o texto do histórico do CAGR e da declaração do CAPG (pós) e devolve as disciplinas com nota, situação e semestre. Ainda não é usado pela página (vem com a importação do PDF). Testado por `../.github/testar_historico.js`. |
+| `classificador.js` | Transforma o que `historico.js` leu numa proposta de progresso (caixas, optativas, não reconhecidas) e a soma ao progresso atual. Ainda não é usado pela página. Testado por `../.github/testar_classificador.js`. |
 | `curriculo.js` | Lê e escreve um `disciplinas.txt` (inclusive o rol de optativas e as equivalências), monta a grade como o app Qt e chama o roteador. Testado por `../.github/testar_curriculo.js`. |
 | `roteador.js` | Calcula as linhas entre as disciplinas. É o mesmo arquivo usado pelo app Qt. |
 | `gerar_dados.py` | Embute os dados padrão (e o texto de `disciplinas.txt`, para o editor) em `index.html`. |
@@ -317,6 +318,39 @@ revisão são a Parte E, e o classificador (o que vira caixa, optativa ou
 - Conferido com os PDFs reais no navegador, com o pdf.js 4.10: as 38
   disciplinas do histórico e as 2 da declaração saem iguais ao
   `pdftotext -raw`.
+
+### Classificador (`classificador.js`)
+
+Parte D do plano. Recebe o que `historico.js` leu, o currículo aberto e
+as ênfases, e devolve uma **proposta**; nada é gravado nem marcado.
+
+```js
+const p = Classificador.classificar([leituraHistorico, leituraCapg], curriculo, enfases, { curriculoAberto: '20241' });
+const { estado, relatorio } = Classificador.mesclar(estadoAtual, p, curriculo, escolhas);
+```
+
+- `curriculo` precisa de `disciplinas`, `optativas` e `equivalencias`:
+  use `Curriculo.ler(texto)` do arquivo aberto. **O `DADOS` embutido em
+  `index.html` não tem o rol nem as equivalências** (vem de
+  `gerar_dados.py`).
+- Ordem de cada disciplina aprovada (seção 6 do plano): caixa da grade
+  (pelo código ou por `[Equivalências]`) → rol de profissionalizantes →
+  rol de livres → ênfase → pós (CAPG) → "não reconhecida".
+- A proposta tem `caixas`, `optativas` (já no formato da lista de
+  optativas do estado), `naoReconhecidas` (com `sugestao` e `porque`),
+  `emCurso`, `ignoradas` (reprovadas e ENADE), `avisos` e `resumo`.
+- Mesma disciplina mais de uma vez: vale a aprovação mais recente. Pós com
+  `grad:` já aprovada no histórico: conta uma vez só.
+- Histórico de outro currículo: liga pelas equivalências do aberto e
+  avisa.
+- `mesclar` **soma** ao estado (`{feitas, cursadas, quebradas, lista}`):
+  não apaga nada, não repete, e aplicar duas vezes dá o mesmo resultado.
+  Caixa marcada sem os pré-requisitos ou sem o "Pré CH" vira pré-requisito
+  quebrado. Se já havia horas nas caixas de optativa e vieram optativas
+  com nome, avisa para não contar duas vezes.
+- `escolhas` vem da tela de revisão (Parte E):
+  `{ignorar: [códigos], naoReconhecidas: {código: 'prof' | 'livre'}}`.
+  Não reconhecida sem escolha não entra.
 
 ### Testes e dados de teste
 

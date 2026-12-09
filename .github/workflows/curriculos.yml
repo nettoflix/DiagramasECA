@@ -2,9 +2,9 @@ name: Conferir currículos
 
 on:
   push:
-    paths: ['files/curriculos/**', 'files/disciplinas.txt', 'web/curriculo.js', '.github/verificar_curriculos.js', '.github/testar_curriculo.js', 'files/enfases/**', 'web/enfases.js', '.github/testar_enfases.js', 'web/historico.js', '.github/testar_historico.js', '.github/dados_teste/**']
+    paths: ['files/curriculos/**', 'files/disciplinas.txt', 'web/curriculo.js', '.github/verificar_curriculos.js', '.github/testar_curriculo.js', 'files/enfases/**', 'web/enfases.js', '.github/testar_enfases.js', 'web/historico.js', '.github/testar_historico.js', '.github/dados_teste/**', 'web/classificador.js', '.github/testar_classificador.js']
   pull_request:
-    paths: ['files/curriculos/**', 'files/disciplinas.txt', 'web/curriculo.js', '.github/verificar_curriculos.js', '.github/testar_curriculo.js', 'files/enfases/**', 'web/enfases.js', '.github/testar_enfases.js', 'web/historico.js', '.github/testar_historico.js', '.github/dados_teste/**']
+    paths: ['files/curriculos/**', 'files/disciplinas.txt', 'web/curriculo.js', '.github/verificar_curriculos.js', '.github/testar_curriculo.js', 'files/enfases/**', 'web/enfases.js', '.github/testar_enfases.js', 'web/historico.js', '.github/testar_historico.js', '.github/dados_teste/**', 'web/classificador.js', '.github/testar_classificador.js']
   workflow_dispatch:
 
 jobs:
@@ -19,3 +19,4 @@ jobs:
       - run: node .github/testar_curriculo.js
       - run: node .github/testar_enfases.js
       - run: node .github/testar_historico.js
+      - run: node .github/testar_classificador.js
