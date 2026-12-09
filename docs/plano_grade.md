@@ -149,7 +149,7 @@ das chaves que já existem, sem mudar nada nelas.
 | G5 | `web/grade.js`: ler turmas e horários, conflito, combinar, pontuar | testes no Node (`.github/testar_grade.js`) no GitHub Actions; **feito** |
 | G2 | `web/grade.html`: busca, escolhidas, turmas, grade semanal, combinações, planos | dá para montar a grade à mão como no MatrUFSC; **feito** (riscar vale também em cima de uma aula: a turma sai da combinação) |
 | G3 | ligação com o fluxograma: sugeridas, botão nas duas páginas | as disponíveis aparecem sozinhas; **feito** (`index.html` grava `fluxograma-eca:para-grade:v1`; botão "Montar grade do semestre →" no painel Progresso) |
-| G4 | gerador com restrições e sugestões | as 5 melhores aparecem com o porquê |
+| G4 | gerador com restrições e sugestões | as 5 melhores aparecem com o porquê; **feito** (modo Gerar em `grade.html`: 6 cartões e "mostrar mais" até 20; quando as obrigatórias chocam entre si, diz quais tornar opcionais) |
 | G6 | copiar códigos, exportar, documentação, Actions para atualizar as turmas | README atualizado |
 
 ## 8. Casos que os testes precisam cobrir
