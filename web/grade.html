@@ -157,6 +157,9 @@ h2 { margin: 0 0 6px; font-size: 12px; font-weight: 600; color: var(--suave); te
 .mini { display: grid; grid-template-columns: repeat(6, 9px); grid-auto-rows: 4px; gap: 1px; flex: none; }
 .mini i { border-radius: 1px; background: var(--vazio); }
 .ger-aviso { color: var(--erro); font-size: 13px; }
+.ger-diag { flex-basis: 100%; border: 1px solid var(--erro); border-radius: 8px; padding: 8px 12px; color: var(--tinta); font-size: 13.5px; margin-bottom: 4px; }
+.ger-diag strong { color: var(--erro); }
+.ger-diag ul { margin: 4px 0; padding-left: 18px; }
 
 details summary { cursor: pointer; color: var(--suave); font-size: 13px; padding: 4px 0; }
 .sug-busca { width: 100%; margin: 2px 0 4px; padding: 2px 8px; min-height: 26px; font-size: 13px; }
@@ -450,18 +453,44 @@ function gerar() {
     destrava, melhores: 20,
   };
   gerado = Grade.combinar(ds, op);
-  // Nada cabe e toda obrigatória tem turma: é choque entre obrigatórias.
-  // Testa tornar cada uma opcional, para dizer quais destravam alguma grade.
-  gerado.liberam = [];
-  if (!gerado.total && !(gerado.semTurma || []).some(x => x.obrigatoria))
-    ds.forEach(d => {
-      if (!d.obrigatoria) return;
-      const outra = ds.map(x => x === d ? Object.assign({}, x, { obrigatoria: false }) : x);
-      if (Grade.combinar(outra, Object.assign({}, op, { melhores: 1, limite: 20000 })).total) gerado.liberam.push(d.codigo);
-    });
+  gerado.liberam = []; gerado.choques = []; gerado.relaxar = [];
+  if (!gerado.total) diagnosticar(ds, op);
   const j = gerado.combinacoes.findIndex(c => assinatura(c) === antes);
   iGerado = j >= 0 ? j : 0;
 }
+// Nenhuma grade com todas as obrigatórias: diz por quê e mostra as melhores
+// grades com o máximo de disciplinas que cabe (todas tratadas como opcionais).
+function diagnosticar(ds, op) {
+  const rapido = o => Grade.combinar(ds, Object.assign({}, o, { melhores: 1, limite: 20000 })).total > 0;
+  const obrig = ds.filter(d => d.obrigatoria);
+  // pares de obrigatórias que nunca cabem juntas
+  gerado.choques = Grade.choquesFixos(obrig, op);
+  // tornar uma obrigatória opcional resolve?
+  if (!(gerado.semTurma || []).some(x => x.obrigatoria))
+    obrig.forEach(d => {
+      const outra = ds.map(x => x === d ? Object.assign({}, x, { obrigatoria: false }) : x);
+      if (Grade.combinar(outra, Object.assign({}, op, { melhores: 1, limite: 20000 })).total) gerado.liberam.push(d.codigo);
+    });
+  // desligar uma restrição resolve?
+  const r = estado.restricoes;
+  [[op.creditos, 'a faixa de créditos', { creditos: null }],
+   [op.turnos.length, 'os turnos', { turnos: [] }],
+   [op.diasLivres.length, 'os dias livres', { diasLivres: [] }],
+   [op.maxAulasDia, 'o máximo de aulas por dia', { maxAulasDia: 0 }],
+   [op.soComVaga, '"só turmas com vaga"', { soComVaga: false }],
+   [r.soMeuCurso, '"só turmas do meu curso"', { outrosCursos: true }],
+   [op.bloqueados.length, 'os horários riscados', { bloqueados: [] }],
+  ].forEach(([ativa, nome, troca]) => { if (ativa && rapido(Object.assign({}, op, troca))) gerado.relaxar.push(nome); });
+  // as melhores grades parciais
+  const soltas = ds.map(d => Object.assign({}, d, { obrigatoria: false }));
+  const parcial = Grade.combinar(soltas, Object.assign({}, op, { maximo: true, creditos: null }));
+  if (parcial.combinacoes.length && parcial.combinacoes[0].escolha.length) {
+    gerado.combinacoes = parcial.combinacoes;
+    gerado.parcial = parcial.total;
+    gerado.cortado = parcial.cortado;
+  }
+}
+function textoChoque(x) { return `${x.a} e ${x.b} têm aula no mesmo horário${x.casa !== undefined ? ' (' + Grade.rotuloCasa(x.casa) + ')' : ''} em todas as turmas`; }
 const ativo = () => estado.modo === 'gerar' ? gerado : combos;
 const indice = () => estado.modo === 'gerar' ? iGerado : plano().combinacao;
 const atual = () => ativo().combinacoes[indice()] || null;
@@ -513,15 +542,21 @@ function desenharGeradas() {
   topo.innerHTML = ''; cards.innerHTML = '';
   if (!plano().disciplinas.length) { topo.append('Escolha as disciplinas na lista (ou volte ao modo Montar e use as sugeridas).'); return; }
   const g = gerado;
-  if (!g.combinacoes.length) {
-    topo.append(el('span', { class: 'ger-aviso' }, 'Nenhuma grade cabe: ' + (g.liberam && g.liberam.length
-      ? `as obrigatórias chocam entre si. Tornando opcional uma destas, já há grade: ${g.liberam.join(', ')}.`
-      : (g.motivo || 'afrouxe as restrições.'))));
-    (g.semTurma || []).forEach(s => topo.append(el('span', {}, `${s.codigo}: ${Object.entries(s.porque).map(([k, v]) => `${v} ${k}`).join(', ')}.`)));
-    return;
+  if (!g.total) {
+    const box = el('div', { class: 'ger-diag' }, el('strong', {}, 'Não há grade com todas as obrigatórias.'));
+    const itens = [];
+    (g.choques || []).forEach(x => itens.push(textoChoque(x) + '.'));
+    (g.semTurma || []).filter(s => s.obrigatoria).forEach(s => itens.push(`${s.codigo}: nenhuma turma serve (${Object.entries(s.porque).map(([k, v]) => `${v} ${k}`).join(', ')}).`));
+    if (g.liberam && g.liberam.length) itens.push(`Marcando como opcional (○) uma destas, já há grade: ${g.liberam.join(', ')}.`);
+    if (g.relaxar && g.relaxar.length) itens.push(`Desligando ${g.relaxar.join(' ou ')}, já há grade.`);
+    if (!itens.length) itens.push(g.motivo || 'Afrouxe as restrições.');
+    box.append(el('ul', {}, itens.map(t => el('li', {}, t))));
+    if (g.combinacoes.length) box.append(el('span', {}, 'Abaixo, as melhores grades com o máximo de disciplinas que cabe.'));
+    topo.append(box);
+    if (!g.combinacoes.length) return;
   }
-  topo.append(el('strong', {}, `${g.total}${g.cortado ? '+' : ''} grade${g.total === 1 ? '' : 's'}`),
-    g.combinacoes.length < g.total ? ' · as melhores' : '',
+  topo.append(el('strong', {}, g.total ? `${g.total}${g.cortado ? '+' : ''} grade${g.total === 1 ? '' : 's'}` : `${g.parcial}${g.cortado ? '+' : ''} grade${g.parcial === 1 ? '' : 's'} parcia${g.parcial === 1 ? 'l' : 'is'}`),
+    g.combinacoes.length < (g.total || g.parcial) ? ' · as melhores' : '',
     g.cortado ? el('span', { class: 'ger-aviso', title: 'A busca parou em 200 mil tentativas. Desmarque turmas ou aperte as restrições para garantir as melhores.' }, ' · busca parcial') : '');
   const corPor = {};
   plano().disciplinas.forEach(p => { corPor[p.codigo] = corDe(p).f; });
@@ -624,7 +659,10 @@ function desenharEscolhidas() {
     if (fora.has(d.codigo)) {
       const s = semTurma[d.codigo];
       const porque = s ? Object.keys(s.porque).join(', ') : '';
-      li.append(el('div', { class: 'aviso' }, s ? `Nenhuma turma serve${porque ? ' (' + porque + ')' : ''}.` : (estado.modo === 'gerar' ? 'Fica fora desta sugestão.' : 'Não cabe nesta combinação: choca com as outras.')));
+      const ch = estado.modo === 'gerar' ? (gerado.choques || []).find(x => x.a === d.codigo || x.b === d.codigo) : null;
+      li.append(el('div', { class: 'aviso' }, s ? `Nenhuma turma serve${porque ? ' (' + porque + ')' : ''}.`
+        : ch ? `Choca com ${ch.a === d.codigo ? ch.b : ch.a}${ch.casa !== undefined ? ' (' + Grade.rotuloCasa(ch.casa) + ')' : ''} em todas as turmas.`
+        : (estado.modo === 'gerar' ? 'Fica fora desta sugestão.' : 'Não cabe nesta combinação: choca com as outras.')));
     }
     if (aberta) li.append(listaTurmas(p, d, naGrade));
     ul.append(li);

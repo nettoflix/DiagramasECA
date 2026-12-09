@@ -158,6 +158,17 @@ teste('professor a evitar e destrava pesam na nota', () => {
   assert.deepStrictEqual(Grade.destrava(cur, { D: true }), { A: 2, B: 1, C: 0, D: 0 });
 });
 
+teste('choques fixos: pares que nunca cabem juntos, com o horário', () => {
+  const ds = [
+    disc('AAA1111', [turma('A1', ['4.1010-2 / X-1']), turma('A2', ['4.1010-2 / X-2', '6.1010-2 / X-2'])]),
+    disc('BBB2222', [turma('B1', ['4.1010-2 / X-3'])]),
+    disc('CCC3333', [turma('C1', ['4.1010-2 / X-1']), turma('C2', ['2.0730-2 / X-1'])]),
+  ];
+  const ch = Grade.choquesFixos(ds, {});
+  assert.deepStrictEqual(ch.map(x => x.a + '-' + x.b), ['AAA1111-BBB2222']);  // C tem uma turma livre (C2)
+  assert.strictEqual(Grade.rotuloCasa(ch[0].casa), 'Qua 10:10');
+});
+
 teste('limite de tentativas corta a busca e avisa', () => {
   const ds = [];
   for (let i = 0; i < 8; i++) ds.push(disc('D' + i, [0, 1, 2, 3, 4].map(j => turma('T' + j, [`${2 + j}.0730-1 / X-1`])), false));

@@ -270,6 +270,29 @@ var Grade = (function () {
     return res;
   }
 
+  // "Qua 10:10" de uma casa.
+  function rotuloCasa(c) {
+    var h = HORARIOS[horaDe(c)];
+    return DIAS[diaDe(c)] + ' ' + h.slice(0, 2) + ':' + h.slice(2);
+  }
+
+  /* Pares de disciplinas que nunca cabem juntas: toda turma de uma (das que
+   * passam nas restrições) choca com toda turma da outra.
+   * -> [{a, b, casa}] (casa = um horário em comum, para dizer onde chocam) */
+  function choquesFixos(escolhidas, op) {
+    var its = escolhidas.map(function (d) {
+      return { codigo: d.codigo, grupos: grupos(d.turmas.filter(function (t) { return !turmaServe(t, op); })) };
+    }).filter(function (x) { return x.grupos.length; });
+    var out = [];
+    for (var i = 0; i < its.length; i++) for (var j = i + 1; j < its.length; j++) {
+      var sempre = its[i].grupos.every(function (ga) { return its[j].grupos.every(function (gb) { return conflito(ga, gb); }); });
+      if (!sempre) continue;
+      var a = its[i].grupos[0].casas, b = its[j].grupos[0].casas;
+      out.push({ a: its[i].codigo, b: its[j].codigo, casa: a.filter(function (c) { return b.indexOf(c) >= 0; })[0] });
+    }
+    return out;
+  }
+
   /* Destrava: para cada disciplina, quantas outras do currículo dependem dela
    * (direta ou indiretamente) e ainda não foram feitas.
    * curriculo: {disciplinas: [{id, codigo, pre: [id]}]} (formato de web/curriculo.js) */
@@ -301,7 +324,7 @@ var Grade = (function () {
     lerHorario: lerHorario, lerMarcas: lerMarcas, lerTurma: lerTurma, lerTurmas: lerTurmas,
     casa: casa, diaDe: diaDe, horaDe: horaDe, semAcento: semAcento, buscar: buscar,
     conflito: conflito, grupos: grupos, turmaServe: turmaServe, medir: medir, pontuar: pontuar,
-    combinar: combinar, destrava: destrava,
+    combinar: combinar, destrava: destrava, choquesFixos: choquesFixos, rotuloCasa: rotuloCasa,
   };
 })();
 
