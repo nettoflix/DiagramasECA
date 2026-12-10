@@ -1,5 +1,6 @@
 """Leitor de files/disciplinas.txt (formato descrito no cabeçalho do arquivo),
-o mesmo que Widget::carregarDisciplinas() lê no app Qt.
+com as mesmas regras de Curriculo.ler() (web/curriculo.js). Usado por
+web/gerar_dados.py.
 
     from disciplinas import ler_disciplinas, ler_grupos
     for d in ler_disciplinas():
@@ -13,7 +14,7 @@ import re
 
 ARQUIVO = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'files', 'disciplinas.txt')
 # cores dos grupos declarados sem "cor:", pela ordem de declaração (a mesma
-# paleta de widget.cpp e web/curriculo.js)
+# paleta de web/curriculo.js)
 PALETA = ['#b9a5e6', '#76c9bd', '#f3b75c', '#e79b87', '#efdb6c', '#9dc0e7',
           '#a8d08d', '#f2a7c3', '#c9b79c', '#8fd3e8', '#d9a3e0', '#b5c46e']
 

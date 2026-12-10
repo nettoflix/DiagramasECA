@@ -23,8 +23,9 @@ carregado pelo botão).
 | `classificador.js` | Transforma o que `historico.js` leu numa proposta de progresso (caixas, optativas, não reconhecidas) e a soma ao progresso atual. Usado pelo *Importar do PDF…*. Testado por `../.github/testar_classificador.js`. |
 | `grade.html` | Página de montar a grade de horários, como o MatrUFSC: busca, abas "Posso pegar" e "Minha grade", disciplinas com cor, turmas com vagas e professores, grade semanal, combinações (‹ ›), vários planos e horários riscados ("não posso"). Modo **Gerar**: restrições (créditos, turnos, dias livres, máximo de aulas por dia, só com vaga, só turmas do meu curso), disciplina obrigatória ou opcional, preferências (destrava mais, evitar professor) e as 20 melhores grades com miniatura e o porquê; "Usar num plano novo" guarda a escolhida. Sugere as disciplinas disponíveis no fluxograma (lidas de `fluxograma-eca:para-grade:v1`, que `index.html` grava a cada mudança) e as optativas do rol que têm turma. Salva em `fluxograma-eca:grade:v1:<semestre>_<campus>`. |
 | `grade.js` | Montagem da grade de horários (página `grade.html`): lê as turmas de `../files/turmas/`, acha conflitos, combina as turmas e dá nota a cada grade. Testado por `../.github/testar_grade.js`. Plano em `../docs/plano_grade.md`. |
-| `curriculo.js` | Lê e escreve um `disciplinas.txt` (inclusive o rol de optativas e as equivalências), monta a grade como o app Qt e chama o roteador. Testado por `../.github/testar_curriculo.js`. |
-| `roteador.js` | Calcula as linhas entre as disciplinas. É o mesmo arquivo usado pelo app Qt. |
+| `curriculo.js` | Lê e escreve um `disciplinas.txt` (inclusive o rol de optativas e as equivalências), monta a grade (a mesma geometria do app Qt original) e chama o roteador. Testado por `../.github/testar_curriculo.js`. |
+| `roteador.js` | Calcula as linhas entre as disciplinas (também no Node, por `gerar_linhas.js`). |
+| `gerar_linhas.js` | Calcula as linhas do currículo padrão e grava `../files/linhas.json` (Node). |
 | `gerar_dados.py` | Embute os dados padrão (e o texto de `disciplinas.txt`, para o editor) em `index.html`. |
 
 ## O que faz
@@ -187,13 +188,14 @@ Para trocar o currículo oficial, baixe o `.txt`, substitua
 `../files/disciplinas.txt` e siga "Atualizar o currículo" no README
 principal.
 
-Para que as linhas saiam idênticas às do app Qt, `curriculo.js` reproduz o
-leitor de `widget.cpp` e a geometria do `QGridLayout`: margens de 9 px,
+`curriculo.js` reproduz o leitor e a geometria do `QGridLayout` do app Qt
+original (branch `app-qt`), para as posições e as linhas saírem iguais às
+dele: margens de 9 px,
 colunas de 300 px com 10 px entre elas, título de 200 px, linhas de 159 px
 com 6 px entre elas, e colunas e linhas vazias sem ocupar espaço. Também
 passa ao roteador as mesmas opções que o app (60 mil iterações, sementes 1, 2 e 3).
 O roteador usa um gerador aleatório com semente, então o resultado é o
-mesmo no navegador e no Qt. Ao mudar o método em `roteador.js`, mude
+mesmo no navegador, no Node (`gerar_linhas.js`) e no Qt. Ao mudar o método em `roteador.js`, mude
 também `versao` no fim dele, para a página descartar as linhas guardadas.
 
 ## Rol de optativas e equivalências
@@ -231,9 +233,9 @@ DAS5948 = EAS5948
 - `Curriculo.ler()` devolve `optativas: {prof: [...], livre: [...]}` e
   `equivalencias: [{de, para}]` (com `para` já trocado pelo id da caixa,
   quando é uma caixa). `Curriculo.gerar()` repassa os dois em `dados`.
-- **Só a versão web lê essas seções.** O app Qt (`widget.cpp`) e
-  `disciplinas.py` não as conhecem, então elas **não podem ir em
-  `../files/disciplinas.txt`**, que o app abre. Ficam só nos arquivos de
+- **Só a versão web lê essas seções.** `disciplinas.py` (usado por
+  `gerar_dados.py`) e o app Qt do branch `app-qt` não as conhecem, então
+  elas **não podem ir em `../files/disciplinas.txt`**. Ficam só nos arquivos de
   `../files/curriculos/`.
 - Erros apontados (pelo editor, pelo *Carregar currículo…* e pela
   verificação do GitHub Actions): código fora do padrão, optativa repetida,
@@ -526,25 +528,27 @@ Florianópolis), com a etiqueta "pós".
 
 ## Atualizar os dados padrão
 
-Os dados embutidos vêm das mesmas fontes do app Qt:
+Os dados embutidos vêm de:
 
 | Fonte | Conteúdo |
 |---|---|
 | `../files/disciplinas.txt` | disciplinas, pré-requisitos, horas-aula e grupos |
-| `../files/linhas.json` | posição de cada caixa e linhas (calculadas por `roteador.js`) |
+| `../files/linhas.json` | posição de cada caixa e linhas (calculadas por `gerar_linhas.js`, com `roteador.js`) |
 
-Depois de mudar o currículo ou as linhas:
+Depois de mudar o currículo (da raiz do repositório):
 
 ```bash
-python3 gerar_dados.py
+node web/gerar_linhas.js    # só recalcula se as posições, os pré-requisitos ou o roteador mudaram
+python3 web/gerar_dados.py
 ```
 
 O script reescreve o bloco entre `/*DADOS-INICIO*/` e `/*DADOS-FIM*/` em
 `index.html` e confere que existe exatamente uma linha por pré-requisito.
-Se as posições ou os pré-requisitos mudarem, abra o app Qt uma vez antes,
-para ele atualizar `../files/linhas.json`. O script avisa se esse arquivo
-estiver desatualizado.
+Se `../files/linhas.json` estiver desatualizado (posições ou
+pré-requisitos mudaram e `gerar_linhas.js` não rodou), o script avisa e
+para. `gerar_linhas.js --forcar` recalcula mesmo sem mudança; o resultado
+é sempre o mesmo, byte a byte, ao que o app Qt gravava.
 
-As coordenadas da página são as mesmas do container do app Qt, sem
-conversão: o `<svg>` usa esse sistema, e o zoom só muda o `viewBox`, a
-"câmera". É a mesma ideia da `QGraphicsView` no app desktop.
+As coordenadas da página são as mesmas da grade de `curriculo.js` (as do
+container do app Qt original), sem conversão: o `<svg>` usa esse sistema,
+e o zoom só muda o `viewBox`, a "câmera".

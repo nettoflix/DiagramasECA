@@ -138,8 +138,9 @@ currículo…* abre o arquivo no seu navegador.
 
 ## Como o projeto está organizado
 
-O repositório tem duas versões do mesmo fluxograma, que usam os mesmos
-dados:
+Este branch (`master`) tem só a versão web e o que ela usa. O aplicativo
+desktop original, em Qt 5 (C++), fica no branch
+[`app-qt`](https://github.com/nettoflix/DiagramasECA/tree/app-qt).
 
 | Pasta / arquivo | O que é |
 |---|---|
@@ -148,23 +149,20 @@ dados:
 | `.github/` | Formulário de issue para mandar um currículo e a verificação automática (`verificar_curriculos.js` e os testes `testar_curriculo.js`, `testar_enfases.js`, `testar_historico.js`, `testar_classificador.js` e `testar_progresso.js`, com textos anonimizados em `dados_teste/`, rodados pelo GitHub Actions a cada push que mexe nos currículos). |
 | `files/enfases/` | As ênfases de cada curso (`eca.txt`, gerado da planilha do curso) e `lista.txt`, que diz para quais currículos a gaveta de ênfases aparece. Formato em [`web/README.md`](web/README.md#ênfases). |
 | `ferramentas/` | Scripts para quem mantém os dados: `extrair_curriculo.py` (rol de optativas e equivalências a partir do PDF do currículo no CAGR) e `extrair_enfases.py` (ênfases a partir da planilha do curso). Veja [`ferramentas/README.md`](ferramentas/README.md). |
-| `*.cpp`, `*.h`, `Diagramas2.pro` | **Aplicativo desktop** em Qt 5 (C++), a versão original. |
-| `files/disciplinas.txt` | **Fonte única dos dados do curso**, organizada por fase: disciplinas, posição na grade, pré-requisitos, horas-aula e grupos. O formato está descrito no cabeçalho do próprio arquivo. O app lê o arquivo ao abrir, e `disciplinas.py` o lê para os scripts Python. |
-| `web/roteador.js` | **Roteador das linhas** entre as disciplinas (roteamento ortogonal otimizado por simulated annealing). É o mesmo arquivo na versão web e no app Qt, que o executa com o `QJSEngine`. |
-| `files/linhas.json` | Cache das linhas calculadas, junto com a entrada que as gerou (posições e pré-requisitos). O app recalcula sozinho quando algo muda. |
-| `files/saved.txt` | Progresso salvo pelo app desktop (as linhas gravadas nele não são mais lidas). |
-| `gerador_linhas/` | Versão original do gerador de linhas, em Python, com a explicação detalhada do método. Veja [`gerador_linhas/README.md`](gerador_linhas/README.md). |
+| `files/disciplinas.txt` | **Currículo padrão** (ECA 2024), embutido em `web/index.html`, organizado por fase: disciplinas, posição na grade, pré-requisitos, horas-aula e grupos. O formato está descrito no cabeçalho do próprio arquivo; `disciplinas.py` o lê para `web/gerar_dados.py`. |
+| `web/roteador.js` | **Roteador das linhas** entre as disciplinas (roteamento ortogonal otimizado por simulated annealing). A explicação do método e a versão original em Python estão em `gerador_linhas/`, no branch [`app-qt`](https://github.com/nettoflix/DiagramasECA/tree/app-qt/gerador_linhas). |
+| `files/linhas.json` | Linhas do currículo padrão, calculadas por `web/gerar_linhas.js`, junto com a entrada que as gerou (posições e pré-requisitos), para saber quando recalcular. |
 | `docs/` | Imagens deste README e o [plano de trabalho](docs/plano_importacao.md) das funções novas (já feitas): lista de optativas, ênfases do curso, importação do histórico (CAGR) e da declaração da pós (CAPG), e de onde vem cada dado. |
 
 ### Fluxo de dados
 
 ```
-files/disciplinas.txt ──► app Qt: monta a grade ──► web/roteador.js ──► files/linhas.json
-         │                                                                  │
-         └────────────────────►  web/gerar_dados.py  ◄──────────────────────┘
-                                         │
-                                         ▼
-                                  web/index.html
+files/disciplinas.txt ──► web/gerar_linhas.js (curriculo.js + roteador.js) ──► files/linhas.json
+         │                                                                            │
+         └─────────────────────────►  web/gerar_dados.py  ◄────────────────────────────┘
+                                              │
+                                              ▼
+                                       web/index.html
 ```
 
 ### Próximos passos
@@ -178,14 +176,16 @@ atalho discreto, com revisão antes de aplicar.
 
 Quando mudar algum pré-requisito, disciplina, carga horária ou grupo:
 
-1. Edite `files/disciplinas.txt` (não precisa recompilar: o app lê o
-   arquivo da pasta `files/` ao lado do executável). Quem não quiser
-   mexer no texto pode usar *Editar currículo* na versão web e substituir
-   o arquivo pelo `.txt` baixado.
-2. Abra o app. Se as posições ou os pré-requisitos mudaram, ele recalcula
-   as linhas em segundo plano (cerca de 10 s; aparece "Calculando as
-   linhas…" na barra) e atualiza `files/linhas.json`. Nas próximas
-   aberturas as linhas vêm do cache.
+1. Edite `files/disciplinas.txt`. Quem não quiser mexer no texto pode
+   usar *Editar currículo* na versão web e substituir o arquivo pelo
+   `.txt` baixado.
+2. Recalcule as linhas, se as posições ou os pré-requisitos mudaram
+   (uns 10 s; se nada mudou, o script avisa e não faz nada):
+
+   ```bash
+   node web/gerar_linhas.js
+   ```
+
 3. Regere os dados da versão web:
 
    ```bash
@@ -195,7 +195,8 @@ Quando mudar algum pré-requisito, disciplina, carga horária ou grupo:
 4. Faça commit (inclusive de `files/linhas.json`) e push. O GitHub Pages publica o novo `web/index.html`.
 
 Se só mudou carga horária, nome ou grupo, as linhas continuam valendo e
-basta o passo 3.
+basta o passo 3 (o passo 2 também não estraga nada: ele só recalcula
+quando precisa).
 
 Na versão web, o ECA 2024 da lista vem de
 `files/curriculos/engenharia_de_controle_e_automacao_20241.txt`: mantenha-o
@@ -212,35 +213,15 @@ as equivalências de códigos (seções `[Optativas Profissionalizantes]`,
 `[Optativas Livres]` e `[Equivalências]`, só da versão web). Para gerá-los
 do PDF do CAGR, use `ferramentas/extrair_curriculo.py`: veja
 [`ferramentas/README.md`](ferramentas/README.md). Essas seções não vão em
-`files/disciplinas.txt`, porque o app Qt não as lê.
+`files/disciplinas.txt`, porque `disciplinas.py` (e o app Qt do branch
+`app-qt`) não as lê.
 
 ## Aplicativo desktop (Qt)
 
-Requer Qt 5 (testado com Qt 5.9.6, módulos `qml` e `concurrent`) e um
-compilador C++.
-
-```bash
-qmake Diagramas2.pro
-make
-./Diagramas2
-```
-
-O app lê `files/disciplinas.txt` e `files/linhas.json` e grava
-`files/saved.txt`, todos na pasta `files/` ao lado do executável.
-
-Controles:
-- **Tecla `1`:** salva o progresso.
-- **Tecla `2`:** recarrega.
-- **Zoom:** barra de ferramentas, Ctrl+roda do mouse, Ctrl+0, Ctrl+= e Ctrl+−.
-- **Mover:** arrastar com o botão do meio.
-
-Há também um modo de edição manual de linhas, usado antes do gerador
-automático:
-- **Shift** (apertar e soltar) liga e desliga o modo.
-- Clique na disciplina de origem e depois nos pontos da linha.
-- **H** ou **V** seguradas travam o segmento na horizontal ou na vertical.
-- **`+`** e **`-`** trocam de linha.
-- **C** apaga todas as linhas.
+A versão original do fluxograma, um aplicativo desktop em Qt 5 (C++),
+fica no branch [`app-qt`](https://github.com/nettoflix/DiagramasECA/tree/app-qt),
+com as instruções de compilação. Ela não recebe as funções novas da versão
+web (lista de optativas, ênfases, importação do histórico...).
 
 ## Créditos
 

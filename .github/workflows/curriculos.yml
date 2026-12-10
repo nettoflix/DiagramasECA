@@ -2,9 +2,9 @@ name: Conferir currículos
 
 on:
   push:
-    paths: ['files/curriculos/**', 'files/disciplinas.txt', 'web/curriculo.js', '.github/verificar_curriculos.js', '.github/testar_curriculo.js', 'files/enfases/**', 'web/enfases.js', '.github/testar_enfases.js', 'web/historico.js', '.github/testar_historico.js', '.github/dados_teste/**', 'web/classificador.js', '.github/testar_classificador.js', 'web/progresso.js', '.github/testar_progresso.js', 'web/grade.js', '.github/testar_grade.js', 'files/turmas/**']
+    paths: ['files/curriculos/**', 'files/disciplinas.txt', 'web/curriculo.js', '.github/verificar_curriculos.js', '.github/testar_curriculo.js', 'files/enfases/**', 'web/enfases.js', '.github/testar_enfases.js', 'web/historico.js', '.github/testar_historico.js', '.github/dados_teste/**', 'web/classificador.js', '.github/testar_classificador.js', 'web/progresso.js', '.github/testar_progresso.js', 'web/grade.js', '.github/testar_grade.js', 'files/turmas/**', 'files/linhas.json', 'web/roteador.js', 'web/gerar_linhas.js', 'web/gerar_dados.py', 'disciplinas.py', 'web/index.html']
   pull_request:
-    paths: ['files/curriculos/**', 'files/disciplinas.txt', 'web/curriculo.js', '.github/verificar_curriculos.js', '.github/testar_curriculo.js', 'files/enfases/**', 'web/enfases.js', '.github/testar_enfases.js', 'web/historico.js', '.github/testar_historico.js', '.github/dados_teste/**', 'web/classificador.js', '.github/testar_classificador.js', 'web/progresso.js', '.github/testar_progresso.js', 'web/grade.js', '.github/testar_grade.js', 'files/turmas/**']
+    paths: ['files/curriculos/**', 'files/disciplinas.txt', 'web/curriculo.js', '.github/verificar_curriculos.js', '.github/testar_curriculo.js', 'files/enfases/**', 'web/enfases.js', '.github/testar_enfases.js', 'web/historico.js', '.github/testar_historico.js', '.github/dados_teste/**', 'web/classificador.js', '.github/testar_classificador.js', 'web/progresso.js', '.github/testar_progresso.js', 'web/grade.js', '.github/testar_grade.js', 'files/turmas/**', 'files/linhas.json', 'web/roteador.js', 'web/gerar_linhas.js', 'web/gerar_dados.py', 'disciplinas.py', 'web/index.html']
   workflow_dispatch:
 
 jobs:
@@ -22,3 +22,12 @@ jobs:
       - run: node .github/testar_classificador.js
       - run: node .github/testar_progresso.js
       - run: node .github/testar_grade.js
+      - name: Linhas e dados embutidos em dia
+        run: |
+          # recalcula só se files/disciplinas.txt ou o roteador mudaram; se mudou algo, falta commitar
+          node web/gerar_linhas.js
+          python3 web/gerar_dados.py
+          git diff --exit-code files/linhas.json web/index.html || {
+            echo "::error::files/linhas.json ou web/index.html desatualizados: rode 'node web/gerar_linhas.js && python3 web/gerar_dados.py' e faça commit."
+            exit 1
+          }

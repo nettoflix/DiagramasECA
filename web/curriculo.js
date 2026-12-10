@@ -3,7 +3,8 @@
  * formato que web/gerar_dados.py embute em index.html), com as linhas
  * calculadas por roteador.js.
  *
- * Reproduz o que o app Qt faz, para que as linhas saiam idênticas às dele:
+ * Reproduz o que o app Qt (branch app-qt) faz, para que as linhas saiam
+ * idênticas às dele:
  *   - o leitor segue as regras de Widget::carregarDisciplinas() (widget.cpp);
  *   - a grade segue o QGridLayout do app: margens de 9 px, colunas de 300 px
  *     (largura do título da fase) com 10 px entre elas, título com 200 px de

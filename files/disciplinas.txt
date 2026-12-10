@@ -1,6 +1,6 @@
 # Disciplinas do curso (currículo 20241, conferido com curriculoECA.PDF).
-# Fonte única dos dados: o app Qt lê este arquivo ao abrir, e os scripts
-# web/gerar_dados.py e gerador_linhas/route.py também.
+# É o currículo padrão da versão web: web/gerar_linhas.js calcula as linhas
+# dele e web/gerar_dados.py o embute em web/index.html.
 #
 # Formato
 #   [Fase N]   abre a fase N (vira a coluna N do fluxograma). Cada linha
@@ -10,13 +10,13 @@
 #
 #   CÓDIGO     identificador único (usado em "pre:" e no progresso salvo da
 #              versão web; mudar um código apaga o progresso dela ali).
-#   Nome       texto da caixa; também é a chave das linhas em files/saved.txt.
+#   Nome       texto da caixa.
 #   Campos (em qualquer ordem):
 #     ha: 72          horas-aula (obrigatório)
 #     linha: 3        linha da grade dentro da fase (1 = logo abaixo do título).
 #                     Sem "linha:", vai para a linha seguinte à da disciplina
-#                     anterior da mesma fase. As posições precisam bater com
-#                     as linhas desenhadas em files/saved.txt.
+#                     anterior da mesma fase. Mudou posição ou pré-requisito:
+#                     rode node web/gerar_linhas.js para recalcular as linhas.
 #     pre: A, B       pré-requisitos (códigos, separados por vírgula)
 #     grupos: a, b    grupos temáticos, declarados em [Grupos] (dois ou mais =
 #                     caixa dividida em faixas diagonais)

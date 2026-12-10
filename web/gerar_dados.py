@@ -2,14 +2,14 @@
 """Gera os dados da versão web (disciplinas, pré-requisitos e linhas) e os
 embute em web/index.html, entre os marcadores DADOS-INICIO / DADOS-FIM.
 
-Fontes (as mesmas do app Qt):
+Fontes:
   - ../files/disciplinas.txt                   disciplinas, pré-requisitos, horas e grupos
                                                (e o texto inteiro, para o editor)
   - ../files/linhas.json                       posição de cada caixa e as linhas,
-                                               calculadas por web/roteador.js (o app
-                                               Qt gera/atualiza este arquivo ao abrir)
+                                               calculadas por web/roteador.js
+                                               (gere/atualize com: node web/gerar_linhas.js)
 
-Uso:  python3 gerar_dados.py
+Uso:  node web/gerar_linhas.js && python3 web/gerar_dados.py
 """
 import json
 import os
@@ -35,7 +35,7 @@ geo = {var: dict(col=g['coluna'], x=g['x'], y=g['y'], w=g['w'], h=g['h'])
 esperado = {(s, t) for t, ss in prereq.items() for s in ss}
 if set(geo) != set(var2name) or {tuple(a) for a in cache['entrada']['arestas']} != esperado:
     raise SystemExit('files/linhas.json está desatualizado em relação a files/disciplinas.txt: '
-                     'abra o app Qt uma vez para recalcular as linhas')
+                     'rode "node web/gerar_linhas.js" para recalcular as linhas')
 
 def codigo(var):
     """MTM_3110 -> MTM3110; o que não tem cara de código (ex.: OPT_PROF8, as
@@ -52,7 +52,7 @@ for var, name in var2name.items():
         'nome': name,
         'fase': g['col'] + 1,
         'x': g['x'],
-        'y': g['y'] + 50,          # topo da caixa visível (margin-top: 50px no Qt)
+        'y': g['y'] + 50,          # topo da caixa visível (margemTopo de curriculo.js)
         'pre': prereq.get(var, []),
         'ha': horas[var][0],
         'ob': horas[var][1],
@@ -68,7 +68,7 @@ obtido = {(l['de'], l['para']) for l in linhas}
 if esperado != obtido or len(linhas) != len(esperado):
     raise SystemExit(f'linhas não batem com os pré-requisitos: faltam {esperado - obtido}, sobram {obtido - esperado}')
 
-# tamanho do container Qt: colunas de 300 px (título da fase) e margem de 9 px
+# tamanho da grade (a de curriculo.js): colunas de 300 px (título da fase) e margem de 9 px
 largura = max(g['x'] for g in geo.values()) + 300 + 9
 altura = max(g['y'] + g['h'] for g in geo.values()) + 9
 # texto: o disciplinas.txt original, para o editor (editor.html) abrir o

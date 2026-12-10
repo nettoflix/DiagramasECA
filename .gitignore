@@ -1,0 +1,12 @@
+# O app desktop em Qt fica no branch app-qt; o master tem só a versão web.
+# Restos de uma compilação do app, se alguém trocar de branch depois de compilar:
+*.o
+moc_*
+ui_*.h
+qrc_*.cpp
+Makefile
+.qmake.stash
+Diagramas2
+*.pro.user*
+
+__pycache__/
