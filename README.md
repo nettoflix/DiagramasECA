@@ -1,5 +1,12 @@
 # Fluxograma de Currículos
 
+> **Branch `app-qt`:** guarda o aplicativo desktop em Qt 5 (C++), a versão
+> original do fluxograma, com tudo o que ele usa (`files/`,
+> `web/roteador.js`, `disciplinas.py`, `gerador_linhas/`). Ele não recebe
+> mais as novidades. A versão web é mantida no branch
+> [`master`](https://github.com/nettoflix/DiagramasECA/tree/master);
+> compilar e usar o app: veja [Aplicativo desktop (Qt)](#aplicativo-desktop-qt).
+
 Fluxograma interativo dos currículos dos cursos de graduação da UFSC. A
 lista *Currículo*, no topo da página, traz os cursos disponíveis; o padrão
 é **Engenharia de Controle e Automação** (currículo 20241). Você marca as
