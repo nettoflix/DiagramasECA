@@ -1,0 +1,52 @@
+# Lê o horário da PósAutomação (PDFs do site do programa) e grava as turmas
+# da pós em files/turmas/pos/<semestre>.json. Só roda à mão (o horário da
+# pós muda pouco): aba Actions > turmas-pos > Run workflow.
+# Se a leitura do PDF não passar na conferência, o job falha e nada muda.
+name: turmas-pos
+on:
+  workflow_dispatch:
+    inputs:
+      semestre:
+        description: 'Semestre (ex.: 20271). Vazio = o mais novo publicado.'
+        required: false
+        default: ''
+permissions:
+  contents: write
+concurrency:
+  group: turmas
+  cancel-in-progress: false
+jobs:
+  ler:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Instalar o leitor de PDF
+        run: pip install pdfplumber==0.11.*
+      - name: Ler os PDFs da PósAutomação
+        env:
+          SEMESTRE: ${{ inputs.semestre }}
+        run: |
+          if [ -n "$SEMESTRE" ] && ! echo "$SEMESTRE" | grep -Eq '^[0-9]{5}$'; then
+            echo "Semestre inválido: $SEMESTRE"; exit 1
+          fi
+          python ferramentas/baixar_pos.py $SEMESTRE
+      - name: Conferir o arquivo
+        run: node .github/testar_grade.js
+      - name: Commit se mudou
+        run: |
+          git add files/turmas/pos
+          if git diff --cached --quiet; then
+            echo "Nenhuma turma da pós mudou."
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898341+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Turmas da pós atualizadas pelo horário da PósAutomação ($(date -u -d '-3 hours' '+%d/%m/%Y'))"
+          git push

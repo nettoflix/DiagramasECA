@@ -21,6 +21,8 @@ carregado pelo botão).
 | `historico.js` | Lê o texto do histórico do CAGR e da declaração do CAPG (pós) e devolve as disciplinas com nota, situação e semestre. Usado pelo *Importar do PDF…*. Testado por `../.github/testar_historico.js`. |
 | `progresso.js` | Contas das optativas: distribui a lista de optativas cursadas pelas caixas de optativa (`horasOptativas`) e calcula o progresso de uma ênfase (`progressoEnfase`). Testado por `../.github/testar_progresso.js`. |
 | `classificador.js` | Transforma o que `historico.js` leu numa proposta de progresso (caixas, optativas, não reconhecidas) e a soma ao progresso atual. Usado pelo *Importar do PDF…*. Testado por `../.github/testar_classificador.js`. |
+| `grade.html` | Página de montar a grade de horários, como o MatrUFSC: busca, abas "Posso pegar" e "Minha grade", disciplinas com cor, turmas com vagas e professores, grade semanal, combinações (‹ ›), vários planos e horários riscados ("não posso"). Modo **Gerar**: restrições (créditos, turnos, dias livres, máximo de aulas por dia, só com vaga, só turmas do meu curso), disciplina obrigatória ou opcional, preferências (destrava mais, evitar professor) e as 20 melhores grades com miniatura e o porquê; "Usar num plano novo" guarda a escolhida. Sugere as disciplinas disponíveis no fluxograma (lidas de `fluxograma-eca:para-grade:v1`, que `index.html` grava a cada mudança) e as optativas do rol que têm turma. Salva em `fluxograma-eca:grade:v1:<semestre>_<campus>`. |
+| `grade.js` | Montagem da grade de horários (página `grade.html`): lê as turmas de `../files/turmas/`, acha conflitos, combina as turmas e dá nota a cada grade. Testado por `../.github/testar_grade.js`. Plano em `../docs/plano_grade.md`. |
 | `curriculo.js` | Lê e escreve um `disciplinas.txt` (inclusive o rol de optativas e as equivalências), monta a grade como o app Qt e chama o roteador. Testado por `../.github/testar_curriculo.js`. |
 | `roteador.js` | Calcula as linhas entre as disciplinas. É o mesmo arquivo usado pelo app Qt. |
 | `gerar_dados.py` | Embute os dados padrão (e o texto de `disciplinas.txt`, para o editor) em `index.html`. |
@@ -343,6 +345,7 @@ dela e de pelo menos 18 créditos em disciplinas dela (Art. 7º).
 | Chave do `localStorage` | Conteúdo |
 |---|---|
 | `fluxograma-eca:optativas-lista:v1` + sufixo do currículo | lista de disciplinas optativas cursadas: `{codigo, nome, ha, creditos, tipo, origem, semestre, fonte}` (o campo `validada` de versões anteriores é ignorado) (contrato na seção 4 do plano) |
+| `fluxograma-eca:para-grade:v1` | para `grade.html`: disciplinas disponíveis no currículo aberto (com fase e quanto destravam), as já feitas e as optativas do rol ainda não cursadas. Só o fluxograma escreve |
 | `fluxograma-eca:enfase-aba:v1` | ênfase expandida e se a gaveta está aberta (só visual) |
 | `fluxograma-eca:enfases:v1` | último arquivo de ênfases baixado, para abrir sem rede |
 
@@ -454,6 +457,56 @@ const { estado, relatorio } = Classificador.mesclar(estadoAtual, p, curriculo, e
 - Se a UFSC mudar o layout do documento: gere o texto com
   `pdftotext -raw -enc UTF-8 documento.pdf saida.txt`, anonimize como os
   arquivos de `dados_teste/` e acrescente um teste.
+
+## Turmas do semestre (para a grade de horários)
+
+`../files/turmas/<semestre>_<campus>.json` tem as turmas de um semestre
+(vagas, horários, salas, professores), no formato do
+[MatrUFSC](https://matrufsc.github.io/) com um campo a mais (as marcas do
+CAGR, como `[Cancelada]` ou `*CURSO` de turma reservada). Vem da página
+pública "Cadastro de Turmas" do CAGR, sem login:
+
+```
+python ferramentas/baixar_turmas.py                # semestre mais novo, Florianópolis
+python ferramentas/baixar_turmas.py 20271 FLO JOI  # semestre e campi
+```
+
+Florianópolis leva uns 2 minutos (110 páginas, meio segundo entre elas).
+O GitHub Actions (`../.github/workflows/turmas.yml`) roda isso sozinho todo
+dia às 3h da manhã de Brasília (como o MatrUFSC, que roda de madrugada) e só faz commit se alguma
+turma ou vaga mudou; uma leitura incompleta nunca substitui o arquivo bom.
+Para rodar na hora: aba Actions > turmas > Run workflow. `../files/turmas/lista.txt` diz quais arquivos existem.
+
+### Turmas da pós (PósAutomação)
+
+As turmas da pós não estão no CAGR (só no CAPG, que pede login). A
+PósAutomação publica o horário de cada bimestre em PDF em
+<https://posautomacao.ufsc.br/calendarios-e-horarios/>.
+`../ferramentas/baixar_pos.py` acha os PDFs do semestre nessa página, lê a
+tabela (a coluna diz o dia; "[8h20 às 10h]" diz o horário) e grava
+`../files/turmas/pos/<semestre>.json`, no mesmo formato, com a chave `POS`:
+
+```
+pip install pdfplumber
+python ferramentas/baixar_pos.py          # semestre mais novo publicado
+python ferramentas/baixar_pos.py 20271
+```
+
+- Disciplina bimestral (`*` no PDF): o horário leva `b1` ou `b2`
+  (`2.0820-2b1 / PosAuto-PosAuto 1`). Duas de bimestres diferentes não chocam.
+- Semestral (`**`): horário normal, choca com tudo.
+- O PDF não traz vagas nem créditos: vagas ficam 0 (a grade mostra "vagas:
+  CAPG" e não as tira com "só turmas com vaga") e as horas-aula são estimadas
+  pelas aulas por semana (metade, se bimestral).
+- Antes de gravar, o script confere códigos, horários e um mínimo de 8
+  disciplinas por PDF. Se algo não bater (o PDF mudou de formato), sai com
+  erro e não grava nada. Corrige erros de digitação já vistos
+  (`DAS4100113` = DAS410113, `DAS 410074`, `[15h10 16h50]` sem o "às").
+
+Não roda sozinho: aba Actions > turmas-pos > Run workflow
+(`../.github/workflows/turmas-pos.yml`), quando sair o horário de um
+semestre novo. A página de grade junta essas turmas às do CAGR (só
+Florianópolis), com a etiqueta "pós".
 
 ## Atualizar os dados padrão
 
