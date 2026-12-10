@@ -37,6 +37,44 @@ teste('bloco da tarde que entra na noite segue os horários seguidos', () => {
   assert.deepStrictEqual(h.casas.map(Grade.horaDe).map(i => Grade.HORARIOS[i]), ['1710', '1830']);
 });
 
+teste('pós: aula de um bimestre só e sala com espaço', () => {
+  const h = Grade.lerHorario('2.0820-2b1 / PosAuto-PosAuto 1');
+  assert.strictEqual(h.bimestre, 1);
+  assert.strictEqual(h.sala, 'PosAuto-PosAuto 1');
+  assert.strictEqual(h.predio, 'PosAuto');
+  assert.strictEqual(Grade.lerHorario('2.0820-2 / PosAuto-PosAuto 1').bimestre, 0);
+  const t = Grade.lerTurma(turma('PÓS', ['2.0820-2b1 / X-1'], { marcas: '[Pós-graduação] [Bimestral]' }));
+  assert.ok(t.pos && t.bimestral);
+});
+
+teste('bimestres diferentes não chocam; semestral choca com os dois', () => {
+  const b1 = Grade.lerTurma(turma('P1', ['2.0820-2b1 / X-1']));
+  const b2 = Grade.lerTurma(turma('P2', ['2.0820-2b2 / X-1']));
+  const sem = Grade.lerTurma(turma('G', ['2.0820-2 / CTC-1']));
+  assert.strictEqual(Grade.conflito(b1, b2), false);
+  assert.strictEqual(Grade.conflito(b1, sem), true);
+  assert.strictEqual(Grade.conflito(b2, sem), true);
+  const r = Grade.combinar([
+    disc('AAA410001', [turma('PÓS', ['2.0820-2b1 / X-1'])]),
+    disc('BBB410002', [turma('PÓS', ['2.0820-2b2 / X-1'])]),
+  ], { outrosCursos: true });
+  assert.strictEqual(r.total, 1);
+  assert.strictEqual(r.combinacoes[0].medidas.janelas, 0);
+});
+
+teste('arquivo da pós (2027/1): lê todas as aulas', () => {
+  const arq = path.join(__dirname, '..', 'files', 'turmas', 'pos', '20271.json');
+  if (!fs.existsSync(arq)) return;
+  const dados = JSON.parse(fs.readFileSync(arq, 'utf8'));
+  const t = Grade.lerTurmas(dados, 'POS');
+  assert.ok(t.lista.length >= 8);
+  t.lista.forEach(d => d.turmas.forEach(x => {
+    assert.ok(x.pos, d.codigo + ' sem a marca da pós');
+    const brutos = dados.POS.find(e => e[0] === d.codigo)[3][0][7];
+    assert.strictEqual(x.horarios.length, brutos.length, d.codigo + ': horário que não li');
+  }));
+});
+
 teste('marcas: cancelada e curso reservado', () => {
   const m = Grade.lerMarcas('[Cancelada] *ENGENHARIA DE CONTROLE E AUTOMAÇÃO');
   assert.ok(m.cancelada);

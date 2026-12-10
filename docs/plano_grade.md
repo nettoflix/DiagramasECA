@@ -101,6 +101,18 @@ uma vez por dia de madrugada, e se identifica como `fluxograma-eca`. A
 página `grade.html` nunca consulta o CAGR: ela lê o `.json` do repositório.
 O MatrUFSC faz o mesmo tipo de coleta, todo dia às 01:00 de Brasília.
 
+### 4.2 Turmas da pós
+
+As disciplinas da pós (DAS410xxx) não estão no CAGR. A PósAutomação publica
+o horário de cada bimestre em PDF no site do programa;
+`ferramentas/baixar_pos.py` lê esses PDFs e grava
+`files/turmas/pos/<semestre>.json` (mesmo formato, chave `POS`; horário com
+`b1`/`b2` quando a disciplina é de um bimestre só). Roda à mão
+(`.github/workflows/turmas-pos.yml`), porque o horário muda pouco. A página
+junta essas turmas às do CAGR, com a etiqueta "pós"; bimestrais de
+bimestres diferentes podem dividir o mesmo horário. Detalhes no
+`web/README.md`.
+
 ## 5. Estado salvo
 
 ```js

@@ -18,17 +18,27 @@ var Grade = (function () {
 
   // "2.1010-2 / CTC-CTC105" -> {dia: 2, inicio: 3, aulas: 2, predio: 'CTC', sala: 'CTC-CTC105', casas: [..]}
   // Uma casa é dia*N + índice do horário: duas turmas conflitam se dividem uma casa.
+  /* "2.1010-2 / CTC-CTC105": dia, início, aulas seguidas, prédio-sala.
+   * Disciplinas da pós (ferramentas/baixar_pos.py) podem ter "b1"/"b2" depois
+   * das aulas ("2.0820-2b1 / ..."): a aula é só no 1º ou no 2º bimestre.
+   * chaves: as casas por bimestre (casa*4 + 1 ou 2), para achar choque: uma
+   * aula sem bimestre ocupa os dois; aulas de bimestres diferentes não chocam. */
   function lerHorario(txt) {
-    var m = /^\s*([2-7])\.(\d{4})-(\d+)\s*(?:\/\s*(\S+))?/.exec(txt || '');
+    var m = /^\s*([2-7])\.(\d{4})-(\d+)(?:b([12]))?\s*(?:\/\s*(.+?))?\s*$/.exec(txt || '');
     if (!m) return null;
     var ini = HORARIOS.indexOf(m[2]);
     if (ini < 0) return null;
-    var dia = +m[1], aulas = +m[3], sala = m[4] || '';
-    var casas = [];
-    for (var i = ini; i < ini + aulas && i < N; i++) casas.push(dia * N + i);
+    var dia = +m[1], aulas = +m[3], bimestre = m[4] ? +m[4] : 0, sala = m[5] || '';
+    var casas = [], chaves = [];
+    for (var i = ini; i < ini + aulas && i < N; i++) {
+      var c = dia * N + i;
+      casas.push(c);
+      if (bimestre) chaves.push(c * 4 + bimestre); else chaves.push(c * 4 + 1, c * 4 + 2);
+    }
     var predio = sala.split('-')[0];
     if (predio === 'AUX') predio = '';  // AUX-ALOCAR: sala ainda não definida
-    return { dia: dia, inicio: ini, aulas: aulas, predio: predio, sala: sala, casas: casas, texto: txt };
+    return { dia: dia, inicio: ini, aulas: aulas, bimestre: bimestre, predio: predio, sala: sala,
+             casas: casas, chaves: chaves, texto: txt };
   }
 
   function casa(dia, hora) { return dia * N + (typeof hora === 'number' ? hora : HORARIOS.indexOf(hora)); }
@@ -40,18 +50,24 @@ var Grade = (function () {
     txt = txt || '';
     var cursos = [], m, re = /\*([^*\[]+)/g;
     while ((m = re.exec(txt))) cursos.push(m[1].trim());
-    return { cancelada: /\[Cancelada\]/i.test(txt), cursos: cursos, texto: txt };
+    return { cancelada: /\[Cancelada\]/i.test(txt), cursos: cursos, texto: txt,
+             pos: /\[P[óo]s-gradua/i.test(txt), bimestral: /\[Bimestral\]/i.test(txt) };
   }
 
   function lerTurma(t) {
     var horarios = (t[7] || []).map(lerHorario).filter(Boolean);
     var marcas = lerMarcas(t[9]);
-    var casas = [];
-    horarios.forEach(function (h) { casas = casas.concat(h.casas); });
+    var casas = [], chaves = [];
+    horarios.forEach(function (h) {
+      h.casas.forEach(function (c) { if (casas.indexOf(c) < 0) casas.push(c); });
+      chaves = chaves.concat(h.chaves);
+    });
     return {
       codigo: t[0], ha: t[1], creditos: t[1] / HA_CREDITO,
       vagas: t[2], ocupadas: t[3], especiais: t[4], saldo: t[5], pedidos: t[6],
       horarios: horarios, casas: casas.sort(function (a, b) { return a - b; }),
+      chaves: chaves.sort(function (a, b) { return a - b; }),
+      pos: marcas.pos, bimestral: marcas.bimestral,
       professores: t[8] || [], marcas: marcas.texto,
       cancelada: marcas.cancelada, cursos: marcas.cursos,
     };
@@ -65,6 +81,8 @@ var Grade = (function () {
     (dados[campus] || []).forEach(function (d) {
       var disc = { codigo: d[0], busca: d[1], nome: d[2], turmas: d[3].map(lerTurma) };
       disc.creditos = disc.turmas.length ? disc.turmas[0].creditos : 0;
+      disc.pos = disc.turmas.some(function (t) { return t.pos; });
+      disc.bimestral = disc.turmas.some(function (t) { return t.bimestral; });
       porCodigo[disc.codigo] = disc;
       lista.push(disc);
     });
@@ -87,11 +105,12 @@ var Grade = (function () {
     return cod.concat(nome).slice(0, max || 30);
   }
 
+  // Choque entre duas turmas (ou grupos): alguma casa em comum no mesmo bimestre.
   function conflito(a, b) {
-    var i = 0, j = 0;
-    while (i < a.casas.length && j < b.casas.length) {
-      if (a.casas[i] === b.casas[j]) return true;
-      if (a.casas[i] < b.casas[j]) i++; else j++;
+    var x = a.chaves, y = b.chaves, i = 0, j = 0;
+    while (i < x.length && j < y.length) {
+      if (x[i] === y[j]) return true;
+      if (x[i] < y[j]) i++; else j++;
     }
     return false;
   }
@@ -100,8 +119,8 @@ var Grade = (function () {
   function grupos(turmas) {
     var porChave = {}, ordem = [];
     turmas.forEach(function (t) {
-      var k = t.casas.join(',');
-      if (!porChave[k]) { porChave[k] = { casas: t.casas, horarios: t.horarios, turmas: [] }; ordem.push(k); }
+      var k = t.chaves.join(',');
+      if (!porChave[k]) { porChave[k] = { casas: t.casas, chaves: t.chaves, horarios: t.horarios, turmas: [] }; ordem.push(k); }
       porChave[k].turmas.push(t);
     });
     return ordem.map(function (k) { return porChave[k]; });
@@ -112,7 +131,7 @@ var Grade = (function () {
   function turmaServe(t, r) {
     r = r || {};
     if (t.cancelada) return 'cancelada';
-    if (r.soComVaga && t.saldo <= 0) return 'sem vaga';
+    if (r.soComVaga && !t.pos && t.saldo <= 0) return 'sem vaga';   // a pós não publica vagas
     if (!r.outrosCursos && t.cursos.length && !(r.curso && t.cursos.some(function (c) { return semAcento(c) === semAcento(r.curso); })))
       return 'reservada a ' + t.cursos.join(', ');
     var bloq = r.bloqueados || [], dias = r.diasLivres || [];
@@ -138,7 +157,8 @@ var Grade = (function () {
     });
     var janelas = 0, maxDia = 0, trocas = 0, diasComAula = 0;
     Object.keys(porDia).forEach(function (d) {
-      var hs = porDia[d].sort(function (a, b) { return a - b; });
+      // sem repetir: duas bimestrais no mesmo horário ocupam a casa uma vez
+      var hs = porDia[d].filter(function (h, i, l) { return l.indexOf(h) === i; }).sort(function (a, b) { return a - b; });
       diasComAula++;
       maxDia = Math.max(maxDia, hs.length);
       janelas += hs[hs.length - 1] - hs[0] + 1 - hs.length;
@@ -232,17 +252,19 @@ var Grade = (function () {
       if (i < melhores) { L.splice(i, 0, c); if (L.length > melhores) L.pop(); }
     }
 
+    // ocupado e porDia contam por bimestre (chaves; veja lerHorario)
+    function diaChave(k) { return diaDe(Math.floor(k / 4)) * 4 + k % 4; }
     function cabe(g) {
-      for (var i = 0; i < g.casas.length; i++) if (ocupado[g.casas[i]]) return false;
+      for (var i = 0; i < g.chaves.length; i++) if (ocupado[g.chaves[i]]) return false;
       if (maxDia < Infinity) {
         var soma = {};
-        for (i = 0; i < g.casas.length; i++) { var d = diaDe(g.casas[i]); soma[d] = (soma[d] || porDia[d] || 0) + 1; }
+        for (i = 0; i < g.chaves.length; i++) { var d = diaChave(g.chaves[i]); soma[d] = (soma[d] || porDia[d] || 0) + 1; }
         for (d in soma) if (soma[d] > maxDia) return false;
       }
       return true;
     }
     function marcar(g, v) {
-      g.casas.forEach(function (c) { ocupado[c] = v; porDia[diaDe(c)] = (porDia[diaDe(c)] || 0) + (v ? 1 : -1); });
+      g.chaves.forEach(function (k) { ocupado[k] = v; var d = diaChave(k); porDia[d] = (porDia[d] || 0) + (v ? 1 : -1); });
     }
 
     function andar(i, cred) {

@@ -1240,7 +1240,7 @@ function iniciar(DADOS, extra) {
       .filter(d => d.ob && d.codigo && !feitas.has(d.id) && (aberta(d) || quebrada(d)))
       .map(d => ({ codigo: d.codigo, nome: d.nome, fase: d.fase, ha: d.ha, destrava: destrava(d), quebrada: quebrada(d) }));
     const cursadasLista = new Set(listaOpt.map(o => o.codigo));
-    const optativas = [...catalogo().values()].filter(o => !cursadasLista.has(o.codigo) && /^[A-Z]{3}\d{4}$/.test(o.codigo))
+    const optativas = [...catalogo().values()].filter(o => !cursadasLista.has(o.codigo) && /^[A-Z]{3}(\d{4}|\d{6})$/.test(o.codigo))
       .map(o => ({ codigo: o.codigo, nome: o.nome, tipo: o.tipo }));
     try {
       localStorage.setItem(CHAVE_PONTE, JSON.stringify({

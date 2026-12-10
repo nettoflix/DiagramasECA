@@ -477,6 +477,37 @@ dia às 3h da manhã de Brasília (como o MatrUFSC, que roda de madrugada) e só
 turma ou vaga mudou; uma leitura incompleta nunca substitui o arquivo bom.
 Para rodar na hora: aba Actions > turmas > Run workflow. `../files/turmas/lista.txt` diz quais arquivos existem.
 
+### Turmas da pós (PósAutomação)
+
+As turmas da pós não estão no CAGR (só no CAPG, que pede login). A
+PósAutomação publica o horário de cada bimestre em PDF em
+<https://posautomacao.ufsc.br/calendarios-e-horarios/>.
+`../ferramentas/baixar_pos.py` acha os PDFs do semestre nessa página, lê a
+tabela (a coluna diz o dia; "[8h20 às 10h]" diz o horário) e grava
+`../files/turmas/pos/<semestre>.json`, no mesmo formato, com a chave `POS`:
+
+```
+pip install pdfplumber
+python ferramentas/baixar_pos.py          # semestre mais novo publicado
+python ferramentas/baixar_pos.py 20271
+```
+
+- Disciplina bimestral (`*` no PDF): o horário leva `b1` ou `b2`
+  (`2.0820-2b1 / PosAuto-PosAuto 1`). Duas de bimestres diferentes não chocam.
+- Semestral (`**`): horário normal, choca com tudo.
+- O PDF não traz vagas nem créditos: vagas ficam 0 (a grade mostra "vagas:
+  CAPG" e não as tira com "só turmas com vaga") e as horas-aula são estimadas
+  pelas aulas por semana (metade, se bimestral).
+- Antes de gravar, o script confere códigos, horários e um mínimo de 8
+  disciplinas por PDF. Se algo não bater (o PDF mudou de formato), sai com
+  erro e não grava nada. Corrige erros de digitação já vistos
+  (`DAS4100113` = DAS410113, `DAS 410074`, `[15h10 16h50]` sem o "às").
+
+Não roda sozinho: aba Actions > turmas-pos > Run workflow
+(`../.github/workflows/turmas-pos.yml`), quando sair o horário de um
+semestre novo. A página de grade junta essas turmas às do CAGR (só
+Florianópolis), com a etiqueta "pós".
+
 ## Atualizar os dados padrão
 
 Os dados embutidos vêm das mesmas fontes do app Qt:

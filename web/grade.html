@@ -102,6 +102,9 @@ h2 { margin: 0 0 6px; font-size: 12px; font-weight: 600; color: var(--suave); te
 .tu .det { color: var(--suave); font-size: 12px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .tu .vagas { color: var(--suave); white-space: nowrap; font-size: 12px; }
 .tu .vagas.zero { color: var(--erro); }
+.cel.dupla { display: flex; flex-direction: column; justify-content: space-around; }
+.cel.dupla .b { display: block; font-size: 10.5px; line-height: 1.15; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.tag-pos { flex: none; font-size: 10.5px; font-weight: 600; padding: 0 5px; border-radius: 4px; background: color-mix(in srgb, var(--foco) 22%, transparent); color: var(--tinta); margin-left: 4px; white-space: nowrap; }
 .marca { display: inline-block; font-size: 11px; padding: 0 5px; border-radius: 4px; background: var(--vazio); color: var(--suave); margin-right: 3px; }
 .vazio-lista { color: var(--suave); font-size: 13px; margin: 0; }
 
@@ -238,6 +241,7 @@ details.mais > div { display: flex; flex-direction: column; gap: 7px; }
     <dt>Turmas</dt><dd>Clique numa disciplina para ver as turmas. Só as marcadas entram nas combinações. Passe o mouse para ver professores e salas.</dd>
     <dt>▨</dt><dd>Clique ou arraste na grade para marcar "não posso". A turma que estiver ali sai da combinação.</dd>
     <dt>Planos</dt><dd>Plano 1, 2… guardam escolhas diferentes. Duplo clique renomeia; "Usar num plano novo" guarda uma grade gerada.</dd>
+    <dt><span class="tag-pos">pós</span></dt><dd>Disciplinas da PósAutomação, lidas do horário em PDF do site do programa (não têm vagas publicadas). As bimestrais duram meio semestre: duas de bimestres diferentes podem usar o mesmo horário sem chocar.</dd>
     <dt>Sugeridas</dt><dd>Vêm do fluxograma: disciplinas com pré-requisitos cumpridos e turma no semestre, por fase. "Destrava" é quantas outras dependem dela.</dd>
   </dl>
   <p class="rodape-ajuda" id="ajuda-dados"></p>
@@ -321,7 +325,7 @@ details.mais > div { display: flex; flex-direction: column; gap: 7px; }
 </div>
 
 <!-- ?v=: muda a cada versão de grade.js, para o navegador não usar uma cópia velha junto com esta página -->
-<script src="grade.js?v=2026-12-09c"></script>
+<script src="grade.js?v=2026-12-09d"></script>
 <script>
 'use strict';
 const PASTA = '../files/turmas/';
@@ -393,11 +397,27 @@ async function iniciar() {
   sel.addEventListener('change', () => abrirArquivo(sel.value));
   await abrirArquivo(sel.value);
 }
+// Turmas da pós (ferramentas/baixar_pos.py): files/turmas/pos/<semestre>.json,
+// só para Florianópolis. Junta às do CAGR; se não houver arquivo, segue sem.
+async function juntarPos(a) {
+  const m = /^(\d{5})_FLO\.json$/.exec(a);
+  if (!m) return;
+  let pos;
+  try { pos = Grade.lerTurmas(await baixar(PASTA + 'pos/' + m[1] + '.json'), 'POS'); } catch (e) { return; }
+  pos.lista.forEach(d => {
+    if (turmas.disciplinas[d.codigo]) return;
+    turmas.disciplinas[d.codigo] = d;
+    turmas.lista.push(d);
+  });
+  turmas.dataPos = pos.data;
+}
+const tagPos = d => d && d.pos ? el('span', { class: 'tag-pos', title: d.bimestral ? 'Pós-graduação, bimestral (meio semestre)' : 'Pós-graduação' }, d.bimestral ? 'pós · bim' : 'pós') : null;
 async function abrirArquivo(a) {
   $('estado').hidden = false; $('estado').textContent = 'Carregando as turmas…';
   $('semana').hidden = $('rodape').hidden = true;
   try {
     turmas = Grade.lerTurmas(await baixar(PASTA + a));
+    await juntarPos(a);
   } catch (e) {
     $('estado').textContent = 'Não consegui ler ' + a + '.';
     return;
@@ -661,7 +681,7 @@ function desenharEscolhidas() {
       el('div', { class: 'esc-cab' },
         el('button', { class: 'abrir', 'aria-expanded': String(aberta), title: d.nome,
           onclick: () => { aberta ? abertas.delete(d.codigo) : abertas.add(d.codigo); desenharEscolhidas(); } },
-          el('span', { class: 'cod' }, d.codigo), el('span', { class: 'nome' }, d.nome),
+          el('span', { class: 'cod' }, d.codigo), el('span', { class: 'nome' }, d.nome), tagPos(d),
           el('span', { class: 'info' }, `${d.creditos} cr · ${marcadas}/${d.turmas.length} turmas`)),
         estado.modo === 'gerar' ? el('button', { class: 'obr', 'aria-pressed': String(!p.opcional),
           title: p.opcional ? 'Opcional: entra se couber. Clique para tornar obrigatória.' : 'Obrigatória: a grade só vale com ela. Clique para tornar opcional.',
@@ -702,7 +722,7 @@ function listaTurmas(p, d, naGrade) {
     const marcas = [];
     if (t.cancelada) marcas.push(el('span', { class: 'marca' }, 'cancelada'));
     else if (t.cursos.length) marcas.push(el('span', { class: 'marca' }, 'reservada'));
-    const hora = h => `${Grade.DIAS[h.dia]} ${Grade.HORARIOS[h.inicio].replace(/(\d\d)(\d\d)/, '$1:$2')}`;
+    const hora = h => `${Grade.DIAS[h.dia]} ${Grade.HORARIOS[h.inicio].replace(/(\d\d)(\d\d)/, '$1:$2')}${h.bimestre ? ` (${h.bimestre}º bim)` : ''}`;
     const hs = t.horarios.length ? t.horarios.map(hora).join(' · ') : 'sem horário';
     const dica = [t.professores.join(', ') || 'professor a definir',
       t.horarios.map(h => `${hora(h)} (${h.aulas} aulas) ${h.sala}`).join('; '),
@@ -710,7 +730,8 @@ function listaTurmas(p, d, naGrade) {
     const row = el('label', { class: 'tu' + (atuais.includes(t.codigo) ? ' atual' : '') + (t.cancelada ? ' cancelada' : ''), title: dica,
       onmouseenter: () => { previa = t; desenharSemana(); }, onmouseleave: () => { previa = null; desenharSemana(); } },
       cb, el('span', { class: 'cod' }, t.codigo),
-      el('span', { class: 'vagas' + (t.saldo <= 0 ? ' zero' : '') }, t.vagas ? `${t.saldo}/${t.vagas}` : '0 vagas'),
+      t.pos ? el('span', { class: 'vagas', title: 'A pós não publica as vagas no site; veja no CAPG' }, 'vagas: CAPG')
+        : el('span', { class: 'vagas' + (t.saldo <= 0 ? ' zero' : '') }, t.vagas ? `${t.saldo}/${t.vagas}` : '0 vagas'),
       el('span', { class: 'det' }, marcas, hs));
     box.append(row);
   });
@@ -725,7 +746,7 @@ function lerPonte() {
 }
 function itemSugestao(d, sub, dica) {
   return el('li', {}, el('button', { title: `Adicionar ${d.codigo} ${d.nome}` + (dica ? '\n' + dica : ''), onclick: () => adicionar(d.codigo) },
-    el('span', { class: 'cod' }, d.codigo), el('span', { class: 'nome' }, d.nome),
+    el('span', { class: 'cod' }, d.codigo), el('span', { class: 'nome' }, d.nome, tagPos(d)),
     el('span', { class: 'sub' }, sub), el('span', { class: 'mais', 'aria-hidden': 'true' }, '+ adicionar')));
 }
 function desenharSugestoes() {
@@ -803,7 +824,7 @@ function desenharSemana() {
   plano().disciplinas.forEach(p => { corPor[p.codigo] = corDe(p); });
   if (c) c.escolha.forEach(e => e.grupo.horarios.forEach(h => h.casas.forEach(k => {
     const t = e.grupo.turmas[0];
-    (ocup[k] = ocup[k] || []).push({ codigo: e.codigo, sala: e.grupo.turmas.length > 1 ? e.grupo.turmas.length + ' turmas' : h.sala, turma: t.codigo });
+    (ocup[k] = ocup[k] || []).push({ codigo: e.codigo, sala: e.grupo.turmas.length > 1 ? e.grupo.turmas.length + ' turmas' : h.sala, turma: t.codigo, bim: h.bimestre });
   })));
   const prev = new Set(previa ? previa.casas : []);
   const risc = new Set(estado.riscados);
@@ -820,13 +841,21 @@ function desenharSemana() {
       const filhos = [];
       if (o) {
         cls.push('ocupada');
-        if (o.length > 1) cls.push('choque');
+        // duas bimestrais de bimestres diferentes dividem a casa sem chocar
+        const choca = o.some((a, i) => o.some((b, j) => j > i && (!a.bim || !b.bim || a.bim === b.bim)));
+        if (choca) cls.push('choque');
         const cor = corPor[o[0].codigo];
         style = `background:${cor.f};color:${cor.t}`;
-        filhos.push(o[0].codigo, el('span', { class: 's' }, o[0].sala));
+        if (o.length === 2 && !choca) {
+          const [a1, a2] = o.slice().sort((x, y) => x.bim - y.bim), c2 = corPor[a2.codigo];
+          // metade de cima: 1º bimestre; de baixo: 2º
+          style = `background:linear-gradient(180deg, ${corPor[a1.codigo].f} 50%, ${c2.f} 50%);color:${cor.t}`;
+          cls.push('dupla');
+          filhos.push(el('span', { class: 'b' }, `${a1.codigo} · 1º`), el('span', { class: 'b' }, `${a2.codigo} · 2º`));
+        } else filhos.push(o[0].codigo, el('span', { class: 's' }, o[0].bim ? `${o[0].sala} · ${o[0].bim}º bim` : o[0].sala));
       }
       if (prev.has(k)) filhos.push(el('span', { class: 'previa' }));
-      box.append(el('div', { class: cls.join(' '), style, 'data-casa': k, title: (o ? `${o[0].codigo} · turma ${o[0].turma}. ` : '') + 'Clique ou arraste para marcar "não posso"' }, filhos));
+      box.append(el('div', { class: cls.join(' '), style, 'data-casa': k, title: (o ? o.map(x => `${x.codigo} · turma ${x.turma}${x.bim ? ` (${x.bim}º bimestre)` : ''}`).join('\n') + '\n' : '') + 'Clique ou arraste para marcar "não posso"' }, filhos));
     });
   });
   // sem horário (estágio, TCC) e medidas
@@ -972,7 +1001,7 @@ function mostrarResultados() {
     const ja = plano().disciplinas.some(p => p.codigo === d.codigo);
     res.append(el('li', { role: 'option', id: 'r' + i, 'aria-selected': String(i === sel), class: ja ? 'ja' : '',
       onmousedown: ev => { ev.preventDefault(); escolher(i); } },
-      el('span', { class: 'cod' }, d.codigo), el('span', {}, d.nome),
+      el('span', { class: 'cod' }, d.codigo), el('span', {}, d.nome, tagPos(d)),
       el('span', { class: 'n' }, ja ? 'já na lista' : `${d.creditos} cr · ${d.turmas.length} turma${d.turmas.length === 1 ? '' : 's'}`)));
   });
   if (sel >= 0) busca.setAttribute('aria-activedescendant', 'r' + sel); else busca.removeAttribute('aria-activedescendant');
