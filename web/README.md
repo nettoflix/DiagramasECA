@@ -164,10 +164,24 @@ fazer a própria versão.
 - As "Observações" são os comentários do topo do arquivo. Comentários no
   meio do arquivo se perdem ao salvar pelo editor, e as colunas são
   realinhadas.
-- O rol de optativas e as equivalências (veja a seção seguinte) ainda não
-  aparecem no formulário. O editor avisa quantas há, guarda as duas seções
-  como estão e as devolve no `.txt` baixado: editar pelo formulário não
-  apaga nada. Para mudá-las, edite o `.txt`.
+- **Rol de optativas** (veja a seção seguinte): um cartão depois das fases,
+  com as profissionalizantes e as livres. Cada optativa tem código, nome,
+  h/a (opcional), pré-requisitos (só informativos) e o rol em que está;
+  trocar o rol muda a seção dela no arquivo. O campo *Filtrar* procura
+  por código ou nome. O código vira maiúsculas ao sair do campo.
+- **Equivalências**: código antigo = código atual, com o atual sugerido
+  entre as caixas da grade e as optativas do rol; ao lado aparece a
+  disciplina a que ele leva.
+- Mudar o código de uma caixa ou de uma optativa oferece trocar também nas
+  equivalências que apontam para ela. Remover uma delas avisa que essas
+  equivalências vão ficar com problema.
+- Problemas apontados no rol e nas equivalências: os mesmos de
+  `Curriculo.ler()` (código fora do padrão, optativa repetida, H/A
+  inválido, equivalência repetida, código antigo que é atual, código atual
+  que não está na grade nem no rol).
+- No `.txt` baixado, o rol e as equivalências saem em ordem de código,
+  como os gerados por `../ferramentas/extrair_curriculo.py`; no formulário
+  ficam na ordem em que foram digitados.
 
 Para trocar o currículo oficial, baixe o `.txt`, substitua
 `../files/disciplinas.txt` e siga "Atualizar o currículo" no README
@@ -228,7 +242,9 @@ DAS5948 = EAS5948
 
 Os ECA 1991 e 2024 já têm as três seções, extraídas do PDF do currículo
 no CAGR por `../ferramentas/extrair_curriculo.py` (veja
-[`../ferramentas/README.md`](../ferramentas/README.md)).
+[`../ferramentas/README.md`](../ferramentas/README.md)). Para acrescentar,
+corrigir ou tirar uma optativa ou equivalência sem mexer no texto, use o
+**Editar currículo** (seção anterior).
 
 ## Importar do PDF
 

@@ -185,6 +185,20 @@ label.campo > input.mono { font-size: 13px; }
 .grupo { display: flex; flex-direction: column; gap: 6px; border-top: 1px solid var(--borda); padding: 8px 0; }
 .grupo:first-of-type { margin-top: 8px; }
 
+/* rol de optativas e equivalências */
+h3 { margin: 14px 0 6px; font-size: 15px; font-weight: 700; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; }
+h3 .dica { font-weight: 500; margin: 0; }
+.opt { display: flex; flex-direction: column; gap: 6px; border-top: 1px solid var(--borda); padding: 8px 0; }
+.opt.foco { animation: piscar 1.2s ease-out; }
+.w-pre { flex: 0 1 13em; }
+.w-rol { flex: 0 0 11.5em; }
+.w-filtro { flex: 0 1 16em; }
+.w-antigo { flex: 0 0 9em; }
+.w-para { flex: 0 0 11em; }
+.igual { align-self: center; padding-top: 14px; color: var(--suave); font: 500 15px "IBM Plex Mono", ui-monospace, monospace; }
+.destino { flex: 1 1 14em; align-self: center; padding-top: 14px; color: var(--suave); font-size: 13px; }
+.destino.ruim { color: var(--erro); }
+
 #problemas ul { margin: 6px 0 0; padding-left: 18px; }
 #problemas li { margin: 2px 0; }
 #problemas a { color: var(--erro); cursor: pointer; text-decoration: underline; text-underline-offset: 2px; }
@@ -255,7 +269,8 @@ dialog h2 { margin-bottom: 4px; }
 
 @media (max-width: 640px) {
   .acoes { margin-left: 0; }
-  .w-cod, .w-nome, .w-arq, .w-gnome, .w-gid { flex: 1 1 100%; }
+  .w-cod, .w-nome, .w-arq, .w-gnome, .w-gid, .w-pre, .w-filtro, .destino { flex: 1 1 100%; }
+  .destino { padding-top: 0; }
   .add-pre { width: 100%; }
 }
 </style>
@@ -295,7 +310,6 @@ dialog h2 { margin-bottom: 4px; }
       <textarea id="cabecalho" data-k="cab" rows="5" spellcheck="true"
                 placeholder="Exemplo:&#10;Engenharia Elétrica (curso 235), currículo 20241, transcrito do PDF do currículo no CAGR em 30/09/2026. Não oficial: confira sempre no CAGR.&#10;&#10;Decisões: a disciplina X não tem fase no PDF; ficou na 10ª."></textarea>
     </label>
-    <p class="dica" id="extras" hidden></p>
   </section>
 
   <section class="cartao" id="cartao-grupos">
@@ -309,6 +323,26 @@ dialog h2 { margin-bottom: 4px; }
 
   <div id="fases"></div>
   <div><button id="add-fase" type="button">+ Fase</button></div>
+
+  <section class="cartao" id="cartao-rol">
+    <div class="cab-cartao">
+      <h2>Rol de optativas</h2>
+      <p class="dica">Opcional. Diz <b>quais disciplinas</b> contam como optativa; as caixas de optativa da grade (como “Optativas Profissionalizantes”, 144 h/a) dizem <b>quantas horas</b>. O rol não aparece no fluxograma: é usado na importação do histórico, na busca da lista de optativas cursadas e na grade de horários. O código é o do catálogo da UFSC, sem “_”: <code>DAS5131</code>, ou <code>DAS410066</code> para as da pós.</p>
+      <label class="campo w-filtro">Filtrar
+        <input id="filtro-rol" type="search" placeholder="código ou nome…" autocomplete="off" spellcheck="false">
+      </label>
+    </div>
+    <div id="rol"></div>
+  </section>
+
+  <section class="cartao" id="cartao-equivs">
+    <div class="cab-cartao">
+      <h2>Equivalências</h2>
+      <p class="dica">Opcional. Quem cursou o código antigo conta como tendo cursado o atual (na importação do histórico). O atual é uma disciplina da grade ou uma optativa do rol.</p>
+      <button id="add-equiv" type="button">+ Equivalência</button>
+    </div>
+    <div id="equivs"></div>
+  </section>
 
   <section class="cartao">
     <details id="ver-texto">
@@ -359,11 +393,16 @@ const ISSUES = 'https://github.com/nettoflix/DiagramasECA/issues/new';
 const EMAIL_CONTATO = 'otacilionetto.ufsc@gmail.com';
 const RE_CODIGO = /^[A-Za-z0-9_.-]+$/;
 const RE_GRUPO = /^[A-Za-z0-9_-]+$/;
+// rol de optativas e equivalências: código do catálogo da UFSC, 3 letras e
+// 4 dígitos (graduação) ou 6 (pós), sem "_" (o mesmo de Curriculo.ler())
+const RE_CATALOGO = /^[A-Z]{3}\d{4}(\d{2})?$/;
+const TIPOS_ROL = { prof: 'Optativas profissionalizantes', livre: 'Optativas livres' };
 
 // est: o currículo em edição, no formato de Curriculo.ler(), mas com os
 // campos numéricos como texto (o que está digitado) e um uid em cada
-// disciplina e grupo, para achar a linha do formulário
-let est, alterado = false, proxUid = 1;
+// disciplina, grupo, optativa do rol (est.rol) e equivalência (est.equivs),
+// para achar a linha do formulário
+let est, alterado = false, proxUid = 1, filtroRol = '';
 
 const $ = id => document.getElementById(id);
 function h(tag, attrs, ...filhos) {
@@ -401,14 +440,31 @@ function deTexto(nome, texto) {
         uid: proxUid++, id: d.id, nome: d.nome, fase: d.fase, linha: String(d.linha),
         ha: String(d.ha), ob: d.ob, preCH: d.preCH ? String(d.preCH) : '', pre: d.pre.slice(), grupos: d.grupos.slice(),
       })),
-      // rol de optativas e equivalências: o formulário ainda não os edita,
-      // só os guarda para não se perderem ao baixar o .txt
-      optativas: l.optativas, equivalencias: l.equivalencias,
+      ...extrasDeLido(l.optativas, l.equivalencias),
     },
     erros: l.erros,
   };
 }
+// {prof, livre} e [{de, para}] de Curriculo.ler() -> est.rol e est.equivs
+function extrasDeLido(optativas, equivalencias) {
+  const rol = [];
+  for (const tipo of ['prof', 'livre'])
+    for (const o of (optativas && optativas[tipo]) || [])
+      rol.push({ uid: proxUid++, tipo, codigo: o.codigo, nome: o.nome,
+                 ha: o.ha === null || o.ha === undefined ? '' : String(o.ha), pre: (o.pre || []).join(', ') });
+  const equivs = (equivalencias || []).map(q => ({ uid: proxUid++, de: q.de, para: q.para }));
+  return { rol, equivs };
+}
+const listaCodigos = t => t.split(',').map(x => x.trim()).filter(Boolean);
+const porTexto = campo => (a, b) => (a[campo] < b[campo] ? -1 : a[campo] > b[campo] ? 1 : 0);
 function paraTexto() {
+  // o rol e as equivalências saem em ordem de código, como os gerados por
+  // ferramentas/extrair_curriculo.py; no formulário ficam na ordem em que
+  // foram digitados
+  const rol = tipo => est.rol.filter(o => o.tipo === tipo).map(o => {
+    const ha = o.ha.trim();
+    return { codigo: o.codigo.trim(), nome: o.nome.trim(), ha: ha ? (/^\d+$/.test(ha) ? +ha : ha) : null, pre: listaCodigos(o.pre) };
+  }).sort(porTexto('codigo'));
   return Curriculo.escrever({
     cabecalho: est.cabecalho,
     grupos: est.grupos.map(g => ({ id: g.id.trim(), nome: g.nome.trim(), cor: g.cor })),
@@ -417,11 +473,12 @@ function paraTexto() {
       id: d.id.trim(), nome: d.nome.trim(), fase: d.fase, linha: parseInt(d.linha, 10) || 0,
       ha: d.ha.trim(), ob: d.ob, preCH: parseInt(d.preCH, 10) || 0, pre: d.pre, grupos: d.grupos,
     })),
-    optativas: est.optativas, equivalencias: est.equivalencias,
+    optativas: { prof: rol('prof'), livre: rol('livre') },
+    equivalencias: est.equivs.map(q => ({ de: q.de.trim(), para: q.para.trim() })).sort(porTexto('de')),
   });
 }
 function vazio() {
-  return { nome: 'curriculo.txt', cabecalho: '', grupos: [], fases: [1], disciplinas: [] };
+  return { nome: 'curriculo.txt', cabecalho: '', grupos: [], fases: [1], disciplinas: [], rol: [], equivs: [] };
 }
 
 // ---------- consultas ----------
@@ -431,6 +488,24 @@ const proximaLinha = f => Math.max(0, ...est.disciplinas.filter(d => d.fase === 
 const porCodigo = id => est.disciplinas.find(d => d.id.trim() === id);
 const rotuloDisc = d => (d.id.trim() || '(sem código)') + (d.nome.trim() ? ' · ' + d.nome.trim() : '');
 const dependentes = id => est.disciplinas.filter(d => d.pre.includes(id));
+const rotuloOpt = o => (o.codigo.trim() || '(sem código)') + (o.nome.trim() ? ' · ' + o.nome.trim() : '');
+// equivalências que apontam para uma caixa da grade (pelo id, DAS_5412, ou
+// pelo código, DAS5412) ou para uma optativa do rol (pelo código)
+const equivsPara = id => {
+  const cod = Curriculo.codigoDisciplina(id);
+  return est.equivs.filter(q => q.para.trim() === id || (cod && q.para.trim() === cod));
+};
+// a que disciplina o "código atual" de uma equivalência leva
+function destinoEquiv(para) {
+  para = para.trim();
+  if (!para) return null;
+  const d = est.disciplinas.find(x => x.id.trim() === para) ||
+            est.disciplinas.find(x => Curriculo.codigoDisciplina(x.id.trim()) === para);
+  if (d) return { texto: `${d.nome.trim() || d.id.trim()} · grade, ${ordinal(d.fase)} fase` };
+  const o = est.rol.find(x => x.codigo.trim() === para);
+  if (o) return { texto: `${o.nome.trim() || o.codigo.trim()} · ${TIPOS_ROL[o.tipo].toLowerCase()}` };
+  return null;
+}
 
 // ---------- validação ----------
 // mesmas regras de Curriculo.ler(), mas presas à disciplina ou ao grupo,
@@ -480,6 +555,41 @@ function validar() {
   }
   if (!est.disciplinas.length) gerais.push('o currículo ainda não tem nenhuma disciplina');
 
+  // rol de optativas
+  const rolCod = new Map();
+  for (const o of est.rol) {
+    const c = o.codigo.trim(), nome = o.nome.trim(), ha = o.ha.trim();
+    if (!c) add(o.uid, 'falta o código');
+    else if (!RE_CATALOGO.test(c)) add(o.uid, 'o código precisa ser o do catálogo da UFSC: 3 letras maiúsculas e 4 dígitos (graduação) ou 6 (pós), sem _ (ex.: DAS5131, DAS410066)');
+    else if (rolCod.has(c)) add(o.uid, `código repetido no rol: ${c} também está em ${TIPOS_ROL[rolCod.get(c).tipo].toLowerCase()}`);
+    else rolCod.set(c, o);
+    if (!nome) add(o.uid, 'falta o nome');
+    else if (nome.includes('|')) add(o.uid, 'o nome não pode ter o caractere |');
+    if (ha && (!/^\d+$/.test(ha) || +ha === 0)) add(o.uid, 'H/A precisa ser um número inteiro maior que zero (ou ficar vazio)');
+    const ruins = listaCodigos(o.pre).filter(p => !/^[A-Za-z0-9_]+$/.test(p));
+    if (ruins.length) add(o.uid, `pré-requisito inválido: ${ruins.join(', ')} (use códigos separados por vírgula)`);
+  }
+
+  // equivalências: as mesmas regras de Curriculo.ler()
+  const gradeCod = new Map();
+  for (const [id, d] of codigos) { const c = Curriculo.codigoDisciplina(id); if (c) gradeCod.set(c, d); }
+  const deVistos = new Set();
+  for (const q of est.equivs) {
+    const de = q.de.trim().replace('_', ''), para = q.para.trim();
+    if (!de) add(q.uid, 'falta o código antigo');
+    else if (!RE_CATALOGO.test(de)) add(q.uid, 'o código antigo precisa ser um código do catálogo da UFSC (ex.: DAS5411)');
+    else if (deVistos.has(de)) add(q.uid, `já há outra equivalência para ${de}`);
+    else {
+      deVistos.add(de);
+      const atual = gradeCod.get(de) || rolCod.get(de);
+      if (atual) add(q.uid, `${de} é um código atual deste currículo (${atual.nome.trim()}); não pode ser o código antigo`);
+    }
+    if (!para) add(q.uid, 'falta o código atual');
+    else if (!/^[A-Za-z0-9_]+$/.test(para)) add(q.uid, 'o código atual só pode ter letras sem acento, números e _');
+    else if (!codigos.has(para) && !gradeCod.has(para) && !rolCod.has(para))
+      add(q.uid, `${para} não está na grade nem no rol de optativas`);
+  }
+
   // rede de segurança: o que o leitor do fluxograma acharia do arquivo gerado
   if (!porUid.size && !gerais.length) gerais.push(...Curriculo.ler(paraTexto()).erros.map(e => 'no arquivo gerado, ' + e));
   const total = gerais.length + [...porUid.values()].reduce((t, l) => t + l.length, 0);
@@ -495,13 +605,11 @@ function render() {
 
   $('nome-arquivo').value = est.nome;
   $('cabecalho').value = est.cabecalho;
-  const rol = est.optativas || { prof: [], livre: [] }, nEq = (est.equivalencias || []).length;
-  const nRol = (rol.prof || []).length + (rol.livre || []).length;
-  $('extras').hidden = !nRol && !nEq;
-  $('extras').textContent = `Este arquivo também tem ${nRol} optativa(s) no rol e ${nEq} equivalência(s). `
-    + 'O formulário ainda não as mostra, mas elas são mantidas no .txt baixado. Para mudá-las, edite o .txt.';
+  $('filtro-rol').value = filtroRol;
   renderGrupos();
   renderFases();
+  renderRol();
+  renderEquivs();
   atualizar();
 
   if (k) {
@@ -646,6 +754,95 @@ function linhaDisciplina(d, anterior, seguinte, fases) {
     h('ul', { class: 'erros', dataset: { erros: d.uid } }));
 }
 
+const semAcento = t => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+function renderRol() {
+  const box = $('rol');
+  box.replaceChildren();
+  const filtro = semAcento(filtroRol.trim().toLowerCase());
+  for (const tipo of ['prof', 'livre']) {
+    const todas = est.rol.filter(o => o.tipo === tipo);
+    const vis = filtro ? todas.filter(o => semAcento((o.codigo + ' ' + o.nome).toLowerCase()).includes(filtro)) : todas;
+    box.append(h('div', { class: 'bloco-rol' },
+      h('h3', {}, TIPOS_ROL[tipo],
+        h('span', { class: 'dica' }, `${todas.length} disciplina${todas.length === 1 ? '' : 's'}` +
+                                     (filtro ? ` · ${vis.length} com “${filtroRol.trim()}”` : ''))),
+      vis.map(linhaOptativa),
+      vis.length ? null : h('p', { class: 'vazio' }, todas.length ? 'Nenhuma com esse filtro.' : 'Nenhuma optativa neste rol.'),
+      h('div', { class: 'rodape-fase' },
+        h('button', { type: 'button', onclick: () => adicionarOptativa(tipo) },
+          tipo === 'prof' ? '+ Optativa profissionalizante' : '+ Optativa livre'))));
+  }
+}
+
+function linhaOptativa(o) {
+  const k = 'o' + o.uid + ':';
+  let codAntes = o.codigo.trim();
+  const campo = (rotulo, classe, nome, extra) =>
+    h('label', { class: 'campo ' + classe, title: extra && extra.title },
+      rotulo,
+      h('input', Object.assign({ value: o[nome], dataset: { k: k + nome }, oninput: e => { o[nome] = e.target.value; mudou(); } },
+                               extra && extra.input)));
+  return h('div', { class: 'opt', dataset: { uid: o.uid } },
+    h('div', { class: 'campos' },
+      campo('Código', 'w-cod', 'codigo', { input: {
+        class: 'mono', spellcheck: 'false', placeholder: 'ex.: DAS5131',
+        onfocus: () => { codAntes = o.codigo.trim(); },
+        onchange: () => { o.codigo = o.codigo.trim().toUpperCase(); renomearOptativa(o, codAntes); codAntes = o.codigo; } } }),
+      campo('Nome', 'w-nome', 'nome', { input: { onchange: render } }),
+      campo('H/A', 'w-num', 'ha', { title: 'Horas-aula (vazio = não informado)', input: { inputMode: 'numeric', placeholder: '—', onchange: render } }),
+      campo('Pré-requisitos', 'w-pre', 'pre', {
+        title: 'Códigos separados por vírgula. Só informativo: não é conferido nem aparece no fluxograma.',
+        input: { class: 'mono', spellcheck: 'false', placeholder: '—', onchange: render } }),
+      h('label', { class: 'campo w-rol' }, 'Rol',
+        h('select', { dataset: { k: k + 'tipo' }, onchange: e => {
+            o.tipo = e.target.value;
+            mudou(); render();
+            mensagem(`${rotuloOpt(o)} foi para ${TIPOS_ROL[o.tipo].toLowerCase()}.`);
+          } },
+          h('option', { value: 'prof', selected: o.tipo === 'prof' }, 'Profissionalizante'),
+          h('option', { value: 'livre', selected: o.tipo === 'livre' }, 'Livre'))),
+      h('button', { type: 'button', class: 'leve', onclick: () => removerOptativa(o) }, 'Remover')),
+    h('ul', { class: 'erros', dataset: { erros: o.uid } }));
+}
+
+function renderEquivs() {
+  const box = $('equivs');
+  box.replaceChildren();
+  // sugestões para o código atual: as caixas da grade e as optativas do rol
+  box.append(h('datalist', { id: 'alvos-equiv' },
+    est.disciplinas.filter(d => d.id.trim()).sort((a, b) => a.fase - b.fase || a.id.localeCompare(b.id))
+      .map(d => h('option', { value: d.id.trim(), label: `${d.nome.trim()} (grade, ${ordinal(d.fase)} fase)` })),
+    est.rol.filter(o => o.codigo.trim()).slice().sort(porTexto('codigo'))
+      .map(o => h('option', { value: o.codigo.trim(), label: `${o.nome.trim()} (rol)` }))));
+  est.equivs.forEach(q => box.append(linhaEquiv(q)));
+  if (!est.equivs.length) box.append(h('p', { class: 'vazio' }, 'Nenhuma equivalência.'));
+}
+
+function linhaEquiv(q) {
+  const k = 'e' + q.uid + ':';
+  const destino = h('span', { class: 'destino' });
+  const mostrarDestino = () => {
+    const r = destinoEquiv(q.para);
+    destino.textContent = r ? '→ ' + r.texto : q.para.trim() ? '→ não está na grade nem no rol' : '';
+    destino.classList.toggle('ruim', !r && !!q.para.trim());
+  };
+  mostrarDestino();
+  return h('div', { class: 'opt', dataset: { uid: q.uid } },
+    h('div', { class: 'campos' },
+      h('label', { class: 'campo w-antigo', title: 'O código que deixou de existir (ex.: DAS5411)' }, 'Código antigo',
+        h('input', { class: 'mono', spellcheck: 'false', placeholder: 'ex.: DAS5411', value: q.de, dataset: { k: k + 'de' },
+                     oninput: e => { q.de = e.target.value; mudou(); },
+                     onchange: () => { q.de = q.de.trim().toUpperCase(); render(); } })),
+      h('span', { class: 'igual', 'aria-hidden': 'true' }, '='),
+      h('label', { class: 'campo w-para', title: 'A disciplina que o código antigo vale: uma caixa da grade ou uma optativa do rol' }, 'Código atual',
+        h('input', { class: 'mono', spellcheck: 'false', placeholder: 'ex.: DAS_5412', list: 'alvos-equiv', value: q.para, dataset: { k: k + 'para' },
+                     oninput: e => { q.para = e.target.value; mostrarDestino(); mudou(); },
+                     onchange: () => { q.para = q.para.trim(); render(); } })),
+      destino,
+      h('button', { type: 'button', class: 'leve', onclick: () => removerEquiv(q) }, 'Remover')),
+    h('ul', { class: 'erros', dataset: { erros: q.uid } }));
+}
+
 // atualiza o que depende da validação, sem redesenhar o formulário (para
 // não tirar o foco de quem está digitando)
 function atualizar() {
@@ -660,16 +857,22 @@ function atualizar() {
   lista.replaceChildren(...v.gerais.map(m => h('li', {}, m)));
   for (const [uid, msgs] of v.porUid) {
     const d = est.disciplinas.find(x => x.uid === uid), g = est.grupos.find(x => x.uid === uid);
-    const onde = d ? `${ordinal(d.fase)} fase · ${rotuloDisc(d)}` : `grupo ${g.nome.trim() || g.id.trim() || '(sem nome)'}`;
+    const o = est.rol.find(x => x.uid === uid), q = est.equivs.find(x => x.uid === uid);
+    const onde = d ? `${ordinal(d.fase)} fase · ${rotuloDisc(d)}`
+               : g ? `grupo ${g.nome.trim() || g.id.trim() || '(sem nome)'}`
+               : o ? `rol de optativas · ${rotuloOpt(o)}`
+               : `equivalência ${q.de.trim() || '?'} = ${q.para.trim() || '?'}`;
     lista.append(h('li', {}, h('a', { onclick: () => irPara(uid) }, onde), ': ' + msgs.join('; ')));
   }
   $('problemas').hidden = v.total === 0;
 
   const ob = est.disciplinas.reduce((t, d) => t + (d.ob ? +d.ha || 0 : 0), 0);
   const op = est.disciplinas.reduce((t, d) => t + (d.ob ? 0 : +d.ha || 0), 0);
+  const extras = (est.rol.length ? ` · ${est.rol.length} optativa${est.rol.length === 1 ? '' : 's'} no rol` : '') +
+                 (est.equivs.length ? ` · ${est.equivs.length} equivalência${est.equivs.length === 1 ? '' : 's'}` : '');
   $('estado').replaceChildren(
     v.total ? h('strong', { class: 'ruim' }, `${v.total} problema${v.total === 1 ? '' : 's'} para corrigir`) : h('strong', {}, 'Tudo certo'),
-    ` · ${est.disciplinas.length} disciplinas em ${est.fases.length} fases · ${ob} h/a obrigatórias · ${op} h/a optativas` +
+    ` · ${est.disciplinas.length} disciplinas em ${est.fases.length} fases · ${ob} h/a obrigatórias · ${op} h/a optativas` + extras +
     (alterado ? ' · alterações ainda não baixadas' : ''));
 
   if ($('ver-texto').open) $('texto').textContent = paraTexto();
@@ -678,7 +881,12 @@ function atualizar() {
 }
 
 function irPara(uid) {
-  const n = document.querySelector(`[data-uid="${uid}"]`);
+  let n = document.querySelector(`[data-uid="${uid}"]`);
+  if (!n && filtroRol) {  // optativa escondida pelo filtro do rol
+    filtroRol = '';
+    render();
+    n = document.querySelector(`[data-uid="${uid}"]`);
+  }
   if (!n) return;
   n.scrollIntoView({ behavior: 'smooth', block: 'center' });
   n.classList.remove('foco'); void n.offsetWidth; n.classList.add('foco');
@@ -711,10 +919,61 @@ function adicionarPre(d, input, confirmado) {
 function renomear(d, antes) {
   const novo = d.id.trim();
   if (antes && novo && novo !== antes && !porCodigo(antes)) {
-    const deps = dependentes(antes);
-    if (deps.length && confirm(`Trocar ${antes} por ${novo} também nos pré-requisitos de: ${deps.map(x => x.id.trim()).join(', ')}?`))
+    const deps = dependentes(antes), eqs = equivsPara(antes), onde = [];
+    if (deps.length) onde.push(`nos pré-requisitos de: ${deps.map(x => x.id.trim()).join(', ')}`);
+    if (eqs.length) onde.push(`nas equivalências de: ${eqs.map(q => q.de.trim()).join(', ')}`);
+    if (onde.length && confirm(`Trocar ${antes} por ${novo} também ${onde.join('; e ')}?`)) {
       deps.forEach(x => { x.pre = x.pre.map(p => p === antes ? novo : p); });
+      eqs.forEach(q => { q.para = novo; });
+      mudou();
+    }
   }
+  render();
+}
+
+function renomearOptativa(o, antes) {
+  const novo = o.codigo.trim();
+  if (antes && novo && novo !== antes && !est.rol.some(x => x.codigo.trim() === antes)) {
+    const eqs = est.equivs.filter(q => q.para.trim() === antes);
+    if (eqs.length && confirm(`Trocar ${antes} por ${novo} também nas equivalências de: ${eqs.map(q => q.de.trim()).join(', ')}?`)) {
+      eqs.forEach(q => { q.para = novo; });
+    }
+  }
+  mudou();
+  render();
+}
+
+function adicionarOptativa(tipo) {
+  const o = { uid: proxUid++, tipo, codigo: '', nome: '', ha: '', pre: '' };
+  est.rol.push(o);
+  filtroRol = '';  // a nova não passaria no filtro
+  mudou();
+  render();
+  const campo = document.querySelector(`[data-k="o${o.uid}:codigo"]`);
+  if (campo) { campo.focus(); campo.scrollIntoView({ block: 'center' }); }
+}
+
+function removerOptativa(o) {
+  const c = o.codigo.trim(), eqs = c && !est.rol.some(x => x !== o && x.codigo.trim() === c) ? est.equivs.filter(q => q.para.trim() === c) : [];
+  const aviso = eqs.length ? `\n\nAs equivalências de ${eqs.map(q => q.de.trim()).join(', ')} apontam para ela e vão ficar com problema até você corrigi-las.` : '';
+  if ((c || o.nome.trim()) && !confirm(`Tirar ${rotuloOpt(o)} do rol de optativas?${aviso}`)) return;
+  est.rol = est.rol.filter(x => x !== o);
+  mudou();
+  render();
+}
+
+function adicionarEquiv() {
+  const q = { uid: proxUid++, de: '', para: '' };
+  est.equivs.push(q);
+  mudou();
+  render();
+  const campo = document.querySelector(`[data-k="e${q.uid}:de"]`);
+  if (campo) { campo.focus(); campo.scrollIntoView({ block: 'center' }); }
+}
+
+function removerEquiv(q) {
+  est.equivs = est.equivs.filter(x => x !== q);
+  mudou();
   render();
 }
 
@@ -729,7 +988,9 @@ function adicionarDisciplina(f) {
 
 function removerDisciplina(d) {
   const id = d.id.trim(), deps = id ? dependentes(id) : [];
-  const aviso = deps.length ? `\n\nEla também vai sair dos pré-requisitos de: ${deps.map(x => x.id.trim()).join(', ')}.` : '';
+  const eqs = id && est.disciplinas.filter(x => x.id.trim() === id).length === 1 ? equivsPara(id) : [];
+  const aviso = (deps.length ? `\n\nEla também vai sair dos pré-requisitos de: ${deps.map(x => x.id.trim()).join(', ')}.` : '') +
+                (eqs.length ? `\n\nAs equivalências de ${eqs.map(q => q.de.trim()).join(', ')} apontam para ela e vão ficar com problema até você corrigi-las.` : '');
   if (!confirm(`Remover ${rotuloDisc(d)}?${aviso}`)) return;
   est.disciplinas = est.disciplinas.filter(x => x !== d);
   if (id && !porCodigo(id)) deps.forEach(x => { x.pre = x.pre.filter(p => p !== id); });
@@ -792,6 +1053,12 @@ $('add-fase').addEventListener('click', () => {
   $('fase-' + f).scrollIntoView({ behavior: 'smooth', block: 'center' });
 });
 $('ver-texto').addEventListener('toggle', atualizar);
+$('add-equiv').addEventListener('click', adicionarEquiv);
+$('filtro-rol').addEventListener('input', e => {
+  filtroRol = e.target.value;
+  renderRol();
+  atualizar();  // devolve os erros às linhas redesenhadas
+});
 
 $('abrir').addEventListener('click', () => $('arquivo').click());
 $('arquivo').addEventListener('change', async () => {
@@ -825,7 +1092,6 @@ $('baixar').addEventListener('click', () => {
 
 // ---------- enviar para a lista ----------
 // o nome do arquivo segue o padrão de files/curriculos/: curso_curriculo.txt
-const semAcento = t => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
 const nomeEnvio = () => {
   const curso = semAcento($('env-curso').value).toLowerCase().replace(/[^a-z0-9]+/g, '_').replace(/^_+|_+$/g, '');
   const curriculo = $('env-curriculo').value.replace(/\D/g, '');
@@ -883,6 +1149,17 @@ $('ver').addEventListener('click', () => {
   location.href = 'index.html';
 });
 
+// rascunhos de antes do formulário do rol guardam o rol e as equivalências
+// como Curriculo.ler() os devolve (est.optativas, est.equivalencias)
+function migrarRascunho() {
+  if (est.rol && est.equivs) return;
+  // os uids novos vêm depois dos do rascunho
+  proxUid = Math.max(proxUid, ...est.disciplinas.map(d => d.uid), ...est.grupos.map(g => g.uid)) + 1;
+  Object.assign(est, extrasDeLido(est.optativas, est.equivalencias));
+  delete est.optativas;
+  delete est.equivalencias;
+}
+
 // ---------- início ----------
 // ordem: o que o fluxograma mandou abrir, o rascunho, ou um currículo vazio
 (() => {
@@ -906,12 +1183,15 @@ $('ver').addEventListener('click', () => {
   const usarRascunho = () => {
     est = rascunho.est;
     alterado = !!rascunho.alterado;
-    proxUid = Math.max(0, ...est.disciplinas.map(d => d.uid), ...est.grupos.map(g => g.uid)) + 1;
+    migrarRascunho();
+    proxUid = Math.max(0, ...est.disciplinas.map(d => d.uid), ...est.grupos.map(g => g.uid),
+                       ...est.rol.map(o => o.uid), ...est.equivs.map(q => q.uid)) + 1;
     render();
   };
   // o rascunho só é perdido se tiver alterações que o arquivo aberto não tem
   const rascunhoDiferente = () => {
     est = rascunho.est;
+    migrarRascunho();
     try { return paraTexto() !== abrir.texto; } catch (e) { return true; }
   };
   if (abrir && rascunho && rascunho.alterado && !rascunhoDiferente()) {
