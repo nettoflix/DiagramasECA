@@ -341,6 +341,62 @@ var Curriculo = (function () {
     }
 
     /*
+     * Acrescenta optativas ao rol de um currículo (tipo 'prof' ou 'livre')
+     * com o menor diff possível: cada uma vira uma linha nova, na ordem de
+     * código, com as colunas na largura que a seção já usa; o resto do
+     * texto fica igual. Sem a seção, ela vai no fim do arquivo. novas:
+     * [{codigo, nome, ha, pre}]; as que já estão no rol (em qualquer dos
+     * dois) ficam de fora.
+     */
+    function acrescentarAoRol(texto, tipo, novas) {
+        var titulo = {prof: 'optativas profissionalizantes', livre: 'optativas livres'}[tipo];
+        var lido = ler(texto), noRol = {}, i;
+        lido.optativas.prof.concat(lido.optativas.livre).forEach(function (o) { noRol[o.codigo] = true; });
+        novas = novas.filter(function (o) { return !noRol[o.codigo] && (noRol[o.codigo] = true); })
+            .sort(function (a, b) { return a.codigo < b.codigo ? -1 : a.codigo > b.codigo ? 1 : 0; });
+        if (!novas.length) return texto;
+        function linha(o, wc, wn) {
+            var cs = [preencher(o.codigo, wc), preencher(o.nome, wn)];
+            if (o.ha !== null && o.ha !== undefined) cs.push('ha: ' + o.ha);
+            if (o.pre && o.pre.length) cs.push('pre: ' + o.pre.join(', '));
+            return cs.join(' | ').replace(/\s+$/, '');
+        }
+        function moda(xs) {
+            var n = {}, melhor = 0, m = 0;
+            xs.forEach(function (x) { n[x] = (n[x] || 0) + 1; if (n[x] > m) { m = n[x]; melhor = x; } });
+            return melhor;
+        }
+
+        var linhas = texto.split(/\r\n|\r|\n/), ini = -1;
+        for (i = 0; i < linhas.length && ini < 0; i++) {
+            var m = /^\[\s*([^\]]+?)\s*\]$/.exec(linhas[i].trim());
+            if (m && semAcento(m[1]).replace(/\s+/g, ' ') === titulo) ini = i;
+        }
+        if (ini < 0) {
+            var rol = {prof: [], livre: []};
+            rol[tipo] = novas;
+            while (linhas.length && !linhas[linhas.length - 1].trim()) linhas.pop();
+            return linhas.concat('', escrever({disciplinas: [], fases: [], optativas: rol}).replace(/\n+$/, ''), '').join('\n');
+        }
+        novas.forEach(function (o) {
+            // as linhas de optativa da seção, com as larguras das colunas
+            var itens = [], wcs = [], wns = [];
+            for (var k = ini + 1; k < linhas.length && !/^\s*\[/.test(linhas[k]); k++) {
+                var l = linhas[k].trim();
+                if (!l || l.charAt(0) === '#') continue;
+                var cs = linhas[k].split('|');
+                itens.push({k: k, codigo: cs[0].trim()});
+                wcs.push(cs[0].replace(/\s$/, '').length);
+                if (cs.length > 2) wns.push(cs[1].replace(/^\s/, '').replace(/\s$/, '').length);
+            }
+            var antes = itens.filter(function (it) { return it.codigo > o.codigo; })[0];
+            var onde = antes ? antes.k : itens.length ? itens[itens.length - 1].k + 1 : ini + 1;
+            linhas.splice(onde, 0, linha(o, moda(wcs), moda(wns)));
+        });
+        return linhas.join('\n');
+    }
+
+    /*
      * Posição de cada caixa como o QGridLayout do app a calcula. A fase N
      * é a coluna N-1 da grade; o título da fase ocupa a linha 0.
      * Retorna {caixas: {id: {x, y, w, h, linha, coluna}}, colunaX: {fase: x},
@@ -417,7 +473,7 @@ var Curriculo = (function () {
         };
     }
 
-    return {ler: ler, escrever: escrever, montarGrade: montarGrade, entradaRoteador: entradaRoteador,
+    return {ler: ler, escrever: escrever, acrescentarAoRol: acrescentarAoRol, montarGrade: montarGrade, entradaRoteador: entradaRoteador,
             codigoDisciplina: codigoDisciplina, gerar: gerar, OPCOES_ROTEADOR: OPCOES_ROTEADOR,
             PALETA: PALETA};
 })();

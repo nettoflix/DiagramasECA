@@ -30,13 +30,22 @@ var Enfases = (function () {
     var HA_CREDITO = 18;
     var CODIGO = /^[A-Z]{3}\d{4}(\d{2,3})?$/;
 
+    /*
+     * texto -> {enfases: [{numero, nome, disciplinas: [{codigo, nome,
+     * creditos (ou null), obrigatoria, grad (ou null)}]}], erros: [...],
+     * cabecalho: os comentários do topo do arquivo, sem o "#"}.
+     */
     function ler(texto) {
         var enfases = [], erros = [], atual = null, vistos = {};
         var linhas = texto.split(/\r?\n/);
+        var cabecalho = [], noCabecalho = true;
         function erro(n, msg) { erros.push('linha ' + n + ': ' + msg); }
         for (var i = 0; i < linhas.length; i++) {
+            var bruta = linhas[i].trim();
+            if (noCabecalho && bruta.charAt(0) === '#') cabecalho.push(bruta.replace(/^# ?/, ''));
             var n = i + 1, l = linhas[i].replace(/#.*$/, '').trim();
             if (!l) continue;
+            noCabecalho = false;
             var cab = /^\[\s*[ÊEêe]nfase\s+(\d+)\s*\|\s*([^\]]+?)\s*\]$/.exec(l);
             if (cab) {
                 atual = {numero: +cab[1], nome: cab[2], disciplinas: []};
@@ -67,7 +76,43 @@ var Enfases = (function () {
         enfases.forEach(function (e) {
             if (!e.disciplinas.length) erros.push('ênfase ' + e.numero + ' sem disciplinas');
         });
-        return {enfases: enfases, erros: erros};
+        return {enfases: enfases, erros: erros, cabecalho: cabecalho.join('\n')};
+    }
+
+    function preencher(texto, largura) {
+        while (texto.length < largura) texto += ' ';
+        return texto;
+    }
+
+    /*
+     * O inverso de ler(): {cabecalho, enfases} -> texto, com as colunas de
+     * código e nome alinhadas em cada ênfase. As ênfases são numeradas na
+     * ordem (1, 2, 3...). Os comentários fora do cabeçalho se perdem.
+     */
+    function escrever(lido) {
+        var out = [];
+        var cabecalho = (lido.cabecalho || '').replace(/\s+$/, '');
+        if (cabecalho) {
+            cabecalho.split('\n').forEach(function (l) { out.push(l ? '# ' + l : '#'); });
+            out.push('');
+        }
+        (lido.enfases || []).forEach(function (e, i) {
+            out.push('[Ênfase ' + (i + 1) + ' | ' + e.nome + ']');
+            var wc = 0, wn = 0;
+            e.disciplinas.forEach(function (d) {
+                wc = Math.max(wc, d.codigo.length);
+                wn = Math.max(wn, d.nome.length);
+            });
+            e.disciplinas.forEach(function (d) {
+                var cs = [preencher(d.codigo, wc), preencher(d.nome, wn)];
+                if (d.creditos !== null && d.creditos !== undefined) cs.push('creditos: ' + d.creditos);
+                if (d.obrigatoria) cs.push('obrigatoria');
+                if (d.grad) cs.push('grad: ' + d.grad);
+                out.push(cs.join(' | ').replace(/\s+$/, ''));
+            });
+            out.push('');
+        });
+        return out.join('\n');
     }
 
     // files/enfases/lista.txt: "arquivo.txt | Nome | curriculos: a.txt, b.txt"
@@ -113,8 +158,8 @@ var Enfases = (function () {
         return r;
     }
 
-    return {ler: ler, lerLista: lerLista, paraCurriculo: paraCurriculo, progresso: progresso,
-            CREDITOS_MINIMOS: CREDITOS_MINIMOS, HA_CREDITO: HA_CREDITO};
+    return {ler: ler, escrever: escrever, lerLista: lerLista, paraCurriculo: paraCurriculo, progresso: progresso,
+            CREDITOS_MINIMOS: CREDITOS_MINIMOS, HA_CREDITO: HA_CREDITO, CODIGO: CODIGO};
 })();
 
 if (typeof module !== 'undefined' && module.exports)

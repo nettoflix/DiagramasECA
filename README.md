@@ -58,15 +58,18 @@ publica sozinho. Mantenha `files/curriculos/engenharia_de_controle_e_automacao_2
 com as mesmas disciplinas.
 
 **Rol de optativas e ênfases:** o rol e as equivalências ficam no fim de
-cada currículo e podem ser editados no *Editar currículo*; as ênfases
-ficam em `files/enfases/`. Os scripts que extraem esses dados do PDF do
-CAGR e da planilha do curso estão em [`ferramentas/`](ferramentas/README.md).
+cada currículo e são editados no *Editar currículo*; as ênfases ficam em
+`files/enfases/` e são editadas no editor de ênfases (gaveta *Ênfases* →
+*Editar*), que também põe no rol as optativas que faltarem. Os dois geram
+os arquivos e uma issue pronta para enviar. Os scripts que extraem esses
+dados do PDF do CAGR e da planilha do curso estão em
+[`ferramentas/`](ferramentas/README.md).
 
 ## Organização
 
 | Pasta | Conteúdo |
 |---|---|
-| `web/` | A página (fluxograma, editor e grade de horários). Detalhes em [`web/README.md`](web/README.md). |
+| `web/` | A página (fluxograma, editores de currículo e de ênfases, grade de horários). Detalhes em [`web/README.md`](web/README.md). |
 | `files/` | Currículos, ênfases, turmas e as linhas do currículo padrão. |
 | `ferramentas/` | Scripts de quem mantém os dados (PDF do CAGR, planilha das ênfases, turmas). |
 | `.github/` | Testes, verificação dos currículos e atualização automática das turmas. |

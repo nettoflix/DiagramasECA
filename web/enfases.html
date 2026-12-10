@@ -1,0 +1,858 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Editor de ênfases</title>
+<meta name="author" content="Nettoflix">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans+Condensed:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="editor.css">
+<style>
+:root { --aviso: #8a5a00; --aviso-fundo: #fdf3dc; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --aviso: #e8b65a; --aviso-fundo: #36290f; } }
+:root[data-theme="dark"] { --aviso: #e8b65a; --aviso-fundo: #36290f; }
+
+.avisos { margin: 0; padding: 6px 10px; list-style: none; color: var(--aviso); background: var(--aviso-fundo); border-radius: 6px; font-size: 13px; }
+.avisos:empty { display: none; }
+.erros li, .avisos li { margin: 2px 0; }
+li button.acao { min-height: 24px; padding: 1px 8px; margin-left: 6px; font-size: 12.5px; }
+#problemas .avisos { margin-top: 8px; }
+#problemas h3 { margin: 10px 0 4px; font-size: 14px; color: var(--aviso); }
+
+.cab-enf { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 6px 10px; }
+.cab-enf h2 { flex: 0 0 auto; align-self: center; }
+.cab-enf .w-enome { flex: 1 1 18em; }
+.resumo { width: 100%; font-size: 13px; color: var(--suave); font-variant-numeric: tabular-nums; }
+.resumo b { color: var(--tinta); }
+.resumo .ruim { color: var(--aviso); }
+.w-cred { flex: 0 0 5.4em; }
+.w-grad { flex: 0 0 9.5em; }
+.w-curr { flex: 0 1 16em; }
+.w-sel { flex: 0 1 24em; }
+label.ob { display: inline-flex; align-items: center; gap: 6px; align-self: flex-end; min-height: 30px; font-size: 13px; color: var(--suave); cursor: pointer; }
+label.ob input { width: auto; min-height: 0; margin: 0; }
+label.ob:has(input:checked) { color: var(--tinta); font-weight: 600; }
+.pos { font: 600 10.5px "IBM Plex Mono", ui-monospace, monospace; color: var(--suave); border: 1px solid var(--borda); border-radius: 4px; padding: 0 4px; align-self: center; margin-top: 14px; }
+.disc .destino { flex: 0 0 auto; align-self: flex-start; padding: 0 0 0 70px; font-size: 12.5px; }
+.disc .destino:empty { display: none; }
+.valor { display: flex; align-items: center; min-height: 30px; font-size: 13.5px; color: var(--tinta); }
+.adicionar { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.adicionar input { flex: 0 1 26em; }
+.disc.aviso input { border-color: var(--aviso); }
+.curr-chips { display: inline-flex; flex-wrap: wrap; gap: 4px; vertical-align: middle; }
+.curr-chips .chip { padding-right: 9px; }
+code { font: 500 12.5px "IBM Plex Mono", ui-monospace, monospace; }
+@media (max-width: 640px) {
+  .w-grad, .w-curr, .w-sel, .adicionar input { flex: 1 1 100%; }
+}
+</style>
+</head>
+<body>
+
+<header class="topo">
+  <h1><a href="index.html" title="Voltar ao fluxograma">← Fluxograma</a>Editor de ênfases</h1>
+  <div class="acoes">
+    <button id="abrir" type="button" title="Abrir um arquivo .txt de ênfases do seu computador">Abrir arquivo…</button>
+    <input id="arquivo" type="file" accept=".txt,text/plain" hidden>
+    <button id="novo" type="button" class="leve" title="Começar um arquivo de ênfases vazio">Novo</button>
+    <button id="ver" type="button" title="Mostrar estas ênfases na gaveta do fluxograma (só neste navegador)">Ver no fluxograma</button>
+    <button id="enviar" type="button" title="Mandar as mudanças para entrarem no site, para todo mundo">Enviar…</button>
+    <button id="baixar" type="button" class="principal" title="Salvar o arquivo de ênfases (e os currículos que mudaram)">Baixar</button>
+  </div>
+  <div class="estado" id="estado" role="status" aria-live="polite"></div>
+</header>
+
+<main>
+  <section class="cartao" id="problemas" hidden aria-live="polite">
+    <h2>Problemas para corrigir</h2>
+    <ul class="erros" id="lista-problemas"></ul>
+    <details id="det-avisos" hidden>
+      <summary id="sum-avisos">Avisos</summary>
+      <ul class="avisos" id="lista-avisos"></ul>
+    </details>
+  </section>
+
+  <section class="cartao">
+    <div class="cab-cartao">
+      <h2>Arquivo</h2>
+      <p class="dica">Cada curso com ênfases tem um arquivo em <code>files/enfases/</code>. As alterações ficam guardadas neste navegador enquanto você edita; para publicar, use <b>Enviar…</b> ou <b>Baixar</b>.</p>
+    </div>
+    <div class="campos" style="margin-top: 8px">
+      <label class="campo w-sel">Arquivo do site
+        <select id="do-site"></select>
+      </label>
+      <label class="campo w-arq">Nome do arquivo
+        <input id="nome-arquivo" data-k="arquivo" class="mono" spellcheck="false">
+      </label>
+    </div>
+    <p class="dica" id="vinculo"></p>
+    <label class="campo" style="margin-top: 8px">Observações (vão no topo do arquivo: de onde vieram os dados, versão da planilha, decisões…)
+      <textarea id="cabecalho" data-k="cab" rows="5" spellcheck="true"></textarea>
+    </label>
+  </section>
+
+  <div id="enfases"></div>
+  <div><button id="add-enfase" type="button">+ Ênfase</button></div>
+
+  <section class="cartao" id="cartao-rol" hidden>
+    <div class="cab-cartao">
+      <h2>Entram no rol dos currículos</h2>
+      <p class="dica">Optativas que vão para o rol de optativas profissionalizantes dos currículos, para o <code>grad:</code> das ênfases valer. Ao baixar, o editor gera também o <code>.txt</code> de cada currículo que mudou, com uma linha nova para cada uma (o resto do arquivo fica igual).</p>
+    </div>
+    <div id="rol-novo"></div>
+  </section>
+
+  <section class="cartao">
+    <details id="ver-texto">
+      <summary>Ver os arquivos que vão ser gerados</summary>
+      <div id="textos"></div>
+    </details>
+  </section>
+</main>
+
+<datalist id="catalogo"></datalist>
+<datalist id="grad-opcoes"></datalist>
+
+<dialog id="dlg-enviar" aria-labelledby="dlg-titulo">
+  <form method="dialog">
+    <h2 id="dlg-titulo">Enviar as mudanças</h2>
+    <p class="dica">Depois de conferidas, as ênfases entram no site para todo mundo. Antes de enviar, confira com a planilha ou a portaria do curso.</p>
+    <ol class="passos">
+      <li>Baixe os arquivos:
+        <div id="env-arquivos"></div>
+      </li>
+      <li>Mande os arquivos por um destes caminhos:
+        <div>
+          <a id="env-github" class="botao" target="_blank" rel="noopener">Abrir uma issue no GitHub</a>
+          <a id="env-email" class="botao">Enviar por e-mail</a>
+        </div>
+        <p class="dica">Na issue, arraste os arquivos baixados para o campo “Arquivos”. No e-mail, o assunto e o texto já vêm prontos: é só anexar. O endereço é <b id="env-endereco"></b>.</p>
+      </li>
+    </ol>
+    <div class="fim"><button value="fechar">Fechar</button></div>
+  </form>
+</dialog>
+
+<div class="msg" id="msg" role="status" aria-live="polite"></div>
+
+<script src="curriculo.js"></script>
+<script src="enfases.js"></script>
+<script>
+const CHAVE_RASCUNHO = 'fluxograma-eca:enfases-rascunho:v1';
+const CHAVE_TESTE = 'fluxograma-eca:enfases-teste:v1';      // lida por index.html: "Ver no fluxograma"
+const CHAVE_SELECAO = 'fluxograma-eca:selecao:v1';          // as mesmas de index.html
+const CHAVE_ENF_ABA = 'fluxograma-eca:enfase-aba:v1';
+const PASTA_ENF = '../files/enfases/', PASTA_CURR = '../files/curriculos/';
+const ISSUES = 'https://github.com/nettoflix/DiagramasECA/issues/new';
+const EMAIL_CONTATO = 'otacilionetto.ufsc@gmail.com';
+// rol de optativas: código do catálogo, 4 dígitos (graduação) ou 6 (pós), o de Curriculo.ler()
+const RE_ROL = /^[A-Z]{3}\d{4}(\d{2})?$/;
+const MINIMO = Enfases.CREDITOS_MINIMOS, HA_CREDITO = Enfases.HA_CREDITO;
+
+// est: o arquivo em edição (vai para o rascunho). Os números ficam como
+// texto (o que está digitado); cada ênfase, disciplina e optativa nova do
+// rol tem um uid, para achar a linha do formulário.
+//   {arquivo, cabecalho, enfases: [{uid, nome, disciplinas: [{uid, codigo,
+//    nome, creditos, obrigatoria, grad}]}], rolNovo: [{uid, curriculo,
+//    codigo, nome, ha}]}
+// ctx: o que vem do site e não vai para o rascunho.
+let est, alterado = false, proxUid = 1;
+const ctx = { lista: [], nomesCurr: {}, curr: {}, semRede: false };
+
+const $ = id => document.getElementById(id);
+function h(tag, attrs, ...filhos) {
+  const n = document.createElement(tag);
+  for (const k in attrs || {}) {
+    const v = attrs[k];
+    if (v === undefined || v === null || v === false) continue;
+    if (k.startsWith('on')) n.addEventListener(k.slice(2), v);
+    else if (k === 'dataset') Object.assign(n.dataset, v);
+    else if (k in n && k !== 'list' && k !== 'spellcheck') n[k] = v;
+    else n.setAttribute(k, v === true ? '' : v);
+  }
+  for (const f of filhos.flat()) if (f !== null && f !== undefined && f !== false) n.append(f);
+  return n;
+}
+let tMsg;
+function mensagem(texto) {
+  const m = $('msg');
+  m.textContent = texto;
+  m.classList.add('visivel');
+  clearTimeout(tMsg);
+  tMsg = setTimeout(() => m.classList.remove('visivel'), 7000);
+}
+const semAcento = t => t.normalize('NFD').replace(/[̀-ͯ]/g, '');
+const chaveNome = t => semAcento(t).toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+const fmt = n => String(Math.round(n * 100) / 100).replace('.', ',');
+const plural = (n, um, varios) => `${n} ${n === 1 ? um : varios}`;
+async function baixar(caminho) {
+  const r = await fetch(caminho, { cache: 'no-cache' });
+  if (!r.ok) throw new Error('HTTP ' + r.status);
+  return r.text();
+}
+
+// ---------- dados do site: listas e currículos ligados ----------
+async function carregarContexto() {
+  try { ctx.lista = Enfases.lerLista(await baixar(PASTA_ENF + 'lista.txt')); } catch (e) { ctx.semRede = true; }
+  try {
+    for (const l of (await baixar(PASTA_CURR + 'lista.txt')).split(/\r?\n/)) {
+      const t = l.replace(/#.*$/, '').trim();
+      if (!t) continue;
+      const [arquivo, nome] = t.split('|').map(x => x.trim());
+      ctx.nomesCurr[arquivo] = nome || arquivo;
+    }
+  } catch (e) { /* fica o nome do arquivo */ }
+}
+const nomeCurr = c => ctx.nomesCurr[c] || c;
+const itemDaLista = () => ctx.lista.find(x => x.arquivo === est.arquivo.trim()) || null;
+const ligados = () => (itemDaLista() || { curriculos: [] }).curriculos;
+// códigos que um currículo conhece: o rol de optativas e as caixas da grade
+function conhecidosDe(texto) {
+  const l = Curriculo.ler(texto), m = new Map();
+  for (const tipo of ['prof', 'livre'])
+    for (const o of l.optativas[tipo]) m.set(o.codigo, { nome: o.nome, ha: o.ha, onde: tipo === 'prof' ? 'rol (profissionalizante)' : 'rol (livre)' });
+  for (const d of l.disciplinas) {
+    const c = Curriculo.codigoDisciplina(d.id);
+    if (c) m.set(c, { nome: d.nome, ha: d.ha, onde: `grade, ${d.fase}ª fase` });
+  }
+  return m;
+}
+async function carregarCurriculos() {
+  for (const c of ligados()) {
+    if (c in ctx.curr) continue;
+    try { const texto = await baixar(PASTA_CURR + c); ctx.curr[c] = { texto, conhecidos: conhecidosDe(texto) }; }
+    catch (e) { ctx.curr[c] = null; }
+  }
+}
+// o código está no currículo c, contando as optativas que vão entrar no rol
+const noCurriculo = (c, codigo) => !!(ctx.curr[c] && ctx.curr[c].conhecidos.has(codigo)) ||
+  est.rolNovo.some(o => o.curriculo === c && o.codigo.trim() === codigo);
+function infoGrad(codigo) {
+  for (const c of ligados()) {
+    const k = ctx.curr[c] && ctx.curr[c].conhecidos.get(codigo);
+    if (k) return k;
+  }
+  const n = est.rolNovo.find(o => o.codigo.trim() === codigo);
+  return n ? { nome: n.nome.trim(), onde: 'entra no rol' } : null;
+}
+
+// ---------- conversão texto <-> est ----------
+function deTexto(arquivo, texto) {
+  const r = Enfases.ler(texto);
+  const e = {
+    arquivo, cabecalho: r.cabecalho, rolNovo: [],
+    enfases: r.enfases.map(x => ({
+      uid: proxUid++, nome: x.nome,
+      disciplinas: x.disciplinas.map(d => ({
+        uid: proxUid++, codigo: d.codigo, nome: d.nome, creditos: d.creditos === null ? '' : String(d.creditos).replace('.', ','),
+        obrigatoria: d.obrigatoria, grad: d.grad || '',
+      })),
+    })),
+  };
+  return { est: e, erros: r.erros };
+}
+const numCreditos = t => { t = t.trim(); return /^\d+([.,]\d+)?$/.test(t) ? +t.replace(',', '.') : null; };
+function paraTexto() {
+  return Enfases.escrever({
+    cabecalho: est.cabecalho,
+    enfases: est.enfases.map(e => ({
+      nome: e.nome.trim(),
+      disciplinas: e.disciplinas.map(d => {
+        const c = d.creditos.trim();
+        return { codigo: d.codigo.trim(), nome: d.nome.trim(), obrigatoria: d.obrigatoria, grad: d.grad.trim() || null,
+                 creditos: !c ? null : numCreditos(c) !== null ? numCreditos(c) : c };
+      }),
+    })),
+  });
+}
+// currículos que mudam: arquivo -> texto novo
+function curriculosMudados() {
+  const out = new Map();
+  for (const c of new Set(est.rolNovo.map(o => o.curriculo))) {
+    if (!ctx.curr[c]) continue;
+    const novas = est.rolNovo.filter(o => o.curriculo === c && o.codigo.trim())
+      .map(o => ({ codigo: o.codigo.trim(), nome: o.nome.trim(), ha: /^\d+$/.test(o.ha.trim()) ? +o.ha.trim() : null, pre: [] }));
+    const texto = Curriculo.acrescentarAoRol(ctx.curr[c].texto, 'prof', novas);
+    if (texto !== ctx.curr[c].texto) out.set(c, texto);
+  }
+  return out;
+}
+const vazio = () => ({ arquivo: 'enfases.txt', cabecalho: '', rolNovo: [], enfases: [{ uid: proxUid++, nome: '', disciplinas: [] }] });
+
+// ---------- validação ----------
+// erros impedem o arquivo de passar na conferência do site; avisos não.
+// Cada um: {texto, acoes: [{rotulo, fn}]}.
+function validar() {
+  const porUid = new Map(), gerais = [];
+  const de = uid => { if (!porUid.has(uid)) porUid.set(uid, { erros: [], avisos: [] }); return porUid.get(uid); };
+  const erro = (uid, texto, ...acoes) => de(uid).erros.push({ texto, acoes });
+  const aviso = (uid, texto, ...acoes) => de(uid).avisos.push({ texto, acoes });
+  const curr = ligados();
+
+  // a mesma disciplina em mais de uma ênfase (para conferir se os dados batem)
+  const porCodigo = new Map();
+  est.enfases.forEach((e, i) => e.disciplinas.forEach(d => {
+    const c = d.codigo.trim();
+    if (!c) return;
+    if (!porCodigo.has(c)) porCodigo.set(c, []);
+    porCodigo.get(c).push({ d, i });
+  }));
+  // optativas do rol pelo nome, para sugerir o grad: de uma disciplina da pós
+  const rolPorNome = new Map();
+  for (const c of curr) if (ctx.curr[c])
+    for (const [cod, k] of ctx.curr[c].conhecidos) if (k.onde.startsWith('rol')) rolPorNome.set(chaveNome(k.nome), cod);
+
+  est.enfases.forEach((e, i) => {
+    const nome = e.nome.trim();
+    if (!nome) erro(e.uid, 'a ênfase está sem nome');
+    else if (/[|\]]/.test(nome)) erro(e.uid, 'o nome não pode ter | nem ]');
+    if (!e.disciplinas.length) erro(e.uid, 'a ênfase ainda não tem disciplinas');
+    else {
+      const t = totais(e);
+      if (!t.obrigatorias) aviso(e.uid, 'nenhuma disciplina obrigatória');
+      if (t.possiveis < MINIMO) aviso(e.uid, `as disciplinas somam só ${fmt(t.possiveis)} créditos: não dá para chegar aos ${MINIMO}`);
+    }
+    const vistos = new Set();
+    for (const d of e.disciplinas) {
+      const c = d.codigo.trim(), g = d.grad.trim(), cr = d.creditos.trim();
+      if (!c) erro(d.uid, 'falta o código');
+      else if (!Enfases.CODIGO.test(c)) erro(d.uid, 'o código precisa ser o do catálogo da UFSC: 3 letras maiúsculas e 4 dígitos (graduação) ou 6 ou 7 (pós), como DAS5131 ou DAS410066');
+      else if (vistos.has(c)) erro(d.uid, `${c} aparece duas vezes nesta ênfase`);
+      else vistos.add(c);
+      if (!d.nome.trim()) erro(d.uid, 'falta o nome');
+      else if (d.nome.includes('|')) erro(d.uid, 'o nome não pode ter o caractere |');
+      if (!cr) aviso(d.uid, 'sem créditos: aparece com “?” na gaveta e não soma');
+      else if (numCreditos(cr) === null || numCreditos(cr) === 0) erro(d.uid, 'créditos: um número maior que zero (1 crédito = 18 h/a), ou vazio');
+      if (g) {
+        if (!Enfases.CODIGO.test(g)) erro(d.uid, 'o código da graduação precisa ser um código do catálogo (ex.: EAS5973)');
+        else if (g === c) erro(d.uid, 'a disciplina da graduação não pode ser ela mesma');
+        else {
+          const faltam = curr.filter(x => ctx.curr[x] && !noCurriculo(x, g));
+          if (faltam.length) {
+            const acoes = RE_ROL.test(g)
+              ? [{ rotulo: faltam.length === 1 ? `Pôr no rol de ${nomeCurr(faltam[0])}` : `Pôr no rol dos ${faltam.length} currículos`,
+                   fn: () => porNoRol(d, g, faltam) }]
+              : [];
+            erro(d.uid, `${g} não está no rol de optativas nem na grade de ${faltam.map(nomeCurr).join(' e ')}`, ...acoes);
+          }
+        }
+      } else if (c.length > 7 && Enfases.CODIGO.test(c)) {
+        const igual = rolPorNome.get(chaveNome(d.nome));
+        if (igual) aviso(d.uid, `a optativa ${igual} do rol tem o mesmo nome: é esta disciplina na graduação?`,
+                         { rotulo: `Usar ${igual}`, fn: () => { d.grad = igual; mudou(); render(); } });
+      }
+      // a mesma disciplina noutra ênfase, com outros dados
+      const outras = (porCodigo.get(c) || []).filter(x => x.d !== d);
+      const dif = outras.filter(x => x.d.nome.trim() !== d.nome.trim() || x.d.creditos.trim() !== cr || x.d.grad.trim() !== g);
+      if (dif.length)
+        aviso(d.uid, `${c} está também na ênfase ${dif.map(x => x.i + 1).join(', ')} com outro nome, créditos ou graduação`,
+              { rotulo: 'Usar estes dados lá também', fn: () => {
+                  for (const x of dif) Object.assign(x.d, { nome: d.nome, creditos: d.creditos, grad: d.grad });
+                  mudou(); render();
+                } });
+    }
+  });
+
+  const novos = new Set();
+  for (const o of est.rolNovo) {
+    const c = o.codigo.trim(), ha = o.ha.trim(), k = o.curriculo + ' ' + c;
+    if (!RE_ROL.test(c)) erro(o.uid, 'o código do rol precisa ter 3 letras maiúsculas e 4 ou 6 dígitos (ex.: EAS5991)');
+    else if (novos.has(k)) erro(o.uid, `${c} já vai entrar no rol de ${nomeCurr(o.curriculo)}`);
+    else if (ctx.curr[o.curriculo] && ctx.curr[o.curriculo].conhecidos.has(c))
+      erro(o.uid, `${c} já está em ${nomeCurr(o.curriculo)}`, { rotulo: 'Tirar daqui', fn: () => tirarDoRol(o) });
+    novos.add(k);
+    if (!o.nome.trim()) erro(o.uid, 'falta o nome');
+    else if (o.nome.includes('|')) erro(o.uid, 'o nome não pode ter o caractere |');
+    if (ha && !/^[1-9]\d*$/.test(ha)) erro(o.uid, 'H/A precisa ser um número inteiro maior que zero (ou ficar vazio)');
+    if (c && !est.enfases.some(e => e.disciplinas.some(d => d.grad.trim() === c)))
+      aviso(o.uid, 'nenhuma disciplina das ênfases usa mais este código', { rotulo: 'Tirar', fn: () => tirarDoRol(o) });
+    if (!ctx.curr[o.curriculo]) erro(o.uid, `não deu para baixar ${o.curriculo} do site: ele não vai ser gerado`);
+  }
+
+  if (!est.enfases.length) gerais.push({ texto: 'o arquivo ainda não tem nenhuma ênfase', acoes: [] });
+  const nErros = gerais.length + [...porUid.values()].reduce((t, v) => t + v.erros.length, 0);
+  // rede de segurança: o que o leitor da página acharia do arquivo gerado
+  if (!nErros) gerais.push(...Enfases.ler(paraTexto()).erros.map(e => ({ texto: 'no arquivo gerado, ' + e, acoes: [] })));
+  const avisosGerais = [];
+  if (ctx.semRede) avisosGerais.push({ texto: 'sem acesso aos arquivos do site: o código da graduação (grad:) não foi conferido com os currículos', acoes: [] });
+  else if (!itemDaLista()) avisosGerais.push({ texto: `${est.arquivo.trim() || 'este arquivo'} não está em files/enfases/lista.txt: o código da graduação não foi conferido com nenhum currículo`, acoes: [] });
+  for (const c of curr) if (ctx.curr[c] === null) avisosGerais.push({ texto: `não deu para baixar ${c} do site: o código da graduação não foi conferido com ele`, acoes: [] });
+  const total = { erros: gerais.length, avisos: avisosGerais.length };
+  for (const v of porUid.values()) { total.erros += v.erros.length; total.avisos += v.avisos.length; }
+  return { porUid, gerais, avisosGerais, total };
+}
+
+function totais(e) {
+  const t = { obrigatorias: 0, possiveis: 0, semCreditos: 0, credObrig: 0 };
+  for (const d of e.disciplinas) {
+    const c = numCreditos(d.creditos);
+    if (d.obrigatoria) t.obrigatorias++;
+    if (c === null) t.semCreditos++;
+    else { t.possiveis += c; if (d.obrigatoria) t.credObrig += c; }
+  }
+  return t;
+}
+
+// ---------- desenho ----------
+function render() {
+  const ativo = document.activeElement, k = ativo && ativo.dataset ? ativo.dataset.k : null;
+  let sel = null;
+  try { sel = k ? [ativo.selectionStart, ativo.selectionEnd] : null; } catch (e) {}
+
+  $('nome-arquivo').value = est.arquivo;
+  $('cabecalho').value = est.cabecalho;
+  renderSite();
+  renderCatalogo();
+  const box = $('enfases');
+  box.replaceChildren(...est.enfases.map(cartaoEnfase));
+  renderRolNovo();
+  atualizar();
+
+  if (k) {
+    const n = document.querySelector(`[data-k="${CSS.escape(k)}"]`);
+    if (n) {
+      n.focus({ preventScroll: true });
+      try { if (sel && sel[0] !== null) n.setSelectionRange(sel[0], sel[1]); } catch (e) {}
+    }
+  }
+}
+
+function renderSite() {
+  const s = $('do-site');
+  s.replaceChildren(
+    ...ctx.lista.map(x => h('option', { value: x.arquivo, selected: x.arquivo === est.arquivo.trim() }, `${x.nome} (${x.arquivo})`)),
+    h('option', { value: '', selected: !itemDaLista() }, ctx.semRede ? 'sem acesso ao site' : 'outro (não está na lista)'));
+  s.disabled = ctx.semRede;
+  const curr = ligados();
+  $('vinculo').replaceChildren(...(curr.length
+    ? ['Vale para os currículos ', h('span', { class: 'curr-chips' }, curr.map(c => h('span', { class: 'chip', title: c }, nomeCurr(c)))),
+       ' (files/enfases/lista.txt). O código da graduação de cada disciplina é conferido com o rol de optativas deles.']
+    : ['Este arquivo não está ligado a nenhum currículo em files/enfases/lista.txt. Para um curso novo, acrescente uma linha lá: veja web/README.md, seção “Ênfases”.']));
+}
+
+// sugestões: as disciplinas das ênfases e as optativas do rol dos currículos
+function renderCatalogo() {
+  const vistos = new Set(), cat = [], grad = [];
+  for (const e of est.enfases) for (const d of e.disciplinas) {
+    const c = d.codigo.trim();
+    if (c && !vistos.has(c)) { vistos.add(c); cat.push(h('option', { value: `${c} — ${d.nome.trim()}` })); }
+  }
+  const vistosG = new Set();
+  for (const c of ligados()) if (ctx.curr[c])
+    for (const [cod, k] of ctx.curr[c].conhecidos) {
+      if (!k.onde.startsWith('rol')) continue;
+      if (!vistos.has(cod)) { vistos.add(cod); cat.push(h('option', { value: `${cod} — ${k.nome}`, label: `${cod} — ${k.nome} (rol de optativas)` })); }
+      if (!vistosG.has(cod)) { vistosG.add(cod); grad.push(h('option', { value: cod, label: k.nome })); }
+    }
+  $('catalogo').replaceChildren(...cat);
+  $('grad-opcoes').replaceChildren(...grad);
+}
+
+function cartaoEnfase(e, i) {
+  const k = 'e' + e.uid + ':';
+  const add = h('input', { list: 'catalogo', placeholder: 'adicionar: código ou nome (das ênfases ou do rol)…', dataset: { k: k + 'add' },
+                           'aria-label': `Adicionar disciplina à ênfase ${i + 1}`,
+                           oninput: ev => adicionarPorTexto(e, ev.target, false),
+                           onchange: ev => adicionarPorTexto(e, ev.target, true),
+                           onkeydown: ev => { if (ev.key === 'Enter') adicionarPorTexto(e, ev.target, true); } });
+  return h('section', { class: 'cartao', id: 'enf-' + e.uid, dataset: { uid: e.uid } },
+    h('div', { class: 'cab-enf' },
+      h('h2', {}, `Ênfase ${i + 1}`),
+      h('label', { class: 'campo w-enome' }, 'Nome',
+        h('input', { value: e.nome, dataset: { k: k + 'nome' }, oninput: ev => { e.nome = ev.target.value; mudou(); } })),
+      h('div', { class: 'mover' },
+        h('button', { type: 'button', class: 'icone', title: 'Subir (vira a ênfase anterior)', 'aria-label': `Subir a ênfase ${i + 1}`,
+                      disabled: i === 0, onclick: () => moverEnfase(i, -1) }, '↑'),
+        h('button', { type: 'button', class: 'icone', title: 'Descer', 'aria-label': `Descer a ênfase ${i + 1}`,
+                      disabled: i === est.enfases.length - 1, onclick: () => moverEnfase(i, 1) }, '↓')),
+      h('button', { type: 'button', class: 'leve', onclick: () => removerEnfase(e, i) }, 'Remover ênfase'),
+      h('div', { class: 'resumo', dataset: { resumo: e.uid } })),
+    h('ul', { class: 'erros', dataset: { erros: e.uid } }),
+    h('ul', { class: 'avisos', dataset: { avisos: e.uid } }),
+    e.disciplinas.map((d, j) => linhaDisciplina(e, d, j)),
+    e.disciplinas.length ? null : h('p', { class: 'vazio' }, 'Nenhuma disciplina nesta ênfase.'),
+    h('div', { class: 'adicionar' }, add,
+      h('button', { type: 'button', onclick: () => adicionarDisciplina(e, {}) }, '+ Disciplina vazia')));
+}
+
+function linhaDisciplina(e, d, j) {
+  const k = d.uid + ':';
+  let codAntes = d.codigo.trim();
+  const campo = (rotulo, classe, nome, extra) =>
+    h('label', { class: 'campo ' + classe, title: extra && extra.title }, rotulo,
+      h('input', Object.assign({ value: d[nome], dataset: { k: k + nome }, oninput: ev => { d[nome] = ev.target.value; mudou(); } },
+                               extra && extra.input)));
+  const destino = h('div', { class: 'destino' });
+  const mostrarDestino = () => {
+    const g = d.grad.trim(), info = g ? infoGrad(g) : null;
+    destino.textContent = !g ? '' : info ? `${g} na graduação: ${info.nome} · ${info.onde}` : `${g} na graduação: não está no rol`;
+    destino.classList.toggle('ruim', !!g && !info && ligados().length > 0);
+  };
+  mostrarDestino();
+  const pos = d.codigo.trim().length > 7;
+  return h('div', { class: 'disc', dataset: { uid: d.uid } },
+    h('div', { class: 'campos' },
+      h('div', { class: 'mover' },
+        h('button', { type: 'button', class: 'icone', title: 'Subir', 'aria-label': 'Subir ' + rotulo(d), disabled: j === 0,
+                      onclick: () => moverDisciplina(e, j, -1) }, '↑'),
+        h('button', { type: 'button', class: 'icone', title: 'Descer', 'aria-label': 'Descer ' + rotulo(d), disabled: j === e.disciplinas.length - 1,
+                      onclick: () => moverDisciplina(e, j, 1) }, '↓')),
+      campo('Código', 'w-cod', 'codigo', { input: { class: 'mono', spellcheck: 'false', placeholder: 'ex.: DAS410066',
+        onfocus: () => { codAntes = d.codigo.trim(); },
+        onchange: () => { d.codigo = d.codigo.trim().toUpperCase(); renomear(e, d, codAntes); codAntes = d.codigo; } } }),
+      pos ? h('span', { class: 'pos', title: 'Disciplina da pós-graduação (código com 6 ou 7 dígitos)' }, 'pós') : null,
+      campo('Nome', 'w-nome', 'nome', { input: { onchange: render } }),
+      campo('Créditos', 'w-cred', 'creditos', { title: `1 crédito = ${HA_CREDITO} h/a. Vazio: a gaveta mostra “?” e não soma.`,
+        input: { inputMode: 'decimal', placeholder: '?', onchange: render } }),
+      h('label', { class: 'ob', title: 'Obrigatória da ênfase (sem marcar: optativa da ênfase)' },
+        h('input', { type: 'checkbox', checked: d.obrigatoria, dataset: { k: k + 'ob' },
+                     onchange: ev => { d.obrigatoria = ev.target.checked; mudou(); render(); } }), 'Obrigatória'),
+      h('label', { class: 'campo w-grad', title: 'A disciplina da graduação que vale por esta (a mesma disciplina, validada, ou a outra opção da planilha). Cursar qualquer uma das duas conta, uma vez só. Vazio: nenhuma.' },
+        'Vale pela graduação',
+        h('input', { class: 'mono', spellcheck: 'false', list: 'grad-opcoes', placeholder: '—', value: d.grad, dataset: { k: k + 'grad' },
+                     oninput: ev => { d.grad = ev.target.value; mostrarDestino(); mudou(); },
+                     onchange: () => { d.grad = d.grad.trim().toUpperCase(); render(); } })),
+      h('button', { type: 'button', class: 'leve', onclick: () => removerDisciplina(e, d) }, 'Remover')),
+    destino,
+    h('ul', { class: 'erros', dataset: { erros: d.uid } }),
+    h('ul', { class: 'avisos', dataset: { avisos: d.uid } }));
+}
+
+function renderRolNovo() {
+  $('cartao-rol').hidden = !est.rolNovo.length;
+  $('rol-novo').replaceChildren(...est.rolNovo.map(o => {
+    const k = 'r' + o.uid + ':';
+    const campo = (rotulo, classe, nome, extra) =>
+      h('label', { class: 'campo ' + classe }, rotulo,
+        h('input', Object.assign({ value: o[nome], dataset: { k: k + nome }, oninput: ev => { o[nome] = ev.target.value; mudou(); } }, extra)));
+    return h('div', { class: 'opt', dataset: { uid: o.uid } },
+      h('div', { class: 'campos' },
+        h('label', { class: 'campo w-curr', title: o.curriculo }, 'Currículo', h('span', { class: 'valor' }, nomeCurr(o.curriculo))),
+        campo('Código', 'w-cod', 'codigo', { class: 'mono', spellcheck: 'false', onchange: () => { o.codigo = o.codigo.trim().toUpperCase(); render(); } }),
+        campo('Nome', 'w-nome', 'nome', { onchange: render }),
+        campo('H/A', 'w-num', 'ha', { inputMode: 'numeric', placeholder: '—', onchange: render }),
+        h('button', { type: 'button', class: 'leve', onclick: () => tirarDoRol(o) }, 'Tirar')),
+      h('ul', { class: 'erros', dataset: { erros: o.uid } }),
+      h('ul', { class: 'avisos', dataset: { avisos: o.uid } }));
+  }));
+}
+
+const rotulo = d => (d.codigo.trim() || '(sem código)') + (d.nome.trim() ? ' · ' + d.nome.trim() : '');
+const itens = lista => lista.map(x => h('li', {}, x.texto,
+  x.acoes.map(a => h('button', { type: 'button', class: 'acao', onclick: a.fn }, a.rotulo))));
+
+// atualiza o que depende da validação sem redesenhar o formulário (para
+// não tirar o foco de quem está digitando)
+function atualizar() {
+  const v = validar();
+  document.querySelectorAll('[data-erros]').forEach(ul => {
+    const r = v.porUid.get(+ul.dataset.erros);
+    ul.replaceChildren(...itens(r ? r.erros : []));
+    const linha = ul.closest('[data-uid]');   // o cartão da ênfase não fica todo vermelho: só as linhas
+    if (linha.tagName !== 'SECTION') linha.classList.toggle('ruim', !!(r && r.erros.length));
+  });
+  document.querySelectorAll('[data-avisos]').forEach(ul => {
+    const r = v.porUid.get(+ul.dataset.avisos);
+    ul.replaceChildren(...itens(r ? r.avisos : []));
+    const linha = ul.closest('[data-uid]');
+    if (linha.tagName !== 'SECTION') linha.classList.toggle('aviso', !!(r && r.avisos.length));
+  });
+  est.enfases.forEach(e => {
+    const el = document.querySelector(`[data-resumo="${e.uid}"]`);
+    if (!el) return;
+    const t = totais(e);
+    el.replaceChildren(
+      h('b', {}, plural(e.disciplinas.length, 'disciplina', 'disciplinas')),
+      ` · ${plural(t.obrigatorias, 'obrigatória', 'obrigatórias')} (${fmt(t.credObrig)} créditos) · `,
+      h('span', { class: t.possiveis < MINIMO ? 'ruim' : '' }, `${fmt(t.possiveis)} créditos possíveis`),
+      ` (mínimo para a ênfase: ${MINIMO})` + (t.semCreditos ? ` · ${t.semCreditos} sem créditos (“?”)` : ''));
+  });
+
+  // a lista do topo
+  const onde = uid => {
+    for (const [i, e] of est.enfases.entries()) {
+      if (e.uid === uid) return [`ênfase ${i + 1}`, null];
+      const d = e.disciplinas.find(x => x.uid === uid);
+      if (d) return [`ênfase ${i + 1} · ${rotulo(d)}`, d];
+    }
+    const o = est.rolNovo.find(x => x.uid === uid);
+    return [`rol de ${o ? nomeCurr(o.curriculo) : '?'} · ${o ? o.codigo.trim() || '(sem código)' : ''}`, null];
+  };
+  const comLink = (uid, lista) => lista.map(x => h('li', {}, h('a', { onclick: () => irPara(uid) }, onde(uid)[0]), ': ' + x.texto,
+    x.acoes.map(a => h('button', { type: 'button', class: 'acao', onclick: a.fn }, a.rotulo))));
+  const erros = [...itens(v.gerais)], avisos = [...itens(v.avisosGerais)];
+  for (const [uid, r] of v.porUid) { erros.push(...comLink(uid, r.erros)); avisos.push(...comLink(uid, r.avisos)); }
+  $('lista-problemas').replaceChildren(...erros);
+  $('lista-problemas').hidden = !erros.length;
+  $('lista-avisos').replaceChildren(...avisos);
+  $('det-avisos').hidden = !avisos.length;
+  $('sum-avisos').textContent = plural(avisos.length, 'aviso', 'avisos') + ' (não impedem de enviar)';
+  $('problemas').hidden = !erros.length && !avisos.length;
+  $('problemas').querySelector('h2').textContent = erros.length ? 'Problemas para corrigir' : 'Avisos';
+
+  const nDisc = est.enfases.reduce((t, e) => t + e.disciplinas.length, 0);
+  $('estado').replaceChildren(
+    v.total.erros ? h('strong', { class: 'ruim' }, plural(v.total.erros, 'problema', 'problemas') + ' para corrigir') : h('strong', {}, 'Tudo certo'),
+    (v.total.avisos ? ` · ${plural(v.total.avisos, 'aviso', 'avisos')}` : '') +
+    ` · ${plural(est.enfases.length, 'ênfase', 'ênfases')} · ${plural(nDisc, 'disciplina', 'disciplinas')}` +
+    (est.rolNovo.length ? ` · ${plural(est.rolNovo.length, 'optativa nova', 'optativas novas')} no rol` : '') +
+    (alterado ? ' · alterações ainda não baixadas' : ''));
+
+  if ($('ver-texto').open) renderTextos();
+  salvarRascunho();
+  return v;
+}
+
+function renderTextos() {
+  const blocos = [h('p', { class: 'dica' }, h('b', {}, est.arquivo.trim() || 'enfases.txt')), h('pre', { class: 'texto' }, paraTexto())];
+  for (const [c, texto] of curriculosMudados()) {
+    const antes = new Set(ctx.curr[c].texto.split('\n'));
+    blocos.push(h('p', { class: 'dica' }, h('b', {}, c), ' — linhas novas (o resto do arquivo não muda):'),
+                h('pre', { class: 'texto' }, texto.split('\n').filter(l => !antes.has(l)).join('\n')));
+  }
+  $('textos').replaceChildren(...blocos);
+}
+
+function irPara(uid) {
+  const n = document.querySelector(`[data-uid="${uid}"]`);
+  if (!n) return;
+  n.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  n.classList.remove('foco'); void n.offsetWidth; n.classList.add('foco');
+  const campo = n.querySelector('input:not([disabled])');
+  if (campo) campo.focus({ preventScroll: true });
+}
+
+// ---------- ações ----------
+function mudou() { alterado = true; atualizar(); }
+
+function adicionarDisciplina(e, dados) {
+  const d = Object.assign({ uid: proxUid++, codigo: '', nome: '', creditos: '', obrigatoria: false, grad: '' }, dados);
+  e.disciplinas.push(d);
+  mudou(); render();
+  const campo = document.querySelector(`[data-k="${d.uid}:${d.codigo ? 'creditos' : 'codigo'}"]`);
+  if (campo) { campo.focus(); campo.scrollIntoView({ block: 'center' }); }
+  return d;
+}
+
+// "adicionar: código ou nome": copia de outra ênfase ou do rol
+function adicionarPorTexto(e, input, confirmado) {
+  const valor = input.value.trim();
+  if (!valor) return;
+  const opcao = [...$('catalogo').options].some(o => o.value === valor);
+  if (!confirmado && !opcao) return;   // enquanto digita, só quando escolhe uma sugestão
+  const cod = valor.split(' — ')[0].trim().toUpperCase();
+  const porNome = chaveNome(valor);
+  let modelo = null;
+  for (const x of est.enfases) for (const d of x.disciplinas)
+    if (!modelo && (d.codigo.trim() === cod || chaveNome(d.nome) === porNome)) modelo = d;
+  let dados = null;
+  if (modelo) dados = { codigo: modelo.codigo.trim(), nome: modelo.nome.trim(), creditos: modelo.creditos, grad: modelo.grad };
+  else {
+    for (const c of ligados()) if (!dados && ctx.curr[c])
+      for (const [k, o] of ctx.curr[c].conhecidos)
+        if (o.onde.startsWith('rol') && (k === cod || chaveNome(o.nome) === porNome)) {
+          dados = { codigo: k, nome: o.nome, creditos: o.ha ? fmt(o.ha / HA_CREDITO) : '' };
+          break;
+        }
+  }
+  if (!dados && Enfases.CODIGO.test(cod)) dados = { codigo: cod };
+  if (!dados) { mensagem(`Não achei “${valor}” nas ênfases nem no rol. Para uma disciplina nova, digite o código (ex.: DAS410999) ou use “+ Disciplina vazia”.`); return; }
+  if (e.disciplinas.some(d => d.codigo.trim() === dados.codigo)) { mensagem(`${dados.codigo} já está nesta ênfase.`); return; }
+  input.value = '';
+  adicionarDisciplina(e, dados);
+  mensagem(modelo ? `${dados.codigo} copiada de outra ênfase, com os mesmos créditos e graduação. Marque se é obrigatória.`
+                  : `${dados.codigo} adicionada. Confira os créditos e marque se é obrigatória.`);
+}
+
+function renomear(e, d, antes) {
+  const novo = d.codigo.trim();
+  if (antes && novo && novo !== antes) {
+    const outras = est.enfases.filter(x => x !== e && x.disciplinas.some(y => y.codigo.trim() === antes));
+    if (outras.length && confirm(`${antes} também está na(s) ênfase(s) ${outras.map(x => est.enfases.indexOf(x) + 1).join(', ')}. Trocar por ${novo} lá também?`))
+      outras.forEach(x => x.disciplinas.forEach(y => { if (y.codigo.trim() === antes) y.codigo = novo; }));
+  }
+  mudou(); render();
+}
+
+function moverDisciplina(e, j, passo) {
+  const ds = e.disciplinas;
+  [ds[j], ds[j + passo]] = [ds[j + passo], ds[j]];
+  mudou(); render();
+}
+function moverEnfase(i, passo) {
+  const es = est.enfases;
+  [es[i], es[i + passo]] = [es[i + passo], es[i]];
+  mudou(); render();
+  mensagem(`A ênfase “${es[i + passo].nome.trim()}” agora é a ${i + passo + 1}ª. As ênfases são numeradas na ordem.`);
+}
+function removerDisciplina(e, d) {
+  if ((d.codigo.trim() || d.nome.trim()) && !confirm(`Tirar ${rotulo(d)} desta ênfase?`)) return;
+  e.disciplinas = e.disciplinas.filter(x => x !== d);
+  mudou(); render();
+}
+function removerEnfase(e, i) {
+  if (!confirm(`Remover a ênfase ${i + 1} (${e.nome.trim() || 'sem nome'}) e as ${e.disciplinas.length} disciplinas dela? As seguintes mudam de número.`)) return;
+  est.enfases = est.enfases.filter(x => x !== e);
+  mudou(); render();
+}
+function porNoRol(d, codigo, curriculos) {
+  const cr = numCreditos(d.creditos);
+  for (const c of curriculos)
+    est.rolNovo.push({ uid: proxUid++, curriculo: c, codigo, nome: d.nome.trim(), ha: cr ? String(Math.round(cr * HA_CREDITO)) : '' });
+  mudou(); render();
+  mensagem(`${codigo} vai entrar no rol de ${curriculos.map(nomeCurr).join(' e ')}. Confira o nome e as horas no fim da página.`);
+}
+function tirarDoRol(o) {
+  est.rolNovo = est.rolNovo.filter(x => x !== o);
+  mudou(); render();
+}
+
+// ---------- abrir, rascunho, baixar ----------
+async function abrir(arquivo, texto) {
+  const r = deTexto(arquivo, texto);
+  est = r.est;
+  alterado = false;
+  await carregarCurriculos();
+  render();
+  if (r.erros.length) mensagem(`${arquivo}: ${r.erros.length} linha(s) com problema ficaram de fora: ${r.erros.slice(0, 2).join('; ')}${r.erros.length > 2 ? '…' : '.'}`);
+  window.scrollTo(0, 0);
+}
+function salvarRascunho() {
+  try { localStorage.setItem(CHAVE_RASCUNHO, JSON.stringify({ est, alterado })); } catch (e) { /* sem rascunho */ }
+}
+const descartar = acao => !alterado || confirm(`As alterações atuais ainda não foram baixadas. ${acao} e descartá-las?`);
+
+function baixarArquivo(nome, texto) {
+  const a = h('a', { href: URL.createObjectURL(new Blob([texto], { type: 'text/plain;charset=utf-8' })), download: nome });
+  document.body.append(a);
+  a.click();
+  a.remove();
+  setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+}
+const nomeEnfases = () => { const n = est.arquivo.trim() || 'enfases.txt'; return /\.txt$/i.test(n) ? n : n + '.txt'; };
+function baixarTudo() {
+  const mudados = curriculosMudados();
+  baixarArquivo(nomeEnfases(), paraTexto());
+  for (const [c, texto] of mudados) baixarArquivo(c, texto);
+  alterado = false;
+  atualizar();
+  if (mudados.size) mensagem(`Baixados: ${nomeEnfases()} e ${[...mudados.keys()].join(', ')} (se o navegador perguntar, permita baixar vários arquivos).`);
+}
+
+$('nome-arquivo').addEventListener('input', ev => { est.arquivo = ev.target.value; mudou(); });
+$('nome-arquivo').addEventListener('change', async () => { await carregarCurriculos(); render(); });
+$('cabecalho').addEventListener('input', ev => { est.cabecalho = ev.target.value; mudou(); });
+$('add-enfase').addEventListener('click', () => {
+  const e = { uid: proxUid++, nome: '', disciplinas: [] };
+  est.enfases.push(e);
+  mudou(); render();
+  const campo = document.querySelector(`[data-k="e${e.uid}:nome"]`);
+  if (campo) { campo.focus(); campo.scrollIntoView({ block: 'center' }); }
+});
+$('ver-texto').addEventListener('toggle', atualizar);
+$('do-site').addEventListener('change', async ev => {
+  const arquivo = ev.target.value;
+  if (!arquivo || arquivo === est.arquivo.trim()) return;
+  if (!descartar(`Abrir ${arquivo}`)) { renderSite(); return; }
+  try { await abrir(arquivo, await baixar(PASTA_ENF + arquivo)); }
+  catch (e) { mensagem(`Não deu para baixar ${arquivo} do site.`); renderSite(); }
+});
+$('abrir').addEventListener('click', () => $('arquivo').click());
+$('arquivo').addEventListener('change', async () => {
+  const f = $('arquivo').files[0];
+  $('arquivo').value = '';
+  if (!f || !descartar(`Abrir ${f.name}`)) return;
+  await abrir(f.name, await f.text());
+});
+$('novo').addEventListener('click', () => {
+  if (!descartar('Começar um arquivo vazio')) return;
+  est = vazio();
+  alterado = false;
+  render();
+});
+$('baixar').addEventListener('click', () => {
+  const v = validar();
+  if (v.total.erros && !confirm(`Ainda há ${plural(v.total.erros, 'problema', 'problemas')} para corrigir. A conferência do site vai recusar o arquivo. Baixar mesmo assim?`)) return;
+  baixarTudo();
+});
+
+// ver no fluxograma: index.html usa estas ênfases no lugar das do site
+// (só neste navegador) até você voltar às oficiais pela gaveta
+$('ver').addEventListener('click', () => {
+  const v = validar();
+  if (v.total.erros) { mensagem('Corrija os problemas listados no topo antes de ver no fluxograma.'); $('problemas').scrollIntoView({ behavior: 'smooth' }); return; }
+  const curr = ligados();
+  if (!curr.length) { mensagem('Este arquivo não está ligado a nenhum currículo em files/enfases/lista.txt, então o fluxograma não teria onde mostrá-lo.'); return; }
+  try {
+    localStorage.setItem(CHAVE_TESTE, JSON.stringify({ arquivo: est.arquivo.trim(), texto: paraTexto() }));
+    // abre num currículo que usa estas ênfases, com a gaveta aberta
+    let selecao = null;
+    try { selecao = JSON.parse(localStorage.getItem(CHAVE_SELECAO) || 'null'); } catch (e) {}
+    if (!curr.some(c => selecao === 'lista:' + c)) localStorage.setItem(CHAVE_SELECAO, JSON.stringify('lista:' + curr[0]));
+    let aba = {};
+    try { aba = JSON.parse(localStorage.getItem(CHAVE_ENF_ABA) || '{}') || {}; } catch (e) {}
+    localStorage.setItem(CHAVE_ENF_ABA, JSON.stringify(Object.assign(aba, { aberto: true })));
+  } catch (e) { mensagem('Não deu para guardar as ênfases no navegador (armazenamento indisponível).'); return; }
+  location.href = 'index.html';
+});
+
+// enviar: os arquivos e uma issue (ou e-mail) já preenchida
+$('env-endereco').textContent = EMAIL_CONTATO;
+$('enviar').addEventListener('click', () => {
+  const v = validar();
+  if (v.total.erros) { mensagem('Corrija os problemas listados no topo antes de enviar.'); $('problemas').scrollIntoView({ behavior: 'smooth' }); return; }
+  const mudados = curriculosMudados(), item = itemDaLista();
+  const curso = item ? item.nome : est.arquivo.trim();
+  const nomes = [nomeEnfases(), ...mudados.keys()];
+  $('env-arquivos').replaceChildren(
+    h('a', { class: 'botao principal', href: '#', onclick: ev => { ev.preventDefault(); baixarTudo(); } },
+      nomes.length > 1 ? `Baixar os ${nomes.length} arquivos` : `Baixar ${nomes[0]}`),
+    h('span', { class: 'dica' }, nomes.join(', ')));
+  const titulo = `Ênfases: ${curso}`;
+  const corpo = `Olá,\n\nSeguem em anexo ${nomes.join(', ')}, com as ênfases de ${curso} ` +
+                `atualizadas no editor de ênfases do fluxograma.\n\nO que mudou:\nDe onde vieram os dados (planilha, portaria...):\n\n`;
+  $('env-github').href = ISSUES + '?' + new URLSearchParams({ template: 'atualizar-enfases.yml', title: titulo, curso });
+  $('env-email').href = `mailto:${EMAIL_CONTATO}?subject=${encodeURIComponent(titulo)}&body=${encodeURIComponent(corpo)}`;
+  $('dlg-enviar').showModal();
+});
+
+// ---------- início ----------
+// ordem: o arquivo pedido (?arquivo=eca.txt, vindo da gaveta do fluxograma),
+// o rascunho com alterações, o primeiro arquivo da lista do site, ou vazio
+(async () => {
+  await carregarContexto();
+  const pedido = new URLSearchParams(location.search).get('arquivo');
+  if (pedido) history.replaceState(null, '', location.pathname);
+  let rascunho = null;
+  try { rascunho = JSON.parse(localStorage.getItem(CHAVE_RASCUNHO) || 'null'); } catch (e) {}
+  if (rascunho && !(rascunho.est && Array.isArray(rascunho.est.enfases))) rascunho = null;
+  const usarRascunho = async () => {
+    est = rascunho.est;
+    est.rolNovo = est.rolNovo || [];
+    alterado = !!rascunho.alterado;
+    proxUid = Math.max(0, ...est.enfases.map(e => e.uid), ...est.enfases.flatMap(e => e.disciplinas.map(d => d.uid)),
+                       ...est.rolNovo.map(o => o.uid)) + 1;
+    await carregarCurriculos();
+    render();
+  };
+  const alvo = pedido || (rascunho && rascunho.alterado ? null : (ctx.lista[0] || {}).arquivo);
+  if (rascunho && rascunho.alterado && (!alvo || alvo === rascunho.est.arquivo.trim() ||
+      !confirm(`Há um rascunho com alterações ainda não baixadas (${rascunho.est.arquivo}).\n\n` +
+               `OK: abrir ${alvo} do site e descartar o rascunho.\nCancelar: continuar no rascunho.`))) {
+    await usarRascunho();
+    mensagem('Continuando o rascunho deste navegador. Para recomeçar do arquivo do site, escolha-o em “Arquivo do site”.');
+    return;
+  }
+  if (alvo) {
+    try { await abrir(alvo, await baixar(PASTA_ENF + alvo)); return; }
+    catch (e) { mensagem(`Não deu para baixar ${alvo} do site. Use “Abrir arquivo…” para editar um arquivo do seu computador.`); }
+  }
+  if (rascunho) { await usarRascunho(); return; }
+  est = vazio();
+  render();
+})();
+</script>
+</body>
+</html>

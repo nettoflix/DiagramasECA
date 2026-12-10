@@ -17,6 +17,8 @@ carregado pelo botão).
 |---|---|
 | `index.html` | A página, com os dados padrão embutidos (gerados por `gerar_dados.py`). |
 | `editor.html` | Editor de currículo em formulário: lê e grava um `disciplinas.txt` sem precisar mexer no texto. |
+| `enfases.html` | Editor de ênfases em formulário: lê e grava `../files/enfases/<curso>.txt` e, se preciso, acrescenta optativas ao rol dos currículos. Veja *Ênfases* › *Editar as ênfases*. |
+| `editor.css` | Estilo comum dos dois editores. |
 | `enfases.js` | Lê as ênfases (`../files/enfases/`) e calcula o progresso de cada uma. Testado por `../.github/testar_enfases.js`. |
 | `historico.js` | Lê o texto do histórico do CAGR e da declaração do CAPG (pós) e devolve as disciplinas com nota, situação e semestre. Usado pelo *Importar do PDF…*. Testado por `../.github/testar_historico.js`. |
 | `progresso.js` | Contas das optativas: distribui a lista de optativas cursadas pelas caixas de optativa (`horasOptativas`) e calcula o progresso de uma ênfase (`progressoEnfase`). Testado por `../.github/testar_progresso.js`. |
@@ -366,6 +368,8 @@ dela e de pelo menos 18 créditos em disciplinas dela (Art. 7º).
 | `fluxograma-eca:para-grade:v1` | para `grade.html`: disciplinas disponíveis no currículo aberto (com fase e quanto destravam), as já feitas e as optativas do rol ainda não cursadas. Só o fluxograma escreve |
 | `fluxograma-eca:enfase-aba:v1` | ênfase expandida e se a gaveta está aberta (só visual) |
 | `fluxograma-eca:enfases:v1` | último arquivo de ênfases baixado, para abrir sem rede |
+| `fluxograma-eca:enfases-teste:v1` | `{arquivo, texto}`: prévia do editor de ênfases (*Ver no fluxograma*), usada no lugar do arquivo do site até *Voltar às oficiais* |
+| `fluxograma-eca:enfases-rascunho:v1` | rascunho do editor de ênfases |
 
 *Limpar progresso* também apaga a lista.
 
@@ -386,14 +390,62 @@ dela e de pelo menos 18 créditos em disciplinas dela (Art. 7º).
   `creditos:` é opcional (sem ele, "?"); `obrigatoria` marca a
   obrigatória da ênfase; `grad:` é a disciplina da graduação que vale pela
   mesma (a da pós validada, ou a outra opção da linha da planilha).
-- O arquivo é gerado da planilha das ênfases do curso por
+- O arquivo foi gerado da planilha das ênfases do curso por
   `../ferramentas/extrair_enfases.py` (veja
   [`../ferramentas/README.md`](../ferramentas/README.md)). O topo do
-  arquivo diz a versão da planilha e o que foi revisado à mão.
+  arquivo diz a versão da planilha e o que foi revisado à mão. Para
+  mudanças pontuais, use o editor (seção seguinte): rodar o script de
+  novo reescreve o arquivo inteiro e perde o que foi corrigido à mão.
 - Para outro curso com ênfases: crie `files/enfases/<curso>.txt` no mesmo
   formato e uma linha em `lista.txt`.
 - `../.github/testar_enfases.js` confere os arquivos (formato, currículos
   que existem, `grad:` que está no rol de optativas) no GitHub Actions.
+
+### Editar as ênfases
+
+**Editar**, no topo da gaveta, abre `enfases.html` com o arquivo de
+ênfases do currículo aberto. O editor também abre outro arquivo do site
+(*Arquivo do site*), um `.txt` do computador (*Abrir arquivo…*) ou começa
+do zero (*Novo*). O trabalho fica num rascunho no navegador.
+
+- Um cartão por ênfase: nome, ↑ ↓ para mudar a ordem (as ênfases são
+  numeradas na ordem) e um resumo (disciplinas, obrigatórias, créditos
+  possíveis contra os 18 exigidos).
+- Cada disciplina: código, nome, créditos (vazio = "?"), *Obrigatória* e
+  *Vale pela graduação* (o `grad:`), com a disciplina a que ele leva logo
+  abaixo. A etiqueta "pós" aparece nos códigos de 6 ou 7 dígitos.
+- *adicionar: código ou nome* copia uma disciplina de outra ênfase (com
+  créditos e graduação) ou do rol de optativas dos currículos (créditos =
+  h/a ÷ 18). Um código novo entra só com o código.
+- Mudar o código de uma disciplina que está em outras ênfases oferece
+  trocar lá também.
+- **Problemas** (impedem a conferência do site de aceitar o arquivo):
+  código fora do padrão ou repetido na ênfase, nome vazio, créditos
+  inválidos, ênfase sem nome ou sem disciplinas, e `grad:` que não está no
+  rol nem na grade dos currículos ligados em `lista.txt` (os mesmos que
+  `testar_enfases.js` usa).
+- **Avisos** (não impedem): disciplina sem créditos, ênfase sem
+  obrigatórias ou que não soma 18 créditos, a mesma disciplina em duas
+  ênfases com dados diferentes (*Usar estes dados lá também*), e
+  disciplina da pós sem `grad:` quando o rol tem uma optativa de mesmo
+  nome (*Usar EAS…*).
+- **`grad:` fora do rol**: *Pôr no rol* acrescenta a optativa ao rol de
+  optativas profissionalizantes dos currículos que não a têm (cartão
+  *Entram no rol dos currículos*, com nome e h/a para conferir). Ao
+  baixar, o editor gera também o `.txt` de cada currículo que mudou, com
+  `Curriculo.acrescentarAoRol()`: uma linha nova por optativa, na ordem de
+  código e na largura de colunas da seção; o resto do arquivo fica igual.
+- **Ver no fluxograma** guarda as ênfases editadas no navegador e abre o
+  fluxograma num currículo que as usa, com a gaveta aberta e o aviso
+  "Prévia do editor de ênfases"; *Voltar às oficiais* desfaz.
+- **Enviar…** baixa os arquivos e abre uma issue já preenchida (formulário
+  em `../.github/ISSUE_TEMPLATE/atualizar-enfases.yml`) ou um e-mail.
+  **Baixar** só baixa. Quem mantém o site troca os arquivos em
+  `../files/` e faz push; o GitHub Actions confere tudo de novo.
+- O arquivo sai pelo `Enfases.escrever()`: colunas de código e nome
+  alinhadas em cada ênfase. Para os arquivos atuais,
+  `escrever(ler(x))` é igual a `x` (conferido em `testar_enfases.js`).
+  Comentários fora do topo do arquivo se perdem.
 
 ## Leitura do histórico e da declaração do CAPG
 

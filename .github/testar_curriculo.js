@@ -118,5 +118,48 @@ teste('ECA 2024: rol e equivalências do PDF do CAGR', () => {
   assert.ok(l.optativas.livre.some(o => o.codigo === 'LSB7244'), 'Libras nas livres');
 });
 
+teste('acrescentarAoRol: uma linha nova por optativa, em ordem, sem mexer no resto', () => {
+  const base = [
+    '# topo',
+    '[Fase 1]',
+    'DAS_5334 | Intro | ha: 72',
+    '',
+    '[Optativas Profissionalizantes]',
+    'DAS5131 | Controle Multivariável      | ha: 72',
+    'EAS5306 | Concorrência e Tempo Real   | ha: 36',
+    'INE5413 | Grafos                      | ha: 72',
+    '',
+    '[Equivalências]',
+    'DAS5411 = DAS_5334',
+    '',
+  ].join('\n');
+  assert.strictEqual(Curriculo.acrescentarAoRol(base, 'prof', []), base);
+  assert.strictEqual(Curriculo.acrescentarAoRol(base, 'prof', [{ codigo: 'DAS5131', nome: 'outra', ha: 72 }]), base, 'já no rol');
+  const novo = Curriculo.acrescentarAoRol(base, 'prof', [
+    { codigo: 'EAS5991', nome: 'Visão Computacional', ha: 36 },
+    { codigo: 'AAA1000', nome: 'Primeira', ha: null },
+  ]);
+  const linhas = novo.split('\n');
+  assert.strictEqual(linhas.length, base.split('\n').length + 2);
+  assert.strictEqual(linhas[5], 'AAA1000 | Primeira');
+  assert.strictEqual(linhas[8], 'EAS5991 | Visão Computacional         | ha: 36');
+  assert.strictEqual(linhas[9], 'INE5413 | Grafos                      | ha: 72');
+  const l = Curriculo.ler(novo);
+  assert.deepStrictEqual(l.erros, []);
+  assert.deepStrictEqual(l.optativas.prof.map(o => o.codigo), ['AAA1000', 'DAS5131', 'EAS5306', 'EAS5991', 'INE5413']);
+  // seção que não existe vai no fim
+  const livre = Curriculo.acrescentarAoRol(base, 'livre', [{ codigo: 'LSB7244', nome: 'Libras I', ha: 72 }]);
+  assert.ok(livre.endsWith('\n[Optativas Livres]\nLSB7244 | Libras I | ha: 72\n'), livre);
+  assert.deepStrictEqual(Curriculo.ler(livre).erros, []);
+});
+
+teste('acrescentarAoRol nos currículos da lista: sem novas, o texto não muda', () => {
+  const pasta = path.join(__dirname, '..', 'files', 'curriculos');
+  for (const f of fs.readdirSync(pasta).filter(f => f.endsWith('.txt') && f !== 'lista.txt')) {
+    const t = fs.readFileSync(path.join(pasta, f), 'utf8');
+    assert.strictEqual(Curriculo.acrescentarAoRol(t, 'prof', []), t, f);
+  }
+});
+
 console.log(falhas ? `${falhas} teste(s) falharam` : 'todos os testes passaram');
 process.exit(falhas ? 1 : 0);

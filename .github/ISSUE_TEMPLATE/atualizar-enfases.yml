@@ -1,0 +1,35 @@
+name: Atualizar as ênfases de um curso
+description: Mande as ênfases (e o rol de optativas, se mudou) editadas no editor de ênfases.
+title: "Ênfases: "
+labels: ["ênfases"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado! Edite as ênfases no [editor de ênfases](https://nettoflix.github.io/DiagramasECA/web/enfases.html) (no fluxograma: gaveta **Ênfases** → **Editar**) e use **Enviar…**: ele baixa os arquivos e abre esta página com o curso preenchido.
+  - type: input
+    id: curso
+    attributes:
+      label: Curso
+      placeholder: "ex.: Engenharia de Controle e Automação"
+    validations:
+      required: true
+  - type: textarea
+    id: arquivos
+    attributes:
+      label: Arquivos
+      description: Arraste para cá os arquivos baixados pelo editor (o .txt das ênfases e, se o editor gerou, o .txt de cada currículo que mudou).
+    validations:
+      required: true
+  - type: textarea
+    id: mudancas
+    attributes:
+      label: O que mudou
+      description: Disciplinas novas ou retiradas, créditos, obrigatórias...
+    validations:
+      required: true
+  - type: input
+    id: fonte
+    attributes:
+      label: De onde vieram os dados
+      description: Planilha das ênfases (versão e data), portaria, conversa com a coordenação...

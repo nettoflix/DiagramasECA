@@ -41,6 +41,19 @@ teste('lê ênfases, campos e título sem acento', () => {
   assert.strictEqual(b.disciplinas[0].obrigatoria, true);
 });
 
+teste('cabeçalho e escrever(ler(x)): mesmo texto', () => {
+  const texto = '# Ênfases de teste\n#\n#   recuo mantido\n\n' + EXEMPLO.split('\n').slice(1).join('\n') + '\n';
+  const r = Enfases.ler(texto);
+  assert.strictEqual(r.cabecalho, 'Ênfases de teste\n\n  recuo mantido');
+  const escrito = Enfases.escrever(r);
+  assert.deepStrictEqual(Enfases.ler(escrito).enfases, r.enfases);
+  assert.strictEqual(Enfases.escrever(Enfases.ler(escrito)), escrito);
+  assert.match(escrito, /^DAS410066 \| Controle Preditivo +\| creditos: 2 \| obrigatoria \| grad: EAS5973$/m);
+  assert.match(escrito, /^EAS410002 \| Sem créditos$/m);
+  // as ênfases são renumeradas na ordem
+  assert.match(Enfases.escrever({ enfases: [r.enfases[1], r.enfases[0]] }), /^\[Ênfase 1 \| Outra\]$/m);
+});
+
 teste('aponta os erros do arquivo', () => {
   const erros = Enfases.ler([
     'DAS5131 | antes do título',
@@ -132,6 +145,13 @@ for (const item of lista) {
         for (const d of e.disciplinas)
           if (d.grad) assert.ok(conhecidos.has(d.grad), `ênfase ${e.numero}: ${d.codigo} grad: ${d.grad} não está em ${c}`);
     }
+  });
+}
+
+for (const item of lista) {
+  teste(`${item.arquivo}: o editor de ênfases o reescreve igual (escrever(ler(x)) === x)`, () => {
+    const t = fs.readFileSync(path.join(PASTA, item.arquivo), 'utf8');
+    assert.strictEqual(Enfases.escrever(Enfases.ler(t)), t);
   });
 }
 

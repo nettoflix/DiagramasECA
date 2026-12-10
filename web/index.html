@@ -580,6 +580,12 @@ button.ativa { border-color: var(--aberta); color: var(--aberta); }
 .enf-topo h2 { margin: 0; font-size: 16px; }
 .enf-topo .enf-fechar { margin-left: auto; padding: 0 8px; font-size: 18px; line-height: 1.4; border-color: transparent; background: none; color: var(--suave); }
 .enf-topo .enf-fechar:hover { border-color: var(--borda); color: var(--tinta); }
+.enf-topo .enf-editar { margin-left: auto; font-size: 12.5px; color: var(--suave); text-decoration: none; padding: 2px 6px; border-radius: 5px; }
+.enf-topo .enf-editar:hover { color: var(--tinta); text-decoration: underline; }
+.enf-topo .enf-editar + .enf-fechar { margin-left: 0; }
+.enf-teste { margin: 0 12px 6px; padding: 6px 8px; border-radius: 6px; font-size: 12.5px; border: 1px dashed var(--destaque);
+             background: color-mix(in srgb, var(--destaque) 12%, transparent); }
+.enf-teste button { margin-left: 4px; font-size: 12px; padding: 1px 8px; }
 .enf-lista { flex: 1; min-height: 0; overflow-y: auto; padding: 2px 12px 8px; display: flex; flex-direction: column; gap: 6px; }
 .enf-cartao { border: 1px solid var(--borda); border-radius: 8px; background: var(--superficie); }
 .enf-cartao.aberto { border: 2px solid var(--opt); }
@@ -835,8 +841,10 @@ dialog.importacao::backdrop { background: rgb(0 0 0 / 0.45); }
 <aside class="enfases" id="enfases" aria-label="Ênfases" hidden>
   <div class="enf-topo">
     <h2>Ênfases</h2>
+    <a class="enf-editar" id="enf-editar" href="enfases.html" title="Abrir estas ênfases no editor de ênfases (para quem mantém os dados do curso)">Editar</a>
     <button type="button" class="enf-fechar" id="enf-fechar" aria-label="Fechar a gaveta de ênfases" title="Fechar">×</button>
   </div>
+  <p class="enf-teste" id="enf-teste" hidden>Prévia do editor de ênfases, só neste navegador.<button type="button" id="enf-teste-sair">Voltar às oficiais</button></p>
   <div class="enf-lista" id="enf-lista"></div>
   <p class="enf-nota" id="enf-nota"></p>
 </aside>
@@ -2343,6 +2351,7 @@ function iniciar(DADOS, extra) {
     const PASTA_ENF = '../files/enfases/';
     const CHAVE_ENF_CACHE = 'fluxograma-eca:enfases:v1';   // último arquivo visto, para usar sem rede
     const CHAVE_ENF_ABA = 'fluxograma-eca:enfase-aba:v1';   // {aba, aberto}: só visual
+    const CHAVE_ENF_TESTE = 'fluxograma-eca:enfases-teste:v1';   // {arquivo, texto}: "Ver no fluxograma" do editor de ênfases
     const elSec = document.getElementById('enfases');
     const elAbrir = document.getElementById('enf-abrir');
     const elLista = document.getElementById('enf-lista');
@@ -2470,12 +2479,25 @@ function iniciar(DADOS, extra) {
       if (!arquivoCurriculo || typeof Enfases === 'undefined') return;
       let cache = null;
       try { cache = JSON.parse(localStorage.getItem(CHAVE_ENF_CACHE) || 'null'); } catch (e) {}
-      let texto = null;
+      let texto = null, teste = null;
+      try { teste = JSON.parse(localStorage.getItem(CHAVE_ENF_TESTE) || 'null'); } catch (e) {}
       try {
         const item = Enfases.paraCurriculo(Enfases.lerLista(await baixar(PASTA_ENF + 'lista.txt')), arquivoCurriculo);
         if (!item) return;
-        texto = await baixar(PASTA_ENF + item.arquivo);
-        try { localStorage.setItem(CHAVE_ENF_CACHE, JSON.stringify({ curriculo: arquivoCurriculo, texto })); } catch (e) {}
+        document.getElementById('enf-editar').href = 'enfases.html?arquivo=' + encodeURIComponent(item.arquivo);
+        if (teste && teste.arquivo === item.arquivo) {
+          // prévia do editor de ênfases: no lugar do arquivo do site, até voltar às oficiais
+          texto = teste.texto;
+          document.getElementById('enf-teste').hidden = false;
+          document.getElementById('enf-teste-sair').addEventListener('click', () => {
+            try { localStorage.removeItem(CHAVE_ENF_TESTE); } catch (e) {}
+            location.reload();
+          });
+          mensagem('Ênfases: mostrando a prévia do editor de ênfases (só neste navegador). Para voltar às oficiais, use o botão na gaveta.');
+        } else {
+          texto = await baixar(PASTA_ENF + item.arquivo);
+          try { localStorage.setItem(CHAVE_ENF_CACHE, JSON.stringify({ curriculo: arquivoCurriculo, texto })); } catch (e) {}
+        }
       } catch (e) {
         if (cache && cache.curriculo === arquivoCurriculo) texto = cache.texto;   // sem rede: a última versão vista
       }

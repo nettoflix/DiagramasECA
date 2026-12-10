@@ -95,7 +95,11 @@ O script usa `pdftotext -table`, que só o Xpdf 4 tem.
 
 Lê a planilha das ênfases do curso ECA e gera `files/enfases/eca.txt`
 (formato em
-[`../web/README.md`](../web/README.md#ênfases)).
+[`../web/README.md`](../web/README.md#ênfases)). Serve para uma versão
+nova da planilha: `--gravar` reescreve o arquivo inteiro, e as correções
+feitas à mão se perdem (refaça-as e anote no topo do arquivo). Para
+mudanças pontuais, use o editor de ênfases (`web/enfases.html`, ou
+gaveta *Ênfases* → *Editar* no fluxograma).
 
 ### Passo a passo
 
