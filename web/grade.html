@@ -101,6 +101,32 @@ h2 { margin: 0 0 6px; font-size: 12px; font-weight: 600; color: var(--suave); te
 .tu input { margin: 0; align-self: center; }
 .tu .det { color: var(--suave); font-size: 12px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .tu .vagas { color: var(--suave); white-space: nowrap; font-size: 12px; }
+.tu .prof-tu { grid-column: 2 / -1; color: var(--suave); font-size: 11.5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.tu.sem-prof { opacity: .45; }
+.tu.sem-prof { cursor: default; }
+/* janela Professores */
+#janela-rest { width: min(560px, 94vw); height: min(620px, 86vh); box-sizing: border-box; border: 1px solid var(--borda); border-radius: 10px; background: var(--superficie); color: var(--tinta); padding: 16px 18px; }
+#janela-rest::backdrop { background: rgb(0 0 0 / .35); }
+#janela-rest h2 { font-size: 16px; text-transform: none; letter-spacing: 0; color: var(--tinta); margin: 0 0 4px; }
+#janela-rest .fechar { position: absolute; top: 12px; right: 12px; }
+#janela-rest .expl { margin: 0 0 10px; font-size: 12.5px; color: var(--suave); }
+#janela-rest .abas { display: flex; flex-wrap: wrap; gap: 4px; border-bottom: 1px solid var(--borda); margin-bottom: 8px; }
+#janela-rest .aba { border: 1px solid var(--borda); border-bottom: 0; border-top-width: 3px; border-radius: 6px 6px 0 0; padding: 3px 8px; font-size: 12.5px; background: var(--vazio); color: var(--suave); min-height: 28px; }
+#janela-rest .aba[aria-selected="true"] { background: var(--superficie); color: var(--tinta); font-weight: 600; margin-bottom: -1px; }
+#janela-rest .aba .n { font-weight: 400; color: var(--suave); margin-left: 4px; }
+#janela-rest .aba.filtrada .n { color: var(--foco); font-weight: 600; }
+#janela-rest .acoes { display: flex; gap: 6px; align-items: center; margin-bottom: 6px; font-size: 12.5px; }
+#janela-rest .acoes button { min-height: 26px; padding: 0 8px; font-size: 12.5px; }
+#janela-rest .acoes .suave { margin-left: auto; }
+#janela-rest ul { list-style: none; margin: 0; padding: 0 4px 0 0; flex: 1; min-height: 0; overflow-y: auto; }
+/* tamanho fixo: o que passar da janela rola por dentro (a lista de professores, as restrições) */
+#janela-rest[open] { display: flex; flex-direction: column; }
+#janela-rest #restricoes { flex: 1; min-height: 0; overflow-y: auto; }
+#jr-profs:not([hidden]), #profs-corpo { display: flex; flex-direction: column; flex: 1; min-height: 0; }
+#janela-rest li label { display: flex; align-items: center; gap: 8px; padding: 4px 4px; border-radius: 5px; font-size: 13.5px; cursor: pointer; }
+#janela-rest li label:hover { background: var(--vazio); }
+#janela-rest li .q { margin-left: auto; color: var(--suave); font-size: 12px; white-space: nowrap; }
+#janela-rest .vazio-prof { color: var(--suave); font-size: 13px; }
 .tu .vagas.zero { color: var(--erro); }
 /* casa dividida: duas bimestrais (em cima o 1º, embaixo o 2º) ou disciplinas em choque (lado a lado) */
 .cel.dividida { display: flex; padding: 0; gap: 1px; background: var(--erro); }
@@ -165,10 +191,13 @@ h2 { margin: 0 0 6px; font-size: 12px; font-weight: 600; color: var(--suave); te
 .painel-topo strong { color: var(--tinta); white-space: nowrap; }
 .painel-topo > span:last-child:not(:first-child) { text-align: right; font-size: 12px; }
 .mini, h2 .mini { min-height: 22px; padding: 0 6px; font-size: 12px; text-transform: none; letter-spacing: 0; white-space: nowrap; flex: none; }
-/* modo e restrições */
-.modo { display: inline-flex; border: 1px solid var(--borda); border-radius: 7px; overflow: hidden; }
-.modo button { border: 0; border-radius: 0; min-height: 28px; background: var(--superficie); }
-.modo button[aria-pressed="true"] { background: var(--foco); color: #fff; font-weight: 600; }
+/* restrições */
+.rest-topo { display: inline-flex; align-items: center; gap: 6px; }
+#rest-abrir, #rest-abrir:hover { border-color: transparent; }
+#rest-abrir:hover { background: var(--vazio); }
+.rest-topo .liga { display: inline-flex; align-items: center; gap: 5px; font-size: 13px; color: var(--suave); cursor: pointer; white-space: nowrap; }
+.rest-topo .liga input { margin: 0; accent-color: var(--foco); }
+.rest-topo.ligadas .liga { color: var(--tinta); }
 .rest { display: flex; flex-direction: column; gap: 10px; font-size: 13.5px; }
 .rest label { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
 .rest .linha { display: flex; align-items: center; gap: 4px; flex-wrap: wrap; }
@@ -180,8 +209,13 @@ h2 { margin: 0 0 6px; font-size: 12px; font-weight: 600; color: var(--suave); te
 .chip { min-height: 28px; padding: 0 9px; font-size: 13px; border-radius: 14px; background: var(--chao); color: var(--suave); }
 .chip:hover { color: var(--tinta); }
 .chip[aria-pressed="true"] { border-color: var(--foco); background: var(--foco); color: #fff; font-weight: 600; }
-#restricoes { background: var(--superficie); border: 1px solid var(--borda); border-radius: 10px; padding: 12px; }
-#restricoes h2 { color: var(--tinta); font-size: 13px; margin-bottom: 10px; }
+#janela-rest .abas-top { display: flex; gap: 2px; margin: 8px 0 12px; border-bottom: 1px solid var(--borda); }
+#janela-rest .abas-top button { border: 0; border-bottom: 2px solid transparent; border-radius: 0; background: none; color: var(--suave); font-weight: 600; padding: 4px 12px; min-height: 32px; }
+#janela-rest .abas-top button[aria-selected="true"] { color: var(--tinta); border-bottom-color: var(--foco); }
+#restricoes .mais-op { display: flex; flex-direction: column; gap: 8px; }
+#jr-aviso-gerar:empty { display: none; }
+#jr-aviso-gerar { color: var(--tinta); }
+#jr-aviso-gerar button { margin-left: 6px; min-height: 26px; padding: 0 8px; font-size: 12.5px; }
 .rest h3 { margin: 4px 0 0; font-size: 12px; font-weight: 600; color: var(--suave); text-transform: uppercase; letter-spacing: .05em; }
 .obr { min-height: 24px; width: 26px; padding: 0; border-color: transparent; background: none; color: var(--suave); font-size: 19px; line-height: 1; font-family: system-ui, sans-serif; }
 .obr[aria-pressed="true"] { color: var(--foco); }
@@ -256,16 +290,16 @@ details.mais > div { display: flex; flex-direction: column; gap: 7px; }
 <body>
 <header>
   <h1>Montar grade</h1>
-  <div class="modo" role="group" aria-label="Modo">
-    <button id="modo-montar" aria-pressed="true" title="Montar à mão, como no MatrUFSC: todas as combinações das turmas marcadas">Montar</button>
-    <button id="modo-gerar" aria-pressed="false" title="Gerar as melhores grades a partir de restrições e preferências">Gerar</button>
-  </div>
   <select id="semestre" title="Semestre e campus (turmas da página pública do CAGR)"></select>
   <div class="planos" id="planos" role="group" aria-label="Planos"></div>
   <div class="combos" aria-live="polite">
     <button id="ant" class="leve" title="Combinação anterior (←)" aria-label="Combinação anterior">‹</button>
     <span id="combo-txt">—</span>
     <button id="prox" class="leve" title="Próxima combinação (→)" aria-label="Próxima combinação">›</button>
+  </div>
+  <div class="rest-topo">
+    <button id="rest-abrir" class="leve" title="Créditos, turnos, dias livres, vagas e professores de cada matéria">Restrições</button>
+    <label class="liga" title="Ligadas: as grades seguem as restrições e os professores escolhidos"><input type="checkbox" id="rest-ligar" role="switch" aria-label="Restrições ligadas"> <span id="rest-ligar-txt">ligadas</span></label>
   </div>
   <button id="ajuda-abrir" class="leve" title="Como usar esta página">? Ajuda</button>
   <a href="index.html" title="Voltar ao fluxograma">← Fluxograma</a>
@@ -275,32 +309,29 @@ details.mais > div { display: flex; flex-direction: column; gap: 7px; }
   <button class="leve fechar" id="ajuda-fechar" aria-label="Fechar">×</button>
   <h2 id="ajuda-titulo">Como usar</h2>
   <dl>
-    <dt>Montar</dt><dd>Escolha as disciplinas (busca ou sugeridas pelo fluxograma) e passe pelas combinações com ‹ › ou as setas do teclado. Aparecem só as combinações com o maior número de disciplinas.</dd>
-    <dt>Gerar</dt><dd>Diga o que quer (créditos, turnos, dias livres; em "Mais opções": aulas por dia, vagas, seu curso, professor) e veja as melhores grades. Menos janelas e mais dias livres sempre pesam a favor.</dd>
-    <dt><i class="bola"></i> <i class="bola vazia"></i></dt><dd>No Gerar, cada disciplina é obrigatória (cheia: a grade só vale com ela) ou opcional (vazia: entra se couber). Clique para trocar.</dd>
-    <dt>Turmas</dt><dd>Clique numa disciplina para ver as turmas. Só as marcadas entram nas combinações. Passe o mouse para ver professores e salas.</dd>
+    <dt>Grades</dt><dd>Escolha as disciplinas (busca ou sugeridas pelo fluxograma). As grades aparecem nos cartões, da melhor para a pior, com o maior número de disciplinas que cabe; passe por elas com ‹ › ou as setas do teclado. Menos janelas e mais dias livres pesam a favor.</dd>
+    <dt>Restrições</dt><dd>No botão "Restrições": créditos, turnos, dias livres, aulas por dia, vagas, seu curso, professor a evitar e os professores aceitos em cada matéria. A chave ao lado liga ou desliga todas de uma vez.</dd>
+    <dt><i class="bola"></i> <i class="bola vazia"></i></dt><dd>Cada disciplina é opcional (vazia: entra se couber) ou obrigatória (cheia: a grade só vale com ela). Clique para trocar.</dd>
+    <dt>Turmas</dt><dd>Clique numa disciplina para ver as turmas. Só as marcadas entram nas combinações. Passe o mouse para ver as salas.</dd>
     <dt>Tirar</dt><dd>Clique de novo numa disciplina em "Posso pegar", no × dela em "Minha grade" ou no × que aparece ao passar o mouse na grade. "Limpar grade" tira todas; "↶ Desfazer" (Ctrl+Z) volta a última mudança.</dd>
     <dt>Choque</dt><dd>Disciplina que não cabe aparece listrada na grade, dividindo o horário com a que ocupa o mesmo lugar, com borda vermelha. Em "Posso pegar", "choca com …" diz com quem.</dd>
     <dt>▨</dt><dd>Clique ou arraste na grade para marcar "não posso". A turma que estiver ali sai da combinação.</dd>
-    <dt>Planos</dt><dd>Plano 1, 2… guardam escolhas diferentes. Duplo clique renomeia; "Usar num plano novo" guarda uma grade gerada.</dd>
+    <dt>Planos</dt><dd>Plano 1, 2… guardam escolhas diferentes. Duplo clique renomeia.</dd>
     <dt><span class="tag-pos">pós</span></dt><dd>Disciplinas da PósAutomação, lidas do horário em PDF do site do programa (não têm vagas publicadas). As bimestrais duram meio semestre: duas de bimestres diferentes podem usar o mesmo horário sem chocar.</dd>
     <dt>Horários</dt><dd>Clique numa disciplina de "Posso pegar" para ver as opções de horário dela, se cada uma cabe na grade aberta e com quem choca. Escolha uma para fixar a turma, ou "Qualquer horário" para a grade escolher.</dd>
     <dt>Sugeridas</dt><dd>Vêm do fluxograma: disciplinas com pré-requisitos cumpridos e turma no semestre, por fase. "Destrava" é quantas outras dependem dela.</dd>
   </dl>
   <p class="rodape-ajuda" id="ajuda-dados"></p>
 </dialog>
-
-<div class="corpo">
-  <aside>
-    <section>
-      <div class="busca">
-        <input id="busca" type="search" placeholder="Código ou nome da disciplina" autocomplete="off"
-               role="combobox" aria-expanded="false" aria-controls="resultados" aria-label="Buscar disciplina">
-        <ul id="resultados" class="resultados" role="listbox" hidden></ul>
-      </div>
-    </section>
-    <section id="restricoes" hidden>
-      <h2><span>Restrições</span></h2>
+<dialog id="janela-rest" aria-labelledby="jr-titulo">
+  <button class="leve fechar" id="jr-fechar" aria-label="Fechar">×</button>
+  <h2 id="jr-titulo">Restrições</h2>
+  <div class="abas-top" role="tablist" aria-label="Tipo de restrição">
+    <button role="tab" id="jr-aba-gerais" aria-controls="restricoes" aria-selected="true">Gerais</button>
+    <button role="tab" id="jr-aba-profs" aria-controls="jr-profs" aria-selected="false">Professores</button>
+  </div>
+  <section id="restricoes" role="tabpanel" aria-labelledby="jr-aba-gerais">
+    <p class="expl" id="jr-aviso-gerar"></p>
       <div class="rest">
         <div class="linha"><span>Créditos</span> entre <input id="r-cmin" class="num" type="number" min="0" max="60" placeholder="—" aria-label="Créditos no mínimo"> e <input id="r-cmax" class="num" type="number" min="0" max="60" placeholder="—" aria-label="Créditos no máximo"></div>
         <div class="linha" id="r-turnos"><span>Turnos</span>
@@ -311,9 +342,8 @@ details.mais > div { display: flex; flex-direction: column; gap: 7px; }
           <select id="r-maxdia" aria-label="Máximo de aulas por dia">
             <option value="">sem limite</option><option value="4">até 4</option><option value="5">até 5</option><option value="6">até 6</option><option value="7">até 7</option><option value="8">até 8</option><option value="10">até 10</option>
           </select><span class="dica-campo">1 aula = 50 min</span></div>
-        <details class="mais" id="r-mais">
-          <summary id="r-mais-titulo">Mais opções</summary>
-          <div>
+        <h3>Mais opções</h3>
+          <div class="mais-op">
             <label><input id="r-vaga" type="checkbox"> Só turmas com vaga</label>
             <label title="Turmas reservadas a outro curso ficam de fora"><input id="r-meu" type="checkbox"> Só turmas do meu curso</label>
             <input id="r-curso" class="txt" list="r-cursos" placeholder="curso, como aparece no CAGR" aria-label="Meu curso">
@@ -321,7 +351,21 @@ details.mais > div { display: flex; flex-direction: column; gap: 7px; }
             <label title="Usa o fluxograma: quantas disciplinas dependem de cada uma"><input id="r-destrava" type="checkbox"> Priorizar as que destravam mais</label>
             <label>Evitar <input id="r-evitar" class="txt" placeholder="professores, separados por vírgula" aria-label="Professores a evitar"></label>
           </div>
-        </details>
+      </div>
+  </section>
+  <section id="jr-profs" role="tabpanel" aria-labelledby="jr-aba-profs" hidden>
+    <p class="expl">Marque os professores que você aceita em cada matéria. Só as turmas deles entram nas grades.</p>
+    <div id="profs-corpo"></div>
+  </section>
+</dialog>
+
+<div class="corpo">
+  <aside>
+    <section>
+      <div class="busca">
+        <input id="busca" type="search" placeholder="Código ou nome da disciplina" autocomplete="off"
+               role="combobox" aria-expanded="false" aria-controls="resultados" aria-label="Buscar disciplina">
+        <ul id="resultados" class="resultados" role="listbox" hidden></ul>
       </div>
     </section>
     <div class="abas-col" role="tablist" aria-label="Disciplinas">
@@ -363,7 +407,6 @@ details.mais > div { display: flex; flex-direction: column; gap: 7px; }
         <button id="desfazer" class="leve" title="Desfazer a última mudança nas disciplinas (Ctrl+Z)" hidden>↶ Desfazer</button>
         <button id="limpar-grade" class="leve" title="Tirar todas as disciplinas deste plano" hidden>Limpar grade</button>
         <button id="limpar-risco" class="leve" hidden>Limpar riscos</button>
-        <button id="usar" hidden title="Cria um plano novo com estas disciplinas e só estas turmas">Usar num plano novo</button>
         <button id="copiar" title="Copiar código da disciplina e turma, um por linha">Copiar turmas</button>
       </span>
     </div>
@@ -410,7 +453,8 @@ function carregarEstado() {
   if (!estado || !Array.isArray(estado.planos) || !estado.planos.length) estado = novoEstado();
   estado.plano = Math.min(Math.max(0, estado.plano | 0), estado.planos.length - 1);
   estado.riscados = estado.riscados || [];
-  estado.modo = estado.modo === 'gerar' ? 'gerar' : 'montar';
+  delete estado.modo;  // Montar e Gerar viraram uma tela só
+  if (typeof estado.restricoesLigadas !== 'boolean') estado.restricoesLigadas = true;
   if (estado.aba !== 'minha' && estado.aba !== 'pegar') estado.aba = plano().disciplinas.length ? 'minha' : 'pegar';
   estado.restricoes = Object.assign(restricoesPadrao(), estado.restricoes || {});
   // o campo antigo de número começava em 1 (nada cabe); só valem os valores da lista
@@ -474,7 +518,6 @@ async function abrirArquivo(a) {
   abertas = new Set();
   pilhaDesfazer = [];
   detalhe = null;
-  if (estado.modo === 'gerar') preencherRestricoes();
   $('estado').hidden = true;
   $('ajuda-dados').textContent = `Turmas de ${rotuloArquivo(a)} lidas da página pública do CAGR em ${turmas.data} (atualizadas todo dia às 3h). ` +
     'Vagas mudam durante a matrícula: confira no CAGR antes de pedir. Ideia e formato dos dados: MatrUFSC. Tudo fica salvo só neste navegador.';
@@ -482,62 +525,49 @@ async function abrirArquivo(a) {
 }
 
 // ---------- combinações ----------
+// Uma geração só: o maior número de disciplinas que cabe, da melhor grade para a pior.
+// Com as restrições ligadas, valem as da janela Restrições e os professores escolhidos.
+const ligadas = () => estado.restricoesLigadas !== false;
+const CARTOES = 6;  // quantos cartões aparecem antes de "mostrar mais" (a grade grande fica à vista)
+let nCartoes = CARTOES;  // quantos cartões estão à mostra (cresce com "mostrar mais")
 function discEscolhidas() {
   return plano().disciplinas.map(p => {
     const d = turmas.disciplinas[p.codigo];
     if (!d) return null;
-    const marcadas = p.turmas ? d.turmas.filter(t => p.turmas.includes(t.codigo)) : d.turmas;
-    return { codigo: d.codigo, creditos: d.creditos, turmas: marcadas, obrigatoria: false };
+    return { codigo: d.codigo, creditos: d.creditos, turmas: marcadasDe(p, d), obrigatoria: !!p.obrigatoria };
   }).filter(Boolean);
+}
+function opcoes() {
+  const op = { maximo: true, outrosCursos: true, bloqueados: estado.riscados, melhores: 5000 };
+  if (!ligadas()) return op;
+  const r = estado.restricoes, ponte = lerPonte(), destrava = {};
+  if (r.destrava && ponte) ponte.disponiveis.forEach(d => { destrava[d.codigo] = d.destrava; });
+  return Object.assign(op, {
+    creditos: r.cmin || r.cmax ? [r.cmin || 0, r.cmax || Infinity] : null,
+    turnos: r.turnos.length && r.turnos.length < 3 ? r.turnos : [],
+    diasLivres: r.diasLivres, maxAulasDia: r.maxDia || 0,
+    soComVaga: r.soComVaga, outrosCursos: !r.soMeuCurso, curso: r.curso,
+    evitarProfessores: r.evitar.split(',').map(x => x.trim()).filter(Boolean),
+    destrava,
+  });
 }
 function assinatura(c) { return c ? c.escolha.map(e => e.codigo + ':' + e.grupo.casas.join('.')).sort().join('|') : ''; }
 function recombinar(manterIndice) {
   const antes = assinatura(combos.combinacoes[plano().combinacao]);
   const ds = discEscolhidas();
-  const op = { maximo: true, outrosCursos: true, bloqueados: estado.riscados, melhores: 5000 };
+  const op = opcoes();
   combos = ds.length ? Grade.combinar(ds, op) : { combinacoes: [], total: 0, semTurma: [] };
   combos.op = op;
+  combos.liberam = []; combos.choques = []; combos.relaxar = [];
+  if (ds.length && !combos.total) diagnosticar(ds, op);
   let i = plano().combinacao | 0;
   if (!manterIndice) {
     const j = combos.combinacoes.findIndex(c => assinatura(c) === antes);
     i = j >= 0 ? j : 0;
   }
   plano().combinacao = Math.min(Math.max(0, i), Math.max(0, combos.combinacoes.length - 1));
-  if (estado.modo === 'gerar') gerar();
   salvar();
   desenhar();
-}
-
-// Modo Gerar: as melhores grades para as restrições e preferências.
-let gerado = { combinacoes: [], total: 0, semTurma: [] }, iGerado = 0, verTodas = false;
-const CARTOES = 6;  // quantos cartões aparecem antes de "mostrar mais" (a grade grande fica à vista)
-function gerar() {
-  const r = estado.restricoes, ponte = lerPonte();
-  const ds = plano().disciplinas.map(p => {
-    const d = turmas.disciplinas[p.codigo];
-    if (!d) return null;
-    const marcadas = p.turmas ? d.turmas.filter(t => p.turmas.includes(t.codigo)) : d.turmas;
-    return { codigo: d.codigo, creditos: d.creditos, turmas: marcadas, obrigatoria: !p.opcional };
-  }).filter(Boolean);
-  const antes = assinatura(gerado.combinacoes[iGerado]);
-  if (!ds.length) { gerado = { combinacoes: [], total: 0, semTurma: [] }; iGerado = 0; return; }
-  const destrava = {};
-  if (r.destrava && ponte) ponte.disponiveis.forEach(d => { destrava[d.codigo] = d.destrava; });
-  const op = {
-    bloqueados: estado.riscados,
-    creditos: r.cmin || r.cmax ? [r.cmin || 0, r.cmax || Infinity] : null,
-    turnos: r.turnos.length && r.turnos.length < 3 ? r.turnos : [],
-    diasLivres: r.diasLivres, maxAulasDia: r.maxDia || 0,
-    soComVaga: r.soComVaga, outrosCursos: !r.soMeuCurso, curso: r.curso,
-    evitarProfessores: r.evitar.split(',').map(x => x.trim()).filter(Boolean),
-    destrava, melhores: 20,
-  };
-  gerado = Grade.combinar(ds, op);
-  gerado.op = op;
-  gerado.liberam = []; gerado.choques = []; gerado.relaxar = [];
-  if (!gerado.total) diagnosticar(ds, op);
-  const j = gerado.combinacoes.findIndex(c => assinatura(c) === antes);
-  iGerado = j >= 0 ? j : 0;
 }
 // Nenhuma grade com todas as obrigatórias: diz por quê e mostra as melhores
 // grades com o máximo de disciplinas que cabe (todas tratadas como opcionais).
@@ -545,35 +575,40 @@ function diagnosticar(ds, op) {
   const rapido = o => Grade.combinar(ds, Object.assign({}, o, { melhores: 1, limite: 20000 })).total > 0;
   const obrig = ds.filter(d => d.obrigatoria);
   // pares de obrigatórias que nunca cabem juntas
-  gerado.choques = Grade.choquesFixos ? Grade.choquesFixos(obrig, op) : [];
+  combos.choques = Grade.choquesFixos ? Grade.choquesFixos(obrig, op) : [];
   // tornar uma obrigatória opcional resolve?
-  if (!(gerado.semTurma || []).some(x => x.obrigatoria))
+  if (!(combos.semTurma || []).some(x => x.obrigatoria))
     obrig.forEach(d => {
       const outra = ds.map(x => x === d ? Object.assign({}, x, { obrigatoria: false }) : x);
-      if (Grade.combinar(outra, Object.assign({}, op, { melhores: 1, limite: 20000 })).total) gerado.liberam.push(d.codigo);
+      if (Grade.combinar(outra, Object.assign({}, op, { melhores: 1, limite: 20000 })).total) combos.liberam.push(d.codigo);
     });
   // desligar uma restrição resolve?
   const r = estado.restricoes;
   [[op.creditos, 'a faixa de créditos', { creditos: null }],
-   [op.turnos.length, 'os turnos', { turnos: [] }],
-   [op.diasLivres.length, 'os dias livres', { diasLivres: [] }],
+   [(op.turnos || []).length, 'os turnos', { turnos: [] }],
+   [(op.diasLivres || []).length, 'os dias livres', { diasLivres: [] }],
    [op.maxAulasDia, 'o máximo de aulas por dia', { maxAulasDia: 0 }],
    [op.soComVaga, '"só turmas com vaga"', { soComVaga: false }],
-   [r.soMeuCurso, '"só turmas do meu curso"', { outrosCursos: true }],
+   [ligadas() && r.soMeuCurso, '"só turmas do meu curso"', { outrosCursos: true }],
    [op.bloqueados.length, 'os horários riscados', { bloqueados: [] }],
-  ].forEach(([ativa, nome, troca]) => { if (ativa && rapido(Object.assign({}, op, troca))) gerado.relaxar.push(nome); });
+  ].forEach(([ativa, nome, troca]) => { if (ativa && rapido(Object.assign({}, op, troca))) combos.relaxar.push(nome); });
   // as melhores grades parciais
   const soltas = ds.map(d => Object.assign({}, d, { obrigatoria: false }));
   const parcial = Grade.combinar(soltas, Object.assign({}, op, { maximo: true, creditos: null }));
   if (parcial.combinacoes.length && parcial.combinacoes[0].escolha.length) {
-    gerado.combinacoes = parcial.combinacoes;
-    gerado.parcial = parcial.total;
-    gerado.cortado = parcial.cortado;
+    combos.combinacoes = parcial.combinacoes;
+    combos.parcial = parcial.total;
+    combos.cortado = parcial.cortado;
   }
 }
 function textoChoque(x) { return `${x.a} e ${x.b} têm aula no mesmo horário${x.casa !== undefined ? ' (' + Grade.rotuloCasa(x.casa) + ')' : ''} em todas as turmas`; }
-const ativo = () => estado.modo === 'gerar' ? gerado : combos;
-const marcadasDe = (p, d) => p && p.turmas ? d.turmas.filter(t => p.turmas.includes(t.codigo)) : d.turmas;
+const ativo = () => combos;
+// Professores de uma turma (sem nenhum = "A definir") e o filtro por disciplina:
+// p.professores null = todos; senão a turma entra se tiver ao menos um dos escolhidos.
+const SEM_PROF = 'A definir';
+const profsDe = t => t.professores.length ? t.professores : [SEM_PROF];
+const passaProf = (p, t) => !p || !p.professores || !ligadas() || profsDe(t).some(n => p.professores.includes(n));
+const marcadasDe = (p, d) => d.turmas.filter(t => (!p || !p.turmas || p.turmas.includes(t.codigo)) && passaProf(p, t));
 /* Uma disciplina contra a combinação c: se nenhuma turma dela cabe, a turma
  * (grupo) que menos choca, com quem choca e onde. null = cabe (ou não tem turma). */
 function choqueCom(ts, c) {
@@ -605,7 +640,7 @@ function foraEmChoque(c) {
   return out;
 }
 const textoChoqueCom = x => `choca com ${x.com.join(', ')}${x.casas.length ? ' (' + Grade.rotuloCasa(x.casas[0]) + ')' : ''}`;
-const indice = () => estado.modo === 'gerar' ? iGerado : plano().combinacao;
+const indice = () => plano().combinacao;
 const atual = () => ativo().combinacoes[indice()] || null;
 
 // ---------- desenho ----------
@@ -616,19 +651,19 @@ function desenhar() {
   desenharSemana();
   desenharGeradas();
   desenharDetalhe();
-  const A = ativo(), n = A.combinacoes.length, gerar = estado.modo === 'gerar';
+  if ($('janela-rest').open) desenharJanelaRest();
+  const A = ativo(), n = A.combinacoes.length;
   $('combo-txt').innerHTML = '';
-  $('combo-txt').append(n ? (gerar ? 'sugestão ' : 'combinação ') : (gerar ? 'sem sugestão' : 'sem combinação'),
-    n ? el('strong', {}, String(indice() + 1)) : '', n ? ` de ${n}${!gerar && A.cortado ? '+' : ''}` : '');
+  $('combo-txt').append(n ? 'grade ' : 'sem grade',
+    n ? el('strong', {}, String(indice() + 1)) : '', n ? ` de ${n}${A.cortado ? '+' : ''}` : '');
   $('ant').disabled = $('prox').disabled = n < 2;
-  $('modo-montar').setAttribute('aria-pressed', String(!gerar));
-  $('modo-gerar').setAttribute('aria-pressed', String(gerar));
-  $('restricoes').hidden = !gerar;
-  $('leg-obr').hidden = !gerar || !plano().disciplinas.length;
-  const r = estado.restricoes, ativas = [r.soComVaga, r.soMeuCurso, r.evitar.trim()].filter(Boolean).length;
-  $('r-mais-titulo').textContent = 'Mais opções' + (ativas ? ` (${ativas} ativa${ativas === 1 ? '' : 's'})` : '');
+  $('leg-obr').hidden = !plano().disciplinas.length;
+  const na = contarRestricoes();
+  $('rest-ligar').checked = ligadas();
+  $('rest-ligar').parentElement.parentElement.classList.toggle('ligadas', ligadas());
+  $('rest-ligar-txt').textContent = ligadas() ? 'ligadas' : 'desligadas';
+  $('rest-abrir').textContent = 'Restrições' + (na ? ` · ${na}` : '');
   desenharAbas();
-  $('usar').hidden = !gerar || !atual();
 }
 
 // abas da coluna: "Posso pegar" e "Minha grade"
@@ -649,13 +684,13 @@ $('aba-pegar').parentElement.addEventListener('keydown', ev => {
 
 // cartões das grades geradas, com uma miniatura da semana
 function desenharGeradas() {
-  const box = $('geradas'), gerar = estado.modo === 'gerar';
-  box.hidden = !gerar || !turmas;
+  const box = $('geradas');
+  box.hidden = !turmas;
   if (box.hidden) return;
   const topo = $('ger-topo'), cards = $('cartoes');
   topo.innerHTML = ''; cards.innerHTML = '';
-  if (!plano().disciplinas.length) { topo.append('Escolha as disciplinas na lista (ou volte ao modo Montar e use as sugeridas).'); return; }
-  const g = gerado;
+  if (!plano().disciplinas.length) { topo.append('Escolha as disciplinas na lista ou em "Posso pegar".'); return; }
+  const g = combos, iAberta = plano().combinacao;
   if (!g.total) {
     const box = el('div', { class: 'ger-diag' }, el('strong', {}, 'Não há grade com todas as obrigatórias.'));
     const itens = [];
@@ -663,6 +698,7 @@ function desenharGeradas() {
     (g.semTurma || []).filter(s => s.obrigatoria).forEach(s => itens.push(`${s.codigo}: nenhuma turma serve (${Object.entries(s.porque).map(([k, v]) => `${v} ${k}`).join(', ')}).`));
     if (g.liberam && g.liberam.length) itens.push(`Marcando como opcional (○) uma destas, já há grade: ${g.liberam.join(', ')}.`);
     if (g.relaxar && g.relaxar.length) itens.push(`Desligando ${g.relaxar.join(' ou ')}, já há grade.`);
+    if (ligadas() && contarRestricoes()) itens.push('Ou desligue as restrições, na chave do topo.');
     if (!itens.length) itens.push(g.motivo || 'Afrouxe as restrições.');
     box.append(el('ul', {}, itens.map(t => el('li', {}, t))));
     if (g.combinacoes.length) box.append(el('span', {}, 'Abaixo, as melhores grades com o máximo de disciplinas que cabe.'));
@@ -674,9 +710,10 @@ function desenharGeradas() {
     g.cortado ? el('span', { class: 'ger-aviso', title: 'A busca parou em 200 mil tentativas. Desmarque turmas ou aperte as restrições para garantir as melhores.' }, ' · busca parcial') : '');
   const corPor = {};
   plano().disciplinas.forEach(p => { corPor[p.codigo] = corDe(p).f; });
-  const mostrar = verTodas ? g.combinacoes.length : Math.max(CARTOES, iGerado + 1);
+  // até 5000 grades: mostra só as primeiras (e a aberta, se as setas levaram além)
+  const mostrar = Math.min(nCartoes, g.combinacoes.length);
   g.combinacoes.forEach((c, i) => {
-    if (i >= mostrar) return;
+    if (i >= mostrar && i !== iAberta) return;
     const mini = el('span', { class: 'mini', 'aria-hidden': 'true' });
     const pinta = {};
     c.escolha.forEach(e => e.grupo.casas.forEach(k => { pinta[k] = corPor[e.codigo]; }));
@@ -684,16 +721,17 @@ function desenharGeradas() {
       const k = Grade.casa(d, h);
       mini.append(el('i', { style: pinta[k] ? `background:${pinta[k]}` : (estado.riscados.includes(k) ? 'background:var(--risco)' : undefined) }));
     }
-    cards.append(el('button', { class: 'cartao', 'aria-pressed': String(i === iGerado), title: c.motivos.join(' · '),
-      onclick: () => { iGerado = i; desenhar(); } },
+    cards.append(el('button', { class: 'cartao', 'aria-pressed': String(i === iAberta), title: c.motivos.join(' · '),
+      onclick: () => { plano().combinacao = i; salvar(); desenhar(); } },
       mini, el('span', { class: 'txt' }, el('b', {}, `${i + 1}º · ${c.medidas.creditos} créditos`),
         el('span', {}, c.motivos.filter(m => !m.startsWith('destrava')).join(' · ')),
         c.fora.length ? el('span', {}, 'sem ' + c.fora.join(', ')) : null)));
   });
   if (g.combinacoes.length > mostrar)
-    cards.append(el('button', { class: 'leve', onclick: () => { verTodas = true; desenharGeradas(); } }, `Mostrar mais ${g.combinacoes.length - mostrar}`));
-  else if (verTodas && g.combinacoes.length > CARTOES)
-    cards.append(el('button', { class: 'leve', onclick: () => { verTodas = false; desenharGeradas(); } }, 'Mostrar menos'));
+    cards.append(el('button', { class: 'leve', onclick: () => { nCartoes += 2 * CARTOES; desenharGeradas(); } },
+      `Mostrar mais (${g.combinacoes.length - mostrar} restantes)`));
+  if (mostrar > CARTOES)
+    cards.append(el('button', { class: 'leve', onclick: () => { nCartoes = CARTOES; desenharGeradas(); } }, 'Mostrar menos'));
 }
 
 function desenharPlanos() {
@@ -757,7 +795,7 @@ function desenharEscolhidas() {
     }
     const naGrade = c && c.escolha.find(e => e.codigo === d.codigo);
     if (naGrade) cred += d.creditos;
-    const marcadas = p.turmas ? p.turmas.length : d.turmas.length;
+    const marcadas = marcadasDe(p, d).length;
     const aberta = abertas.has(d.codigo);
     const li = el('li', { class: 'esc' + (fora.has(d.codigo) ? ' fora' : ''), style: `border-left-color:${cor.t}` },
       el('div', { class: 'esc-cab' },
@@ -765,20 +803,21 @@ function desenharEscolhidas() {
           onclick: () => { aberta ? abertas.delete(d.codigo) : abertas.add(d.codigo); desenharEscolhidas(); } },
           el('span', { class: 'cod' }, d.codigo), el('span', { class: 'nome' }, d.nome), tagPos(d),
           el('span', { class: 'info' }, `${d.creditos} cr · ${marcadas}/${d.turmas.length} turmas`)),
-        estado.modo === 'gerar' ? el('button', { class: 'obr', 'aria-pressed': String(!p.opcional),
-          title: p.opcional ? 'Opcional: entra se couber. Clique para tornar obrigatória.' : 'Obrigatória: a grade só vale com ela. Clique para tornar opcional.',
-          'aria-label': (p.opcional ? 'Opcional: ' : 'Obrigatória: ') + d.codigo,
-          onclick: () => { p.opcional = !p.opcional; recombinar(); } }) : null,
+        el('button', { class: 'obr', 'aria-pressed': String(!!p.obrigatoria),
+          title: p.obrigatoria ? 'Obrigatória: a grade só vale com ela. Clique para tornar opcional.' : 'Opcional: entra se couber. Clique para tornar obrigatória.',
+          'aria-label': (p.obrigatoria ? 'Obrigatória: ' : 'Opcional: ') + d.codigo,
+          onclick: () => { p.obrigatoria = !p.obrigatoria; delete p.opcional; recombinar(); } }),
         el('button', { class: 'leve', title: 'Tirar da lista', 'aria-label': 'Tirar ' + d.codigo, onclick: () => remover(idx) }, '×')));
     if (fora.has(d.codigo)) {
       const s = semTurma[d.codigo];
       const porque = s ? Object.keys(s.porque).join(', ') : '';
-      const ch = estado.modo === 'gerar' ? (gerado.choques || []).find(x => x.a === d.codigo || x.b === d.codigo) : null;
+      const ch = (combos.choques || []).find(x => x.a === d.codigo || x.b === d.codigo);
       const xc = foraEmChoque(c)[d.codigo];
-      li.append(el('div', { class: 'aviso' }, s ? `Nenhuma turma serve${porque ? ' (' + porque + ')' : ''}.`
+      li.append(el('div', { class: 'aviso' }, s ? (porque ? `Nenhuma turma serve (${porque}).`
+          : `Nenhuma turma marcada${p.professores ? ' com os professores escolhidos' : ''}.`)
         : xc ? `Não cabe: ${textoChoqueCom(xc)}. Aparece listrada na grade.`
         : ch ? `Choca com ${ch.a === d.codigo ? ch.b : ch.a}${ch.casa !== undefined ? ' (' + Grade.rotuloCasa(ch.casa) + ')' : ''} em todas as turmas.`
-        : (estado.modo === 'gerar' ? 'Fica fora desta sugestão.' : 'Não cabe nesta combinação: choca com as outras.')));
+        : 'Fica fora desta grade.'));
     }
     if (aberta) li.append(listaTurmas(p, d, naGrade));
     ul.append(li);
@@ -795,8 +834,9 @@ function listaTurmas(p, d, naGrade) {
     el('button', { onclick: () => marcar(false) }, 'Nenhuma')));
   const atuais = naGrade ? naGrade.grupo.turmas.map(t => t.codigo) : [];
   d.turmas.forEach(t => {
-    const on = !p.turmas || p.turmas.includes(t.codigo);
-    const cb = el('input', { type: 'checkbox', checked: on, 'aria-label': 'Usar a turma ' + t.codigo });
+    const okProf = passaProf(p, t);
+    const on = okProf && (!p.turmas || p.turmas.includes(t.codigo));
+    const cb = el('input', { type: 'checkbox', checked: on, disabled: !okProf, 'aria-label': 'Usar a turma ' + t.codigo });
     cb.addEventListener('change', () => {
       const cur = p.turmas ? p.turmas.slice() : d.turmas.map(x => x.codigo);
       p.turmas = cb.checked ? cur.concat(t.codigo) : cur.filter(x => x !== t.codigo);
@@ -811,15 +851,82 @@ function listaTurmas(p, d, naGrade) {
     const dica = [t.professores.join(', ') || 'professor a definir',
       t.horarios.map(h => `${hora(h)} (${h.aulas} aulas) ${h.sala}`).join('; '),
       t.cursos.length ? 'Reservada a: ' + t.cursos.join(', ') : '', t.marcas].filter(Boolean).join('\n');
-    const row = el('label', { class: 'tu' + (atuais.includes(t.codigo) ? ' atual' : '') + (t.cancelada ? ' cancelada' : ''), title: dica,
+    const row = el('label', { class: 'tu' + (atuais.includes(t.codigo) ? ' atual' : '') + (t.cancelada ? ' cancelada' : '') + (okProf ? '' : ' sem-prof'),
+      title: okProf ? dica : 'Professor desmarcado na janela Professores\n' + dica,
       onmouseenter: () => { previa = t; desenharSemana(); }, onmouseleave: () => { previa = null; desenharSemana(); } },
       cb, el('span', { class: 'cod' }, t.codigo),
       t.pos ? el('span', { class: 'vagas', title: 'A pós não publica as vagas no site; veja no CAPG' }, 'vagas: CAPG')
         : el('span', { class: 'vagas' + (t.saldo <= 0 ? ' zero' : '') }, t.vagas ? `${t.saldo}/${t.vagas}` : '0 vagas'),
-      el('span', { class: 'det' }, marcas, hs));
+      el('span', { class: 'det' }, marcas, hs),
+      el('span', { class: 'prof-tu' }, t.professores.join(', ') || SEM_PROF));
     box.append(row);
   });
   return box;
+}
+
+// ---------- janela Restrições: abas Gerais (só no Gerar) e Professores (uma aba por matéria) ----------
+let abaRest = 'gerais', abaProf = null;   // aba da janela; matéria aberta em Professores
+function contarRestricoes() {
+  const r = estado.restricoes;
+  const gerais = [r.cmin || r.cmax, r.turnos.length && r.turnos.length < 3, r.diasLivres.length,
+    r.maxDia, r.soComVaga, r.soMeuCurso, r.evitar.trim()].filter(Boolean).length;
+  return gerais + plano().disciplinas.filter(p => p.professores).length;
+}
+function desenharJanelaRest() {
+  const g = abaRest !== 'profs';
+  $('jr-aba-gerais').setAttribute('aria-selected', String(g));
+  $('jr-aba-profs').setAttribute('aria-selected', String(!g));
+  $('restricoes').hidden = !g;
+  $('jr-profs').hidden = g;
+  const aviso = $('jr-aviso-gerar');
+  aviso.replaceChildren();
+  if (!ligadas()) aviso.append('As restrições estão desligadas: as grades não seguem nada desta janela.',
+    el('button', { onclick: () => ligarRestricoes(true) }, 'Ligar'));
+  $('jr-profs').prepend(aviso);
+  if (g) $('restricoes').prepend(aviso);
+  if (!g) desenharProfessores();
+}
+function professoresDe(d) {
+  const conta = {};
+  d.turmas.filter(t => !t.cancelada).forEach(t => profsDe(t).forEach(n => { conta[n] = (conta[n] || 0) + 1; }));
+  const nomes = Object.keys(conta).sort((a, b) => (a === SEM_PROF) - (b === SEM_PROF) || a.localeCompare(b, 'pt'));
+  return { nomes, conta };
+}
+function desenharProfessores() {
+  const corpo = $('profs-corpo');
+  corpo.innerHTML = '';
+  const lista = plano().disciplinas.map(p => ({ p, d: turmas.disciplinas[p.codigo] })).filter(x => x.d);
+  if (!lista.length) { corpo.append(el('p', { class: 'vazio-prof' }, 'Escolha matérias primeiro: elas aparecem aqui, uma aba por matéria.')); return; }
+  if (!lista.some(x => x.p.codigo === abaProf)) abaProf = lista[0].p.codigo;
+  const abas = el('div', { class: 'abas', role: 'tablist', 'aria-label': 'Matérias' });
+  lista.forEach(({ p, d }) => {
+    const { nomes } = professoresDe(d);
+    const n = p.professores ? nomes.filter(x => p.professores.includes(x)).length : nomes.length;
+    const sel = p.codigo === abaProf;
+    abas.append(el('button', { class: 'aba' + (p.professores ? ' filtrada' : ''), role: 'tab', 'aria-selected': String(sel),
+      style: `border-top-color:${corDe(p).t}`, title: d.nome,
+      onclick: () => { abaProf = p.codigo; desenharProfessores(); } },
+      el('span', {}, d.codigo), el('span', { class: 'n' }, `${n}/${nomes.length}`)));
+  });
+  corpo.append(abas);
+  const { p, d } = lista.find(x => x.p.codigo === abaProf);
+  const { nomes, conta } = professoresDe(d);
+  const usar = l => { p.professores = l.length === nomes.length ? null : l; recombinar(); };
+  const marcados = p.professores ? nomes.filter(x => p.professores.includes(x)) : nomes;
+  const nt = marcadasDe(p, d).length;
+  corpo.append(el('div', { class: 'acoes' },
+    el('b', {}, d.nome),
+    el('button', { onclick: () => usar(nomes.slice()) }, 'Todos'),
+    el('button', { onclick: () => usar([]) }, 'Nenhum'),
+    el('span', { class: 'suave' }, `${nt} de ${d.turmas.length} turmas valem`)));
+  const ul = el('ul', { role: 'tabpanel', 'aria-label': 'Professores de ' + d.codigo });
+  nomes.forEach(n => {
+    const cb = el('input', { type: 'checkbox', checked: marcados.includes(n), 'aria-label': 'Aceitar turmas de ' + n });
+    cb.addEventListener('change', () => usar(cb.checked ? marcados.concat(n) : marcados.filter(x => x !== n)));
+    ul.append(el('li', {}, el('label', {}, cb, el('span', {}, n),
+      el('span', { class: 'q' }, conta[n] === 1 ? '1 turma' : `${conta[n]} turmas`))));
+  });
+  corpo.append(ul);
 }
 
 // ---------- horários de uma disciplina (aberto por "Posso pegar") ----------
@@ -851,11 +958,10 @@ function usarHorario(cod, g) {
   let p = plano().disciplinas.find(x => x.codigo === cod);
   if (!p) { p = { codigo: cod, cor: proximaCor(), turmas: null }; plano().disciplinas.push(p); }
   p.turmas = g && g.turmas.length < d.turmas.length ? g.turmas.map(t => t.codigo) : null;
+  p.professores = null;  // horário escolhido à mão: vale mais que o filtro de professor
   recombinar();
-  if (estado.modo !== 'gerar') {
-    const i = combos.combinacoes.findIndex(x => x.escolha.some(e => e.codigo === cod) && manter.every(s => x.escolha.some(e => sig(e) === s)));
-    if (i >= 0 && i !== plano().combinacao) { plano().combinacao = i; salvar(); desenhar(); }
-  }
+  const i = combos.combinacoes.findIndex(x => x.escolha.some(e => e.codigo === cod) && manter.every(s => x.escolha.some(e => sig(e) === s)));
+  if (i >= 0 && i !== plano().combinacao) { plano().combinacao = i; salvar(); desenhar(); }
 }
 function desenharDetalhe() {
   const box = $('painel-disc');
@@ -1135,25 +1241,23 @@ $('limpar-risco').addEventListener('click', () => { estado.riscados = []; recomb
 function mover(passo) {
   const n = ativo().combinacoes.length;
   if (n < 2) return;
-  if (estado.modo === 'gerar') iGerado = (iGerado + passo + n) % n;
-  else plano().combinacao = (plano().combinacao + passo + n) % n;
+  plano().combinacao = (plano().combinacao + passo + n) % n;
   salvar();
   desenhar();
 }
 
 $('ajuda-abrir').addEventListener('click', () => $('ajuda').showModal());
+$('rest-abrir').addEventListener('click', () => { preencherRestricoes(); desenharJanelaRest(); $('janela-rest').showModal(); });
+$('jr-fechar').addEventListener('click', () => $('janela-rest').close());
+$('jr-aba-gerais').addEventListener('click', () => { abaRest = 'gerais'; desenharJanelaRest(); });
+$('jr-aba-profs').addEventListener('click', () => { abaRest = 'profs'; desenharJanelaRest(); });
+$('janela-rest').addEventListener('click', ev => { if (ev.target === $('janela-rest')) $('janela-rest').close(); });
 $('ajuda-fechar').addEventListener('click', () => $('ajuda').close());
 $('ajuda').addEventListener('click', ev => { if (ev.target === $('ajuda')) $('ajuda').close(); });
 
-// ---------- modo e restrições ----------
-function trocarModo(m) {
-  estado.modo = m;
-  if (m === 'gerar') { preencherRestricoes(); gerar(); }
-  salvar();
-  desenhar();
-}
-$('modo-montar').addEventListener('click', () => trocarModo('montar'));
-$('modo-gerar').addEventListener('click', () => trocarModo('gerar'));
+// ---------- restrições ----------
+function ligarRestricoes(v) { estado.restricoesLigadas = v; recombinar(); }
+$('rest-ligar').addEventListener('change', () => ligarRestricoes($('rest-ligar').checked));
 function preencherRestricoes() {
   const r = estado.restricoes;
   $('r-cmin').value = r.cmin || ''; $('r-cmax').value = r.cmax || ''; $('r-maxdia').value = r.maxDia || '';
@@ -1175,7 +1279,7 @@ function lerRestricoes() {
   r.turnos = [...document.querySelectorAll('#r-turnos .chip[aria-pressed="true"]')].map(b => b.dataset.turno);
   r.diasLivres = [...document.querySelectorAll('#r-dias .chip[aria-pressed="true"]')].map(b => +b.dataset.dia);
   clearTimeout(tRest);
-  tRest = setTimeout(() => { gerar(); salvar(); desenhar(); }, 120);
+  tRest = setTimeout(() => recombinar(), 120);
 }
 $('restricoes').addEventListener('input', lerRestricoes);
 $('restricoes').addEventListener('click', ev => {
@@ -1186,26 +1290,12 @@ $('restricoes').addEventListener('click', ev => {
 });
 $('r-curso').addEventListener('input', () => { if ($('r-curso').value.trim()) $('r-meu').checked = true; });
 
-// usar a sugestão: plano novo só com estas disciplinas e estas turmas
-$('usar').addEventListener('click', () => {
-  const c = atual();
-  if (!c) return;
-  const cores = {};
-  plano().disciplinas.forEach(p => { cores[p.codigo] = p.cor; });
-  let n = 1;
-  while (estado.planos.some(p => p.nome === 'Gerada ' + n)) n++;
-  estado.planos.push({ nome: 'Gerada ' + n, combinacao: 0,
-    disciplinas: c.escolha.map(e => ({ codigo: e.codigo, cor: cores[e.codigo], turmas: e.grupo.turmas.map(t => t.codigo) })) });
-  estado.plano = estado.planos.length - 1;
-  estado.modo = 'montar';
-  abertas = new Set();
-  recombinar(true);
-});
 $('ant').addEventListener('click', () => mover(-1));
 $('prox').addEventListener('click', () => mover(1));
 document.addEventListener('keydown', ev => {
   if (ev.target.closest('input, select, textarea')) return;
-  if (ev.key === 'Escape' && detalhe && !$('ajuda').open) { fecharDetalhe(); return; }
+  if ($('ajuda').open || $('janela-rest').open) return;
+  if (ev.key === 'Escape' && detalhe) { fecharDetalhe(); return; }
   if ((ev.ctrlKey || ev.metaKey) && !ev.shiftKey && ev.key.toLowerCase() === 'z') { ev.preventDefault(); desfazer(); return; }
   if (ev.key === 'ArrowLeft') mover(-1);
   if (ev.key === 'ArrowRight') mover(1);
