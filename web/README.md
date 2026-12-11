@@ -28,6 +28,7 @@ carregado pelo botão).
 | `curriculo.js` | Lê e escreve um `disciplinas.txt` (inclusive o rol de optativas e as equivalências), monta a grade (a mesma geometria do app Qt original) e chama o roteador. Testado por `../.github/testar_curriculo.js`. |
 | `roteador.js` | Calcula as linhas entre as disciplinas (também no Node, por `gerar_linhas.js`). |
 | `gerar_linhas.js` | Calcula as linhas do currículo padrão e grava `../files/linhas.json` (Node). |
+| `corredores.js` | Layout do mapa: grade uniforme (caixas do mesmo tamanho, vãos e corredores iguais) e linhas em troncos, com a cor do grupo da disciplina de onde saem. Substitui as posições e as linhas do `roteador.js` na página. Testado por `../.github/testar_corredores.js`. |
 | `gerar_dados.py` | Embute os dados padrão (e o texto de `disciplinas.txt`, para o editor) em `index.html`. |
 
 ## O que faz
