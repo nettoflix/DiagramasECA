@@ -102,8 +102,16 @@ h2 { margin: 0 0 6px; font-size: 12px; font-weight: 600; color: var(--suave); te
 .tu .det { color: var(--suave); font-size: 12px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .tu .vagas { color: var(--suave); white-space: nowrap; font-size: 12px; }
 .tu .vagas.zero { color: var(--erro); }
-.cel.dupla { display: flex; flex-direction: column; justify-content: space-around; }
-.cel.dupla .b { display: block; font-size: 10.5px; line-height: 1.15; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+/* casa dividida: duas bimestrais (em cima o 1º, embaixo o 2º) ou disciplinas em choque (lado a lado) */
+.cel.dividida { display: flex; padding: 0; gap: 1px; background: var(--erro); }
+.cel.dupla { flex-direction: column; background: var(--borda); }
+.cel .parte { flex: 1 1 0; min-width: 0; min-height: 0; position: relative; padding: 2px 4px; overflow: hidden; }
+.cel.dupla .parte { padding: 0 4px; display: flex; align-items: center; }
+.cel .parte .b { display: block; font-size: 10.5px; line-height: 1.15; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.cel.lado .parte .b { font-size: 11px; }
+/* disciplina fora da combinação (não cabe): listrada */
+.cel.fora::before, .cel .parte.fora::before { content: ""; position: absolute; inset: 0; pointer-events: none;
+  background: repeating-linear-gradient(-45deg, rgb(0 0 0 / .13) 0 3px, transparent 3px 8px); }
 .tag-pos { flex: none; font-size: 10.5px; font-weight: 600; padding: 0 5px; border-radius: 4px; background: color-mix(in srgb, var(--foco) 22%, transparent); color: var(--tinta); margin-left: 4px; white-space: nowrap; }
 .marca { display: inline-block; font-size: 11px; padding: 0 5px; border-radius: 4px; background: var(--vazio); color: var(--suave); margin-right: 3px; }
 .vazio-lista { color: var(--suave); font-size: 13px; margin: 0; }
@@ -119,6 +127,8 @@ h2 { margin: 0 0 6px; font-size: 12px; font-weight: 600; color: var(--suave); te
 .sug button:hover .mais { border-color: var(--foco); }
 .sug .sub { grid-column: 2; color: var(--suave); font-size: 12px; white-space: nowrap; }
 .sug .sub:empty { display: none; }
+.sug .choque { color: var(--erro); font-weight: 600; }
+.sug button.ja.nao-cabe .mais { color: var(--erro); border-color: var(--erro); }
 /* já na grade: fica na lista, clique tira */
 .sug button.ja .cod, .sug button.ja .nome { color: var(--suave); }
 .sug button.ja .mais { color: var(--tinta); background: var(--vazio); }
@@ -187,9 +197,10 @@ details summary { cursor: pointer; color: var(--suave); font-size: 13px; padding
 .cel .s { display: block; font-size: 11px; opacity: .85; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .cel.risc { background: repeating-linear-gradient(45deg, var(--risco) 0 2px, transparent 2px 7px), var(--vazio); }
 .cel.ocupada.risc { box-shadow: inset 0 0 0 2px var(--erro); }
-.cel.choque { box-shadow: inset 0 0 0 2px var(--erro); }
+.cel.choque::after { content: ""; position: absolute; inset: 0; border: 2px solid var(--erro); border-radius: 4px; pointer-events: none; z-index: 1; }
 .cel .tirar { position: absolute; top: 1px; right: 1px; min-height: 0; width: 18px; height: 18px; padding: 0; border: 0; border-radius: 4px; background: rgb(0 0 0 / .12); color: inherit; font-size: 13px; line-height: 18px; display: none; cursor: pointer; }
-.cel.ocupada:hover .tirar, .cel .tirar:focus-visible { display: block; }
+.cel.ocupada:not(.dividida):hover .tirar, .cel .parte:hover .tirar, .cel .tirar:focus-visible { display: block; z-index: 2; }
+.cel.dupla .tirar { top: 50%; transform: translateY(-50%); height: 15px; line-height: 15px; }
 .cel .tirar:hover { background: var(--erro); color: #fff; }
 .cel .previa { position: absolute; inset: 0; border: 2px dashed var(--suave); border-radius: 4px; pointer-events: none; }
 .rodape { display: flex; gap: 6px 16px; flex-wrap: wrap; align-items: center; color: var(--suave); font-size: 13px; }
@@ -249,6 +260,7 @@ details.mais > div { display: flex; flex-direction: column; gap: 7px; }
     <dt><i class="bola"></i> <i class="bola vazia"></i></dt><dd>No Gerar, cada disciplina é obrigatória (cheia: a grade só vale com ela) ou opcional (vazia: entra se couber). Clique para trocar.</dd>
     <dt>Turmas</dt><dd>Clique numa disciplina para ver as turmas. Só as marcadas entram nas combinações. Passe o mouse para ver professores e salas.</dd>
     <dt>Tirar</dt><dd>Clique de novo numa disciplina em "Posso pegar", no × dela em "Minha grade" ou no × que aparece ao passar o mouse na grade. "Limpar grade" tira todas; "↶ Desfazer" (Ctrl+Z) volta a última mudança.</dd>
+    <dt>Choque</dt><dd>Disciplina que não cabe aparece listrada na grade, dividindo o horário com a que ocupa o mesmo lugar, com borda vermelha. Em "Posso pegar", "choca com …" diz com quem.</dd>
     <dt>▨</dt><dd>Clique ou arraste na grade para marcar "não posso". A turma que estiver ali sai da combinação.</dd>
     <dt>Planos</dt><dd>Plano 1, 2… guardam escolhas diferentes. Duplo clique renomeia; "Usar num plano novo" guarda uma grade gerada.</dd>
     <dt><span class="tag-pos">pós</span></dt><dd>Disciplinas da PósAutomação, lidas do horário em PDF do site do programa (não têm vagas publicadas). As bimestrais duram meio semestre: duas de bimestres diferentes podem usar o mesmo horário sem chocar.</dd>
@@ -459,9 +471,9 @@ function assinatura(c) { return c ? c.escolha.map(e => e.codigo + ':' + e.grupo.
 function recombinar(manterIndice) {
   const antes = assinatura(combos.combinacoes[plano().combinacao]);
   const ds = discEscolhidas();
-  combos = ds.length ? Grade.combinar(ds, {
-    maximo: true, outrosCursos: true, bloqueados: estado.riscados, melhores: 5000,
-  }) : { combinacoes: [], total: 0, semTurma: [] };
+  const op = { maximo: true, outrosCursos: true, bloqueados: estado.riscados, melhores: 5000 };
+  combos = ds.length ? Grade.combinar(ds, op) : { combinacoes: [], total: 0, semTurma: [] };
+  combos.op = op;
   let i = plano().combinacao | 0;
   if (!manterIndice) {
     const j = combos.combinacoes.findIndex(c => assinatura(c) === antes);
@@ -498,6 +510,7 @@ function gerar() {
     destrava, melhores: 20,
   };
   gerado = Grade.combinar(ds, op);
+  gerado.op = op;
   gerado.liberam = []; gerado.choques = []; gerado.relaxar = [];
   if (!gerado.total) diagnosticar(ds, op);
   const j = gerado.combinacoes.findIndex(c => assinatura(c) === antes);
@@ -537,6 +550,38 @@ function diagnosticar(ds, op) {
 }
 function textoChoque(x) { return `${x.a} e ${x.b} têm aula no mesmo horário${x.casa !== undefined ? ' (' + Grade.rotuloCasa(x.casa) + ')' : ''} em todas as turmas`; }
 const ativo = () => estado.modo === 'gerar' ? gerado : combos;
+const marcadasDe = (p, d) => p && p.turmas ? d.turmas.filter(t => p.turmas.includes(t.codigo)) : d.turmas;
+/* Uma disciplina contra a combinação c: se nenhuma turma dela cabe, a turma
+ * (grupo) que menos choca, com quem choca e onde. null = cabe (ou não tem turma). */
+function choqueCom(ts, c) {
+  if (!c) return null;
+  const op = ativo().op || {};
+  const gs = Grade.grupos(ts.filter(t => !Grade.turmaServe(t, op)));
+  let melhor = null;
+  for (const g of gs) {
+    const com = [], casas = [];
+    c.escolha.forEach(e => {
+      if (!Grade.conflito(g, e.grupo)) return;
+      com.push(e.codigo);
+      g.casas.forEach(k => { if (e.grupo.casas.includes(k) && !casas.includes(k)) casas.push(k); });
+    });
+    if (!com.length) return null;
+    if (!melhor || casas.length < melhor.casas.length) melhor = { grupo: g, com, casas: casas.sort((a, b) => a - b) };
+  }
+  return melhor;
+}
+// as escolhidas que ficaram fora da combinação aberta por choque: {codigo: {grupo, com, casas}}
+function foraEmChoque(c) {
+  const out = {};
+  if (!c) return out;
+  c.fora.forEach(cod => {
+    const p = plano().disciplinas.find(x => x.codigo === cod), d = turmas.disciplinas[cod];
+    const x = d && choqueCom(marcadasDe(p, d), c);
+    if (x) out[cod] = x;
+  });
+  return out;
+}
+const textoChoqueCom = x => `choca com ${x.com.join(', ')}${x.casas.length ? ' (' + Grade.rotuloCasa(x.casas[0]) + ')' : ''}`;
 const indice = () => estado.modo === 'gerar' ? iGerado : plano().combinacao;
 const atual = () => ativo().combinacoes[indice()] || null;
 
@@ -705,7 +750,9 @@ function desenharEscolhidas() {
       const s = semTurma[d.codigo];
       const porque = s ? Object.keys(s.porque).join(', ') : '';
       const ch = estado.modo === 'gerar' ? (gerado.choques || []).find(x => x.a === d.codigo || x.b === d.codigo) : null;
+      const xc = foraEmChoque(c)[d.codigo];
       li.append(el('div', { class: 'aviso' }, s ? `Nenhuma turma serve${porque ? ' (' + porque + ')' : ''}.`
+        : xc ? `Não cabe: ${textoChoqueCom(xc)}. Aparece listrada na grade.`
         : ch ? `Choca com ${ch.a === d.codigo ? ch.b : ch.a}${ch.casa !== undefined ? ' (' + Grade.rotuloCasa(ch.casa) + ')' : ''} em todas as turmas.`
         : (estado.modo === 'gerar' ? 'Fica fora desta sugestão.' : 'Não cabe nesta combinação: choca com as outras.')));
     }
@@ -757,13 +804,21 @@ function listaTurmas(p, d, naGrade) {
 function lerPonte() {
   try { return JSON.parse(localStorage.getItem('fluxograma-eca:para-grade:v1') || 'null'); } catch (e) { return null; }
 }
-function itemSugestao(d, sub, dica, ja) {
-  return el('li', {}, el('button', { class: ja ? 'ja' : undefined, 'aria-pressed': String(!!ja),
-    title: (ja ? `Tirar ${d.codigo} da grade` : `Adicionar ${d.codigo} ${d.nome}`) + (dica ? '\n' + dica : ''),
+function itemSugestao(d, sub, dica, ja, fora) {
+  // choque: das escolhidas, as que ficaram fora; das outras, as que não cabem na grade aberta
+  let x = ja ? fora[d.codigo] : choqueCom(d.turmas, atual());
+  const naGrade = ja && !x;
+  if (naGrade) {   // está na grade, mas tira o lugar de outras escolhidas
+    const com = Object.keys(fora).filter(k => fora[k].com.includes(d.codigo));
+    if (com.length) x = { com, casas: fora[com[0]].casas };
+  }
+  const aviso = x ? (naGrade ? 'Na grade, mas ' : ja ? 'Não cabe na grade: ' : 'Nenhuma turma cabe na grade aberta: ') + textoChoqueCom(x) : '';
+  return el('li', {}, el('button', { class: [ja ? 'ja' : '', x ? 'choca' : '', ja && !naGrade ? 'nao-cabe' : ''].join(' ').trim() || undefined, 'aria-pressed': String(!!ja),
+    title: (ja ? `Tirar ${d.codigo} da grade` : `Adicionar ${d.codigo} ${d.nome}`) + (aviso ? '\n' + aviso : '') + (dica ? '\n' + dica : ''),
     onclick: () => ja ? tirar(d.codigo) : adicionar(d.codigo) },
     el('span', { class: 'cod' }, d.codigo), el('span', { class: 'nome' }, d.nome, tagPos(d)),
-    el('span', { class: 'sub' }, sub),
-    el('span', { class: 'mais', 'aria-hidden': 'true' }, ja ? [el('span', { class: 'ok' }, '✓ na grade'), el('span', { class: 'tirar' }, '× tirar')] : '+ adicionar')));
+    el('span', { class: 'sub' }, x ? el('span', { class: 'choque' }, '⚠ ' + textoChoqueCom(x)) : null, x && sub ? ' · ' : null, sub || null),
+    el('span', { class: 'mais', 'aria-hidden': 'true' }, ja ? [el('span', { class: 'ok' }, naGrade ? '✓ na grade' : '⚠ não cabe'), el('span', { class: 'tirar' }, '× tirar')] : '+ adicionar')));
 }
 function desenharSugestoes() {
   const ponte = lerPonte();
@@ -781,12 +836,13 @@ function desenharSugestoes() {
   const comTurma = ponte.disponiveis.filter(d => turmas.disciplinas[d.codigo]);
   const semTurma = ponte.disponiveis.filter(d => !turmas.disciplinas[d.codigo]);
   // as já escolhidas ficam no lugar (marcadas): clicar de novo tira
+  const fora = foraEmChoque(atual());
   const ordem = comTurma.slice().sort((a, b) => (a.fase - b.fase) || (b.destrava - a.destrava));
   const faltam = ordem.filter(d => !escolhidas.has(d.codigo));
   ordem.forEach(d => lista.append(itemSugestao(turmas.disciplinas[d.codigo],
     d.destrava ? `destrava ${d.destrava}` : '',
     `${d.fase}ª fase · ${turmas.disciplinas[d.codigo].creditos} créditos` + (d.quebrada ? ' · pré-requisito quebrado' : ''),
-    escolhidas.has(d.codigo))));
+    escolhidas.has(d.codigo), fora)));
   $('n-pegar').textContent = faltam.length;
   vazio.hidden = comTurma.length > 0;
   vazio.textContent = 'Nenhuma disciplina disponível tem turma neste semestre.';
@@ -804,7 +860,7 @@ function desenharSugestoes() {
   opts.filter(o => !q || Grade.semAcento(o.codigo + ' ' + turmas.disciplinas[o.codigo].nome).includes(q))
     .forEach(o => ol.append(itemSugestao(turmas.disciplinas[o.codigo], o.tipo === 'prof' ? 'prof.' : 'livre',
       `${turmas.disciplinas[o.codigo].creditos} créditos · ${turmas.disciplinas[o.codigo].turmas.length} turma${turmas.disciplinas[o.codigo].turmas.length === 1 ? '' : 's'}`,
-      escolhidas.has(o.codigo))));
+      escolhidas.has(o.codigo), fora)));
 }
 $('sug-opt-busca').addEventListener('input', desenharSugestoes);
 $('sug-todas').addEventListener('click', () => {
@@ -879,10 +935,14 @@ function desenharSemana() {
   const c = atual();
   const corPor = {};
   plano().disciplinas.forEach(p => { corPor[p.codigo] = corDe(p); });
-  if (c) c.escolha.forEach(e => e.grupo.horarios.forEach(h => h.casas.forEach(k => {
-    const t = e.grupo.turmas[0];
-    (ocup[k] = ocup[k] || []).push({ codigo: e.codigo, sala: e.grupo.turmas.length > 1 ? e.grupo.turmas.length + ' turmas' : h.sala, turma: t.codigo, bim: h.bimestre });
-  })));
+  const por = (codigo, grupo, fora) => grupo.horarios.forEach(h => h.casas.forEach(k => {
+    (ocup[k] = ocup[k] || []).push({ codigo, sala: grupo.turmas.length > 1 ? grupo.turmas.length + ' turmas' : h.sala,
+      turma: grupo.turmas[0].codigo, bim: h.bimestre, fora });
+  }));
+  if (c) c.escolha.forEach(e => por(e.codigo, e.grupo, false));
+  // as que não cabem aparecem também, listradas, dividindo a casa com quem choca
+  const fora = foraEmChoque(c);
+  Object.keys(fora).forEach(cod => por(cod, fora[cod].grupo, true));
   const prev = new Set(previa ? previa.casas : []);
   const risc = new Set(estado.riscados);
   Grade.HORARIOS.forEach((hh, i) => {
@@ -901,21 +961,26 @@ function desenharSemana() {
         // duas bimestrais de bimestres diferentes dividem a casa sem chocar
         const choca = o.some((a, i) => o.some((b, j) => j > i && (!a.bim || !b.bim || a.bim === b.bim)));
         if (choca) cls.push('choque');
-        const cor = corPor[o[0].codigo];
-        style = `background:${cor.f};color:${cor.t}`;
-        if (o.length === 2 && !choca) {
-          const [a1, a2] = o.slice().sort((x, y) => x.bim - y.bim), c2 = corPor[a2.codigo];
-          // metade de cima: 1º bimestre; de baixo: 2º
-          style = `background:linear-gradient(180deg, ${corPor[a1.codigo].f} 50%, ${c2.f} 50%);color:${cor.t}`;
-          cls.push('dupla');
-          filhos.push(el('span', { class: 'b' }, `${a1.codigo} · 1º`), el('span', { class: 'b' }, `${a2.codigo} · 2º`));
-        } else filhos.push(o[0].codigo, el('span', { class: 's' }, o[0].bim ? `${o[0].sala} · ${o[0].bim}º bim` : o[0].sala));
+        const tirarBt = cod => el('button', { class: 'tirar', title: `Tirar ${cod} da grade`, 'aria-label': 'Tirar ' + cod,
+          onpointerdown: ev => ev.stopPropagation(), onclick: () => tirar(cod) }, '×');
+        if (o.length === 1) {
+          const cor = corPor[o[0].codigo];
+          style = `background:${cor.f};color:${cor.t}`;
+          if (o[0].fora) cls.push('fora');
+          filhos.push(o[0].codigo, el('span', { class: 's' }, o[0].bim ? `${o[0].sala} · ${o[0].bim}º bim` : o[0].sala), tirarBt(o[0].codigo));
+        } else {
+          // choque: lado a lado (as da combinação primeiro); bimestrais sem choque: 1º em cima, 2º embaixo
+          cls.push('dividida', choca ? 'lado' : 'dupla');
+          const partes = o.slice().sort(choca ? (x, y) => x.fora - y.fora : (x, y) => x.bim - y.bim);
+          partes.forEach(a => {
+            const cor = corPor[a.codigo];
+            filhos.push(el('span', { class: 'parte' + (a.fora ? ' fora' : ''), style: `background:${cor.f};color:${cor.t}` },
+              el('span', { class: 'b' }, choca ? a.codigo : `${a.codigo} · ${a.bim}º`), tirarBt(a.codigo)));
+          });
+        }
       }
-      if (o && !cls.includes('dupla'))
-        filhos.push(el('button', { class: 'tirar', title: `Tirar ${o[0].codigo} da grade`, 'aria-label': 'Tirar ' + o[0].codigo,
-          onpointerdown: ev => ev.stopPropagation(), onclick: () => tirar(o[0].codigo) }, '×'));
       if (prev.has(k)) filhos.push(el('span', { class: 'previa' }));
-      box.append(el('div', { class: cls.join(' '), style, 'data-casa': k, title: (o ? o.map(x => `${x.codigo} · turma ${x.turma}${x.bim ? ` (${x.bim}º bimestre)` : ''}`).join('\n') + '\n' : '') + 'Clique ou arraste para marcar "não posso"' }, filhos));
+      box.append(el('div', { class: cls.join(' '), style, 'data-casa': k, title: (o ? o.map(x => `${x.codigo} · turma ${x.turma}${x.bim ? ` (${x.bim}º bimestre)` : ''}${x.fora ? ' · não cabe (choque)' : ''}`).join('\n') + '\n' : '') + 'Clique ou arraste para marcar "não posso"' }, filhos));
     });
   });
   // sem horário (estágio, TCC) e medidas
