@@ -241,9 +241,11 @@ dialog.ajuda::backdrop { background: var(--veu-modal); }
   .bt, .bt-principal, .bt-discreto, .bt-icone { transition: none; }
 }
 
-/* textos de ajuda: teclado e mouse no computador, toque no celular (tela estreita ou dedo) */
+/* textos de ajuda: teclado e mouse no computador, toque no celular.
+   Celular = sem mouse (hover: none e dedo). Janela estreita no PC ou notebook
+   com tela de toque continuam com os textos de mouse. */
 .so-toque { display: none !important; }
-@media (max-width: 640px), (pointer: coarse) {
+@media (hover: none) and (pointer: coarse) {
   .so-mouse { display: none !important; }
   .so-toque { display: revert !important; }
 }

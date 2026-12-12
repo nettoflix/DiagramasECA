@@ -1406,10 +1406,12 @@ function iniciar(DADOS, extra) {
     if (fh) partes.push(`faltam ${fmt(fh)} h/a obrigatórias (exige ${fmt(d.preCH)}, você tem ${fmt(horasOb())})`);
     return partes.join('; ');
   }
-  // celular (tela estreita ou dedo): sem Ctrl nem botão direito, é o toque longo
-  const TOQUE = matchMedia('(max-width: 640px), (pointer: coarse)');
-  const ATALHO_QUEBRA = TOQUE.matches ? 'toque longo'
-    : /Mac|iPhone|iPad/.test(navigator.platform) ? '⌘+clique' : 'Ctrl+clique';
+  // o texto segue o que a pessoa está usando agora: o último toque ou clique
+  // (notebook com tela de toque usa os dois); antes do primeiro, o tipo do aparelho
+  let usandoToque = matchMedia('(hover: none) and (pointer: coarse)').matches;
+  addEventListener('pointerdown', ev => { usandoToque = ev.pointerType === 'touch'; }, true);
+  const CLIQUE_QUEBRA = /Mac|iPhone|iPad/.test(navigator.platform) ? '⌘+clique' : 'Ctrl+clique';
+  const atalhoQuebra = () => usandoToque ? 'toque longo' : CLIQUE_QUEBRA;
 
   function alternar(id) {
     const d = porId.get(id);
@@ -1422,7 +1424,7 @@ function iniciar(DADOS, extra) {
     } else if (aberta(d)) {
       feitas.add(id);
     } else {
-      mensagem(`${d.nome} está bloqueada: ${pendencias(d)}. Para marcar mesmo assim, ${TOQUE.matches ? 'toque longo' : ATALHO_QUEBRA + ' ou botão direito'} → Quebrar pré-requisito.`);
+      mensagem(`${d.nome} está bloqueada: ${pendencias(d)}. Para marcar mesmo assim, ${usandoToque ? 'toque longo' : CLIQUE_QUEBRA + ' ou botão direito'} → Quebrar pré-requisito.`);
       const g = grupos.get(id);
       g.classList.remove('tremer');
       void g.getBoundingClientRect();
@@ -1750,7 +1752,7 @@ function iniciar(DADOS, extra) {
     const itens = [];
     if (!d.ob) {
       if (ab || quebradas.has(id)) itens.push(['Informar horas cursadas…', () => abrirPainel(d, quebradas.has(id))]);
-      else itens.push(['Quebrar pré-requisito e informar horas…', () => abrirPainel(d, true), 'md-quebra', ATALHO_QUEBRA]);
+      else itens.push(['Quebrar pré-requisito e informar horas…', () => abrirPainel(d, true), 'md-quebra', atalhoQuebra()]);
       if (emAndamento) itens.push([quebradas.has(id) ? 'Zerar (desfazer quebra)' : 'Zerar horas', () => {
         const removidas = definirCursadas(d, 0);
         mensagem(`${d.nome}: horas zeradas.${avisoCascata(removidas)}`);
@@ -1760,7 +1762,7 @@ function iniciar(DADOS, extra) {
     } else if (ab) {
       itens.push(['Marcar como concluída', () => alternar(id)]);
     } else {
-      itens.push(['Quebrar pré-requisito (marcar como concluída)', () => forcar(id), 'md-quebra', ATALHO_QUEBRA]);
+      itens.push(['Quebrar pré-requisito (marcar como concluída)', () => forcar(id), 'md-quebra', atalhoQuebra()]);
     }
     mdItens.replaceChildren(...itens.map(([texto, acao, classe, atalho]) => {
       const b = document.createElement('button');
