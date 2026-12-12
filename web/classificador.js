@@ -26,6 +26,11 @@
  *   6. nenhum dos anteriores: "não reconhecida", com uma sugestão tirada
  *      do tipo do histórico (Op -> prof; Ex, Ob de outro currículo ou sem
  *      tipo -> livre). Não entra no progresso até o aluno escolher.
+ * Equivalência composta ("A + B = C", o "eh" do CAGR): vale quando todas
+ * as antigas foram aprovadas; entra como uma linha só, com codigo "A + B",
+ * via 'composta'. As antigas não somem das outras regras (o CAGR avalia
+ * cada equivalência por si: MTM3102 sozinha vale EDO, e com MTM3111 vale
+ * Cálculo 2); só saem de "não reconhecidas", porque já foram usadas.
  * Mesma disciplina mais de uma vez: vale a aprovação (a mais recente).
  * Sem aprovação e com registro "em curso": vai para emCurso (montador de
  * grade). Reprovadas e ENADE: ignoradas (só para conferir).
@@ -86,6 +91,7 @@ var Classificador = (function () {
         (opt.livre || []).forEach(function (o) { if (!rol[o.codigo]) rol[o.codigo] = {tipo: 'livre', o: o}; });
         var equiv = {};
         (curriculo.equivalencias || []).forEach(function (e) { equiv[e.de] = e.para; });
+        var compostas = curriculo.compostas || [];
         // ênfases: código -> {ênfases, disciplina}; grad -> código da pós
         var naEnfase = {}, posDoGrad = {};
         enfases.forEach(function (e) {
@@ -183,6 +189,26 @@ var Classificador = (function () {
                       : 'sem tipo no histórico' + (r.revalidada ? ' (revalidada)' : '')
             }));
         });
+
+        // equivalências compostas: depois das diretas, que têm prioridade
+        // (caixa já marcada pelo código atual não muda)
+        var usadas = {};
+        compostas.forEach(function (e) {
+            var rs = e.de.map(function (c) { return aprovadosGrad[c]; });
+            if (rs.some(function (r) { return !r; })) return;
+            var r = rs.slice().sort(function (a, b) { return a.semestre < b.semestre ? -1 : a.semestre > b.semestre ? 1 : 0; })[rs.length - 1];
+            var junto = Object.assign({}, r, {
+                codigo: e.de.join(' + '),
+                nome: rs.map(function (x) { return x.nome; }).join(' + '),
+                ha: rs.reduce(function (t, x) { return t + (x.ha || 0); }, 0) || null,
+                creditos: null
+            });
+            var antes = p.caixas.length + p.optativas.length;
+            if (caixaPorId[e.para]) addCaixa(junto, caixaPorId[e.para], 'composta');
+            else if (rol[e.para]) addOptativa(junto, rol[e.para].tipo, 'equivalência composta', {equivalente: e.para});
+            if (p.caixas.length + p.optativas.length > antes) e.de.forEach(function (c) { usadas[c] = true; });
+        });
+        p.naoReconhecidas = p.naoReconhecidas.filter(function (n) { return !usadas[n.codigo]; });
 
         p.resumo = {
             caixas: p.caixas.length, optativas: p.optativas.length,

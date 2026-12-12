@@ -58,8 +58,9 @@ seções `[Optativas Profissionalizantes]`, `[Optativas Livres]` e
   apague a linha à mão.
 - **Equivalência que vale por duas caixas** (ex.: MTM5163 vale por
   MTM3103 ou por MTM3131) fica de fora, com aviso. Decida à mão se entra.
-- **Equivalência composta** ("A eh B": precisa das duas juntas) fica de
-  fora. O formato ainda não tem como dizer isso.
+- **Equivalência composta** ("A eh B": precisa das duas juntas) vira
+  `A + B = ATUAL`. Fica de fora, com aviso, quando uma das partes é um
+  código atual do currículo ou quando sobra texto da ementa na expressão.
 - **Optativa que aparece em dois róis** fica no primeiro
   (profissionalizantes).
 

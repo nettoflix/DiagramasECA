@@ -62,12 +62,15 @@ var Curriculo = (function () {
      * Cada disciplina: {id, nome, fase, linha, ha, ob, preCH, pre, grupos}.
      * Cada optativa do rol: {codigo, nome, ha (ou null), pre: [códigos]}.
      * Cada equivalência: {de: código antigo, para: id da grade ou código do rol}.
+     * compostas: [{de: [códigos antigos], para}], das linhas "A + B = C": só
+     * vale quando o aluno tem todas as antigas (o "eh" do CAGR).
      * Também devolve cabecalho: os comentários do topo do arquivo, sem o "#".
      */
     function ler(texto) {
         var disciplinas = [], fases = [], grupos = [], porGrupo = {}, erros = [];
         var optativas = {prof: [], livre: []}, equivalencias = [];
         var noRol = {}, equivDe = {}, numLinhaEquiv = [];
+        var compostas = [], compostaVista = {}, numLinhaComposta = [];
         var secao = '';  // '' (fase ou nada), 'grupos', 'prof', 'livre' ou 'equiv'
         var emGrupos = false;  // dentro da seção [Grupos]
         var porId = {}, nomes = {}, ultimaLinha = {}, ocupado = {}, numLinhaDe = {};
@@ -111,9 +114,22 @@ var Curriculo = (function () {
             }
             if (secao === 'equiv') {
                 // CÓDIGO_ANTIGO = CÓDIGO_ATUAL   (o atual: id da grade ou código do rol)
-                var eq = /^([A-Z]{3}_?\d{4}(?:\d{2})?)\s*=\s*([A-Za-z0-9_]+)$/.exec(linha);
-                if (!eq) { erro(n, 'esperado "CÓDIGO_ANTIGO = CÓDIGO_ATUAL" em [Equivalências]'); continue; }
-                var de = eq[1].replace('_', '');
+                // ANTIGO_A + ANTIGO_B = ATUAL    (composta: só vale com as duas juntas)
+                var eq = /^([A-Z]{3}_?\d{4}(?:\d{2})?(?:\s*\+\s*[A-Z]{3}_?\d{4}(?:\d{2})?)*)\s*=\s*([A-Za-z0-9_]+)$/.exec(linha);
+                if (!eq) { erro(n, 'esperado "CÓDIGO_ANTIGO = CÓDIGO_ATUAL" (ou "ANTIGO_A + ANTIGO_B = CÓDIGO_ATUAL") em [Equivalências]'); continue; }
+                var partes = eq[1].split('+').map(function (s) { return s.trim().replace('_', ''); });
+                if (partes.length > 1) {
+                    var chaveC = partes.slice().sort().join('+') + '=' + eq[2];
+                    if (partes.some(function (pt, ip) { return partes.indexOf(pt) !== ip; })) {
+                        erro(n, 'código repetido na equivalência composta: ' + eq[1]); continue;
+                    }
+                    if (compostaVista[chaveC]) { erro(n, 'equivalência composta repetida: ' + linha); continue; }
+                    compostaVista[chaveC] = true;
+                    compostas.push({de: partes, para: eq[2]});
+                    numLinhaComposta.push(n);
+                    continue;
+                }
+                var de = partes[0];
                 if (equivDe[de]) { erro(n, 'equivalência repetida para ' + de); continue; }
                 equivDe[de] = true;
                 equivalencias.push({de: de, para: eq[2]});
@@ -230,8 +246,20 @@ var Curriculo = (function () {
             if (porCodigo[eqv.de] || noRol[eqv.de])
                 erro(numLinhaEquiv[e], eqv.de + ' é um código atual do currículo; não pode ser o código antigo de uma equivalência');
         }
+        for (var ec = 0; ec < compostas.length; ec++) {
+            var cp = compostas[ec];
+            if (porId[cp.para]) { /* já é o id */ }
+            else if (porCodigo[cp.para]) cp.para = porCodigo[cp.para];
+            else if (!noRol[cp.para]) {
+                erro(numLinhaComposta[ec], 'equivalência para código que não está na grade nem no rol de optativas: ' + cp.para);
+                continue;
+            }
+            for (var pc2 = 0; pc2 < cp.de.length; pc2++)
+                if (porCodigo[cp.de[pc2]] || noRol[cp.de[pc2]])
+                    erro(numLinhaComposta[ec], cp.de[pc2] + ' é um código atual do currículo; não pode ser o código antigo de uma equivalência');
+        }
         return {disciplinas: disciplinas, fases: fases, grupos: grupos, erros: erros,
-                optativas: optativas, equivalencias: equivalencias,
+                optativas: optativas, equivalencias: equivalencias, compostas: compostas,
                 cabecalho: cabecalho.join('\n')};
     }
 
@@ -335,6 +363,13 @@ var Curriculo = (function () {
             eqs.forEach(function (q) { we = Math.max(we, q.de.length); });
             out.push('[Equivalências]');
             eqs.forEach(function (q) { out.push(preencher(q.de, we) + ' = ' + q.para); });
+            out.push('');
+        }
+        var cps = lido.compostas || [];
+        if (cps.length) {
+            if (!eqs.length) out.push('[Equivalências]');
+            else out.pop();
+            cps.forEach(function (q) { out.push(q.de.join(' + ') + ' = ' + q.para); });
             out.push('');
         }
         return out.join('\n');
@@ -469,7 +504,8 @@ var Curriculo = (function () {
             dados: {largura: grade.largura, altura: grade.altura,
                     caixa: [GRADE.caixa, GRADE.caixa - GRADE.margemTopo],
                     grupos: lido.grupos, disciplinas: disciplinas, linhas: rotas.linhas,
-                    optativas: lido.optativas, equivalencias: lido.equivalencias}
+                    optativas: lido.optativas, equivalencias: lido.equivalencias,
+                    compostas: lido.compostas}
         };
     }
 

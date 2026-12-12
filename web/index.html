@@ -2212,7 +2212,7 @@ function iniciar(DADOS, extra) {
       if (p.caixas.length) {
         const ul = el('ul', { className: 'imp-lista' });
         p.caixas.forEach(c => {
-          const equiv = c.via === 'equivalencia' ? `${codCaixa(c.id)} ← ${c.codigo}` : c.codigo;
+          const equiv = c.via === 'equivalencia' || c.via === 'composta' ? `${codCaixa(c.id)} ← ${c.codigo}` : c.codigo;
           ul.append(linha(c.codigo, true, ja.has(c.id),
             el('span', { className: 'imp-cod' }, equiv), ` ${nomeCaixa(c.id)}`,
             el('span', { className: 'imp-meta' }, ` · ${c.semestre}`),

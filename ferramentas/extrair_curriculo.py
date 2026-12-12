@@ -10,6 +10,7 @@ O script gera as seções que web/curriculo.js entende:
     [Optativas Profissionalizantes]   CÓDIGO | Nome | ha: N
     [Optativas Livres]                CÓDIGO | Nome | ha: N
     [Equivalências]                   CÓDIGO_ANTIGO = CÓDIGO_ATUAL
+                                      ANTIGO_A + ANTIGO_B = CÓDIGO_ATUAL
 
 Uso:
 
@@ -36,9 +37,10 @@ Como o texto é lido:
     linhas logo abaixo, curtas e só na coluna do nome, continuam o nome; as
     longas são a ementa e são ignoradas;
   - "Equivalentes" é uma expressão como "(DAS5101 eh DAS5102) ou DAS5103";
-    só as alternativas de um código só viram equivalência (as com "eh",
-    que exigem duas disciplinas juntas, ficam de fora e são listadas no
-    relatório).
+    cada alternativa de um código só vira "DAS5103 = ATUAL"; as com "eh"
+    (exigem as disciplinas juntas) viram "DAS5101 + DAS5102 = ATUAL". Fica
+    de fora, com aviso, a composta com um código atual do currículo ou com
+    texto que não é código (sobra de ementa).
 """
 import argparse
 import os
@@ -84,20 +86,24 @@ def secao_do_titulo(linha):
 
 
 def alternativas(expr):
-    """'(A eh B) ou C ou (D)' -> (['C', 'D'], ['A eh B'])"""
+    """'(A eh B) ou C ou (D) ou (E eh xyz)' -> (['C', 'D'], [('A', 'B')], ['E eh xyz'])"""
     expr = re.sub(r'\s+', ' ', expr).strip()
-    simples, compostas = [], []
+    simples, compostas, ilegiveis = [], [], []
     if not expr:
-        return simples, compostas
+        return simples, compostas, ilegiveis
     for alt in re.split(r'\bou\b', expr):
-        a = alt.replace('(', ' ').replace(')', ' ').strip()
+        a = re.sub(r'\s+', ' ', alt.replace('(', ' ').replace(')', ' ')).strip()
         if not a:
             continue
         if CODIGO_SOLTO.fullmatch(a):
             simples.append(a)
+            continue
+        partes = [x.strip() for x in re.split(r'\beh\b', a)]
+        if len(partes) > 1 and all(CODIGO_SOLTO.fullmatch(x) for x in partes):
+            compostas.append(tuple(partes))
         else:
-            compostas.append(a)
-    return simples, compostas
+            ilegiveis.append(a)
+    return simples, compostas, ilegiveis
 
 
 def tokens_a_direita(linha, desde):
@@ -226,12 +232,15 @@ def ids_da_grade(caminho):
     return ids
 
 
-def montar(regs, grade, manuais=None):
-    """manuais: equivalências que já estão no .txt (antigo -> atual). Elas
-    têm prioridade e nunca são apagadas: o script só acrescenta."""
+def montar(regs, grade, manuais=None, compostas_manuais=None):
+    """manuais: equivalências que já estão no .txt (antigo -> atual);
+    compostas_manuais: as compostas do .txt ((A, B) -> atual). Elas têm
+    prioridade e nunca são apagadas: o script só acrescenta.
+    Devolve (rol, equivs, compostas, relatorio)."""
     rol = {'prof': [], 'livre': []}
     no_rol = {}
     equivs = dict(manuais or {})       # antigo -> atual
+    compostas = dict(compostas_manuais or {})   # (A, B) -> atual
     fixas = set(equivs)
     ambiguas = set()
     relatorio = []
@@ -262,10 +271,27 @@ def montar(regs, grade, manuais=None):
             return
         equivs[antigo] = atual
 
+    def anotar_composta(partes, atual, origem):
+        atuais = [x for x in partes if x in grade or x in no_rol]
+        if atuais:
+            relatorio.append(f"{origem}: equivalência composta com código atual ignorada: {' eh '.join(partes)}")
+            return
+        if any(tuple(sorted(k)) == tuple(sorted(partes)) and v == atual for k, v in compostas.items()):
+            return
+        compostas[partes] = atual
+
     for r in regs:
-        simples, compostas = alternativas(r['equiv'])
-        for c in compostas:
+        simples, comps, ilegiveis = alternativas(r['equiv'])
+        for c in ilegiveis:
             relatorio.append(f"{r['codigo']}: equivalência composta ignorada: {c}")
+        if r['secao'] == 'grade' and r['codigo'] in grade:
+            for c in comps:
+                anotar_composta(c, grade[r['codigo']], r['codigo'])
+        elif r['secao'] in ('prof', 'livre') and no_rol.get(r['codigo']) == r['secao']:
+            for c in comps:
+                anotar_composta(c, r['codigo'], r['codigo'])
+        elif comps:
+            relatorio.append(f"{r['codigo']}: equivalência composta sem caixa no .txt ignorada")
         if r['secao'] == 'grade':
             if r['codigo'] in grade:
                 for e in simples:
@@ -280,11 +306,12 @@ def montar(regs, grade, manuais=None):
         elif r['secao'] in ('prof', 'livre') and no_rol.get(r['codigo']) == r['secao']:
             for e in simples:
                 anotar(e, r['codigo'], r['codigo'])
-    return rol, equivs, relatorio
+    return rol, equivs, compostas, relatorio
 
 
 def equivalencias_do_txt(caminho):
-    eqs, dentro = {}, False
+    """-> (simples {antigo: atual}, compostas {(A, B): atual})"""
+    eqs, comps, dentro = {}, {}, False
     with open(caminho, encoding='utf-8') as f:
         for linha in f:
             t = linha.strip()
@@ -294,10 +321,15 @@ def equivalencias_do_txt(caminho):
             m = re.fullmatch(r'([A-Z]{3}_?\d{4}(?:\d{2})?)\s*=\s*([A-Za-z0-9_]+)', t) if dentro else None
             if m:
                 eqs[m.group(1).replace('_', '')] = m.group(2)
-    return eqs
+                continue
+            m = re.fullmatch(r'([A-Z]{3}_?\d{4}(?:\d{2})?(?:\s*\+\s*[A-Z]{3}_?\d{4}(?:\d{2})?)+)\s*=\s*([A-Za-z0-9_]+)',
+                             t) if dentro else None
+            if m:
+                comps[tuple(x.strip().replace('_', '') for x in m.group(1).split('+'))] = m.group(2)
+    return eqs, comps
 
 
-def escrever_secoes(rol, equivs):
+def escrever_secoes(rol, equivs, compostas=None):
     out = []
     titulos = {'prof': 'Optativas Profissionalizantes', 'livre': 'Optativas Livres'}
     for tipo in ('prof', 'livre'):
@@ -312,10 +344,13 @@ def escrever_secoes(rol, equivs):
                 campos.append(f"ha: {r['ha']}")
             out.append(' | '.join(campos).rstrip())
         out.append('')
-    if equivs:
+    compostas = compostas or {}
+    if equivs or compostas:
         out.append('[Equivalências]')
         for antigo in sorted(equivs):
             out.append(f'{antigo} = {equivs[antigo]}')
+        for partes in sorted(compostas, key=lambda k: (compostas[k], k)):
+            out.append(f"{' + '.join(partes)} = {compostas[partes]}")
         out.append('')
     return '\n'.join(out)
 
@@ -346,14 +381,14 @@ def main():
     sys.stderr.reconfigure(encoding='utf-8')
     regs = ler_tabelas(texto_do_pdf(a.pdf))
     grade = ids_da_grade(a.curriculo)
-    manuais = equivalencias_do_txt(a.curriculo)
-    rol, equivs, relatorio = montar(regs, grade, manuais)
-    if manuais:
-        relatorio.insert(0, f'{len(manuais)} equivalência(s) que já estavam no .txt foram mantidas')
-    novas = escrever_secoes(rol, equivs)
+    manuais, compostas_manuais = equivalencias_do_txt(a.curriculo)
+    rol, equivs, compostas, relatorio = montar(regs, grade, manuais, compostas_manuais)
+    if manuais or compostas_manuais:
+        relatorio.insert(0, f'{len(manuais) + len(compostas_manuais)} equivalência(s) que já estavam no .txt foram mantidas')
+    novas = escrever_secoes(rol, equivs, compostas)
 
     print(f"# {len(rol['prof'])} profissionalizantes, {len(rol['livre'])} livres, "
-          f'{len(equivs)} equivalências', file=sys.stderr)
+          f'{len(equivs)} equivalências, {len(compostas)} compostas', file=sys.stderr)
     for r in relatorio:
         print('# aviso: ' + r, file=sys.stderr)
     if a.gravar:

@@ -28,6 +28,10 @@
 # os nomes cortados pela quebra de página corrigidos à mão. Ficaram de
 # fora, por valerem por duas caixas da grade: MTM5163 (MTM3103 ou MTM3131)
 # e DAS5305 (DAS5307 ou DAS5308).
+# As equivalências compostas ("A + B = C", o "eh" do CAGR: só valem com as
+# duas juntas) estão no fim da seção. Ex.: o Cálculo 2 antigo (MTM3102)
+# vale MTM3120 junto com Geometria Analítica (MTM3111 ou MTM5512); sozinho
+# vale EDO (MTM3131), como no CAGR.
 
 [Grupos]
 informatica    | Informática      | cor: #b9a5e6
@@ -246,3 +250,9 @@ MTM5803 = MTM_3120
 MTM5804 = MTM_3103
 MTM5812 = MTM_3121
 MTM5814 = MTM_3131
+DAS5101 + EQA5115 = DAS_5109
+EMC5257 + EPS5220 = EMC5246
+MTM3102 + MTM3111 = MTM_3120
+MTM3102 + MTM5512 = MTM_3120
+MTM3111 + MTM5162 = MTM_3120
+MTM5162 + MTM5512 = MTM_3120

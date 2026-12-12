@@ -30,6 +30,9 @@
 # equivalências de códigos antigos do 19911 (DAS5411 -> DAS_5412 etc.,
 # as mesmas de MIGRAR em web/index.html) foram acrescentadas à mão; DAS5310
 # (36 h/a) não vale por DAS5318 (72 h/a) e ficou de fora.
+# A equivalência composta "MTM3102 + MTM3111 = MTM_3120" (o "eh" do CAGR:
+# só vale com as duas juntas) está no fim da seção. MTM3102 sozinho vale
+# EDO (MTM3131), como no CAGR.
 
 [Grupos]
 informatica    | Informática      | cor: #b9a5e6
@@ -219,3 +222,4 @@ MTM5803 = MTM_3120
 MTM5804 = MTM_3103
 MTM5812 = MTM_3121
 MTM5814 = MTM_3131
+MTM3102 + MTM3111 = MTM_3120
