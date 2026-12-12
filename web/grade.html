@@ -389,16 +389,15 @@ details.mais > div { display: flex; flex-direction: column; gap: 7px; }
       </div>
     </section>
     <div class="abas-col" role="tablist" aria-label="Disciplinas">
-      <button role="tab" id="aba-pegar" aria-controls="sugestoes" aria-selected="true">Posso pegar<span class="n" id="n-pegar">0</span></button>
-      <button role="tab" id="aba-minha" aria-controls="painel-minha" aria-selected="false">Minha grade<span class="n" id="n-minha">0</span></button>
+      <button role="tab" id="aba-pegar" aria-controls="sugestoes" aria-selected="true">Disponíveis<span class="n" id="n-pegar">0</span></button>
+      <button role="tab" id="aba-minha" aria-controls="painel-minha" aria-selected="false">Selecionadas<span class="n" id="n-minha">0</span></button>
     </div>
     <section id="sugestoes" role="tabpanel" aria-labelledby="aba-pegar">
-      <div class="painel-topo"><span id="sug-titulo">Disponíveis com turma</span><button id="sug-todas" class="mini" title="Adicionar todas as disponíveis que têm turma">+ todas</button></div>
+      <div class="painel-topo" id="sug-topo"><span id="sug-titulo"></span><button id="sug-todas" class="mini" title="Adicionar todas as disponíveis que têm turma">+ todas</button></div>
       <p id="sug-vazio" class="vazio-lista"></p>
       <ul id="sug-lista" class="sug"></ul>
-      <p id="sug-nota" class="nota-dados" hidden></p>
       <details id="sug-opt" hidden>
-        <summary id="sug-opt-titulo">Optativas do rol com turma</summary>
+        <summary id="sug-opt-titulo">Optativas</summary>
         <input id="sug-opt-busca" class="sug-busca" type="search" placeholder="Filtrar optativas" aria-label="Filtrar optativas">
         <ul id="sug-opt-lista" class="sug"></ul>
       </details>
@@ -694,7 +693,7 @@ function desenhar() {
   desenharAbas();
 }
 
-// abas da coluna: "Posso pegar" e "Minha grade"
+// abas da coluna: "Disponíveis" e "Selecionadas"
 function desenharAbas() {
   const aba = estado.aba === 'minha' ? 'minha' : 'pegar';
   $('aba-pegar').setAttribute('aria-selected', String(aba === 'pegar'));
@@ -720,7 +719,7 @@ function desenharGeradas() {
   if (!plano().disciplinas.length) {
     box.hidden = true;
     aviso.hidden = false;
-    aviso.append('Escolha as disciplinas na lista ou em "Posso pegar".');
+    aviso.append('Escolha as disciplinas na busca ou em "Disponíveis".');
     return;
   }
   const g = combos, iAberta = plano().combinacao;
@@ -740,7 +739,7 @@ function desenharGeradas() {
     if (!g.combinacoes.length) { $('geradas').hidden = true; return; }
   }
   topo.append(el('strong', {}, g.total ? `${g.total}${g.cortado ? '+' : ''} grade${g.total === 1 ? '' : 's'}` : `${g.parcial}${g.cortado ? '+' : ''} grade${g.parcial === 1 ? '' : 's'} parcia${g.parcial === 1 ? 'l' : 'is'}`),
-    ' · melhor primeiro',
+    '',
     g.cortado ? el('span', { class: 'ger-aviso', title: 'A busca parou em 200 mil tentativas. Desmarque turmas ou aperte as restrições para garantir as melhores.' }, ' · busca parcial') : '');
   const corPor = {};
   plano().disciplinas.forEach(p => { corPor[p.codigo] = corDe(p).f; });
@@ -755,11 +754,10 @@ function desenharGeradas() {
       const k = Grade.casa(d, h);
       mini.append(el('i', { style: pinta[k] ? `background:${pinta[k]}` : (estado.riscados.includes(k) ? 'background:var(--risco)' : undefined) }));
     }
-    cards.append(el('button', { class: 'cartao', 'aria-pressed': String(i === iAberta), title: c.motivos.join(' · '),
+    cards.append(el('button', { class: 'cartao', 'aria-pressed': String(i === iAberta), title: c.escolha.map(e => `${e.codigo} ${(turmas.disciplinas[e.codigo] || {}).nome || ''}`).join('\n'),
       onclick: () => { plano().combinacao = i; salvar(); desenhar(); } },
       mini, el('span', { class: 'txt' }, el('b', {}, `${i + 1}º · ${c.medidas.creditos} créditos`),
-        el('span', {}, c.motivos.filter(m => !m.startsWith('destrava')).join(' · ')),
-        c.fora.length ? el('span', {}, 'sem ' + c.fora.join(', ')) : null)));
+        el('span', {}, c.escolha.map(e => e.codigo).join(', ')))));
   });
   if (g.combinacoes.length > mostrar)
     cards.append(el('button', { class: 'leve', onclick: () => { nCartoes += 2 * CARTOES; desenharGeradas(); } },
@@ -963,7 +961,7 @@ function desenharProfessores() {
   corpo.append(ul);
 }
 
-// ---------- horários de uma disciplina (aberto por "Posso pegar") ----------
+// ---------- horários de uma disciplina (aberto por "Disponíveis") ----------
 let detalhe = null;   // código da disciplina aberta no painel de horários
 function abrirDetalhe(cod) { detalhe = cod; previa = null; desenhar(); $('painel-disc').scrollIntoView({ block: 'nearest' }); const v = $('det-voltar'); if (v) v.focus(); }
 function fecharDetalhe() { detalhe = null; previa = null; desenhar(); }
@@ -1037,7 +1035,6 @@ function desenharDetalhe() {
       el('span', { class: 'op-turmas' }, g.turmas.map(t => el('span', {},
         `Turma ${t.codigo} · ${t.professores.join(', ') || 'professor a definir'} · ${vagas(t)}${t.cursos.length ? ' · reservada' : ''}${t.cancelada ? ' · cancelada' : ''}`)))));
   });
-  box.append(el('p', { class: 'nota-dados' }, 'Passe o mouse numa opção para vê-la tracejada na grade. Escolher uma opção fixa a turma.'));
 }
 
 // ---------- sugeridas pelo fluxograma ----------
@@ -1069,37 +1066,33 @@ function itemSugestao(d, sub, dica, ja, fora) {
 function desenharSugestoes() {
   const ponte = lerPonte();
   const escolhidas = new Set(plano().disciplinas.map(p => p.codigo));
-  const lista = $('sug-lista'), nota = $('sug-nota'), vazio = $('sug-vazio');
+  const lista = $('sug-lista'), vazio = $('sug-vazio');
   lista.innerHTML = '';
   if (!ponte) {
     vazio.hidden = false;
     vazio.innerHTML = '';
     vazio.append('Abra o ', el('a', { href: 'index.html' }, 'fluxograma'), ' e marque o que já fez: as disciplinas disponíveis aparecem aqui.');
-    $('sug-todas').hidden = nota.hidden = $('sug-opt').hidden = true;
+    $('sug-todas').hidden = $('sug-topo').hidden = $('sug-opt').hidden = true;
     $('n-pegar').textContent = '–';
     return;
   }
   const comTurma = ponte.disponiveis.filter(d => turmas.disciplinas[d.codigo]);
-  const semTurma = ponte.disponiveis.filter(d => !turmas.disciplinas[d.codigo]);
   // as já escolhidas ficam no lugar (marcadas): clicar de novo tira
   const fora = foraEmChoque(atual());
   const ordem = comTurma.slice().sort((a, b) => (a.fase - b.fase) || (b.destrava - a.destrava));
   const faltam = ordem.filter(d => !escolhidas.has(d.codigo));
   ordem.forEach(d => lista.append(itemSugestao(turmas.disciplinas[d.codigo],
-    d.destrava ? `destrava ${d.destrava}` : '',
+    '',
     `${d.fase}ª fase · ${turmas.disciplinas[d.codigo].creditos} créditos` + (d.quebrada ? ' · pré-requisito quebrado' : ''),
     escolhidas.has(d.codigo), fora)));
   $('n-pegar').textContent = faltam.length;
   vazio.hidden = comTurma.length > 0;
   vazio.textContent = 'Nenhuma disciplina disponível tem turma neste semestre.';
-  $('sug-todas').hidden = faltam.length < 2;
-  nota.hidden = !semTurma.length;
-  nota.textContent = semTurma.length ? `Sem turma neste semestre: ${semTurma.map(d => d.codigo).join(', ')}.` : '';
-  $('sug-titulo').title = `Do fluxograma: ${ponte.curriculo}`;
+  $('sug-todas').hidden = $('sug-topo').hidden = faltam.length < 2;
   // optativas do rol que têm turma
   const opts = (ponte.optativas || []).filter(o => turmas.disciplinas[o.codigo]);
   $('sug-opt').hidden = !opts.length;
-  $('sug-opt-titulo').textContent = `Optativas do rol com turma (${opts.length})`;
+  $('sug-opt-titulo').textContent = `Optativas (${opts.length})`;
   const q = Grade.semAcento($('sug-opt-busca').value).trim();
   const ol = $('sug-opt-lista');
   ol.innerHTML = '';
@@ -1235,7 +1228,7 @@ function desenharSemana() {
   $('sem-hora').textContent = semHora.length ? 'Sem horário na grade: ' + semHora.join(', ') : '';
   if (c) {
     const m = c.medidas;
-    $('medidas').textContent = `${m.creditos} créditos · ${c.motivos.join(' · ')}`;
+    $('medidas').textContent = `${m.creditos} créditos`;
   } else {
     $('medidas').textContent = plano().disciplinas.length ? (ativo().motivo || 'Nenhuma combinação.') : '';
   }

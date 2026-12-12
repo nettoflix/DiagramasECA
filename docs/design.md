@@ -264,7 +264,7 @@ desativado. Foco sempre visível (anel de 2 px em `--cor-foco`, afastado
 - Cabeçalho: semestre e campus, navegação de grades num grupo só
   ("‹ Grade 3 de 12 ›"), botão "Restrições" com contador das ligadas,
   "?", "Fluxograma".
-- Coluna da esquerda: busca, abas "Posso pegar" e "Minha grade".
+- Coluna da esquerda: busca, abas "Disponíveis" e "Selecionadas".
 - Área principal: grade semanal em cima, parada; cartões das combinações
   embaixo, para a lista crescer sem mover a semana.
 
