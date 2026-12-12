@@ -1312,9 +1312,21 @@ function iniciar(DADOS, extra) {
     const cursadasLista = new Set(listaOpt.map(o => o.codigo));
     const optativas = [...catalogo().values()].filter(o => !cursadasLista.has(o.codigo) && /^[A-Z]{3}(\d{4}|\d{6})$/.test(o.codigo))
       .map(o => ({ codigo: o.codigo, nome: o.nome, tipo: o.tipo }));
+    // ênfases do currículo (se houver): o que ainda falta em cada uma, para o filtro da grade
+    const cursadosCod = new Set([...DADOS.disciplinas.filter(d => feitas.has(d.id)).map(d => d.codigo), ...cursadasLista]);
+    const tem = c => cursadosCod.has(c);
+    const enfases = (enfasesCarregadas || []).map(e => {
+      const p = typeof Enfases !== 'undefined' ? Enfases.progresso(e, tem) : null;
+      return {
+        numero: e.numero, nome: e.nome, completa: !!(p && p.completa),
+        creditos: p ? p.creditos : 0, minimo: p ? p.minimo : 0,
+        faltam: e.disciplinas.filter(d => !tem(d.codigo) && !(d.grad && tem(d.grad)))
+          .map(d => ({ codigo: d.codigo, grad: d.grad || null, nome: d.nome, obrigatoria: !!d.obrigatoria, creditos: d.creditos })),
+      };
+    });
     try {
       localStorage.setItem(CHAVE_PONTE, JSON.stringify({
-        curriculo: extra.rotulo || '', quando: new Date().toISOString(), disponiveis, optativas,
+        curriculo: extra.rotulo || '', quando: new Date().toISOString(), disponiveis, optativas, enfases,
         feitas: DADOS.disciplinas.filter(d => feitas.has(d.id) && d.codigo).map(d => d.codigo).concat([...cursadasLista]),
       }));
     } catch (e) {}
