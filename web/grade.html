@@ -299,6 +299,106 @@ details.mais > div { display: flex; flex-direction: column; gap: 7px; }
   aside { border-right: 0; border-bottom: 1px solid var(--borda); max-height: 45vh; }
   .combos { margin-left: 0; }
 }
+
+/* ---------- celular (até 640 px): abas embaixo, uma tela por aba, uma rolagem só ---------- */
+.painel-mais, .lugar-rest, .barra-cel, .abas-cel, .esc-motivo { display: none; }
+@media (max-width: 640px) {
+  header { flex-wrap: nowrap; height: 56px; min-height: 0; padding: 0 var(--esp-2) 0 var(--esp-3); gap: var(--esp-1); }
+  .titulo { flex: 1; min-width: 0; margin-left: calc(-1 * var(--esp-2)); }
+  .bt-icone { width: 44px; height: 44px; }
+
+  /* uma tela por aba: Matérias (a coluna), Grade (a semana), Opções (as grades geradas), Mais */
+  .corpo { display: flex; flex-direction: column; }
+  .corpo > aside, .corpo > main, .corpo > .painel-mais { flex: 1; min-height: 0; overflow-y: auto; max-height: none; border: 0; }
+  body:not([data-aba-cel="materias"]) .corpo > aside,
+  body:not([data-aba-cel="grade"]):not([data-aba-cel="opcoes"]) .corpo > main,
+  body:not([data-aba-cel="mais"]) .corpo > .painel-mais { display: none; }
+  main { padding: var(--esp-3) var(--esp-2) var(--esp-4); }
+  body[data-aba-cel="grade"] main > #geradas,
+  body[data-aba-cel="grade"] main > .lugar-rest,
+  body[data-aba-cel="opcoes"] main > :not(#geradas):not(#ger-aviso):not(.lugar-rest):not(#estado) { display: none !important; }
+  body[data-aba-cel="opcoes"] .geradas { margin-top: 0; padding-top: 0; border-top: 0; }
+  body[data-aba-cel="opcoes"] .lugar-rest { display: flex; }
+  .lugar-rest { align-items: center; gap: var(--esp-3); padding-bottom: var(--esp-2); }
+  .lugar-rest .rest-topo { display: flex; width: 100%; gap: var(--esp-3); }
+  .lugar-rest #rest-abrir { flex: 1; }
+  .rest-topo .liga { font-size: var(--fonte-3); min-height: 44px; }
+
+  .painel-mais { display: flex; flex-direction: column; gap: var(--esp-2); padding: var(--esp-4); background: var(--cor-superficie); }
+  .painel-mais h2 { margin: var(--esp-2) 0 0; }
+  .painel-mais select { width: 100%; height: 44px; font-size: var(--fonte-3); }
+  .painel-mais .planos { gap: var(--esp-2); }
+
+  /* setas das grades, acima das abas */
+  body[data-aba-cel="grade"] .barra-cel, body[data-aba-cel="opcoes"] .barra-cel {
+    display: flex; justify-content: center; padding: var(--esp-1) var(--esp-2);
+    background: var(--cor-superficie); border-top: 1px solid var(--cor-divisor);
+  }
+  .barra-cel .combos { margin: 0; width: 100%; justify-content: space-between; font-size: var(--fonte-3); }
+  .barra-cel .combos button { min-width: 64px; min-height: 44px; font-size: 22px; }
+
+  /* abas do rodapé: as mesmas do fluxograma */
+  .abas-cel { display: flex; background: var(--cor-superficie); border-top: 1px solid var(--cor-divisor); padding-bottom: env(safe-area-inset-bottom, 0px); }
+  .abas-cel button {
+    flex: 1; min-width: 0; position: relative;
+    display: flex; flex-direction: column; align-items: center; gap: 2px;
+    padding: 6px 0 5px; min-height: 56px;
+    border: 0; border-radius: 0; background: none;
+    color: var(--cor-texto-2); font-size: var(--fonte-1);
+  }
+  .abas-cel button svg { width: 20px; height: 20px; }
+  .abas-cel button[aria-pressed="true"] { color: var(--cor-acento); font-weight: 600; box-shadow: inset 0 2px 0 var(--cor-acento); }
+  .abas-cel .n { position: absolute; top: 4px; left: calc(50% + 6px); min-width: 18px; padding: 0 5px; border-radius: 9px;
+    background: var(--cor-acento); color: var(--cor-sobre-acento); font: 600 11px/18px var(--fonte-mono); }
+  .abas-cel .n:empty { display: none; }
+
+  /* semana compacta: as 6 colunas cabem na tela, só o código da matéria */
+  .semana { grid-template-columns: 32px repeat(6, minmax(0, 1fr)); gap: 2px; touch-action: pan-y; }
+  .semana .hora { font-size: 10px; line-height: 32px; padding-right: 3px; }
+  .semana .dia { font-size: var(--fonte-1); }
+  .cel { height: 32px; padding: 0 1px; display: flex; align-items: center; justify-content: center; text-align: center;
+    font: 500 10px/1.1 var(--fonte-mono); letter-spacing: -0.03em; white-space: nowrap; cursor: pointer; }
+  .cel .s, .cel .tirar { display: none !important; }
+  .cel .parte { padding: 0 1px; display: flex; align-items: center; justify-content: center; }
+  /* casa dividida: só os números do código (choque) ou o bimestre */
+  .cel .parte .b { font-size: 0; }
+  .cel .parte .b::after { content: attr(data-curto); font-size: 10px; }
+  .esc-cab .abrir { align-items: center; }
+  .rodape { font-size: var(--fonte-2); }
+  .rodape .dir { margin-left: 0; width: 100%; flex-wrap: wrap; }
+  .lista { font-size: var(--fonte-1); }
+  .lista th, .lista td { padding: 6px; }
+
+  /* alvos de toque de 44 px */
+  button, select, input:not([type="checkbox"]):not([type="radio"]) { min-height: 44px; }
+  input[type="checkbox"] { width: 20px; height: 20px; }
+  .abas-col button, .mini, h2 .mini, .turmas .acoes button, #jr-aviso-gerar button,
+  #janela-rest .aba, #janela-rest .abas-top button, #janela-rest .acoes button { min-height: 44px; }
+  .chip { min-height: 44px; padding: 0 14px; border-radius: 22px; font-size: var(--fonte-3); }
+  .rest .linha { gap: var(--esp-2); }
+  .rest input.num { width: 64px; }
+  .rest label, #janela-rest li label { min-height: 44px; }
+  .esc-cab { min-height: 52px; }
+  .esc-cab .leve, .obr { min-width: 44px; }
+  .tu { grid-template-columns: 24px auto auto 1fr; padding: 10px 6px; font-size: var(--fonte-2); }
+  .sug .acao { min-height: 44px; }
+  .opcao { padding: 12px; }
+  .cartao { padding: 10px 12px; }
+  .resultados li { min-height: 44px; align-items: center; }
+  /* o ⚠ não tem dica no toque: o motivo aparece escrito no cartão */
+  .esc-motivo { display: block; padding: 0 10px 8px; color: var(--erro); font-size: var(--fonte-1); }
+  .esc-alerta { cursor: default; }
+
+  /* janelas viram folhas que sobem de baixo */
+  #ajuda, #janela-rest {
+    margin: auto 0 0; width: 100%; max-width: 100%; border-bottom: 0; border-radius: 16px 16px 0 0;
+    padding: var(--esp-3) var(--esp-4) calc(var(--esp-4) + env(safe-area-inset-bottom, 0px));
+  }
+  #janela-rest { height: 88vh; height: 88dvh; }
+  #ajuda { max-height: 85vh; overflow-y: auto; }
+  #ajuda::before, #janela-rest::before { content: ""; display: block; flex: none; align-self: center; width: 36px; height: 4px; margin: 0 auto var(--esp-2); border-radius: 2px; background: var(--cor-divisor); }
+  #janela-rest .fechar, #ajuda .fechar { top: 10px; right: 10px; min-width: 44px; }
+}
 </style>
 </head>
 <body>
@@ -335,13 +435,13 @@ details.mais > div { display: flex; flex-direction: column; gap: 7px; }
   <button class="leve fechar" id="ajuda-fechar" aria-label="Fechar">×</button>
   <h2 id="ajuda-titulo">Como usar</h2>
   <dl>
-    <dt>Grades</dt><dd>Da melhor para a pior, com o máximo de disciplinas que cabe. Trocar: ‹ › ou as setas.</dd>
+    <dt>Grades</dt><dd>Da melhor para a pior, com o máximo de disciplinas que cabe. Trocar: ‹ ›, as setas ou deslizar na grade.</dd>
     <dt>Restrições</dt><dd>Créditos, turnos, dias livres, vagas e professores. A chave liga ou desliga todas.</dd>
     <dt><i class="bola"></i> <i class="bola vazia"></i></dt><dd>Obrigatória (a grade só vale com ela) ou opcional. Clique para trocar.</dd>
     <dt>Turmas</dt><dd>Clique na disciplina. Só as turmas marcadas entram.</dd>
     <dt>Tirar</dt><dd>× na disciplina ou na grade. Desfazer: <kbd>Ctrl</kbd>+<kbd>Z</kbd>.</dd>
     <dt>Choque</dt><dd>Listrada, com borda vermelha.</dd>
-    <dt>▨</dt><dd>Clique ou arraste na grade: "não posso" nesse horário.</dd>
+    <dt>▨</dt><dd>Clique ou arraste na grade: "não posso" nesse horário. No celular: toque no horário vazio; tocar numa aula abre a matéria.</dd>
     <dt>Planos</dt><dd>Escolhas separadas. Duplo clique renomeia.</dd>
     <dt><span class="tag-pos">pós</span></dt><dd>Disciplina da pós. Bimestrais de bimestres diferentes não chocam.</dd>
     <dt>Destrava</dt><dd>Quantas outras dependem dela.</dd>
@@ -420,6 +520,7 @@ details.mais > div { display: flex; flex-direction: column; gap: 7px; }
   </aside>
 
   <main>
+    <div id="lugar-rest" class="lugar-rest"></div>
     <div id="estado" class="estado">Carregando as turmas…</div>
     <div id="ger-aviso" class="ger-aviso-topo" hidden></div>
     <div id="semana" class="semana" hidden></div>
@@ -446,7 +547,24 @@ details.mais > div { display: flex; flex-direction: column; gap: 7px; }
       <div class="cartoes" id="cartoes"></div>
     </section>
   </main>
+
+  <!-- só no celular: aba "Mais", com o semestre e os planos (que saem do cabeçalho) -->
+  <section id="painel-mais" class="painel-mais" aria-label="Mais">
+    <h2>Semestre</h2>
+    <div id="lugar-semestre"></div>
+    <h2>Planos</h2>
+    <div id="lugar-planos"></div>
+  </section>
 </div>
+
+<!-- só no celular: setas das grades, logo acima das abas -->
+<div id="barra-cel" class="barra-cel"></div>
+<nav class="abas-cel" id="abas-cel" aria-label="Seções">
+  <button type="button" data-aba-cel="materias" aria-pressed="false"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 5h12M4 10h12M4 15h8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>Matérias<span class="n" id="n-cel-materias"></span></button>
+  <button type="button" data-aba-cel="grade" aria-pressed="false"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="3" y="4" width="14" height="13" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M3 8h14M7.7 8v9M12.3 8v9" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>Grade</button>
+  <button type="button" data-aba-cel="opcoes" aria-pressed="false"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="3" y="3" width="6" height="6" rx="1.2" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="11" y="3" width="6" height="6" rx="1.2" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="3" y="11" width="6" height="6" rx="1.2" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="11" y="11" width="6" height="6" rx="1.2" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>Opções<span class="n" id="n-cel-opcoes"></span></button>
+  <button type="button" data-aba-cel="mais" aria-pressed="false"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="4.5" cy="10" r="1.5" fill="currentColor"/><circle cx="10" cy="10" r="1.5" fill="currentColor"/><circle cx="15.5" cy="10" r="1.5" fill="currentColor"/></svg>Mais</button>
+</nav>
 
 <!-- ?v=: muda a cada versão de grade.js, para o navegador não usar uma cópia velha junto com esta página -->
 <script src="grade.js?v=2026-12-09d"></script>
@@ -713,7 +831,35 @@ function desenhar() {
   $('rest-ligar-txt').textContent = ligadas() ? 'ligadas' : 'desligadas';
   $('rest-abrir').textContent = 'Restrições' + (na ? ` · ${na}` : '');
   desenharAbas();
+  $('n-cel-materias').textContent = plano().disciplinas.length || '';
+  $('n-cel-opcoes').textContent = plano().disciplinas.length && n ? n + (A.cortado ? '+' : '') : '';
 }
+
+// ---------- celular: abas embaixo (Matérias, Grade, Opções, Mais) ----------
+// O semestre e os planos saem do cabeçalho para a aba Mais; as restrições vão
+// para o topo de Opções; as setas das grades, para a barra acima das abas.
+const CEL = matchMedia('(max-width: 640px)');
+const CHAVE_ABA_CEL = 'fluxograma-eca:grade:aba-cel:v1';
+const moveis = [['semestre', 'lugar-semestre'], ['planos', 'lugar-planos'],
+  [document.querySelector('.rest-topo'), 'lugar-rest'], [document.querySelector('.combos'), 'barra-cel']]
+  .map(([no, destino]) => {
+    no = typeof no === 'string' ? $(no) : no;
+    return { no, pai: no.parentNode, depois: no.nextSibling, destino: $(destino) };
+  });
+function arrumarCelular() {
+  moveis.forEach(m => { if (CEL.matches) m.destino.append(m.no); else m.pai.insertBefore(m.no, m.depois); });
+}
+function abrirAbaCel(nome) {
+  document.body.dataset.abaCel = nome;
+  document.querySelectorAll('#abas-cel [data-aba-cel]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.abaCel === nome)));
+  try { localStorage.setItem(CHAVE_ABA_CEL, nome); } catch (e) { /* bloqueado */ }
+  const painel = nome === 'materias' ? document.querySelector('.corpo > aside') : nome === 'mais' ? $('painel-mais') : document.querySelector('.corpo > main');
+  if (painel) painel.scrollTop = 0;
+}
+$('abas-cel').addEventListener('click', ev => { const b = ev.target.closest('[data-aba-cel]'); if (b) abrirAbaCel(b.dataset.abaCel); });
+CEL.addEventListener('change', arrumarCelular);
+arrumarCelular();
+abrirAbaCel(['materias', 'grade', 'opcoes', 'mais'].includes(localStorage.getItem(CHAVE_ABA_CEL)) ? localStorage.getItem(CHAVE_ABA_CEL) : 'materias');
 
 // abas da coluna: "Disponíveis" e "Selecionadas"
 function desenharAbas() {
@@ -875,7 +1021,8 @@ function desenharEscolhidas() {
           title: p.obrigatoria ? 'Obrigatória: a grade só vale com ela. Clique para tornar opcional.' : 'Opcional: entra se couber. Clique para tornar obrigatória.',
           'aria-label': (p.obrigatoria ? 'Obrigatória: ' : 'Opcional: ') + d.codigo,
           onclick: () => { p.obrigatoria = !p.obrigatoria; delete p.opcional; recombinar(); } }),
-        el('button', { class: 'leve', title: 'Tirar da lista', 'aria-label': 'Tirar ' + d.codigo, onclick: () => remover(idx) }, '×')));
+        el('button', { class: 'leve', title: 'Tirar da lista', 'aria-label': 'Tirar ' + d.codigo, onclick: () => remover(idx) }, '×')),
+      motivo ? el('div', { class: 'esc-motivo', 'aria-hidden': 'true' }, motivo) : null);
     if (aberta) li.append(listaTurmas(p, d, naGrade));
     ul.append(li);
   });
@@ -1241,13 +1388,13 @@ function desenharSemana() {
           const partes = o.slice().sort(choca ? (x, y) => x.fora - y.fora : (x, y) => x.bim - y.bim);
           partes.forEach(a => {
             const cor = corPor[a.codigo];
-            filhos.push(el('span', { class: 'parte' + (a.fora ? ' fora' : ''), style: `background:${cor.f};color:${cor.t}` },
-              el('span', { class: 'b' }, choca ? a.codigo : `${a.codigo} · ${a.bim}º`), tirarBt(a.codigo)));
+            filhos.push(el('span', { class: 'parte' + (a.fora ? ' fora' : ''), 'data-cod': a.codigo, style: `background:${cor.f};color:${cor.t}` },
+              el('span', { class: 'b', 'data-curto': a.codigo.replace(/^\D+/, '') + (choca ? '' : `·${a.bim}º`) }, choca ? a.codigo : `${a.codigo} · ${a.bim}º`), tirarBt(a.codigo)));
           });
         }
       }
       if (prev.has(k)) filhos.push(el('span', { class: 'previa' }));
-      box.append(el('div', { class: cls.join(' '), style, 'data-casa': k, title: (o ? o.map(x => `${x.codigo} · turma ${x.turma}${x.bim ? ` (${x.bim}º bimestre)` : ''}${x.fora ? ' · não cabe (choque)' : ''}`).join('\n') + '\n' : '') + 'Clique ou arraste para marcar "não posso"' }, filhos));
+      box.append(el('div', { class: cls.join(' '), style, 'data-casa': k, 'data-cod': o && o.length === 1 ? o[0].codigo : undefined, title: (o ? o.map(x => `${x.codigo} · turma ${x.turma}${x.bim ? ` (${x.bim}º bimestre)` : ''}${x.fora ? ' · não cabe (choque)' : ''}`).join('\n') + '\n' : '') + 'Clique ou arraste para marcar "não posso"' }, filhos));
     });
   });
   // sem horário (estágio, TCC) e medidas
@@ -1299,10 +1446,13 @@ $('lista-alternar').addEventListener('click', () => {
 });
 
 // riscar "não posso": clique ou arraste nos horários vazios
-let arrasto = null;
+// No toque (celular), arrastar rola a página: tocar numa aula abre a matéria e
+// tocar num horário vazio risca ou desrisca só aquele horário.
+let arrasto = null, ponteiro = 'mouse';
 $('semana').addEventListener('pointerdown', ev => {
+  ponteiro = ev.pointerType;
   const cel = ev.target.closest('.cel');
-  if (!cel || ev.button !== 0) return;
+  if (!cel || ev.button !== 0 || ev.pointerType !== 'mouse') return;
   const k = +cel.dataset.casa;
   arrasto = { riscar: !estado.riscados.includes(k), casas: new Set() };
   pintar(cel);
@@ -1317,6 +1467,27 @@ window.addEventListener('pointerup', () => {
   casas.forEach(k => riscar ? s.add(k) : s.delete(k));
   estado.riscados = [...s].sort((a, b) => a - b);
   recombinar();
+});
+window.addEventListener('pointercancel', () => { arrasto = null; desenharSemana(); });
+$('semana').addEventListener('click', ev => {
+  if (ponteiro === 'mouse' || ponteiro === 'deslize' || ev.target.closest('.tirar')) return;
+  const cel = ev.target.closest('.cel');
+  if (!cel) return;
+  const alvo = ev.target.closest('[data-cod]');
+  if (alvo) { abrirAbaCel('materias'); abrirDetalhe(alvo.dataset.cod); return; }
+  const k = +cel.dataset.casa, s = new Set(estado.riscados);
+  s.has(k) ? s.delete(k) : s.add(k);
+  estado.riscados = [...s].sort((a, b) => a - b);
+  recombinar();
+});
+// deslizar para o lado na semana troca de grade
+let toque0 = null;
+$('semana').addEventListener('touchstart', ev => { const t = ev.touches[0]; toque0 = ev.touches.length === 1 ? { x: t.clientX, y: t.clientY } : null; }, { passive: true });
+$('semana').addEventListener('touchend', ev => {
+  if (!toque0) return;
+  const t = ev.changedTouches[0], dx = t.clientX - toque0.x, dy = t.clientY - toque0.y;
+  toque0 = null;
+  if (Math.abs(dx) > 60 && Math.abs(dx) > 2 * Math.abs(dy)) { ponteiro = 'deslize'; mover(dx < 0 ? 1 : -1); }
 });
 function pintar(cel) {
   arrasto.casas.add(+cel.dataset.casa);

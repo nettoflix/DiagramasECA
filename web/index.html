@@ -317,6 +317,7 @@ button.ativa { border-color: var(--cor-acento); color: var(--cor-acento); box-sh
   left: 16px;
   right: 240px;   /* deixa o canto direito para o zoom */
   bottom: calc(12px + env(safe-area-inset-bottom, 0px));
+  z-index: 5;   /* acima da lista por fase e do canto */
   display: flex;
   justify-content: space-between;
   align-items: flex-end;
@@ -333,7 +334,8 @@ button.ativa { border-color: var(--cor-acento); color: var(--cor-acento); box-sh
   opacity: 0;
   transition: opacity 180ms;
 }
-.msg.visivel { opacity: 1; }
+.msg.visivel { opacity: 1; pointer-events: auto; }
+.msg .msg-desfazer { margin-left: 10px; min-height: 32px; padding: 0 10px; font-weight: 600; color: var(--cor-acento); border-color: var(--cor-acento); background: none; }
 .painel-opt {
   position: absolute;
   z-index: 5;
@@ -419,6 +421,36 @@ button.ativa { border-color: var(--cor-acento); color: var(--cor-acento); box-sh
 .menu-disc button.md-quebra { color: var(--destaque); font-weight: 600; }
 .menu-disc kbd { float: right; font: 500 11px "IBM Plex Mono", ui-monospace, monospace; color: var(--suave); }
 
+/* ---------- lista por fase (só no celular) ---------- */
+.so-cel, .lista-fases { display: none; }
+.lista-fases { position: absolute; inset: 0; z-index: 3; flex-direction: column; background: var(--cor-fundo); }
+.lf-fases { flex: none; display: flex; gap: 6px; overflow-x: auto; padding: 8px 10px; background: var(--cor-superficie); border-bottom: 1px solid var(--cor-divisor); scrollbar-width: none; }
+.lf-fases::-webkit-scrollbar, .lf-trilho::-webkit-scrollbar { display: none; }
+.lf-fases button { flex: none; display: inline-flex; align-items: center; gap: 6px; min-height: 40px; padding: 0 12px; border-radius: 20px; font-size: var(--fonte-2); }
+.lf-fases .n { font: 500 11px var(--fonte-mono); color: var(--cor-texto-2); }
+.lf-fases button[aria-selected="true"] { background: var(--cor-acento); border-color: var(--cor-acento); color: var(--cor-sobre-acento); font-weight: 600; }
+.lf-fases button[aria-selected="true"] .n { color: inherit; }
+.lf-trilho { flex: 1; min-height: 0; display: flex; overflow-x: auto; overflow-y: hidden; scroll-snap-type: x mandatory; overscroll-behavior-x: contain; scrollbar-width: none; }
+.lf-col { flex: 0 0 100%; box-sizing: border-box; scroll-snap-align: start; overflow-y: auto; display: flex; flex-direction: column; gap: 8px; padding: 12px 12px 72px; }
+.lf-col h3 { margin: 0 0 2px; display: flex; justify-content: space-between; align-items: baseline; font: 600 var(--fonte-3) var(--fonte-titulo); }
+.lf-col h3 span { font: 500 var(--fonte-1) var(--fonte-mono); color: var(--cor-texto-2); }
+.lf-card {
+  display: flex; flex-direction: column; gap: 2px; text-align: left; min-height: 56px; padding: 10px 12px;
+  border: 1.5px solid var(--est-bloq-borda); border-radius: var(--raio-m); background: var(--est-bloq-fundo); color: var(--est-bloq-texto);
+  width: 100%; white-space: normal; overflow-wrap: anywhere;
+  font: inherit; -webkit-touch-callout: none; user-select: none; -webkit-user-select: none;
+}
+.lf-card .lf-cod { display: flex; gap: 6px; align-items: center; font: 500 var(--fonte-1) var(--fonte-mono); }
+.lf-card .lf-marca { margin-left: auto; font: 600 15px var(--fonte-ui); }
+.lf-card .lf-nome { font-size: var(--fonte-3); font-weight: 500; line-height: var(--altura-3); }
+.lf-card .lf-sub { font-size: var(--fonte-1); line-height: var(--altura-1); }
+.lf-card.aberta { border: 2px solid var(--est-aberta-borda); background: var(--est-aberta-fundo); color: var(--est-aberta-texto); }
+.lf-card.aberta .lf-cod { color: var(--est-aberta-cod); }
+.lf-card.feita { border-color: var(--est-feita-borda); background: var(--est-feita-fundo); color: var(--est-feita-texto); }
+.lf-card.feita .lf-cod { color: var(--est-feita-cod); }
+.lf-card.quebra { border-style: dashed; border-color: var(--cor-aviso); }
+.lf-card .lf-opt { padding: 0 5px; border-radius: 4px; background: var(--cor-opt); color: var(--cor-sobre-acento); font-size: 10px; font-weight: 600; }
+
 /* ---------- abas do rodapé e folhas (só no celular) ---------- */
 .abas { display: none; }
 .veu-folha { position: absolute; inset: 0; z-index: 6; background: var(--veu-modal); }
@@ -469,8 +501,27 @@ button.ativa { border-color: var(--cor-acento); color: var(--cor-acento); box-sh
   .menu-fases { bottom: -4px; right: calc(100% + 10px); }
   .fases-dica { display: none; }
   .fases button { min-height: 40px; }
-  .zoom-canto .zoom-num { min-width: 0; font-size: 11px; }
-  .aviso { right: 64px; }
+  /* no celular o zoom é pela pinça: ficam só Fases e Ver tudo */
+  .zoom-canto #menos, .zoom-canto #mais, .zoom-canto .zoom-num { display: none; }
+  .so-cel { display: inline-flex; }
+  #vista-alternar { align-items: center; justify-content: center; color: var(--cor-texto); }
+  #vista-alternar .ic-mapa, body[data-vista="lista"] #vista-alternar .ic-lista { display: none; }
+  body[data-vista="lista"] #vista-alternar .ic-mapa { display: block; }
+  .lista-fases:not([hidden]) { display: flex; }
+  body[data-vista="lista"] .zoom-canto { margin-left: auto; }
+  /* na lista: sem legenda, sem fases nem Ver tudo (as fases ficam no topo da lista) */
+  body[data-vista="lista"] #mapa { visibility: hidden; }
+  body[data-vista="lista"] .legenda-canto,
+  body[data-vista="lista"] .zoom-canto > :not(#vista-alternar) { display: none !important; }
+  /* painel de horas e menu da disciplina viram folhas que sobem de baixo */
+  .painel-opt, .menu-disc {
+    left: 0 !important; right: 0; top: auto !important; bottom: 0; width: auto; max-width: none;
+    max-height: 85%; overflow-y: auto; border-radius: 16px 16px 0 0; z-index: 8;
+  }
+  .menu-disc button { min-height: 44px; }
+  .aviso { right: 64px; left: 10px; bottom: 64px; }
+  .msg { font-size: var(--fonte-2); }
+  .msg .msg-desfazer { min-height: 40px; }
 
   .abas {
     display: flex;
@@ -706,6 +757,11 @@ dialog.importacao::backdrop { background: rgb(0 0 0 / 0.45); }
     <g id="g-lig"></g>
     <g id="g-disc"></g>
   </svg>
+  <!-- só no celular: as disciplinas em lista, uma fase por tela (desliza para os lados) -->
+  <div class="lista-fases" id="lista-fases" hidden>
+    <div class="lf-fases" id="lf-fases" role="tablist" aria-label="Fases"></div>
+    <div class="lf-trilho" id="lf-trilho"></div>
+  </div>
   <div class="canto">
   <div class="legenda-canto balao" id="legenda-canto">
     <div class="leg-corpo" id="leg-corpo">
@@ -745,6 +801,10 @@ dialog.importacao::backdrop { background: rgb(0 0 0 / 0.45); }
     <button id="menos" type="button" aria-label="Diminuir zoom" title="Diminuir zoom (−)">−</button>
     <span class="zoom-num" id="zoom">100%</span>
     <button id="mais" type="button" aria-label="Aumentar zoom" title="Aumentar zoom (+)">+</button>
+    <button id="vista-alternar" class="so-cel" type="button" aria-label="Ver em lista" title="Ver em lista">
+      <svg class="ic-lista" viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M7 5h10M7 10h10M7 15h10" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><circle cx="3.5" cy="5" r="1.2" fill="currentColor"/><circle cx="3.5" cy="10" r="1.2" fill="currentColor"/><circle cx="3.5" cy="15" r="1.2" fill="currentColor"/></svg>
+      <svg class="ic-mapa" viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M3 5l4.5-2 5 2 4.5-2v12l-4.5 2-5-2L3 17z M7.5 3v12 M12.5 5v12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+    </button>
     <button id="tudo" type="button" aria-label="Ver tudo" title="Mostrar todas as fases (0)"><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path d="M3 7.5V3h4.5 M12.5 3H17v4.5 M17 12.5V17h-4.5 M7.5 17H3v-4.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Ver tudo</span></button>
   </div>
   </div>
@@ -1227,6 +1287,7 @@ function iniciar(DADOS, extra) {
     elBarraTopo.style.width = (TOTAL_OB + TOTAL_OPT ? 100 * (ob + op) / (TOTAL_OB + TOTAL_OPT) : 0) + '%';
     elMedidaTotal.title = `${fmt(ob)} h/a obrigatórias + ${fmt(op)} h/a optativas`;
     ponteGrade();
+    desenharListaFases();
   }
 
   // Para a página de montar grade (grade.html): o que está disponível neste
@@ -1258,12 +1319,29 @@ function iniciar(DADOS, extra) {
 
   const elMsg = document.getElementById('msg');
   let tMsg;
-  function mensagem(texto) {
+  // desfazer: com um retrato do progresso de antes, o aviso ganha o botão Desfazer
+  function mensagem(texto, antes) {
     elMsg.textContent = texto;
+    if (antes) {
+      const bt = document.createElement('button');
+      bt.type = 'button';
+      bt.className = 'msg-desfazer';
+      bt.textContent = 'Desfazer';
+      bt.addEventListener('click', () => {
+        feitas.clear(); antes.feitas.forEach(x => feitas.add(x));
+        quebradas.clear(); antes.quebradas.forEach(x => quebradas.add(x));
+        cursadas.clear(); antes.cursadas.forEach((v, k) => cursadas.set(k, v));
+        salvar();
+        atualizar();
+        mensagem('Desfeito.');
+      });
+      elMsg.append(bt);
+    }
     elMsg.classList.add('visivel');
     clearTimeout(tMsg);
-    tMsg = setTimeout(() => elMsg.classList.remove('visivel'), 4200);
+    tMsg = setTimeout(() => elMsg.classList.remove('visivel'), antes ? 6000 : 4200);
   }
+  const retrato = () => ({ feitas: new Set(feitas), quebradas: new Set(quebradas), cursadas: new Map(cursadas) });
   const listar = nomes => nomes.length === 1 ? nomes[0]
     : nomes.slice(0, -1).join(', ') + ' e ' + nomes[nomes.length - 1];
 
@@ -1309,20 +1387,22 @@ function iniciar(DADOS, extra) {
     if (fh) partes.push(`faltam ${fmt(fh)} h/a obrigatórias (exige ${fmt(d.preCH)}, você tem ${fmt(horasOb())})`);
     return partes.join('; ');
   }
-  const ATALHO_QUEBRA = /Mac|iPhone|iPad/.test(navigator.platform) ? '⌘+clique' : 'Ctrl+clique';
+  const ATALHO_QUEBRA = matchMedia('(pointer: coarse)').matches ? 'toque longo'
+    : /Mac|iPhone|iPad/.test(navigator.platform) ? '⌘+clique' : 'Ctrl+clique';
 
   function alternar(id) {
     const d = porId.get(id);
     if (!d.ob && (aberta(d) || quebradas.has(id))) { abrirPainel(d, quebradas.has(id)); return; }
+    const antes = retrato();
     if (feitas.has(id)) {
       const eraQuebra = quebrada(d);
       feitas.delete(id);
       quebradas.delete(id);
       const removidas = cascata();
-      if (removidas.length || eraQuebra)
-        mensagem(((eraQuebra ? `${d.nome} desmarcada (pré-requisito quebrado desfeito).` : '') + avisoCascata(removidas)).trim());
+      mensagem(((eraQuebra ? `${d.nome} desmarcada (pré-requisito quebrado desfeito).` : `${d.nome} desmarcada.`) + avisoCascata(removidas)).trim(), antes);
     } else if (aberta(d)) {
       feitas.add(id);
+      mensagem(`${d.nome} concluída.`, antes);
     } else {
       mensagem(`${d.nome} está bloqueada: ${pendencias(d)}. Para marcar mesmo assim, ${ATALHO_QUEBRA} ou botão direito → Quebrar pré-requisito.`);
       const g = grupos.get(id);
@@ -1341,11 +1421,12 @@ function iniciar(DADOS, extra) {
     if (feitas.has(id) || cursadas.has(id) || aberta(d)) { alternar(id); return; }
     if (!d.ob) { abrirPainel(d, true); return; }
     const motivo = pendencias(d, 'faltava');
+    const antes = retrato();
     feitas.add(id);
     quebradas.add(id);
     salvar();
     atualizar();
-    mensagem(`${d.nome} marcada com pré-requisito quebrado (${motivo}). Clique nela de novo para desmarcar.`);
+    mensagem(`${d.nome} marcada com pré-requisito quebrado (${motivo}).`, antes);
   }
 
   // destaque de pré-requisitos e dependentes (mouse e teclado)
@@ -2297,6 +2378,134 @@ function iniciar(DADOS, extra) {
     else if (ev.key === '+' || ev.key === '=') zoomCentro(1.25);
     else if (ev.key === '-') zoomCentro(1 / 1.25);
   });
+
+  // ---------- celular: lista por fase (alternativa ao mapa) ----------
+  // Tocar marca ou desmarca (como no mapa); toque longo abre o menu da disciplina.
+  const CEL = matchMedia('(max-width: 640px)');
+  const CHAVE_VISTA = 'fluxograma-eca:vista-cel:v1';
+  const elLista = document.getElementById('lista-fases');
+  const elLfFases = document.getElementById('lf-fases');
+  const elLfTrilho = document.getElementById('lf-trilho');
+  const btVista = document.getElementById('vista-alternar');
+  let vistaLista = lerChaveVista() !== 'mapa';
+  let lfFase = 0;
+  function lerChaveVista() { try { return localStorage.getItem(CHAVE_VISTA); } catch (e) { return null; } }
+  const emLista = () => CEL.matches && vistaLista;
+  function aplicarVista() {
+    const lista = emLista();
+    document.body.dataset.vista = lista ? 'lista' : 'mapa';
+    elLista.hidden = !lista;
+    const rotulo = vistaLista ? 'Ver o mapa' : 'Ver em lista';
+    btVista.setAttribute('aria-label', rotulo);
+    btVista.title = rotulo;
+    if (lista) { desenharListaFases(); irParaFaseLista(lfFase, false); }
+  }
+  btVista.addEventListener('click', () => {
+    vistaLista = !vistaLista;
+    try { localStorage.setItem(CHAVE_VISTA, vistaLista ? 'lista' : 'mapa'); } catch (e) { /* bloqueado */ }
+    fecharPainel(false);
+    fecharMenu(false);
+    aplicarVista();
+  });
+  CEL.addEventListener('change', aplicarVista);
+
+  function desenharListaFases() {
+    if (!lfPronta || !emLista()) return;   // atualizar() roda antes de a lista existir
+    const fases = [...new Set(DADOS.disciplinas.map(d => d.fase))].sort((a, b) => a - b);
+    const rolagens = [...elLfTrilho.children].map(c => c.scrollTop);
+    const x = elLfTrilho.scrollLeft;
+    const mk = (tag, cls, txt) => { const e = document.createElement(tag); if (cls) e.className = cls; if (txt !== undefined) e.textContent = txt; return e; };
+    elLfFases.replaceChildren();
+    elLfTrilho.replaceChildren();
+    fases.forEach((f, i) => {
+      const ds = DADOS.disciplinas.filter(d => d.fase === f).sort((a, b) => a.y - b.y);
+      const conta = `${ds.filter(d => feitas.has(d.id)).length}/${ds.length}`;
+      const chip = mk('button');
+      chip.type = 'button';
+      chip.setAttribute('role', 'tab');
+      chip.setAttribute('aria-selected', String(i === lfFase));
+      chip.dataset.i = i;
+      chip.append(`${f}ª`, mk('span', 'n', conta));
+      elLfFases.append(chip);
+      const col = mk('section', 'lf-col');
+      col.setAttribute('aria-label', `${f}ª fase`);
+      const h = mk('h3', '', `${f}ª fase`);
+      h.append(mk('span', '', conta));
+      col.append(h);
+      ds.forEach(d => {
+        const feita = feitas.has(d.id), quebra = quebrada(d), ab = !feita && (aberta(d) || quebra);
+        const card = mk('button', 'lf-card' + (feita ? ' feita' : ab ? ' aberta' : '') + (quebra ? ' quebra' : ''));
+        card.type = 'button';
+        card.dataset.id = d.id;
+        const cod = mk('span', 'lf-cod', textoCod(d).replace(' · optativa', ''));
+        if (!d.ob) cod.append(mk('span', 'lf-opt', 'OPT'));
+        cod.append(mk('span', 'lf-marca', quebra ? '⚠\uFE0E' : feita ? '✓' : ''));
+        card.append(cod, mk('span', 'lf-nome', d.nome));
+        if (!feita && !ab) {
+          const p = pendencias(d, 'falta');
+          card.append(mk('span', 'lf-sub', p.charAt(0).toUpperCase() + p.slice(1) + '.'));
+        } else if (quebra) card.append(mk('span', 'lf-sub', 'Pré-requisito quebrado.'));
+        card.setAttribute('aria-label', `${d.nome}, ${feita ? 'concluída' : ab ? 'disponível' : 'bloqueada'}${quebra ? ', com pré-requisito quebrado' : ''}`);
+        col.append(card);
+      });
+      elLfTrilho.append(col);
+      if (rolagens[i]) col.scrollTop = rolagens[i];
+    });
+    elLfTrilho.scrollLeft = x;
+  }
+  function irParaFaseLista(i, animar = true) {
+    lfFase = i;
+    elLfTrilho.scrollTo({ left: i * elLfTrilho.clientWidth, behavior: animar && !reduzirMovimento.matches ? 'smooth' : 'auto' });
+    marcarFaseLista();
+  }
+  function marcarFaseLista() {
+    [...elLfFases.children].forEach((b, j) => b.setAttribute('aria-selected', String(j === lfFase)));
+    // centra a fase na faixa sem scrollIntoView (que interrompe o deslize da lista)
+    const b = elLfFases.children[lfFase];
+    if (b) elLfFases.scrollLeft = b.offsetLeft - (elLfFases.clientWidth - b.offsetWidth) / 2;
+  }
+  elLfFases.addEventListener('click', ev => { const b = ev.target.closest('[data-i]'); if (b) irParaFaseLista(+b.dataset.i); });
+  elLfTrilho.addEventListener('scroll', () => {
+    const i = Math.round(elLfTrilho.scrollLeft / (elLfTrilho.clientWidth || 1));
+    if (i !== lfFase) { lfFase = i; marcarFaseLista(); }
+  }, { passive: true });
+  // toque: marca; toque longo (ou botão direito): menu da disciplina
+  let lfToque = null;
+  elLfTrilho.addEventListener('pointerdown', ev => {
+    const card = ev.target.closest('.lf-card');
+    clearTimeout(lfToque && lfToque.t);
+    lfToque = null;
+    if (!card) return;
+    const a = { id: card.dataset.id, x: ev.clientX, y: ev.clientY, menu: false };
+    a.t = setTimeout(() => { a.menu = true; abrirMenu(a.id, a.x, a.y); }, 550);
+    lfToque = a;
+  });
+  elLfTrilho.addEventListener('pointermove', ev => {
+    if (lfToque && Math.hypot(ev.clientX - lfToque.x, ev.clientY - lfToque.y) > 8) clearTimeout(lfToque.t);
+  });
+  elLfTrilho.addEventListener('pointercancel', () => { if (lfToque) clearTimeout(lfToque.t); });
+  elLfTrilho.addEventListener('contextmenu', ev => {
+    const card = ev.target.closest('.lf-card');
+    if (!card) return;
+    ev.preventDefault();
+    if (lfToque && lfToque.id === card.dataset.id) {
+      clearTimeout(lfToque.t);
+      if (lfToque.menu) return;
+      lfToque.menu = true;
+    }
+    abrirMenu(card.dataset.id, ev.clientX, ev.clientY);
+  });
+  elLfTrilho.addEventListener('click', ev => {
+    const card = ev.target.closest('.lf-card');
+    if (!card) return;
+    const a = lfToque;
+    if (a) clearTimeout(a.t);
+    lfToque = null;
+    if (a && a.menu) return;
+    alternar(card.dataset.id);
+  });
+  var lfPronta = true;   // var: atualizar() pode ler antes desta linha sem erro
+  aplicarVista();
 
   new ResizeObserver(() => {
     if (poDisc) posicionarPainel(poDisc);

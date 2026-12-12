@@ -273,13 +273,43 @@ desativado. Foco sempre visível (anel de 2 px em `--cor-foco`, afastado
 - Formulário em uma coluna de até 880 px.
 - Orientação de envio no bloco recolhível "Como enviar".
 
-## 9. Celular (até 768 px)
+## 9. Celular (até 640 px)
 
-- Barra de abas inferior: Mapa, Progresso, Ênfases, Mais. A lista de
-  cursos fica no topo de "Mais": é escolhida uma vez e quase nunca muda.
+Regras comuns:
+
+- Barra de abas inferior em todas as telas do estudante. Cada aba ocupa
+  a tela toda e tem **uma rolagem só** (nada de duas áreas roláveis
+  empilhadas).
+- O que se escolhe uma vez e quase nunca muda (curso, semestre, planos)
+  fica na aba "Mais", não no cabeçalho. O cabeçalho tem uma linha só.
 - Alvos de toque de no mínimo 44 × 44 px.
-- O mapa abre na 1.ª fase em zoom legível, não em "Ver tudo".
-- Janelas viram folhas que sobem de baixo, com alça para fechar.
+- Nada só no hover: o que no computador aparece na dica (⚠, motivo de
+  choque) aparece escrito no celular.
+- Janelas, menus e painéis viram folhas que sobem de baixo, com alça.
+- Toda ação de um toque que mexe no progresso mostra o aviso com
+  **Desfazer** (6 s), acima das abas.
+
+Fluxograma:
+
+- Abas: Mapa, Progresso, Ênfases, Mais.
+- Duas vistas no botão do canto: **Lista** (padrão) e **Mapa**. A lista
+  mostra uma fase por tela, com as fases numa faixa no topo; desliza para
+  os lados. Bloqueada mostra o que falta escrito no cartão.
+- Toque marca ou desmarca; toque longo abre o menu da disciplina (quebrar
+  pré-requisito, horas de optativa).
+- No mapa, o zoom é pela pinça: ficam só "Fases" e "Ver tudo". Abre na
+  1.ª fase em zoom legível, não em "Ver tudo".
+
+Grade horária:
+
+- Abas: Matérias (busca, Disponíveis, Selecionadas), Grade (a semana),
+  Opções (restrições e grades geradas), Mais (semestre e planos).
+- A semana inteira cabe na largura (6 colunas, só o código). Casa com
+  choque mostra só os números dos códigos.
+- Tocar numa aula abre os horários da matéria; tocar num horário vazio
+  risca ("não posso"). Arrastar rola a página, não risca.
+- "‹ grade 1 de 3 ›" fica numa barra acima das abas, nas abas Grade e
+  Opções; deslizar na semana também troca de grade.
 
 ## 10. Acessibilidade
 
