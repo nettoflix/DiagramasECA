@@ -2128,7 +2128,12 @@ async function imagemDaGrade(c) {
 
   // de onde vêm os dados
   ctx.fillStyle = K.suave; fonte(400, 11, SANS);
-  ctx.fillText(corta(`Turmas do CAGR em ${turmas.data}. Confira as vagas no CAGR antes de pedir.`, TW), PAD, y + altTab + 10);
+  // e de onde veio a imagem: quem receber a grade acha o site
+  const SITE = 'nettoflix.github.io/DiagramasECA/web/';
+  const wSite = ctx.measureText(SITE).width;
+  ctx.textAlign = 'right'; ctx.fillText(SITE, PAD + TW, y + altTab + 10);
+  ctx.textAlign = 'left';
+  ctx.fillText(corta(`Turmas do CAGR em ${turmas.data}. Confira as vagas no CAGR antes de pedir.`, TW - wSite - 16), PAD, y + altTab + 10);
   return new Promise((ok, falha) => cv.toBlob(b => b ? ok(b) : falha(new Error('sem imagem')), 'image/png'));
 }
 $('copiar').addEventListener('click', () => {
