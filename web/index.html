@@ -893,10 +893,13 @@ function iniciar(DADOS, extra) {
   const MIGRAR = { DAS_5411: 'DAS_5412', DAS_5114: 'DAS_5214', DAS_5312: 'DAS_5320', DAS_5104: 'DAS_5105',
                    DAS_5310: 'DAS_5318', DAS_5401: 'DAS_5402', EPS_5211: 'EPS_7076', DAS_5501: 'DAS_5502',
                    DAS_5511: 'DAS_5512' };
+  // só troca o código que não existe no currículo aberto: no 19911 a DAS_5411 e as outras
+  // são as de verdade (trocadas, sumiam ao recarregar, porque a DAS_5412 não existe lá)
+  const migrar = id => porId.has(id) ? id : (MIGRAR[id] || id);
   let feitas = new Set();
   try {
     const salvo = JSON.parse(localStorage.getItem(CHAVE) || '[]');
-    salvo.map(id => MIGRAR[id] || id).forEach(id => porId.has(id) && feitas.add(id));
+    salvo.map(migrar).forEach(id => porId.has(id) && feitas.add(id));
   } catch (e) { /* armazenamento indisponível: começa vazio */ }
   // optativas (blocos como "Optativas Profissionalizantes"): dá para informar
   // parte das horas do bloco; o bloco só conta como concluído quando completo
@@ -1961,7 +1964,7 @@ function iniciar(DADOS, extra) {
              + 'Só as disciplinas que existem nos dois serão importadas.\n\n' : '')
       + (temProgresso ? 'O progresso atual deste currículo será substituído pelo do arquivo. Continuar?' : 'Continuar?'))) return;
 
-    const idDe = x => { const id = typeof x === 'string' ? x : x && x.id; return MIGRAR[id] || id; };
+    const idDe = x => { const id = typeof x === 'string' ? x : x && x.id; return migrar(id); };
     let ignoradas = 0;
     feitas.clear();
     cursadas.clear();
