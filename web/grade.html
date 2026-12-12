@@ -2133,7 +2133,7 @@ async function imagemDaGrade(c) {
   const wSite = ctx.measureText(SITE).width;
   ctx.textAlign = 'right'; ctx.fillText(SITE, PAD + TW, y + altTab + 10);
   ctx.textAlign = 'left';
-  ctx.fillText(corta(`Turmas do CAGR em ${turmas.data}`, TW - wSite - 16), PAD, y + altTab + 10);
+  ctx.fillText(corta(turmas.data, TW - wSite - 16), PAD, y + altTab + 10);
   return new Promise((ok, falha) => cv.toBlob(b => b ? ok(b) : falha(new Error('sem imagem')), 'image/png'));
 }
 $('copiar').addEventListener('click', () => {
