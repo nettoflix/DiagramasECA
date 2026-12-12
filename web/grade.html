@@ -275,6 +275,20 @@ button.lista-alternar { align-self: flex-start; display: inline-flex; align-item
 .lista .cod i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 8px; vertical-align: -1px; }
 .lista .tu-cod { font-family: var(--fonte-mono); white-space: nowrap; }
 .lista .vazio { color: var(--cor-texto-2); }
+/* disciplina sob o mouse: acendem todas as referências a ela (grade, lista e coluna da esquerda),
+ * cada uma com a cor da própria disciplina (--df fundo, --dt forte); as outras da grade e da lista esmaecem */
+.cel, .cel .parte, .lista td, .esc, .sug li { transition: opacity .18s ease, filter .18s ease, background-color .18s ease, box-shadow .18s ease; }
+main.ligando [data-disc]:not(.aceso) { opacity: .35; filter: saturate(.35); }
+/* metade de casa dividida: sem transparência, senão o vermelho do choque (o fundo da casa) aparece por trás */
+main.ligando .cel .parte[data-disc]:not(.aceso) { opacity: 1; background: color-mix(in srgb, var(--df) 35%, var(--vazio)) !important; color: color-mix(in srgb, var(--dt) 40%, var(--vazio)) !important; }
+.cel.aceso, .cel .parte.aceso { box-shadow: inset 0 0 0 2px var(--dt), 0 2px 8px -2px color-mix(in srgb, var(--dt) 55%, transparent); z-index: 1; }
+.cel .parte.aceso { box-shadow: inset 0 0 0 2px var(--dt); }
+.cel.ocupada.risc.aceso { box-shadow: inset 0 0 0 2px var(--erro); }
+.lista tr.aceso td { background: color-mix(in srgb, var(--df) 70%, var(--cor-superficie)); }
+.lista tr.aceso td:first-child { box-shadow: inset 3px 0 0 var(--dt); }
+.esc.aceso { background: color-mix(in srgb, var(--df) 55%, var(--superficie)); box-shadow: 0 0 0 1.5px var(--dt); }
+.sug li.aceso { background: color-mix(in srgb, var(--df, var(--vazio)) 60%, transparent); box-shadow: inset 3px 0 0 var(--dt, transparent); }
+@media (prefers-reduced-motion: reduce) { .cel, .cel .parte, .lista td, .esc, .sug li { transition: none; } }
 .estado { padding: 40px; color: var(--suave); }
 .nota-dados { font-size: 12px; color: var(--suave); margin: 0; }
 
@@ -804,6 +818,8 @@ function apagarPlano() {
 }
 
 function corDe(p) { return { f: `var(--c${p.cor}f)`, t: `var(--c${p.cor}t)` }; }
+// as cores de uma disciplina como variáveis, para o destaque do mouse (data-disc + .aceso)
+const varsCor = cor => cor ? `--df:${cor.f};--dt:${cor.t}` : undefined;
 function proximaCor() {
   const usadas = plano().disciplinas.map(p => p.cor);
   for (let c = 0; c < CORES; c++) if (!usadas.includes(c)) return c;
@@ -823,7 +839,7 @@ function desenharEscolhidas() {
     const d = turmas.disciplinas[p.codigo];
     const cor = corDe(p);
     if (!d) {
-      ul.append(el('li', { class: 'esc fora', style: `border-left-color:${cor.t}` }, el('div', { class: 'esc-cab' },
+      ul.append(el('li', { class: 'esc fora', 'data-disc': p.codigo, style: `border-left-color:${cor.t};${varsCor(cor)}` }, el('div', { class: 'esc-cab' },
         el('span', { class: 'cod' }, p.codigo),
         el('span', { class: 'suave' }, 'sem turmas neste semestre'),
         el('button', { class: 'leve', 'aria-label': 'Tirar ' + p.codigo, onclick: () => remover(idx) }, '×'))));
@@ -846,7 +862,7 @@ function desenharEscolhidas() {
         : ch ? `Choca com ${ch.a === d.codigo ? ch.b : ch.a}${ch.casa !== undefined ? ' (' + Grade.rotuloCasa(ch.casa) + ')' : ''} em todas as turmas.`
         : 'Fica fora desta grade.';
     }
-    const li = el('li', { class: 'esc' + (fora.has(d.codigo) ? ' fora' : ''), style: `border-left-color:${cor.t}` },
+    const li = el('li', { class: 'esc' + (fora.has(d.codigo) ? ' fora' : ''), 'data-disc': d.codigo, style: `border-left-color:${cor.t};${varsCor(cor)}` },
       el('div', { class: 'esc-cab' },
         el('button', { class: 'abrir', 'aria-expanded': String(aberta), title: d.nome,
           onclick: () => { aberta ? abertas.delete(d.codigo) : abertas.add(d.codigo); desenharEscolhidas(); } },
@@ -1017,7 +1033,7 @@ function desenharDetalhe() {
     el('div', { class: 'det-topo' },
       el('button', { class: 'leve', id: 'det-voltar', title: 'Voltar à lista (Esc)', onclick: fecharDetalhe }, '← Voltar'),
       p ? el('button', { class: 'mini', onclick: () => tirar(d.codigo) }, 'Tirar da grade') : null),
-    el('h3', { class: 'det-titulo' }, el('span', { class: 'cod' }, d.codigo), ' ', d.nome, tagPos(d)),
+    el('h3', { class: 'det-titulo', 'data-disc': d.codigo }, el('span', { class: 'cod' }, d.codigo), ' ', d.nome, tagPos(d)),
     el('p', { class: 'det-sub' }, `${d.creditos} créditos · ${gs.length} ${gs.length === 1 ? 'opção' : 'opções'} de horário · ${d.turmas.length} turma${d.turmas.length === 1 ? '' : 's'}`),
     el('button', { class: 'opcao qualquer', 'aria-pressed': String(!!p && !p.turmas), onclick: () => usarHorario(d.codigo, null) },
       el('b', {}, p && !p.turmas ? '✓ Qualquer horário' : 'Qualquer horário'), el('span', { class: 'suave' }, 'a grade escolhe a turma que encaixa')));
@@ -1059,7 +1075,8 @@ function itemSugestao(d, sub, dica, ja, fora) {
     if (com.length) x = { com, casas: fora[com[0]].casas };
   }
   const aviso = x ? (naGrade ? 'Na grade, mas ' : ja ? 'Não cabe na grade: ' : 'Nenhuma turma cabe na grade aberta: ') + textoChoqueCom(x) : '';
-  return el('li', {},
+  const p = ja && plano().disciplinas.find(q => q.codigo === d.codigo);
+  return el('li', { 'data-disc': d.codigo, style: p ? varsCor(corDe(p)) : undefined },
     el('button', { class: 'abre' + (ja ? ' ja' : ''), title: `Ver os horários de ${d.codigo} ${d.nome}` + (aviso ? '\n' + aviso : '') + (dica ? '\n' + dica : ''),
       onclick: () => abrirDetalhe(d.codigo) },
       el('span', { class: 'cod' }, d.codigo), el('span', { class: 'nome' }, d.nome, tagPos(d)),
@@ -1201,7 +1218,7 @@ function desenharSemana() {
       const cls = ['cel'];
       if (quebra) cls.push('quebra');
       if (risc.has(k)) cls.push('risc');
-      let style;
+      let style, disc;
       const filhos = [];
       if (o) {
         cls.push('ocupada');
@@ -1212,7 +1229,8 @@ function desenharSemana() {
           onpointerdown: ev => ev.stopPropagation(), onclick: () => tirar(cod) }, '×');
         if (o.length === 1) {
           const cor = corPor[o[0].codigo];
-          style = `background:${cor.f};color:${cor.t}`;
+          style = `background:${cor.f};color:${cor.t};${varsCor(cor)}`;
+          disc = o[0].codigo;
           if (o[0].fora) cls.push('fora');
           filhos.push(o[0].codigo, el('span', { class: 's' }, o[0].bim ? `${o[0].sala} · ${o[0].bim}º bim` : o[0].sala), tirarBt(o[0].codigo));
         } else {
@@ -1221,13 +1239,13 @@ function desenharSemana() {
           const partes = o.slice().sort(choca ? (x, y) => x.fora - y.fora : (x, y) => x.bim - y.bim);
           partes.forEach(a => {
             const cor = corPor[a.codigo];
-            filhos.push(el('span', { class: 'parte' + (a.fora ? ' fora' : ''), style: `background:${cor.f};color:${cor.t}` },
+            filhos.push(el('span', { class: 'parte' + (a.fora ? ' fora' : ''), 'data-disc': a.codigo, style: `background:${cor.f};color:${cor.t};${varsCor(cor)}` },
               el('span', { class: 'b' }, choca ? a.codigo : `${a.codigo} · ${a.bim}º`), tirarBt(a.codigo)));
           });
         }
       }
       if (prev.has(k)) filhos.push(el('span', { class: 'previa' }));
-      box.append(el('div', { class: cls.join(' '), style, 'data-casa': k, title: (o ? o.map(x => `${x.codigo} · turma ${x.turma}${x.bim ? ` (${x.bim}º bimestre)` : ''}${x.fora ? ' · não cabe (choque)' : ''}`).join('\n') + '\n' : '') + 'Clique ou arraste para marcar "não posso"' }, filhos));
+      box.append(el('div', { class: cls.join(' '), style, 'data-casa': k, 'data-disc': disc, title: (o ? o.map(x => `${x.codigo} · turma ${x.turma}${x.bim ? ` (${x.bim}º bimestre)` : ''}${x.fora ? ' · não cabe (choque)' : ''}`).join('\n') + '\n' : '') + 'Clique ou arraste para marcar "não posso"' }, filhos));
     });
   });
   // sem horário (estágio, TCC) e medidas
@@ -1265,7 +1283,7 @@ function desenharLista(c) {
     const d = turmas.disciplinas[e.codigo] || { nome: '' };
     const ts = e.grupo.turmas;
     const linhas = f => ts.flatMap((t, i) => [i ? el('br') : '', f(t)]).filter(x => x !== '');
-    corpo.append(el('tr', {},
+    corpo.append(el('tr', { 'data-disc': e.codigo, style: varsCor(corPor[e.codigo]) },
       el('td', { class: 'cod' }, el('i', { style: `background:${(corPor[e.codigo] || {}).f}` }), e.codigo),
       el('td', {}, d.nome),
       el('td', { class: 'tu-cod' }, linhas(t => t.codigo)),
@@ -1303,6 +1321,30 @@ function pintar(cel) {
   cel.classList.toggle('risc', arrasto.riscar);
 }
 $('limpar-risco').addEventListener('click', () => { estado.riscados = []; recombinar(); });
+
+// mouse em cima de uma disciplina (casa da grade, linha da lista, item da coluna):
+// todas as referências a ela ganham .aceso; na grade e na lista as outras esmaecem (main.ligando)
+let foco = null;
+const corpoPag = document.querySelector('.corpo'), principal = document.querySelector('main');
+function aplicarFoco() {
+  let naGrade = false;
+  corpoPag.querySelectorAll('[data-disc]').forEach(e => {
+    const on = e.dataset.disc === foco;
+    if (e.classList.contains('aceso') !== on) e.classList.toggle('aceso', on);
+    if (on && principal.contains(e)) naGrade = true;
+  });
+  // só esmaece se a disciplina aparece na grade ou na lista (senão tudo ficaria apagado)
+  if (principal.classList.contains('ligando') !== naGrade) principal.classList.toggle('ligando', naGrade);
+}
+function focar(cod) { if (cod !== foco) { foco = cod; aplicarFoco(); } }
+corpoPag.addEventListener('pointerover', ev => {
+  if (ev.pointerType === 'touch') return;
+  const alvo = !arrasto && ev.target.closest('[data-disc]');
+  focar(alvo ? alvo.dataset.disc : null);
+});
+corpoPag.addEventListener('pointerleave', () => focar(null));
+// a grade e as listas são redesenhadas o tempo todo (prévia das turmas, recombinar): reaplica o destaque
+new MutationObserver(() => { if (foco) aplicarFoco(); }).observe(corpoPag, { childList: true, subtree: true });
 
 // navegação entre combinações
 function mover(passo) {
