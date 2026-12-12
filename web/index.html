@@ -4,342 +4,205 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Fluxograma</title>
-<script>
-// tema escolhido no botão do topo: 'claro', 'escuro' ou nada (segue o sistema)
-try {
-  const t = localStorage.getItem('fluxograma-eca:tema:v1');
-  if (t === 'claro') document.documentElement.dataset.theme = 'light';
-  if (t === 'escuro') document.documentElement.dataset.theme = 'dark';
-} catch (e) {}
-</script>
+<script src="tema.js"></script>
 <meta name="author" content="Nettoflix">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans+Condensed:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans+Condensed:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:wght@600&display=swap">
+<link rel="stylesheet" href="tema.css">
 <style>
-:root {
-  --chao: #f3f5f7;
-  --superficie: #ffffff;
-  --tinta: #15202b;
-  --suave: #5a6774;
-  --borda: #cbd3db;
-  --linha: #a2adb9;
-  --feita: #1b8656;
-  --feita-borda: #146b44;
-  --sobre-feita: #ffffff;
-  --aberta: #2a60d0;
-  --aberta-fundo: #ffffff;
-  --bloq-fundo: #dde2e8;
-  --bloq-borda: #bcc5cf;
-  --bloq-texto: #6a7682;
-  --destaque: #e0900e;
-  --foco: #2a60d0;
-  --barra: #f7f9fa;
-  --g-sem: #dfe3e8;  /* as cores de cada grupo (--g-<id>) vêm de DADOS.grupos */
-  --texto-caixa: #16202a;
-  --veu: #f4f6f8;
-  --s-feita: #e6f6ee;
-  --s-feita-borda: #86d1a9;
-  --s-feita-texto: #0b3d28;
-  --s-feita-cod: #0f7b4f;
-  --s-aberta: #ffffff;
-  --s-aberta-borda: #7fb0ee;
-  --s-aberta-texto: #0f172a;
-  --s-aberta-cod: #1a63c7;
-  --s-bloq: #eef1f4;
-  --painel: #ffffff;
-  --painel-borda: #e1e5ea;
-  --opt: #7c4dcc;
-  color-scheme: light;
-}
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
-    --chao: #0f151b;
-    --superficie: #18212a;
-    --tinta: #e4e9ee;
-    --suave: #93a0ad;
-    --borda: #2b3642;
-    --linha: #4b5764;
-    --feita: #2fa56e;
-    --feita-borda: #3cc184;
-    --sobre-feita: #06140d;
-    --aberta: #6f9bf2;
-    --aberta-fundo: #18212a;
-    --bloq-fundo: #212a34;
-    --bloq-borda: #2f3a46;
-    --bloq-texto: #7d8995;
-    --destaque: #f1b43c;
-    --foco: #6f9bf2;
-    --barra: #141b22;
-    --g-sem: #c5ccd4;
-    --texto-caixa: #10161c;
-    --veu: #0f151b;
-    --s-feita: #133224;
-    --s-feita-borda: #2e7d55;
-    --s-feita-texto: #d6f5e4;
-    --s-feita-cod: #63d69d;
-    --s-aberta: #1a2430;
-    --s-aberta-borda: #4a7fd6;
-    --s-aberta-texto: #e4e9ee;
-    --s-aberta-cod: #93b6ff;
-    --s-bloq: #1a222b;
-    --painel: #141c24;
-    --painel-borda: #25303b;
-    --opt: #a985ee;
-    color-scheme: dark;
-  }
-}
-:root[data-theme="dark"] {
-  --chao: #0f151b;
-  --superficie: #18212a;
-  --tinta: #e4e9ee;
-  --suave: #93a0ad;
-  --borda: #2b3642;
-  --linha: #4b5764;
-  --feita: #2fa56e;
-  --feita-borda: #3cc184;
-  --sobre-feita: #06140d;
-  --aberta: #6f9bf2;
-  --aberta-fundo: #18212a;
-  --bloq-fundo: #212a34;
-  --bloq-borda: #2f3a46;
-  --bloq-texto: #7d8995;
-  --destaque: #f1b43c;
-  --foco: #6f9bf2;
-  --barra: #141b22;
-  --g-sem: #c5ccd4;
-  --texto-caixa: #10161c;
-  --veu: #0f151b;
-  --s-feita: #133224;
-  --s-feita-borda: #2e7d55;
-  --s-feita-texto: #d6f5e4;
-  --s-feita-cod: #63d69d;
-  --s-aberta: #1a2430;
-  --s-aberta-borda: #4a7fd6;
-  --s-aberta-texto: #e4e9ee;
-  --s-aberta-cod: #93b6ff;
-  --s-bloq: #1a222b;
-  --painel: #141c24;
-  --painel-borda: #25303b;
-  --opt: #a985ee;
-  color-scheme: dark;
-}
-
 [hidden] { display: none !important; }
 html, body { height: 100%; }
 body {
   margin: 0;
-  background: var(--chao);
-  color: var(--tinta);
-  font: 500 14px/1.4 "IBM Plex Sans Condensed", "Arial Narrow", "Roboto Condensed", system-ui, sans-serif;
+  background: var(--cor-fundo);
+  color: var(--cor-texto);
   display: flex;
   flex-direction: column;
   overflow: hidden;
 }
 
-/* ---------- topo: uma barra fina ---------- */
+/* ---------- topo ---------- */
 .topo {
-  background: var(--barra);
-  border-bottom: 1px solid var(--borda);
-  padding: 8px 16px 8px 10px;
+  height: 56px;
+  flex: none;
+  box-sizing: border-box;
+  background: var(--cor-superficie);
+  border-bottom: 1px solid var(--cor-divisor);
+  padding: 0 var(--esp-4) 0 var(--esp-3);
   display: flex;
   align-items: center;
-  gap: 8px 14px;
+  gap: var(--esp-3);
   min-width: 0;
 }
-button.icone { display: inline-grid; place-items: center; padding: 0; width: 32px; height: 32px; border-color: transparent; background: none; color: var(--suave); }
-button.icone:hover { border-color: var(--borda); color: var(--tinta); }
-#tema .sol, #tema .lua { display: none; }
-:root[data-theme="dark"] #tema .sol, :root[data-theme="light"] #tema .lua { display: block; }
-@media (prefers-color-scheme: dark) { :root:not([data-theme]) #tema .sol { display: block; } }
-@media (prefers-color-scheme: light) { :root:not([data-theme]) #tema .lua { display: block; } }
+.topo-espaco { flex: 1; }
 h1 {
   margin: 0;
-  font-size: 20px;
-  font-weight: 700;
-  letter-spacing: 0.01em;
+  font: 600 18px/24px var(--fonte-titulo);
+  letter-spacing: -0.01em;
   white-space: nowrap;
 }
-.resumo-topo { display: inline-flex; align-items: center; gap: 8px; margin-left: auto; font-variant-numeric: tabular-nums; }
-.resumo-topo strong { font-family: "IBM Plex Mono", ui-monospace, monospace; font-size: 13px; }
-.resumo-topo .trilho { width: 72px; }
-#barra-topo { background: var(--tinta); }
+:root[data-tema="papel"] h1 { font-size: 21px; }
+.resumo-topo { display: none; align-items: center; gap: var(--esp-2); font-variant-numeric: tabular-nums; }
+.resumo-topo strong { font: 500 var(--fonte-2) var(--fonte-mono); }
+.resumo-topo .trilho { width: 56px; }
+.escolha { display: inline-flex; align-items: center; min-width: 0; max-width: 100%; }
+.escolha .rotulo { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.escolha select {
+  font: 500 var(--fonte-2)/var(--altura-2) var(--fonte-ui);
+  color: var(--cor-texto);
+  background: var(--cor-superficie);
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio-m);
+  padding: 0 var(--esp-2);
+  height: var(--controle);
+  min-width: 0;
+  max-width: 100%;
+  cursor: pointer;
+}
+.escolha select:hover { background: var(--cor-superficie-2); }
+.escolha select:focus-visible { outline: 2px solid var(--cor-foco); outline-offset: 2px; }
 
-/* ---------- painel lateral (à esquerda do fluxograma) ---------- */
+/* ---------- painel lateral ---------- */
 .lateral {
   flex: none;
-  width: 260px;
+  width: 288px;
   box-sizing: border-box;
   overflow-y: auto;
-  background: var(--barra);
-  border-right: 1px solid var(--borda);
-  padding: 4px 14px 12px;
+  background: var(--cor-superficie);
+  border-right: 1px solid var(--cor-divisor);
+  padding: 0 var(--esp-5) var(--esp-4);
   display: flex;
   flex-direction: column;
   scrollbar-width: thin;
 }
 body.lateral-fechada .lateral { display: none; }
-.sec { padding-block: 10px 12px; border-bottom: 1px solid var(--borda); display: flex; flex-direction: column; gap: 8px; }
-.sec h2 { margin: 0; font-size: 12px; font-weight: 600; color: var(--suave); text-transform: uppercase; letter-spacing: 0.05em; }
-.sec .rotulo { color: var(--suave); font-size: 13px; }
-.progresso { display: flex; flex-direction: column; gap: 12px; font-variant-numeric: tabular-nums; }
-.medida { display: flex; flex-direction: column; gap: 4px; }
-.med-linha { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
-.med-sub { color: var(--suave); font-size: 12.5px; line-height: 1.3; }
-.total-curso { padding-top: 10px; border-top: 1px dashed var(--borda); }
-.total-curso .med-linha strong { font-size: 15px; }
-.progresso strong { font-family: "IBM Plex Mono", ui-monospace, monospace; font-size: 13px; }
+.sec { padding-block: var(--esp-5); border-bottom: 1px solid var(--cor-divisor); display: flex; flex-direction: column; gap: var(--esp-3); }
+.sec-enf { border-bottom: 0; }
+.sec-enf:has(> #enf-abrir[hidden]) { display: none; }
+.sec h2 { margin: 0; font: 600 var(--fonte-1)/var(--altura-1) var(--fonte-ui); color: var(--cor-texto-2); text-transform: uppercase; letter-spacing: 0.06em; }
+.sec .rotulo { color: var(--cor-texto-2); font-size: var(--fonte-2); line-height: var(--altura-2); }
+.progresso { display: flex; flex-direction: column; gap: var(--esp-4); font-variant-numeric: tabular-nums; }
+.total-curso { display: flex; flex-direction: column; gap: 2px; }
+.total-curso strong { font: 600 var(--fonte-6)/var(--altura-6) var(--fonte-ui); letter-spacing: -0.02em; }
+.medida { display: flex; flex-direction: column; gap: 6px; }
+.med-linha { display: flex; justify-content: space-between; align-items: baseline; gap: var(--esp-2); font-size: var(--fonte-2); line-height: var(--altura-2); }
+.med-num { font-size: var(--fonte-1); color: var(--cor-texto-2); }
+.med-sub { color: var(--cor-texto-2); font-size: var(--fonte-1); line-height: var(--altura-1); }
 .trilho {
   width: 100%;
   height: 6px;
-  background: var(--bloq-fundo);
-  border-radius: 3px;
+  background: var(--cor-superficie-2);
+  border-radius: var(--raio-total);
   overflow: hidden;
 }
 .trilho span {
   display: block;
   height: 100%;
   width: 0;
-  background: var(--feita);
+  border-radius: var(--raio-total);
+  background: var(--est-feita-borda);
   transition: width 200ms ease-out;
 }
-.trilho #barra-opt { background: var(--opt); }
-.legenda {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 8px;
-  color: var(--suave);
-  font-size: 13px;
+.trilho #barra-opt { background: var(--cor-opt); }
+#barra-topo { background: var(--est-feita-borda); }
+#ir-grade { width: 100%; min-height: 40px; font-size: var(--fonte-3); }
+.segmentado {
+  display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr);
+  padding: 3px; gap: 3px; border-radius: var(--raio-total); background: var(--cor-superficie-2);
 }
-.legenda .rotulo { color: var(--tinta); }
-.leg { display: flex; flex-direction: column; align-items: flex-start; gap: 5px; }
-.legenda-canto .leg { display: flex; align-items: flex-start; }
-.legenda-canto #leg-grupo { flex-flow: row wrap; gap: 5px 6px; }
-.leg > span { display: inline-flex; align-items: center; gap: 6px; }
-.leg .nota { font-size: 12px; }
-.segmentado { display: inline-flex; }
-.segmentado button { min-height: 26px; padding: 2px 10px; border-radius: 0; }
-.segmentado button:first-child { border-radius: 6px 0 0 6px; }
-.segmentado button:last-child { border-radius: 0 6px 6px 0; margin-left: -1px; }
-.segmentado button[aria-pressed="true"] { background: var(--tinta); color: var(--barra); border-color: var(--tinta); }
-.chip { display: inline-flex; align-items: center; gap: 6px; min-height: 26px; padding: 2px 8px; font-size: 13px; color: var(--suave); }
-.chip[aria-pressed="true"] { color: var(--tinta); border-color: var(--tinta); box-shadow: inset 0 0 0 1px var(--tinta); }
-.legenda-canto span { display: inline-flex; align-items: center; gap: 6px; }
-.legenda-canto i {
-  width: 14px;
-  height: 10px;
-  border-radius: 2px;
-  display: inline-block;
+.segmentado button {
+  min-height: 28px; padding: 0 var(--esp-3); border: 0; border-radius: var(--raio-total);
+  background: transparent; color: var(--cor-texto-2); font: 500 var(--fonte-2) var(--fonte-ui);
 }
-
-
+.segmentado button:hover { color: var(--cor-texto); border: 0; }
+.segmentado button[aria-pressed="true"] { background: var(--cor-superficie); color: var(--cor-texto); font-weight: 600; box-shadow: 0 0 0 1px var(--cor-borda); }
+.fases { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px; }
+.fases button { padding-inline: 0; min-height: 30px; font: 500 var(--fonte-1) var(--fonte-mono); }
+#enf-abrir { width: 100%; justify-content: space-between; }
 .credito {
   margin: auto 0 0;
-  padding-top: 12px;
-  font-size: 12.5px;
-  line-height: 1.5;
-  color: var(--suave);
+  padding-top: var(--esp-4);
+  font-size: var(--fonte-1);
+  line-height: var(--altura-1);
+  color: var(--cor-texto-2);
 }
-.aviso-curriculo { white-space: nowrap; }
-.escolha { display: inline-flex; align-items: center; gap: 8px; min-width: 0; max-width: 100%; }
-.escolha .rotulo { color: var(--suave); font-size: 13px; }
-.escolha select {
-  font: inherit;
-  font-weight: 600;
-  color: var(--tinta);
-  background: var(--superficie);
-  border: 1px solid var(--borda);
-  border-radius: 6px;
-  padding: 3px 8px;
-  min-height: 30px;
-  min-width: 0;
-  max-width: 100%;
-  cursor: pointer;
-}
-.escolha select:focus-visible { outline: 2px solid var(--foco); outline-offset: 1px; }
-.credito a {
-  color: var(--tinta);
-  font-weight: 700;
-  text-decoration: none;
-  border-bottom: 1.5px solid var(--feita);
-}
-.credito a:hover { color: var(--feita); }
-.credito a:focus-visible { outline: 2px solid var(--foco); outline-offset: 2px; }
-/* legenda e zoom: no canto de baixo do mapa, por cima dele */
+
+/* ---------- legenda (canto de baixo, à esquerda) e zoom (à direita) ---------- */
 .canto {
   position: absolute;
-  right: 16px;
-  bottom: calc(12px + env(safe-area-inset-bottom, 0px));
+  left: var(--esp-4);
+  right: var(--esp-4);
+  bottom: calc(var(--esp-4) + env(safe-area-inset-bottom, 0px));
   z-index: 4;
   display: flex;
-  flex-direction: column;
-  align-items: stretch;
-  gap: 8px;
-  width: 230px;
-  max-width: calc(100% - 32px);
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: var(--esp-2);
   pointer-events: none;
 }
 .canto > * { pointer-events: auto; }
 .legenda-canto {
   box-sizing: border-box;
+  max-width: min(640px, 100%);
   max-height: 50vh;
   overflow-y: auto;
-  padding: 6px 10px 8px;
-  background: var(--superficie);
-  border: 1px solid var(--borda);
-  border-radius: 8px;
-  box-shadow: 0 4px 16px rgb(0 0 0 / 0.12);
-  color: var(--suave);
-  font-size: 12.5px;
+  padding: var(--esp-2) var(--esp-3);
+  background: var(--cor-superficie);
+  border: 1px solid var(--cor-divisor);
+  border-radius: var(--raio-g);
+  box-shadow: var(--sombra-1);
+  color: var(--cor-texto-2);
+  font-size: var(--fonte-1);
+  line-height: var(--altura-1);
 }
-.legenda-canto summary { cursor: pointer; color: var(--tinta); font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; }
-.legenda-canto[open] summary { margin-bottom: 6px; }
-.legenda-canto:not([open]) { padding-block: 6px; }
-.zoom-canto .zoom-num { flex: 1; }
+.legenda-canto summary { cursor: pointer; color: var(--cor-texto); font-weight: 600; }
+.legenda-canto[open] summary { display: none; }
+.leg { display: flex; flex-flow: row wrap; align-items: center; gap: var(--esp-2) var(--esp-4); }
+.leg > span, .leg > button { display: inline-flex; align-items: center; gap: 6px; }
+.leg .nota { flex-basis: 100%; }
+.legenda-canto i { width: 14px; height: 10px; border-radius: 3px; display: inline-block; box-sizing: border-box; }
+.chip { display: inline-flex; align-items: center; gap: 6px; min-height: 26px; padding: 2px 8px; font-size: var(--fonte-1); color: var(--cor-texto-2); }
+.chip[aria-pressed="true"] { color: var(--cor-texto); border-color: var(--cor-texto); box-shadow: inset 0 0 0 1px var(--cor-texto); }
 .zoom-canto {
+  flex: none;
   display: flex;
   align-items: center;
   gap: 2px;
   padding: 3px;
-  background: var(--superficie);
-  border: 1px solid var(--borda);
-  border-radius: 8px;
-  box-shadow: 0 4px 16px rgb(0 0 0 / 0.12);
+  background: var(--cor-superficie);
+  border: 1px solid var(--cor-divisor);
+  border-radius: var(--raio-g);
+  box-shadow: var(--sombra-1);
 }
-.zoom-canto button { border-color: transparent; background: none; min-width: 30px; padding-inline: 6px; }
-.zoom-canto button:hover { border-color: var(--borda); }
-.zoom-canto #tudo { display: inline-flex; align-items: center; gap: 5px; }
-.fases { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 4px; }
-.fases button { padding-inline: 0; }
-.acoes { display: flex; flex-direction: column; gap: 4px; }
-.ir-grade { text-align: start; font-weight: 600; }
-.acoes button { text-align: start; }
+.zoom-canto button { border-color: transparent; background: none; min-width: 32px; padding-inline: 6px; color: var(--cor-texto-2); }
+.zoom-canto button:hover { border-color: transparent; background: var(--cor-superficie-2); color: var(--cor-texto); }
+.zoom-canto #tudo { display: inline-flex; align-items: center; gap: 6px; color: var(--cor-texto); font-size: var(--fonte-1); }
+.zoom-num {
+  font: 500 var(--fonte-1) var(--fonte-mono);
+  color: var(--cor-texto);
+  min-width: 48px;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+.menu-rodape { display: none; margin: var(--esp-2) var(--esp-2) 0; font-size: var(--fonte-1); color: var(--cor-texto-2); }
+.sep { width: 1px; align-self: stretch; background: var(--cor-divisor); margin-inline: 4px; }
 button {
   font: inherit;
-  color: var(--tinta);
-  background: var(--superficie);
-  border: 1px solid var(--borda);
-  border-radius: 6px;
+  font-size: var(--fonte-2);
+  color: var(--cor-texto);
+  background: var(--cor-superficie);
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio-m);
   padding: 4px 10px;
   min-height: 30px;
   cursor: pointer;
   white-space: nowrap;
 }
-button:hover { border-color: var(--suave); }
-button:focus-visible { outline: 2px solid var(--foco); outline-offset: 1px; }
-button.ativa { border-color: var(--aberta); color: var(--aberta); }
-.zoom-num {
-  font-family: "IBM Plex Mono", ui-monospace, monospace;
-  font-size: 12px;
-  color: var(--suave);
-  min-width: 42px;
-  text-align: center;
-  font-variant-numeric: tabular-nums;
-}
-.sep { width: 1px; align-self: stretch; background: var(--borda); margin-inline: 4px; }
-#limpar, #carregar, #editar, #exportar, #importar { color: var(--suave); }
-#limpar.confirmar { color: #fff; background: #b8322a; border-color: #b8322a; }
+button:hover { background: var(--cor-superficie-2); }
+button:focus-visible { outline: 2px solid var(--cor-foco); outline-offset: 2px; }
+button.ativa { border-color: var(--cor-acento); color: var(--cor-acento); box-shadow: inset 0 0 0 1px var(--cor-acento); }
+#limpar.confirmar { color: var(--cor-sobre-acento); background: var(--cor-perigo); }
 
 .palco { position: relative; flex: 1; min-height: 0; }
 #mapa {
@@ -354,35 +217,36 @@ button.ativa { border-color: var(--aberta); color: var(--aberta); }
 }
 #mapa.arrastando { cursor: grabbing; }
 
-.painel-fase { fill: var(--painel); stroke: var(--painel-borda); stroke-width: 1; }
-.cabecalho { font: 700 16px "IBM Plex Sans Condensed", "Arial Narrow", sans-serif; fill: var(--tinta); }
-.cab-conta { font: 500 11.5px "IBM Plex Mono", ui-monospace, monospace; fill: var(--suave); }
-.cab-trilho { fill: var(--bloq-fundo); }
+.painel-fase { fill: var(--cor-superficie); stroke: var(--cor-divisor); stroke-width: 1; }
+.cabecalho { font: 600 16px var(--fonte-titulo); fill: var(--cor-texto); }
+.cab-conta { font: 500 12px var(--fonte-mono); fill: var(--cor-texto-2); }
+.cab-trilho { fill: var(--cor-superficie-2); }
 .cab-barra { fill: var(--feita); transition: width 200ms ease-out; }
-/* linhas: cor do grupo da disciplina de onde saem (--cor-lig, posta pelo script);
-   mais fortes quando o pré-requisito já foi concluído */
+/* linhas: neutras e finas; ganham a cor do acento quando a disciplina de
+   origem ou de destino está sob o mouse ou com foco. No modo Grupo, a cor do
+   grupo de onde saem (--cor-lig, posta pelo script). */
 .lig {
   fill: none;
-  stroke: var(--cor-lig, var(--linha));
-  stroke-width: 2;
+  stroke: var(--cor-linha);
+  stroke-width: 1.5;
   stroke-linecap: round;
   stroke-linejoin: round;
-  opacity: 0.55;
   transition: opacity 120ms, stroke 150ms;
 }
-.lig.feita { opacity: 1; }
-#mapa.focando .lig { opacity: 0.1; }
-#mapa.focando .lig.rel { opacity: 1; stroke: var(--destaque); stroke-width: 3; }
+#mapa.modo-grupo .lig { stroke: var(--cor-lig, var(--cor-linha)); opacity: 0.6; }
+#mapa.modo-grupo .lig.feita { opacity: 1; }
+#mapa.focando .lig { opacity: 0.25; }
+#mapa.focando .lig.rel { opacity: 1; stroke: var(--cor-acento); stroke-width: 3; }
 
 .disc { cursor: pointer; outline: none; }
 .disc rect.caixa { stroke-width: 1.5; transition: fill 150ms, stroke 150ms; }
 .disc text { pointer-events: none; }
-.disc .nome { font: 600 14px "IBM Plex Sans Condensed", "Arial Narrow", sans-serif; }
-.disc .cod { font: 600 10.5px "IBM Plex Mono", ui-monospace, monospace; letter-spacing: 0.02em; }
+.disc .nome { font: 500 14px var(--fonte-caixa); }
+.disc .cod { font: 500 11px var(--fonte-mono); }
 .disc .req { font-weight: 500; font-size: 10px; }
 .disc text { fill: var(--texto-caixa); }
 .disc rect.veu { fill: var(--veu); opacity: 0; pointer-events: none; transition: opacity 150ms; }
-.disc .check { font: 700 14px "IBM Plex Sans Condensed", sans-serif; fill: var(--feita); opacity: 0; }
+.disc .check { font: 700 14px var(--fonte-caixa); fill: var(--feita); opacity: 0; }
 /* "Colorir por: Situação": fundo claro, borda e código na cor do estado */
 #mapa.modo-situacao .disc.feita rect.caixa { stroke: var(--s-feita-borda); }
 #mapa.modo-situacao .disc.aberta rect.caixa { stroke: var(--s-aberta-borda); stroke-width: 2; }
@@ -416,7 +280,7 @@ button.ativa { border-color: var(--aberta); color: var(--aberta); }
 #mapa.modo-situacao .disc.bloq .opt-cheio { fill: var(--bloq-texto); }
 .disc rect.anel { fill: none; stroke: var(--foco); stroke-width: 2.5; opacity: 0; }
 .disc:focus-visible rect.anel { opacity: 1; }
-#mapa.focando .disc.rel rect.caixa { stroke: var(--destaque); stroke-width: 2; }
+#mapa.focando .disc.rel rect.caixa { stroke: var(--cor-acento); stroke-width: 2.5; }
 .disc.tremer { animation: tremer 320ms ease-in-out; }
 @keyframes tremer {
   0%, 100% { transform: translateX(0); }
@@ -530,48 +394,53 @@ button.ativa { border-color: var(--aberta); color: var(--aberta); }
 .menu-disc button:hover, .menu-disc button:focus-visible { background: var(--chao); border-color: transparent; outline: none; }
 .menu-disc button.md-quebra { color: var(--destaque); font-weight: 600; }
 .menu-disc kbd { float: right; font: 500 11px "IBM Plex Mono", ui-monospace, monospace; color: var(--suave); }
-.dica { margin: 0; color: var(--suave); font-size: 12px; line-height: 1.35; }
-#enf-abrir { align-self: stretch; }
 
 /* ---------- abas do rodapé e folhas (só no celular) ---------- */
 .abas { display: none; }
-.veu-folha { position: absolute; inset: 0; z-index: 6; background: rgb(0 0 0 / 0.35); }
+.veu-folha { position: absolute; inset: 0; z-index: 6; background: var(--veu-modal); }
 @media (max-width: 640px) {
-  .topo { padding: 6px 10px; gap: 8px; }
-  #lateral-alternar, .topo h1, .topo .escolha .rotulo { display: none; }
+  .topo { height: 56px; padding: 0 var(--esp-2) 0 var(--esp-3); gap: var(--esp-2); }
+  #lateral-alternar, .topo h1, .so-largo, .topo-espaco { display: none; }
   .topo .escolha { flex: 1; }
-  .topo .escolha select { width: 100%; min-height: 36px; }
-  .resumo-topo { margin-left: 0; }
+  .topo .escolha select { width: 100%; }
+  .resumo-topo { display: inline-flex; }
   .resumo-topo .trilho { display: none; }
   .area .enfases { width: 100%; border-left: 0; }
 
-  /* o painel vira uma folha que sobe do rodapé, uma seção por aba */
-  .lateral {
-    display: none;
-    position: absolute;
-    left: 0; right: 0; bottom: 0;
+  /* folhas que sobem do rodapé: o painel (uma seção por aba) e o menu Arquivo */
+  .lateral, .menu-arquivo {
+    position: fixed;
+    left: 0; right: 0; top: auto;
+    bottom: calc(57px + env(safe-area-inset-bottom, 0px));
     z-index: 7;
     width: auto;
     max-height: 78%;
-    border-right: 0;
-    border-top: 1px solid var(--borda);
-    border-radius: 14px 14px 0 0;
-    box-shadow: 0 -8px 24px rgb(0 0 0 / 0.25);
-    padding: 6px 16px 16px;
+    box-sizing: border-box;
+    border: 0;
+    border-top: 1px solid var(--cor-divisor);
+    border-radius: 16px 16px 0 0;
+    box-shadow: var(--sombra-2);
+    background: var(--cor-superficie);
   }
-  .lateral::before { content: ""; flex: none; align-self: center; width: 36px; height: 4px; border-radius: 2px; background: var(--borda); margin-bottom: 4px; }
-  body[data-aba="progresso"] .lateral, body[data-aba="vista"] .lateral, body[data-aba="arquivo"] .lateral { display: flex; }
-  .lateral .sec { display: none; border-bottom: 0; }
+  .lateral { display: none; padding: 6px var(--esp-4) var(--esp-4); }
+  .menu-arquivo { padding: 18px var(--esp-3) var(--esp-3); overflow-y: auto; }
+  .lateral::before, .menu-arquivo::before {
+    content: ""; flex: none; align-self: center; width: 36px; height: 4px; border-radius: 2px;
+    background: var(--cor-divisor); margin-bottom: 4px;
+  }
+  .menu-arquivo::before { position: absolute; top: 7px; left: calc(50% - 18px); }
+  body[data-aba="progresso"] .lateral, body[data-aba="vista"] .lateral { display: flex; }
+  .lateral .sec { display: none; border-bottom: 0; padding-block: var(--esp-3); }
   body[data-aba="progresso"] .sec[data-sec="progresso"],
-  body[data-aba="vista"] .sec[data-sec="vista"],
-  body[data-aba="arquivo"] .sec[data-sec="arquivo"] { display: flex; }
+  body[data-aba="vista"] .sec[data-sec="vista"] { display: flex; }
   .lateral .credito { display: none; }
-  body[data-aba="arquivo"] .lateral .credito { display: block; }
-  .lateral #enf-abrir, .dica { display: none; }
-  .sec button, .fases button { min-height: 40px; }
-  /* zoom em coluna, só ícones: ocupa pouco do mapa */
-  .canto { right: 10px; bottom: 10px; width: auto; max-width: calc(100% - 20px); align-items: flex-end; }
-  .legenda-canto[open] { width: 230px; max-width: 100%; }
+  .fases button { min-height: 40px; }
+  .menu-arquivo .menu-item { min-height: 44px; font-size: var(--fonte-3); }
+  .menu-arquivo .menu-rodape { display: block; }
+
+  /* legenda recolhida e zoom em coluna, só ícones: ocupam pouco do mapa */
+  .canto { left: 10px; right: 10px; bottom: 10px; }
+  .legenda-canto[open] summary { display: block; margin-bottom: 6px; }
   .zoom-canto { flex-direction: column-reverse; }
   .zoom-canto button { width: 40px; min-height: 40px; padding: 0; justify-content: center; }
   .zoom-canto #tudo span { display: none; }
@@ -580,19 +449,19 @@ button.ativa { border-color: var(--aberta); color: var(--aberta); }
 
   .abas {
     display: flex;
-    background: var(--barra);
-    border-top: 1px solid var(--borda);
+    background: var(--cor-superficie);
+    border-top: 1px solid var(--cor-divisor);
     padding-bottom: env(safe-area-inset-bottom, 0px);
   }
   .abas button {
     flex: 1; min-width: 0;
     display: flex; flex-direction: column; align-items: center; gap: 2px;
-    padding: 6px 0 5px; min-height: 52px;
+    padding: 6px 0 5px; min-height: 56px;
     border: 0; border-radius: 0; background: none;
-    color: var(--suave); font-size: 11.5px;
+    color: var(--cor-texto-2); font-size: var(--fonte-1);
   }
   .abas button svg { width: 20px; height: 20px; }
-  .abas button[aria-pressed="true"] { color: var(--tinta); box-shadow: inset 0 2px 0 var(--tinta); }
+  .abas button[aria-pressed="true"] { color: var(--cor-acento); font-weight: 600; box-shadow: inset 0 2px 0 var(--cor-acento); }
   .abas button[hidden] { display: none; }
 }
 @media (prefers-reduced-motion: reduce) {
@@ -667,7 +536,7 @@ button.ativa { border-color: var(--aberta); color: var(--aberta); }
 .enf-item:disabled { cursor: default; opacity: 0.85; }
 .enf-nota { margin: 0; padding: 6px 12px 10px; color: var(--suave); font-size: 12px; border-top: 1px solid var(--borda); }
 #enf-abrir[aria-expanded="true"] { border-color: var(--opt); color: var(--opt); }
-#enf-abrir .enf-bt-num { font: 500 11.5px "IBM Plex Mono", ui-monospace, monospace; color: var(--suave); margin-inline-start: 4px; }
+#enf-abrir .enf-bt-num { font: 500 var(--fonte-1) var(--fonte-mono); color: var(--cor-texto-2); margin-inline-start: auto; }
 /* com a gaveta aberta, as caixas de optativa profissionalizante ganham destaque */
 #mapa .disc.enf-alvo rect.caixa { stroke: var(--opt); stroke-width: 4; stroke-dasharray: 10 5; }
 /* tela estreita: a gaveta fica por cima do fluxograma */
@@ -726,17 +595,48 @@ dialog.importacao::backdrop { background: rgb(0 0 0 / 0.45); }
 </head>
 <body>
 <header class="topo">
-  <button id="lateral-alternar" class="icone" type="button" aria-expanded="true" aria-controls="lateral" aria-label="Mostrar ou esconder o painel" title="Mostrar ou esconder o painel">
+  <button id="lateral-alternar" class="bt-icone" type="button" aria-expanded="true" aria-controls="lateral" aria-label="Painel lateral" title="Painel lateral">
     <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><rect x="2.5" y="3.5" width="15" height="13" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M7.5 3.5v13" stroke="currentColor" stroke-width="1.5"/></svg>
   </button>
   <h1>Fluxograma</h1>
   <label class="escolha"><span class="rotulo">Currículo</span>
-    <select id="curriculo" title="Escolher o currículo (a lista vem de files/curriculos/lista.txt)"></select>
+    <select id="curriculo"></select>
   </label>
-  <span class="resumo-topo" title="Total do curso (horas obrigatórias e optativas)"><span class="trilho" aria-hidden="true"><span id="barra-topo"></span></span><strong id="pct-topo">0%</strong></span>
-  <button id="tema" class="icone" type="button" aria-label="Trocar entre tema claro e escuro" title="Trocar entre tema claro e escuro">
-    <svg class="lua" viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M15.5 12.5A6.5 6.5 0 0 1 7.5 4.5a6.5 6.5 0 1 0 8 8z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
-    <svg class="sol" viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><circle cx="10" cy="10" r="3.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10 2v2M10 16v2M2 10h2M16 10h2M4.3 4.3l1.4 1.4M14.3 14.3l1.4 1.4M4.3 15.7l1.4-1.4M14.3 5.7l1.4-1.4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+  <span class="resumo-topo" title="Total do curso"><span class="trilho" aria-hidden="true"><span id="barra-topo"></span></span><strong id="pct-topo">0%</strong></span>
+  <span class="topo-espaco"></span>
+  <div class="menu-ancora">
+    <button class="bt so-largo" id="arquivo-abrir" type="button" data-menu="menu-arquivo" aria-expanded="false" aria-haspopup="menu">Arquivo
+      <svg viewBox="0 0 20 20" width="14" height="14" aria-hidden="true"><path d="m5 8 5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+    <div class="menu menu-arquivo" id="menu-arquivo" role="menu" aria-label="Arquivo" hidden>
+      <button class="menu-item" id="importar-pdf" type="button" role="menuitem">Importar histórico…</button>
+      <input id="arquivo-pdf" type="file" accept=".pdf,application/pdf" multiple hidden>
+      <hr class="menu-sep">
+      <button class="menu-item" id="exportar" type="button" role="menuitem">Exportar progresso</button>
+      <button class="menu-item" id="importar" type="button" role="menuitem">Importar progresso…</button>
+      <input id="arquivo-progresso" type="file" accept=".json,application/json" hidden>
+      <hr class="menu-sep">
+      <button class="menu-item" id="carregar" type="button" role="menuitem">Abrir currículo…</button>
+      <input id="arquivo" type="file" accept=".txt,text/plain" hidden>
+      <button class="menu-item" id="editar" type="button" role="menuitem">Editar currículo</button>
+      <hr class="menu-sep">
+      <button class="menu-item perigo" id="limpar" type="button" role="menuitem" data-manter>Limpar progresso</button>
+      <p class="menu-rodape">Não oficial · confira no CAGR</p>
+    </div>
+  </div>
+  <div class="menu-ancora">
+    <button id="tema" class="bt-icone" type="button" data-menu="menu-tema" aria-expanded="false" aria-haspopup="menu" aria-label="Tema" title="Tema">
+      <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><circle cx="10" cy="10" r="7" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10 3a7 7 0 0 1 0 14z" fill="currentColor"/></svg>
+    </button>
+    <div class="menu" id="menu-tema" role="menu" aria-label="Tema" hidden>
+      <button class="menu-item" type="button" role="menuitemradio" data-tema-valor="auto"><span class="marca">✓</span>Automático</button>
+      <button class="menu-item" type="button" role="menuitemradio" data-tema-valor="claro"><span class="marca">✓</span>Claro</button>
+      <button class="menu-item" type="button" role="menuitemradio" data-tema-valor="escuro"><span class="marca">✓</span>Escuro</button>
+      <button class="menu-item" type="button" role="menuitemradio" data-tema-valor="papel"><span class="marca">✓</span>Papel</button>
+    </div>
+  </div>
+  <button id="ajuda-abrir" class="bt-icone" type="button" aria-label="Ajuda e atalhos" title="Ajuda e atalhos">
+    <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><circle cx="10" cy="10" r="7.25" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 8a2 2 0 1 1 2.9 1.8c-.5.3-.9.7-.9 1.3v.4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="10" cy="14" r=".9" fill="currentColor"/></svg>
   </button>
 </header>
 
@@ -745,52 +645,37 @@ dialog.importacao::backdrop { background: rgb(0 0 0 / 0.45); }
   <section class="sec" data-sec="progresso" aria-labelledby="sec-progresso">
     <h2 id="sec-progresso">Progresso</h2>
     <div class="progresso" aria-live="polite">
+      <div class="total-curso" id="medida-total">
+        <strong id="pct-curso">0%</strong>
+        <span class="med-sub"><span id="horas-curso">0</span> de <span id="horas-curso-total">0</span> h/a</span>
+      </div>
       <div class="medida">
-        <div class="med-linha"><span>Obrigatórias</span><span><strong id="feitas">0</strong> de <strong id="total">0</strong></span></div>
+        <div class="med-linha"><span>Obrigatórias</span><span class="mono med-num"><span id="horas">0</span> / <span id="horas-total">0</span> h/a</span></div>
         <span class="trilho" aria-hidden="true"><span id="barra"></span></span>
-        <div class="med-sub"><strong id="abertas">0</strong> disponíveis<span id="quebras-info" hidden> · <strong id="quebras">0</strong> com pré-requisito quebrado</span> · <strong id="horas">0</strong> de <strong id="horas-total">0</strong> h/a</div>
+        <div class="med-sub"><span id="feitas">0</span> de <span id="total">0</span> disciplinas · <span id="abertas">0</span> disponíveis<span id="quebras-info" hidden> · <span id="quebras">0</span> com pré-req. quebrado</span></div>
       </div>
       <div class="medida" id="medida-opt">
-        <div class="med-linha"><span>Optativas</span><span><strong id="horas-opt">0</strong> de <strong id="horas-opt-total">0</strong> h/a</span></div>
+        <div class="med-linha"><span>Optativas</span><span class="mono med-num"><span id="horas-opt">0</span> / <span id="horas-opt-total">0</span> h/a</span></div>
         <span class="trilho" aria-hidden="true"><span id="barra-opt"></span></span>
       </div>
-      <div class="medida total-curso" id="medida-total">
-        <div class="med-linha"><span>Total do curso</span><strong id="pct-curso">0%</strong></div>
-        <div class="med-sub"><strong id="horas-curso">0</strong> de <strong id="horas-curso-total">0</strong> h/a</div>
-      </div>
     </div>
-    <button id="ir-grade" class="ir-grade" type="button" title="Abrir a página de montar a grade de horários do semestre, com as disciplinas disponíveis já sugeridas">Montar grade do semestre →</button>
+    <button id="ir-grade" class="bt-principal" type="button">
+      <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><rect x="2.5" y="3.5" width="15" height="13.5" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M2.5 8h15M7 3.5V17" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+      Grade horária</button>
   </section>
   <section class="sec" data-sec="vista" aria-labelledby="sec-vista">
-    <h2 id="sec-vista">Visualização</h2>
-    <div class="legenda" aria-label="Legenda">
-      <span class="rotulo">Colorir por</span>
-      <div class="segmentado" role="group" aria-label="Colorir por">
-        <button type="button" id="modo-situacao" aria-pressed="true">Situação</button>
-        <button type="button" id="modo-grupo" aria-pressed="false">Grupo</button>
-      </div>
+    <h2 id="sec-vista">Visualizar</h2>
+    <div class="segmentado" role="group" aria-label="Colorir por">
+      <button type="button" id="modo-situacao" aria-pressed="true">Situação</button>
+      <button type="button" id="modo-grupo" aria-pressed="false">Grupo</button>
     </div>
     <span class="rotulo">Fases</span>
     <div class="fases" id="fases" role="group" aria-label="Focar numa fase"></div>
-    <button id="enf-abrir" type="button" aria-expanded="false" aria-controls="enfases" hidden
-            title="Ênfases do curso (Portaria 01/2025/ECA): abrir ou fechar a gaveta">Ênfases<span class="enf-bt-num" id="enf-bt-num"></span></button>
-    <p class="dica">Clique numa disciplina para marcar (optativas: informe horas ou créditos). Ctrl+clique ou botão direito: quebrar pré-requisito. Arraste para mover; roda ou pinça para zoom. Shift+clique nas fases: intervalo.</p>
   </section>
-  <section class="sec" data-sec="arquivo" aria-labelledby="sec-arquivo">
-    <h2 id="sec-arquivo">Arquivo</h2>
-    <div class="acoes">
-      <button id="importar-pdf" type="button" title="Ler o histórico do CAGR ou a declaração de disciplina isolada do CAPG (PDF) e propor o que marcar. A leitura pode cometer erros: você confere antes de aplicar. O PDF não sai do seu navegador.">Importar do PDF…</button>
-      <input id="arquivo-pdf" type="file" accept=".pdf,application/pdf" multiple hidden>
-      <button id="exportar" type="button" title="Baixar o progresso deste currículo (disciplinas concluídas, horas de optativas e quebras de pré-requisito) num arquivo .json">Exportar progresso</button>
-      <button id="importar" type="button" title="Abrir um arquivo .json exportado antes, para restaurar o progresso (substitui o atual)">Importar progresso…</button>
-      <input id="arquivo-progresso" type="file" accept=".json,application/json" hidden>
-      <button id="carregar" type="button" title="Abrir um arquivo disciplinas.txt (o formato está descrito no cabeçalho de files/disciplinas.txt)">Carregar currículo…</button>
-      <input id="arquivo" type="file" accept=".txt,text/plain" hidden>
-      <button id="editar" type="button" title="Abrir o currículo mostrado no editor, para mudar disciplinas, fases e pré-requisitos sem mexer no texto">Editar currículo</button>
-      <button id="limpar" type="button">Limpar progresso</button>
-    </div>
+  <section class="sec sec-enf" aria-label="Ênfases">
+    <button id="enf-abrir" class="bt" type="button" aria-expanded="false" aria-controls="enfases" hidden>Ênfases<span class="enf-bt-num" id="enf-bt-num"></span></button>
   </section>
-  <p class="credito"><span class="aviso-curriculo" id="aviso-curriculo" title="Os dados são transcrições dos currículos publicados no CAGR. Confira sempre lá antes da matrícula.">Não oficial, confira no CAGR</span> · desenvolvido por Nettoflix &amp; AlisonTristao</p>
+  <p class="credito"><span class="aviso-curriculo" id="aviso-curriculo" title="Transcrição dos currículos do CAGR">Não oficial · confira no CAGR</span><br>por Nettoflix e Alison Tristão</p>
 </aside>
 <div class="veu-folha" id="veu-folha" hidden></div>
 <main class="palco">
@@ -803,15 +688,15 @@ dialog.importacao::backdrop { background: rgb(0 0 0 / 0.45); }
   <details class="legenda-canto" id="legenda-canto" open>
     <summary>Legenda</summary>
     <span id="leg-situacao" class="leg">
-      <span><i style="background: var(--s-feita); box-shadow: inset 0 0 0 1.5px var(--s-feita-borda)"></i>Concluída ✓</span>
-      <span><i style="background: var(--s-aberta); box-shadow: inset 0 0 0 1.5px var(--s-aberta-borda)"></i>Disponível para cursar</span>
+      <span><i style="background: var(--s-feita); box-shadow: inset 0 0 0 1.5px var(--s-feita-borda)"></i>Concluída</span>
+      <span><i style="background: var(--s-aberta); box-shadow: inset 0 0 0 1.5px var(--s-aberta-borda)"></i>Disponível</span>
       <span><i style="background: var(--s-bloq); box-shadow: inset 0 0 0 1.5px var(--bloq-borda)"></i>Bloqueada</span>
-      <span title="Ctrl+clique (⌘+clique no Mac) ou botão direito numa disciplina bloqueada"><i class="leg-quebra"></i>Pré-requisito quebrado</span>
+      <span><i class="leg-quebra"></i>Pré-req. quebrado</span>
     </span>
     <span id="leg-grupo" class="leg" hidden>
       <!-- um botão por grupo e as combinações: gerados a partir de DADOS.grupos -->
       <span class="sem-grupo"><i style="background: var(--g-sem)"></i>Sem grupo</span>
-      <span class="nota">clique num grupo para destacá-lo · ✓ concluída · esmaecida = bloqueada · tracejada = pré-requisito quebrado</span>
+      <span class="nota">✓ concluída · apagada: bloqueada · tracejada: pré-req. quebrado</span>
     </span>
   </details>
   <div class="zoom-canto" role="group" aria-label="Zoom">
@@ -896,6 +781,20 @@ dialog.importacao::backdrop { background: rgb(0 0 0 / 0.45); }
   <button type="button" data-aba="enfases" aria-pressed="false" hidden><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2 8l8-4 8 4-8 4z M5.5 9.8V14c2.8 2 6.2 2 9 0V9.8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>Ênfases</button>
   <button type="button" data-aba="arquivo" aria-pressed="false"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="4.5" cy="10" r="1.5" fill="currentColor"/><circle cx="10" cy="10" r="1.5" fill="currentColor"/><circle cx="15.5" cy="10" r="1.5" fill="currentColor"/></svg>Mais</button>
 </nav>
+
+<dialog class="ajuda" id="ajuda" aria-labelledby="ajuda-titulo">
+  <h2 id="ajuda-titulo">Atalhos</h2>
+  <dl>
+    <dt>Marcar ou desmarcar</dt><dd>Clique · <kbd>Enter</kbd></dd>
+    <dt>Quebrar pré-requisito</dt><dd><kbd>Ctrl</kbd>+clique · botão direito · toque longo</dd>
+    <dt>Optativa: informar horas</dt><dd>Clique na caixa</dd>
+    <dt>Mover o mapa</dt><dd>Arrastar</dd>
+    <dt>Zoom</dt><dd>Roda · pinça · <kbd>+</kbd> <kbd>−</kbd></dd>
+    <dt>Ver tudo</dt><dd><kbd>0</kbd></dd>
+    <dt>Várias fases</dt><dd><kbd>Shift</kbd>+clique nas fases</dd>
+  </dl>
+  <form method="dialog"><button class="bt" value="ok">Fechar</button></form>
+</dialog>
 
 <dialog class="importacao" id="imp" aria-labelledby="imp-titulo">
   <form method="dialog">
@@ -1129,8 +1028,7 @@ function iniciar(DADOS, extra) {
     const escuro = GRUPOS.map(g => `--g-${g.id}: ${escurecer(g.cor)}; --lg-${g.id}: ${g.cor};`).join(' ');
     const estilo = document.createElement('style');
     estilo.textContent = `:root { ${claro} }
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { ${escuro} } }
-:root[data-theme="dark"] { ${escuro} }`;
+:root[data-tema="escuro"] { ${escuro} }`;
     document.head.appendChild(estilo);
 
     // legenda: um botão por grupo, depois cada combinação usada por alguma disciplina
@@ -1190,7 +1088,7 @@ function iniciar(DADOS, extra) {
       const maxLinhas = d.preCH || !d.ob ? 2 : 3;
       let tam = 14, linhas;
       do {
-        linhas = quebrar(d.nome, `600 ${tam}px "IBM Plex Sans Condensed", "Arial Narrow", sans-serif`, BW - 22);
+        linhas = quebrar(d.nome, `500 ${tam}px "IBM Plex Sans Condensed", "Arial Narrow", sans-serif`, BW - 22);
         if (linhas.length <= maxLinhas) break;
         tam -= 0.5;
       } while (tam > 11);
@@ -1815,6 +1713,17 @@ function iniciar(DADOS, extra) {
     faseAtiva(null);
     irPara(escalaTudo(), (limites.x0 + limites.x1) / 2, (limites.y0 + limites.y1) / 2, animar);
   }
+  // ao abrir: zoom em que os nomes das caixas se leem (≥ 12 px na tela),
+  // a partir da 1ª fase. Se tudo já cabe legível, mostra tudo.
+  const S_LEGIVEL = 0.9;
+  function verInicio(animar = true) {
+    const { W, H } = tamanho();
+    if (escalaTudo() >= S_LEGIVEL) { verTudo(animar); return; }
+    autoAjuste = false;
+    faseAtiva(null);
+    const s = S_LEGIVEL;
+    irPara(s, limites.x0 - MARGEM + W / s / 2, limites.y0 - MARGEM + H / s / 2, animar);
+  }
   function focarFases(a, b) {
     autoAjuste = false;
     const { W, H } = tamanho();
@@ -2349,14 +2258,8 @@ function iniciar(DADOS, extra) {
   // (até 640 px) ele vira uma folha que sobe do rodapé: cada aba mostra uma
   // seção dele; a aba Ênfases abre a gaveta de ênfases.
   {
-    document.getElementById('tema').onclick = () => {
-      const raiz = document.documentElement;
-      const escuroAgora = raiz.dataset.theme
-        ? raiz.dataset.theme === 'dark'
-        : matchMedia('(prefers-color-scheme: dark)').matches;
-      raiz.dataset.theme = escuroAgora ? 'light' : 'dark';
-      try { localStorage.setItem('fluxograma-eca:tema:v1', escuroAgora ? 'claro' : 'escuro'); } catch (e) {}
-    };
+    const dlgAjuda = document.getElementById('ajuda');
+    document.getElementById('ajuda-abrir').addEventListener('click', () => dlgAjuda.showModal());
     const CHAVE_LATERAL = 'fluxograma-eca:painel-lateral:v1';   // '0': recolhido; só visual
     const celular = matchMedia('(max-width: 640px)');
     const btLateral = document.getElementById('lateral-alternar');
@@ -2365,6 +2268,7 @@ function iniciar(DADOS, extra) {
     const abaEnf = abas.find(b => b.dataset.aba === 'enfases');
     const btEnf = document.getElementById('enf-abrir');
     const FOLHAS = ['progresso', 'vista', 'arquivo'];
+    const menuArquivo = document.getElementById('menu-arquivo');
     // no celular a legenda começa recolhida, para não cobrir o mapa
     if (celular.matches) document.getElementById('legenda-canto').open = false;
 
@@ -2385,7 +2289,11 @@ function iniciar(DADOS, extra) {
       document.body.dataset.aba = nome;
       abas.forEach(b => b.setAttribute('aria-pressed', b.dataset.aba === nome));
       veu.hidden = !(celular.matches && FOLHAS.includes(nome));
+      menuArquivo.hidden = !(celular.matches && nome === 'arquivo');
     }
+    menuArquivo.addEventListener('click', ev => {
+      if (celular.matches && ev.target.closest('.menu-item:not([data-manter])')) aba('mapa');
+    });
     abas.forEach(b => b.addEventListener('click', () => {
       const atual = document.body.dataset.aba;
       aba(b.dataset.aba === atual && b.dataset.aba !== 'mapa' ? 'mapa' : b.dataset.aba);   // tocar de novo fecha
@@ -2583,13 +2491,13 @@ function iniciar(DADOS, extra) {
   const fontes = document.fonts
     ? Promise.race([
         Promise.all([
-          document.fonts.load('600 16px "IBM Plex Sans Condensed"'),
+          document.fonts.load('500 14px "IBM Plex Sans Condensed"'),
           document.fonts.load('500 11px "IBM Plex Mono"'),
         ]),
         new Promise(r => setTimeout(r, 2500)),
       ]).catch(() => {})
     : Promise.resolve();
-  desenharCaixas(); definirModo(modo); verTudo(false);   // desenha já, com a fonte de reserva
+  desenharCaixas(); definirModo(modo); verInicio(false);   // desenha já, com a fonte de reserva
   fontes.then(() => { desenharCaixas(); atualizar(); });  // e refaz a quebra de linha com a fonte certa
 
   // ---------- escolha do currículo, arquivo carregado e editor ----------

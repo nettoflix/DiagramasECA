@@ -18,6 +18,8 @@ carregado pelo botão).
 | `index.html` | A página, com os dados padrão embutidos (gerados por `gerar_dados.py`). |
 | `editor.html` | Editor de currículo em formulário: lê e grava um `disciplinas.txt` sem precisar mexer no texto. |
 | `enfases.html` | Editor de ênfases em formulário: lê e grava `../files/enfases/<curso>.txt` e, se preciso, acrescenta optativas ao rol dos currículos. Veja *Ênfases* › *Editar as ênfases*. |
+| `tema.css` | Cores, fontes, espaçamentos e componentes comuns das quatro páginas, nos temas Claro, Escuro e Papel. Regras em `../docs/design.md`. |
+| `tema.js` | Aplica o tema escolhido (ou o do sistema) antes do primeiro desenho e abre e fecha os menus do cabeçalho. |
 | `editor.css` | Estilo comum dos dois editores. |
 | `enfases.js` | Lê as ênfases (`../files/enfases/`) e calcula o progresso de cada uma. Testado por `../.github/testar_enfases.js`. |
 | `historico.js` | Lê o texto do histórico do CAGR e da declaração do CAPG (pós) e devolve as disciplinas com nota, situação e semestre. Usado pelo *Importar do PDF…*. Testado por `../.github/testar_historico.js`. |
