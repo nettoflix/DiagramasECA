@@ -238,7 +238,8 @@ desativado. Foco sempre visível (anel de 2 px em `--cor-foco`, afastado
   espessura quando a disciplina de origem ou de destino está selecionada
   ou sob o mouse.
 - **Painel lateral:** seções com título, separadas por `--esp-5`. Ordem
-  no Fluxograma: Progresso, Visualizar, Ênfases.
+  no Fluxograma: Progresso (com o botão "Grade horária"), Ênfases. O que
+  mexe no mapa fica no mapa, não no painel.
 - **Janela (modal):** largura máxima de 560 px, título, conteúdo, botões
   à direita (principal por último).
 - **Painel "?":** lista de atalhos em duas colunas (ação, tecla).
@@ -246,21 +247,26 @@ desativado. Foco sempre visível (anel de 2 px em `--cor-foco`, afastado
 ## 8. Layout das páginas
 
 **Fluxograma**
-- Cabeçalho: nome do site, lista de currículo, progresso total, botão
-  "Arquivo", tema, "?".
-- Barra lateral: Progresso (obrigatórias, optativas, total), botão
-  principal "Grade horária", Visualizar (colorir por, fases), Ênfases.
+- Cabeçalho: nome do site, botão "Arquivo", tema, "?".
+- Barra lateral: Curso (lista de currículos), Progresso (obrigatórias,
+  optativas, total), botão principal "Grade horária", Ênfases.
 - Mapa: abre ajustado à largura das primeiras fases, em zoom legível
   (cartão com texto ≥ 12 px na tela); "Ver tudo" continua no controle de
   zoom.
-- Legenda: recolhida por padrão, com os sinais de forma da seção 5.
+- Canto de baixo do mapa, dois balões de 40 px de altura, alinhados pela
+  base, que abrem para cima:
+  - à esquerda, a legenda: "Situação | Grupo" sempre à vista e as cores
+    num corpo recolhível (recolhido por padrão no celular);
+  - à direita, zoom e "Fases": o painel das fases leva o mapa até a fase
+    (Shift+clique: várias).
 
 **Grade horária**
 - Cabeçalho: semestre e campus, navegação de grades num grupo só
   ("‹ Grade 3 de 12 ›"), botão "Restrições" com contador das ligadas,
   "?", "Fluxograma".
 - Coluna da esquerda: busca, abas "Posso pegar" e "Minha grade".
-- Área principal: grade semanal e cartões das combinações.
+- Área principal: grade semanal em cima, parada; cartões das combinações
+  embaixo, para a lista crescer sem mover a semana.
 
 **Editores (currículo e ênfases)**
 - Mesmo cabeçalho e mesmos componentes do resto do site.
@@ -269,8 +275,8 @@ desativado. Foco sempre visível (anel de 2 px em `--cor-foco`, afastado
 
 ## 9. Celular (até 768 px)
 
-- Barra de abas inferior (já existe): Mapa, Progresso, Visualizar,
-  Ênfases, Mais.
+- Barra de abas inferior: Mapa, Progresso, Ênfases, Mais. A lista de
+  cursos fica no topo de "Mais": é escolhida uma vez e quase nunca muda.
 - Alvos de toque de no mínimo 44 × 44 px.
 - O mapa abre na 1.ª fase em zoom legível, não em "Ver tudo".
 - Janelas viram folhas que sobem de baixo, com alça para fechar.

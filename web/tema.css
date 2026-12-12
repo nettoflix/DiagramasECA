@@ -32,6 +32,8 @@
   --cor-campo: #ffffff;
   --cor-borda: #8a94a0;
   --cor-divisor: #e1e5ea;
+  --cor-balao: #e4e8ed;          /* controles que flutuam sobre o mapa */
+  --cor-balao-borda: #c2c9d2;
   --cor-texto: #0b0f14;
   --cor-texto-2: #4b5563;
   --cor-acento: #1d4ed8;
@@ -63,6 +65,8 @@
   --cor-campo: #0b0b0d;
   --cor-borda: #6b6b75;
   --cor-divisor: #26262b;
+  --cor-balao: #232328;
+  --cor-balao-borda: #3d3d45;
   --cor-texto: #f4f4f5;
   --cor-texto-2: #a1a1aa;
   --cor-acento: #7aa7ff;
@@ -95,6 +99,8 @@
   --cor-campo: #fffdf9;
   --cor-borda: #8c8275;
   --cor-divisor: #ddd3c4;
+  --cor-balao: #e3d9c8;
+  --cor-balao-borda: #c2b5a0;
   --cor-texto: #1b1813;
   --cor-texto-2: #5e554a;
   --cor-acento: #1f5f6b;

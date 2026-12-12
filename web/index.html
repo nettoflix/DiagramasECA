@@ -62,6 +62,10 @@ h1 {
 }
 .escolha select:hover { background: var(--cor-superficie-2); }
 .escolha select:focus-visible { outline: 2px solid var(--cor-foco); outline-offset: 2px; }
+.lateral .escolha, .lateral .escolha select, .menu-curso .escolha, .menu-curso .escolha select { width: 100%; }
+.sec-curso { padding-top: var(--esp-4); }
+.menu-curso { display: none; flex-direction: column; gap: var(--esp-2); padding: 0 var(--esp-2) var(--esp-3); margin-bottom: var(--esp-1); border-bottom: 1px solid var(--cor-divisor); }
+.menu-titulo { font: 600 var(--fonte-1)/var(--altura-1) var(--fonte-ui); color: var(--cor-texto-2); text-transform: uppercase; letter-spacing: 0.06em; }
 
 /* ---------- painel lateral ---------- */
 .lateral {
@@ -117,8 +121,11 @@ body.lateral-fechada .lateral { display: none; }
 }
 .segmentado button:hover { color: var(--cor-texto); border: 0; }
 .segmentado button[aria-pressed="true"] { background: var(--cor-superficie); color: var(--cor-texto); font-weight: 600; box-shadow: 0 0 0 1px var(--cor-borda); }
-.fases { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px; }
-.fases button { padding-inline: 0; min-height: 30px; font: 500 var(--fonte-1) var(--fonte-mono); }
+.fases { display: grid; grid-template-columns: repeat(5, 40px); gap: 4px; }
+.fases button { padding-inline: 0; min-height: 32px; font: 500 var(--fonte-1) var(--fonte-mono); }
+.menu-fases { top: auto; bottom: calc(100% + 10px); right: -4px; min-width: 0; padding: var(--esp-2); gap: var(--esp-2); }
+.fases-dica { margin: 0; font-size: var(--fonte-1); color: var(--cor-texto-2); }
+.fases-dica kbd { font: 500 11px var(--fonte-mono); padding: 0 4px; border: 1px solid var(--cor-divisor); border-radius: var(--raio-p); }
 #enf-abrir { width: 100%; justify-content: space-between; }
 .credito {
   margin: auto 0 0;
@@ -142,22 +149,35 @@ body.lateral-fechada .lateral { display: none; }
   pointer-events: none;
 }
 .canto > * { pointer-events: auto; }
-.legenda-canto {
+/* os dois balões: mesma borda, sombra e altura (40 px) da linha de baixo */
+/* cantos concêntricos: raio do balão = raio do botão (8) + folga (3) */
+.balao {
   box-sizing: border-box;
-  max-width: min(640px, 100%);
-  max-height: 50vh;
-  overflow-y: auto;
-  padding: var(--esp-2) var(--esp-3);
-  background: var(--cor-superficie);
-  border: 1px solid var(--cor-divisor);
-  border-radius: var(--raio-g);
+  padding: 3px;
+  background: var(--cor-balao);
+  border: 1px solid var(--cor-balao-borda);
+  border-radius: 11px;
   box-shadow: var(--sombra-1);
+}
+.balao button { border-radius: var(--raio-m); }
+.balao button:hover { background: var(--cor-superficie); color: var(--cor-texto); }
+/* largura fixa: abrir a legenda só aumenta a altura */
+.legenda-canto {
+  display: flex; flex-direction: column;
+  width: min(300px, 100%);
   color: var(--cor-texto-2);
   font-size: var(--fonte-1);
   line-height: var(--altura-1);
 }
-.legenda-canto summary { cursor: pointer; color: var(--cor-texto); font-weight: 600; }
-.legenda-canto[open] summary { display: none; }
+.leg-corpo { max-height: 40vh; overflow-y: auto; padding: var(--esp-2) var(--esp-2) var(--esp-3); border-bottom: 1px solid var(--cor-balao-borda); margin-bottom: 3px; }
+.leg-cab { display: flex; align-items: center; gap: 2px; height: 32px; }
+.leg-cab .segmentado { flex: 1; padding: 0; gap: 2px; background: none; border-radius: 0; }
+.leg-cab .segmentado button { min-height: 32px; border-radius: var(--raio-m); }
+.leg-cab .segmentado button[aria-pressed="true"] { background: var(--cor-superficie); box-shadow: 0 0 0 1px var(--cor-balao-borda); }
+.leg-alternar { width: 32px; min-height: 32px; padding: 0; border-color: transparent; background: none; color: var(--cor-texto-2); display: inline-flex; align-items: center; justify-content: center; }
+.leg-alternar:hover { background: var(--cor-superficie-2); color: var(--cor-texto); }
+.leg-alternar svg { transition: transform 150ms; }
+.leg-alternar[aria-expanded="true"] svg { transform: rotate(180deg); }
 .leg { display: flex; flex-flow: row wrap; align-items: center; gap: var(--esp-2) var(--esp-4); }
 .leg > span, .leg > button { display: inline-flex; align-items: center; gap: 6px; }
 .leg .nota { flex-basis: 100%; }
@@ -169,13 +189,17 @@ body.lateral-fechada .lateral { display: none; }
   display: flex;
   align-items: center;
   gap: 2px;
-  padding: 3px;
-  background: var(--cor-superficie);
-  border: 1px solid var(--cor-divisor);
-  border-radius: var(--raio-g);
-  box-shadow: var(--sombra-1);
+  height: 40px;
 }
-.zoom-canto button { border-color: transparent; background: none; min-width: 32px; padding-inline: 6px; color: var(--cor-texto-2); }
+.zoom-canto .sep { background: var(--cor-balao-borda); }
+.zoom-canto button { border-color: transparent; background: none; min-width: 32px; min-height: 32px; padding-inline: 6px; color: var(--cor-texto-2); }
+.zoom-canto .menu-fases button { border-color: var(--cor-borda); color: var(--cor-texto); }
+.zoom-canto .menu-fases button.ativa { border-color: var(--cor-acento); color: var(--cor-acento); }
+.zoom-canto #fases-abrir { display: inline-flex; align-items: center; gap: 6px; color: var(--cor-texto); font-size: var(--fonte-1); }
+.zoom-canto #fases-abrir[aria-expanded="true"] { background: var(--cor-superficie); }
+.zoom-canto .menu-fases { background: var(--cor-balao); border-color: var(--cor-balao-borda); border-radius: 11px; }
+.zoom-canto .menu-fases button { background: var(--cor-superficie); }
+.zoom-canto .menu-fases button:hover { background: var(--cor-superficie-2); }
 .zoom-canto button:hover { border-color: transparent; background: var(--cor-superficie-2); color: var(--cor-texto); }
 .zoom-canto #tudo { display: inline-flex; align-items: center; gap: 6px; color: var(--cor-texto); font-size: var(--fonte-1); }
 .zoom-num {
@@ -400,9 +424,9 @@ button.ativa { border-color: var(--cor-acento); color: var(--cor-acento); box-sh
 .veu-folha { position: absolute; inset: 0; z-index: 6; background: var(--veu-modal); }
 @media (max-width: 640px) {
   .topo { height: 56px; padding: 0 var(--esp-2) 0 var(--esp-3); gap: var(--esp-2); }
-  #lateral-alternar, .topo h1, .so-largo, .topo-espaco { display: none; }
-  .topo .escolha { flex: 1; }
-  .topo .escolha select { width: 100%; }
+  #lateral-alternar, .so-largo { display: none; }
+  .menu-curso { display: flex; }
+  .menu-curso .escolha select { height: 44px; font-size: var(--fonte-3); }
   .resumo-topo { display: inline-flex; }
   .resumo-topo .trilho { display: none; }
   .area .enfases { width: 100%; border-left: 0; }
@@ -429,21 +453,22 @@ button.ativa { border-color: var(--cor-acento); color: var(--cor-acento); box-sh
     background: var(--cor-divisor); margin-bottom: 4px;
   }
   .menu-arquivo::before { position: absolute; top: 7px; left: calc(50% - 18px); }
-  body[data-aba="progresso"] .lateral, body[data-aba="vista"] .lateral { display: flex; }
+  body[data-aba="progresso"] .lateral { display: flex; }
   .lateral .sec { display: none; border-bottom: 0; padding-block: var(--esp-3); }
-  body[data-aba="progresso"] .sec[data-sec="progresso"],
-  body[data-aba="vista"] .sec[data-sec="vista"] { display: flex; }
+  body[data-aba="progresso"] .sec[data-sec="progresso"] { display: flex; }
   .lateral .credito { display: none; }
-  .fases button { min-height: 40px; }
   .menu-arquivo .menu-item { min-height: 44px; font-size: var(--fonte-3); }
   .menu-arquivo .menu-rodape { display: block; }
 
   /* legenda recolhida e zoom em coluna, só ícones: ocupam pouco do mapa */
   .canto { left: 10px; right: 10px; bottom: 10px; }
-  .legenda-canto[open] summary { display: block; margin-bottom: 6px; }
-  .zoom-canto { flex-direction: column-reverse; }
-  .zoom-canto button { width: 40px; min-height: 40px; padding: 0; justify-content: center; }
-  .zoom-canto #tudo span { display: none; }
+  .zoom-canto { flex-direction: column-reverse; height: auto; }
+  .zoom-canto .sep { width: auto; height: 1px; margin: 2px 4px; }
+  .zoom-canto > button, .zoom-canto #fases-abrir { width: 40px; min-height: 40px; padding: 0; justify-content: center; }
+  .zoom-canto #tudo span, .zoom-canto #fases-abrir span { display: none; }
+  .menu-fases { bottom: -4px; right: calc(100% + 10px); }
+  .fases-dica { display: none; }
+  .fases button { min-height: 40px; }
   .zoom-canto .zoom-num { min-width: 0; font-size: 11px; }
   .aviso { right: 64px; }
 
@@ -599,9 +624,6 @@ dialog.importacao::backdrop { background: rgb(0 0 0 / 0.45); }
     <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><rect x="2.5" y="3.5" width="15" height="13" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M7.5 3.5v13" stroke="currentColor" stroke-width="1.5"/></svg>
   </button>
   <h1>Fluxograma</h1>
-  <label class="escolha"><span class="rotulo">Currículo</span>
-    <select id="curriculo"></select>
-  </label>
   <span class="resumo-topo" title="Total do curso"><span class="trilho" aria-hidden="true"><span id="barra-topo"></span></span><strong id="pct-topo">0%</strong></span>
   <span class="topo-espaco"></span>
   <div class="menu-ancora">
@@ -609,6 +631,7 @@ dialog.importacao::backdrop { background: rgb(0 0 0 / 0.45); }
       <svg viewBox="0 0 20 20" width="14" height="14" aria-hidden="true"><path d="m5 8 5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
     </button>
     <div class="menu menu-arquivo" id="menu-arquivo" role="menu" aria-label="Arquivo" hidden>
+      <div class="menu-curso" id="menu-curso"><span class="menu-titulo">Curso</span></div>
       <button class="menu-item" id="importar-pdf" type="button" role="menuitem">Importar histórico…</button>
       <input id="arquivo-pdf" type="file" accept=".pdf,application/pdf" multiple hidden>
       <hr class="menu-sep">
@@ -642,6 +665,13 @@ dialog.importacao::backdrop { background: rgb(0 0 0 / 0.45); }
 
 <div class="area">
 <aside class="lateral" id="lateral" aria-label="Painel">
+  <section class="sec sec-curso" data-sec="curso" aria-labelledby="sec-curso">
+    <h2 id="sec-curso">Curso</h2>
+    <!-- a lista de currículos fica aqui no computador e vai para o menu Mais no celular -->
+    <label class="escolha" id="escolha-curso"><span class="rotulo">Currículo</span>
+      <select id="curriculo"></select>
+    </label>
+  </section>
   <section class="sec" data-sec="progresso" aria-labelledby="sec-progresso">
     <h2 id="sec-progresso">Progresso</h2>
     <div class="progresso" aria-live="polite">
@@ -663,15 +693,6 @@ dialog.importacao::backdrop { background: rgb(0 0 0 / 0.45); }
       <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><rect x="2.5" y="3.5" width="15" height="13.5" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M2.5 8h15M7 3.5V17" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
       Grade horária</button>
   </section>
-  <section class="sec" data-sec="vista" aria-labelledby="sec-vista">
-    <h2 id="sec-vista">Visualizar</h2>
-    <div class="segmentado" role="group" aria-label="Colorir por">
-      <button type="button" id="modo-situacao" aria-pressed="true">Situação</button>
-      <button type="button" id="modo-grupo" aria-pressed="false">Grupo</button>
-    </div>
-    <span class="rotulo">Fases</span>
-    <div class="fases" id="fases" role="group" aria-label="Focar numa fase"></div>
-  </section>
   <section class="sec sec-enf" aria-label="Ênfases">
     <button id="enf-abrir" class="bt" type="button" aria-expanded="false" aria-controls="enfases" hidden>Ênfases<span class="enf-bt-num" id="enf-bt-num"></span></button>
   </section>
@@ -685,8 +706,8 @@ dialog.importacao::backdrop { background: rgb(0 0 0 / 0.45); }
     <g id="g-disc"></g>
   </svg>
   <div class="canto">
-  <details class="legenda-canto" id="legenda-canto" open>
-    <summary>Legenda</summary>
+  <div class="legenda-canto balao" id="legenda-canto">
+    <div class="leg-corpo" id="leg-corpo">
     <span id="leg-situacao" class="leg">
       <span><i style="background: var(--s-feita); box-shadow: inset 0 0 0 1.5px var(--s-feita-borda)"></i>Concluída</span>
       <span><i style="background: var(--s-aberta); box-shadow: inset 0 0 0 1.5px var(--s-aberta-borda)"></i>Disponível</span>
@@ -698,8 +719,28 @@ dialog.importacao::backdrop { background: rgb(0 0 0 / 0.45); }
       <span class="sem-grupo"><i style="background: var(--g-sem)"></i>Sem grupo</span>
       <span class="nota">✓ concluída · apagada: bloqueada · tracejada: pré-req. quebrado</span>
     </span>
-  </details>
-  <div class="zoom-canto" role="group" aria-label="Zoom">
+    </div>
+    <div class="leg-cab">
+      <div class="segmentado" id="colorir" role="group" aria-label="Colorir por">
+        <button type="button" id="modo-situacao" aria-pressed="true">Situação</button>
+        <button type="button" id="modo-grupo" aria-pressed="false">Grupo</button>
+      </div>
+      <button type="button" class="leg-alternar" id="leg-alternar" aria-expanded="true" aria-controls="leg-corpo" aria-label="Legenda" title="Mostrar ou esconder a legenda">
+        <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path d="M5 12.5l5-5 5 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="zoom-canto balao" role="group" aria-label="Zoom e fases">
+    <div class="menu-ancora">
+      <button type="button" id="fases-abrir" data-menu="menu-fases" aria-expanded="false" aria-haspopup="true" title="Ir para uma fase">
+        <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><rect x="2.5" y="4" width="4" height="12" rx="1" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="8" y="4" width="4" height="12" rx="1" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="13.5" y="4" width="4" height="12" rx="1" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><span>Fases</span>
+      </button>
+      <div class="menu menu-fases" id="menu-fases" role="group" aria-label="Ir para uma fase" hidden>
+        <div class="fases" id="fases"></div>
+        <p class="fases-dica"><kbd>Shift</kbd>+clique: várias fases</p>
+      </div>
+    </div>
+    <span class="sep" aria-hidden="true"></span>
     <button id="menos" type="button" aria-label="Diminuir zoom" title="Diminuir zoom (−)">−</button>
     <span class="zoom-num" id="zoom">100%</span>
     <button id="mais" type="button" aria-label="Aumentar zoom" title="Aumentar zoom (+)">+</button>
@@ -777,7 +818,6 @@ dialog.importacao::backdrop { background: rgb(0 0 0 / 0.45); }
 <nav class="abas" id="abas" aria-label="Seções">
   <button type="button" data-aba="mapa" aria-pressed="true"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5l4.5-2 5 2 4.5-2v12l-4.5 2-5-2L3 17z M7.5 3v12 M12.5 5v12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>Mapa</button>
   <button type="button" data-aba="progresso" aria-pressed="false"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 16V10 M8.5 16V5 M13 16v-7 M17 16V3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>Progresso</button>
-  <button type="button" data-aba="vista" aria-pressed="false"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="7.5" cy="8" r="1.3" fill="currentColor"/><circle cx="12.5" cy="8" r="1.3" fill="currentColor"/><circle cx="10" cy="12.8" r="1.3" fill="currentColor"/></svg>Visualizar</button>
   <button type="button" data-aba="enfases" aria-pressed="false" hidden><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2 8l8-4 8 4-8 4z M5.5 9.8V14c2.8 2 6.2 2 9 0V9.8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>Ênfases</button>
   <button type="button" data-aba="arquivo" aria-pressed="false"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="4.5" cy="10" r="1.5" fill="currentColor"/><circle cx="10" cy="10" r="1.5" fill="currentColor"/><circle cx="15.5" cy="10" r="1.5" fill="currentColor"/></svg>Mais</button>
 </nav>
@@ -1058,8 +1098,7 @@ function iniciar(DADOS, extra) {
     // currículo sem grupos: só o modo "Situação", sem o seletor
     if (!GRUPOS.length) {
       modo = 'situacao';
-      document.querySelector('.legenda .segmentado').hidden = true;
-      document.querySelector('.legenda .rotulo').hidden = true;
+      document.getElementById('colorir').hidden = true;
     }
   }
 
@@ -1768,6 +1807,16 @@ function iniciar(DADOS, extra) {
     legGrupo.hidden = m !== 'grupo';
     atualizar();
   }
+  // legenda: o cabeçalho (cor) fica sempre à vista; o corpo abre e fecha
+  const btLeg = document.getElementById('leg-alternar');
+  const CHAVE_LEG = 'fluxograma-eca:legenda:v1';   // '0': recolhida; só visual
+  function legendaAberta(aberta, salvar = true) {
+    btLeg.setAttribute('aria-expanded', aberta);
+    document.getElementById('leg-corpo').hidden = !aberta;
+    if (salvar) try { localStorage.setItem(CHAVE_LEG, aberta ? '1' : '0'); } catch (e) {}
+  }
+  btLeg.addEventListener('click', () => legendaAberta(btLeg.getAttribute('aria-expanded') !== 'true'));
+  try { if (localStorage.getItem(CHAVE_LEG) === '0') legendaAberta(false, false); } catch (e) {}
   btSituacao.addEventListener('click', () => definirModo('situacao'));
   btGrupo.addEventListener('click', () => definirModo('grupo'));
   chips.forEach(c => c.addEventListener('click', () => {
@@ -1789,7 +1838,7 @@ function iniciar(DADOS, extra) {
     b.type = 'button';
     b.dataset.fase = f;
     b.textContent = f + 'ª';
-    b.title = `Focar na ${f}ª fase (Shift+clique: intervalo de fases)`;
+    b.title = `${f}ª fase`;
     b.addEventListener('click', ev => {
       if (ev.shiftKey && ultimaFase !== null) {
         const a = Math.min(ultimaFase, f), z = Math.max(ultimaFase, f);
@@ -1799,6 +1848,7 @@ function iniciar(DADOS, extra) {
         ultimaFase = f;
         faseAtiva(f);
         focarFases(f, f);
+        Tema.fecharMenus();   // Shift+clique deixa aberto, para escolher o intervalo
       }
     });
     elFases.appendChild(b);
@@ -2267,10 +2317,16 @@ function iniciar(DADOS, extra) {
     const abas = [...document.querySelectorAll('#abas [data-aba]')];
     const abaEnf = abas.find(b => b.dataset.aba === 'enfases');
     const btEnf = document.getElementById('enf-abrir');
-    const FOLHAS = ['progresso', 'vista', 'arquivo'];
+    const FOLHAS = ['progresso', 'arquivo'];
     const menuArquivo = document.getElementById('menu-arquivo');
+    // lista de cursos: no painel lateral (computador) ou no menu Mais (celular)
+    const escolhaCurso = document.getElementById('escolha-curso');
+    const lugarCurso = () => (celular.matches ? document.getElementById('menu-curso') : document.querySelector('.sec-curso')).append(escolhaCurso);
+    lugarCurso();
+    celular.addEventListener('change', lugarCurso);
+    document.getElementById('curriculo').addEventListener('change', () => { if (celular.matches) aba('mapa'); });
     // no celular a legenda começa recolhida, para não cobrir o mapa
-    if (celular.matches) document.getElementById('legenda-canto').open = false;
+    if (celular.matches) legendaAberta(false, false);
 
     const lateral = aberto => {
       document.body.classList.toggle('lateral-fechada', !aberto);
@@ -2302,9 +2358,6 @@ function iniciar(DADOS, extra) {
     document.addEventListener('keydown', ev => {
       if (ev.key === 'Escape' && FOLHAS.includes(document.body.dataset.aba)) aba('mapa');
     });
-    // escolher uma fase ou "Ver tudo" na folha: volta para o mapa, para ver o resultado
-    document.getElementById('fases').addEventListener('click', ev => { if (celular.matches && ev.target.closest('button')) aba('mapa'); });
-    document.getElementById('tudo').addEventListener('click', () => { if (celular.matches) aba('mapa'); });
     // a aba Ênfases segue o botão da gaveta (só existe nos currículos com ênfases)
     new MutationObserver(() => {
       abaEnf.hidden = btEnf.hidden;

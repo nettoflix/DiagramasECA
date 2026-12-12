@@ -22,8 +22,7 @@ body {
   gap: 8px 20px;
 }
 h1 { margin: 0; font: 600 18px/24px var(--fonte-titulo); letter-spacing: -0.01em; }
-h1 a { color: var(--suave); text-decoration: none; font: 500 var(--fonte-2) var(--fonte-ui); letter-spacing: 0; margin-right: var(--esp-3); }
-h1 a:hover { color: var(--tinta); }
+.titulo { display: flex; align-items: center; gap: var(--esp-1); margin-left: calc(-1 * var(--esp-2)); }
 .acoes { display: flex; flex-wrap: wrap; gap: 6px; margin-left: auto; }
 .estado { width: 100%; font-size: 13px; color: var(--suave); font-variant-numeric: tabular-nums; }
 .estado strong { color: var(--ok); }
