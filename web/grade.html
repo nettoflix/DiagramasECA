@@ -118,6 +118,7 @@ h2 { margin: 0 0 6px; font-size: 12px; font-weight: 600; color: var(--suave); te
 #janela-rest ul { list-style: none; margin: 0; padding: 0 4px 0 0; flex: 1; min-height: 0; overflow-y: auto; }
 /* tamanho fixo: o que passar da janela rola por dentro (a lista de professores, as restrições) */
 #janela-rest[open] { display: flex; flex-direction: column; }
+#janela-rest .jr-rodape { display: flex; justify-content: flex-end; padding-top: 10px; margin-top: 8px; border-top: 1px solid var(--borda); }
 #janela-rest #restricoes { flex: 1; min-height: 0; overflow-y: auto; }
 #jr-profs:not([hidden]), #profs-corpo { display: flex; flex-direction: column; flex: 1; min-height: 0; }
 #janela-rest li label { display: flex; align-items: center; gap: 8px; padding: 4px 4px; border-radius: 5px; font-size: 13.5px; cursor: pointer; }
@@ -381,6 +382,9 @@ details.mais > div { display: flex; flex-direction: column; gap: 7px; }
     <p class="expl">Marque os professores que você aceita em cada matéria. Só as turmas deles entram nas grades.</p>
     <div id="profs-corpo"></div>
   </section>
+  <div class="jr-rodape">
+    <button id="jr-padrao" title="Volta créditos, turnos, dias, aulas por dia, mais opções e professores ao padrão e apaga os horários riscados. As matérias escolhidas ficam. O botão Desfazer volta como estava.">Restaurar padrão</button>
+  </div>
 </dialog>
 
 <div class="corpo">
@@ -491,7 +495,22 @@ function carregarEstado() {
   // o campo antigo de número começava em 1 (nada cabe); só valem os valores da lista
   if (![4, 5, 6, 7, 8, 10].includes(estado.restricoes.maxDia)) estado.restricoes.maxDia = null;
 }
-function salvar() { try { localStorage.setItem(chave(), JSON.stringify(estado)); } catch (e) { /* cheio ou bloqueado */ } }
+// o que está aberto na tela também volta ao recarregar: turmas abertas, painel
+// de horários, abas da janela Restrições e o texto da busca
+function salvar() {
+  if (!estado) return;
+  estado.vista = { abertas: [...abertas], detalhe, abaRest, abaProf, busca: $('busca').value };
+  try { localStorage.setItem(chave(), JSON.stringify(estado)); } catch (e) { /* cheio ou bloqueado */ }
+}
+function restaurarVista() {
+  const v = estado.vista || {};
+  const no = c => typeof c === 'string' && plano().disciplinas.some(p => p.codigo === c);
+  abertas = new Set((Array.isArray(v.abertas) ? v.abertas : []).filter(no));
+  detalhe = typeof v.detalhe === 'string' && turmas.disciplinas[v.detalhe] ? v.detalhe : null;
+  abaRest = v.abaRest === 'profs' ? 'profs' : 'gerais';
+  abaProf = typeof v.abaProf === 'string' ? v.abaProf : null;
+  $('busca').value = typeof v.busca === 'string' ? v.busca : '';
+}
 
 // ---------- dados ----------
 async function baixar(caminho) {
@@ -546,9 +565,8 @@ async function abrirArquivo(a) {
   arquivo = a;
   localStorage.setItem('fluxograma-eca:grade:arquivo', a);
   carregarEstado();
-  abertas = new Set();
+  restaurarVista();
   pilhaDesfazer = [];
-  detalhe = null;
   $('estado').hidden = true;
   $('ajuda-dados').textContent = `Turmas de ${rotuloArquivo(a)} lidas da página pública do CAGR em ${turmas.data} (atualizadas todo dia às 3h). ` +
     'Vagas mudam durante a matrícula: confira no CAGR antes de pedir. Ideia e formato dos dados: MatrUFSC. Tudo fica salvo só neste navegador.';
@@ -849,7 +867,7 @@ function desenharEscolhidas() {
     const li = el('li', { class: 'esc' + (fora.has(d.codigo) ? ' fora' : ''), style: `border-left-color:${cor.t}` },
       el('div', { class: 'esc-cab' },
         el('button', { class: 'abrir', 'aria-expanded': String(aberta), title: d.nome,
-          onclick: () => { aberta ? abertas.delete(d.codigo) : abertas.add(d.codigo); desenharEscolhidas(); } },
+          onclick: () => { aberta ? abertas.delete(d.codigo) : abertas.add(d.codigo); salvar(); desenharEscolhidas(); } },
           el('span', { class: 'cod' }, d.codigo), el('span', { class: 'nome' }, d.nome), tagPos(d),
           el('span', { class: 'info' }, `${d.creditos} cr · ${marcadas}/${d.turmas.length} turmas`)),
         motivo ? el('span', { class: 'esc-alerta', role: 'img', tabindex: '0', title: motivo, 'aria-label': motivo }, '⚠') : null,
@@ -944,7 +962,7 @@ function desenharProfessores() {
     const sel = p.codigo === abaProf;
     abas.append(el('button', { class: 'aba' + (p.professores ? ' filtrada' : ''), role: 'tab', 'aria-selected': String(sel),
       style: `border-top-color:${corDe(p).t}`, title: d.nome,
-      onclick: () => { abaProf = p.codigo; desenharProfessores(); } },
+      onclick: () => { abaProf = p.codigo; salvar(); desenharProfessores(); } },
       el('span', {}, d.codigo), el('span', { class: 'n' }, `${n}/${nomes.length}`)));
   });
   corpo.append(abas);
@@ -970,8 +988,8 @@ function desenharProfessores() {
 
 // ---------- horários de uma disciplina (aberto por "Disponíveis") ----------
 let detalhe = null;   // código da disciplina aberta no painel de horários
-function abrirDetalhe(cod) { detalhe = cod; previa = null; desenhar(); $('painel-disc').scrollIntoView({ block: 'nearest' }); const v = $('det-voltar'); if (v) v.focus(); }
-function fecharDetalhe() { detalhe = null; previa = null; desenhar(); }
+function abrirDetalhe(cod) { detalhe = cod; previa = null; salvar(); desenhar(); $('painel-disc').scrollIntoView({ block: 'nearest' }); const v = $('det-voltar'); if (v) v.focus(); }
+function fecharDetalhe() { detalhe = null; previa = null; salvar(); desenhar(); }
 // com quem um grupo de turmas choca na combinação c (sem contar a própria disciplina)
 function choquesDoGrupo(g, c, cod) {
   const com = [], casas = [];
@@ -1151,8 +1169,9 @@ $('limpar-grade').addEventListener('click', limparTudo);
 
 // desfazer: cópias das disciplinas do plano antes de cada mudança (só nesta visita)
 let pilhaDesfazer = [];
-function guardarDesfazer() {
-  pilhaDesfazer.push({ plano: estado.plano, nome: plano().nome, disciplinas: JSON.stringify(plano().disciplinas), combinacao: plano().combinacao });
+function guardarDesfazer(comRestricoes) {
+  pilhaDesfazer.push({ plano: estado.plano, nome: plano().nome, disciplinas: JSON.stringify(plano().disciplinas), combinacao: plano().combinacao,
+    rest: comRestricoes ? JSON.stringify({ restricoes: estado.restricoes, riscados: estado.riscados }) : null });
   if (pilhaDesfazer.length > 50) pilhaDesfazer.shift();
 }
 function desfazer() {
@@ -1162,6 +1181,7 @@ function desfazer() {
     estado.plano = u.plano;
     p.disciplinas = JSON.parse(u.disciplinas);
     p.combinacao = u.combinacao;
+    if (u.rest) Object.assign(estado, JSON.parse(u.rest));
     abertas = new Set([...abertas].filter(c => p.disciplinas.some(x => x.codigo === c)));
     recombinar(true);
     return;
@@ -1316,8 +1336,8 @@ function mover(passo) {
 $('ajuda-abrir').addEventListener('click', () => $('ajuda').showModal());
 $('rest-abrir').addEventListener('click', () => { preencherRestricoes(); desenharJanelaRest(); $('janela-rest').showModal(); });
 $('jr-fechar').addEventListener('click', () => $('janela-rest').close());
-$('jr-aba-gerais').addEventListener('click', () => { abaRest = 'gerais'; desenharJanelaRest(); });
-$('jr-aba-profs').addEventListener('click', () => { abaRest = 'profs'; desenharJanelaRest(); });
+$('jr-aba-gerais').addEventListener('click', () => { abaRest = 'gerais'; salvar(); desenharJanelaRest(); });
+$('jr-aba-profs').addEventListener('click', () => { abaRest = 'profs'; salvar(); desenharJanelaRest(); });
 $('janela-rest').addEventListener('click', ev => { if (ev.target === $('janela-rest')) $('janela-rest').close(); });
 $('ajuda-fechar').addEventListener('click', () => $('ajuda').close());
 $('ajuda').addEventListener('click', ev => { if (ev.target === $('ajuda')) $('ajuda').close(); });
@@ -1349,6 +1369,9 @@ function lerRestricoes() {
   tRest = setTimeout(() => recombinar(), 120);
 }
 $('restricoes').addEventListener('input', lerRestricoes);
+// lerRestricoes já mudou o estado; ao sair da página grava sem esperar o recálculo
+window.addEventListener('pagehide', salvar);
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') salvar(); });
 $('restricoes').addEventListener('click', ev => {
   const b = ev.target.closest('.chip');
   if (!b) return;
@@ -1356,6 +1379,17 @@ $('restricoes').addEventListener('click', ev => {
   lerRestricoes();
 });
 $('r-curso').addEventListener('input', () => { if ($('r-curso').value.trim()) $('r-meu').checked = true; });
+// Restaurar padrão: restrições gerais, professores e horários riscados; as matérias ficam
+$('jr-padrao').addEventListener('click', () => {
+  clearTimeout(tRest);
+  guardarDesfazer(true);
+  estado.restricoes = restricoesPadrao();
+  estado.riscados = [];
+  plano().disciplinas.forEach(p => { p.professores = null; });
+  preencherRestricoes();
+  recombinar();
+  desenharJanelaRest();
+});
 
 $('ant').addEventListener('click', () => mover(-1));
 $('prox').addEventListener('click', () => mover(1));
@@ -1402,17 +1436,17 @@ function escolher(i) {
   const d = achados[i];
   if (!d) return;
   adicionar(d.codigo);
-  busca.value = ''; sel = -1; mostrarResultados();
+  busca.value = ''; sel = -1; mostrarResultados(); salvar();
   busca.focus();
 }
-busca.addEventListener('input', () => { sel = -1; mostrarResultados(); });
+busca.addEventListener('input', () => { sel = -1; mostrarResultados(); salvar(); });
 busca.addEventListener('focus', mostrarResultados);
 busca.addEventListener('blur', () => { res.hidden = true; busca.setAttribute('aria-expanded', 'false'); });
 busca.addEventListener('keydown', ev => {
   if (ev.key === 'ArrowDown') { sel = Math.min(achados.length - 1, sel + 1); mostrarResultados(); ev.preventDefault(); }
   else if (ev.key === 'ArrowUp') { sel = Math.max(-1, sel - 1); mostrarResultados(); ev.preventDefault(); }
   else if (ev.key === 'Enter') { escolher(sel >= 0 ? sel : 0); ev.preventDefault(); }
-  else if (ev.key === 'Escape') { busca.value = ''; sel = -1; mostrarResultados(); }
+  else if (ev.key === 'Escape') { busca.value = ''; sel = -1; mostrarResultados(); salvar(); }
 });
 
 iniciar();
