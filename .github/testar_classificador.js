@@ -186,5 +186,45 @@ teste('exemplo, currículo 2024: códigos do 1991 ligados pelas equivalências, 
   assert.ok(p.caixas.every(c => ids.has(c.id)));
 });
 
+teste('equivalência composta: só com as duas aprovadas; a simples continua valendo', () => {
+  const C = Curriculo.ler([
+    '[Fase 1]', 'MTM_3120 | Cálculo 2 | ha: 72',
+    '[Fase 2]', 'MTM_3131 | EDO       | ha: 72',
+    '[Optativas Livres]', 'LSB7244 | Libras I | ha: 72',
+    '[Equivalências]', 'MTM3102 = MTM_3131',
+    'MTM3102 + MTM3111 = MTM_3120', 'MTM5162 + MTM5512 = MTM_3120', 'ABC1111 + ABC2222 = LSB7244',
+  ].join('\n'));
+  assert.deepStrictEqual(C.erros, []);
+  // só MTM3102: vale EDO, Cálculo 2 fica em aberto
+  let p = Classificador.classificar(leitura([reg('MTM3102', '2018/1', 'aprovada')]), C);
+  assert.deepStrictEqual(p.caixas.map(c => [c.codigo, c.id, c.via]), [['MTM3102', 'MTM_3131', 'equivalencia']]);
+  // MTM3102 e MTM3111: Cálculo 2 (composta) e EDO; MTM3111 não sobra como não reconhecida
+  p = Classificador.classificar(leitura([reg('MTM3111', '2017/2', 'aprovada'), reg('MTM3102', '2018/1', 'aprovada')]), C);
+  assert.deepStrictEqual(p.caixas.map(c => [c.codigo, c.id, c.via, c.semestre]).sort(),
+    [['MTM3102 + MTM3111', 'MTM_3120', 'composta', '2018/1'], ['MTM3102', 'MTM_3131', 'equivalencia', '2018/1']]);
+  assert.deepStrictEqual(p.naoReconhecidas, []);
+  // uma das duas reprovada: não vale
+  p = Classificador.classificar(leitura([reg('MTM5162', '2010/1', 'aprovada'), reg('MTM5512', '2010/1', 'reprovada')]), C);
+  assert.deepStrictEqual(p.caixas, []);
+  assert.deepStrictEqual(p.naoReconhecidas.map(n => n.codigo), ['MTM5162']);
+  // já tem a caixa pelo código atual: a composta não duplica
+  p = Classificador.classificar(leitura([reg('MTM3120', '2020/1', 'aprovada'), reg('MTM3102', '2018/1', 'aprovada'),
+                                         reg('MTM3111', '2017/2', 'aprovada')]), C);
+  assert.deepStrictEqual(p.caixas.filter(c => c.id === 'MTM_3120').map(c => c.via), ['direto']);
+  // composta para o rol de optativas
+  p = Classificador.classificar(leitura([reg('ABC1111', '2015/1', 'aprovada'), reg('ABC2222', '2015/2', 'aprovada')]), C);
+  assert.deepStrictEqual(p.optativas.map(o => [o.codigo, o.equivalente, o.tipo, o.ha]), [['ABC1111 + ABC2222', 'LSB7244', 'livre', 144]]);
+  assert.deepStrictEqual(p.naoReconhecidas, []);
+});
+
+teste('currículos de ECA: Cálculo 2 antigo (MTM3102 + MTM3111) marca MTM_3120', () => {
+  [c91, c24].forEach(c => {
+    const p = Classificador.classificar(leitura([reg('MTM3102', '2018/1', 'aprovada'), reg('MTM3111', '2017/2', 'aprovada')]), c);
+    assert.deepStrictEqual(p.caixas.map(x => x.id).sort(), ['MTM_3120', 'MTM_3131']);
+  });
+  const p = Classificador.classificar(leitura([reg('MTM5162', '2009/1', 'aprovada'), reg('MTM5512', '2008/2', 'aprovada')]), c91);
+  assert.deepStrictEqual(p.caixas.map(x => [x.codigo, x.id]), [['MTM5162 + MTM5512', 'MTM_3120']]);
+});
+
 console.log(falhas ? `${falhas} teste(s) falharam` : 'todos os testes passaram');
 process.exit(falhas ? 1 : 0);

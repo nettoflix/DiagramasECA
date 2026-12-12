@@ -238,11 +238,17 @@ DAS5948 = EAS5948
   cursou o antigo conta como tendo cursado o atual. O atual é uma caixa da
   grade (pelo id, `DAS_5412`, ou pelo código, `DAS5412`) ou uma optativa do
   rol. O antigo não pode ser um código atual do mesmo currículo.
+- **Equivalências compostas:** `ANTIGO_A + ANTIGO_B = CÓDIGO_ATUAL`, na
+  mesma seção (é o "eh" do CAGR). Só vale quando o aluno foi aprovado em
+  todas as antigas. Um código antigo pode estar numa simples e numa
+  composta ao mesmo tempo: no CAGR, MTM3102 sozinho vale EDO (MTM3131) e,
+  junto com MTM3111, vale Cálculo 2 (MTM3120).
 - Os títulos das seções aceitam letras maiúsculas ou minúsculas e com ou
   sem acento (`[Equivalencias]`).
 - `Curriculo.ler()` devolve `optativas: {prof: [...], livre: [...]}` e
   `equivalencias: [{de, para}]` (com `para` já trocado pelo id da caixa,
-  quando é uma caixa). `Curriculo.gerar()` repassa os dois em `dados`.
+  quando é uma caixa) e `compostas: [{de: [códigos], para}]`.
+  `Curriculo.gerar()` repassa os três em `dados`.
 - **Só a versão web lê essas seções.** `disciplinas.py` (usado por
   `gerar_dados.py`) e o app Qt do branch `app-qt` não as conhecem, então
   elas **não podem ir em `../files/disciplinas.txt`**. Ficam só nos arquivos de

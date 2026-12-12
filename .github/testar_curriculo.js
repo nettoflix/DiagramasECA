@@ -161,5 +161,44 @@ teste('acrescentarAoRol nos currículos da lista: sem novas, o texto não muda',
   }
 });
 
+teste('equivalência composta: "A + B = C" (o "eh" do CAGR)', () => {
+  const l = Curriculo.ler(BASE + [
+    '[Optativas Livres]', 'LSB7244 | Libras I | ha: 72',
+    '[Equivalências]',
+    'MTM3102 = DAS_5102',
+    'MTM3102 + MTM3111 = DAS5334',
+    'MTM_5162 + MTM5512 + MTM3111 = LSB7244',
+  ].join('\n'));
+  assert.deepStrictEqual(l.erros, []);
+  // a simples e a composta com o mesmo código antigo convivem
+  assert.deepStrictEqual(l.equivalencias, [{ de: 'MTM3102', para: 'DAS_5102' }]);
+  assert.deepStrictEqual(l.compostas, [
+    { de: ['MTM3102', 'MTM3111'], para: 'DAS_5334' },
+    { de: ['MTM5162', 'MTM5512', 'MTM3111'], para: 'LSB7244' },
+  ]);
+  // escrever(ler(x)) mantém as compostas
+  const de = Curriculo.ler(Curriculo.escrever(l));
+  assert.deepStrictEqual(de.erros, []);
+  assert.deepStrictEqual(de.compostas, l.compostas);
+  assert.deepStrictEqual(de.equivalencias, l.equivalencias);
+});
+
+teste('equivalência composta: erros', () => {
+  const erros = Curriculo.ler(BASE + [
+    '[Equivalências]',
+    'MTM3102 + MTM3111 = DAS_5334',
+    'MTM3111 + MTM3102 = DAS_5334',
+    'MTM3102 + MTM3102 = DAS_5334',
+    'MTM3102 + DAS5102 = DAS_5334',
+    'MTM3102 + MTM3111 = NADA9999',
+    'MTM3102 + = DAS_5334',
+  ].join('\n')).erros.join('\n');
+  assert.match(erros, /equivalência composta repetida: MTM3111 \+ MTM3102/);
+  assert.match(erros, /código repetido na equivalência composta/);
+  assert.match(erros, /DAS5102 é um código atual do currículo/);
+  assert.match(erros, /não está na grade nem no rol de optativas: NADA9999/);
+  assert.match(erros, /ANTIGO_A \+ ANTIGO_B = CÓDIGO_ATUAL/);
+});
+
 console.log(falhas ? `${falhas} teste(s) falharam` : 'todos os testes passaram');
 process.exit(falhas ? 1 : 0);
