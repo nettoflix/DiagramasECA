@@ -87,8 +87,8 @@ h2 { margin: 0 0 6px; font-size: 12px; font-weight: 600; color: var(--suave); te
 .esc-cab .nome { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .esc-cab .info { margin-left: auto; color: var(--suave); font-size: 12px; white-space: nowrap; display: none; }
 .esc-cab:hover .info, .esc-cab:focus-within .info { display: inline; }
+.esc-alerta { flex: none; color: var(--erro); font-size: 15px; line-height: 1; cursor: help; }
 .cor { width: 12px; height: 12px; border-radius: 3px; flex: none; border: 1px solid rgb(0 0 0 / .12); }
-.aviso { color: var(--erro); font-size: 12.5px; padding: 0 8px 6px 26px; }
 .turmas { border-top: 1px dashed var(--borda); padding: 4px 6px 6px; display: flex; flex-direction: column; gap: 2px; }
 .turmas .acoes { display: flex; gap: 6px; font-size: 12px; padding: 2px 2px 4px; }
 .turmas .acoes button { min-height: 24px; padding: 0 6px; font-size: 12px; }
@@ -144,16 +144,17 @@ h2 { margin: 0 0 6px; font-size: 12px; font-weight: 600; color: var(--suave); te
 .sug li { border-bottom: 1px solid var(--borda); }
 .sug li:last-child { border-bottom: 0; }
 .sug li { display: flex; align-items: center; gap: 4px; }
-.sug .abre { flex: 1; min-width: 0; text-align: left; border: 0; background: none; border-radius: 0; padding: 6px 4px; display: grid; grid-template-columns: auto 1fr auto; gap: 1px 8px; align-items: center; min-height: 44px; font-size: 14px; }
+.sug .abre { flex: 1; min-width: 0; text-align: left; border: 0; background: none; border-radius: 0; padding: 6px 4px; display: grid; grid-template-columns: auto 1fr auto auto; gap: 1px 8px; align-items: center; min-height: 44px; font-size: 14px; }
 .sug .abre:hover { background: var(--vazio); }
-.sug .seta { grid-row: 1 / 3; grid-column: 3; color: var(--suave); font-size: 16px; }
+.sug .alerta { grid-row: 1 / 3; grid-column: 3; color: var(--erro); font-size: 15px; line-height: 1; }
+.sug .seta { grid-row: 1 / 3; grid-column: 4; color: var(--suave); font-size: 16px; }
 .sug .abre:hover .seta { color: var(--foco); }
 .sug .nome { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.sug .acao { flex: none; color: var(--foco); font-size: 12.5px; font-weight: 600; padding: 2px 8px; min-height: 28px; white-space: nowrap; }
+/* largura fixa: trocar "✓ na grade" por "× tirar" no hover não mexe na linha */
+.sug .acao { flex: none; width: 96px; justify-content: center; text-align: center; color: var(--foco); font-size: 12.5px; font-weight: 600; padding: 2px 4px; min-height: 28px; white-space: nowrap; }
 .sug .acao:hover { border-color: var(--foco); }
 .sug .sub { grid-column: 2; color: var(--suave); font-size: 12px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .sug .sub:empty { display: none; }
-.sug .choque { color: var(--erro); font-weight: 600; }
 /* já na grade: fica na lista, o botão tira */
 .sug .abre.ja .cod, .sug .abre.ja .nome { color: var(--suave); }
 .sug .acao.ja { color: var(--tinta); background: var(--vazio); }
@@ -246,6 +247,9 @@ details summary { cursor: pointer; color: var(--suave); font-size: 13px; padding
 .semana .hora.quebra, .semana .cel.quebra { margin-top: 8px; }
 .cel { height: 34px; border-radius: 4px; background: var(--vazio); position: relative; padding: 2px 5px; overflow: hidden; font-size: 12px; line-height: 1.2; cursor: crosshair; }
 .cel .s { display: block; font-size: 11px; opacity: .85; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+/* borda em todas as casas; nas ocupadas, na cor forte da matéria */
+.cel { box-shadow: inset 0 0 0 1px var(--cor-borda); }
+.cel.ocupada:not(.dividida), .cel .parte { box-shadow: inset 0 0 0 1.5px currentColor; }
 .cel.risc { background: repeating-linear-gradient(45deg, var(--risco) 0 2px, transparent 2px 7px), var(--vazio); }
 .cel.ocupada.risc { box-shadow: inset 0 0 0 2px var(--erro); }
 .cel.choque::after { content: ""; position: absolute; inset: 0; border: 2px solid var(--erro); border-radius: 4px; pointer-events: none; z-index: 1; }
@@ -829,28 +833,31 @@ function desenharEscolhidas() {
     if (naGrade) cred += d.creditos;
     const marcadas = marcadasDe(p, d).length;
     const aberta = abertas.has(d.codigo);
+    // fora da grade: só o ⚠ no cartão; o motivo fica na dica, para os cartões terem sempre a mesma altura
+    let motivo = '';
+    if (fora.has(d.codigo)) {
+      const s = semTurma[d.codigo];
+      const porque = s ? Object.keys(s.porque).join(', ') : '';
+      const ch = (combos.choques || []).find(x => x.a === d.codigo || x.b === d.codigo);
+      const xc = foraEmChoque(c)[d.codigo];
+      motivo = s ? (porque ? `Nenhuma turma serve (${porque}).`
+          : `Nenhuma turma marcada${p.professores ? ' com os professores escolhidos' : ''}.`)
+        : xc ? `Não cabe: ${textoChoqueCom(xc)}. Aparece listrada na grade.`
+        : ch ? `Choca com ${ch.a === d.codigo ? ch.b : ch.a}${ch.casa !== undefined ? ' (' + Grade.rotuloCasa(ch.casa) + ')' : ''} em todas as turmas.`
+        : 'Fica fora desta grade.';
+    }
     const li = el('li', { class: 'esc' + (fora.has(d.codigo) ? ' fora' : ''), style: `border-left-color:${cor.t}` },
       el('div', { class: 'esc-cab' },
         el('button', { class: 'abrir', 'aria-expanded': String(aberta), title: d.nome,
           onclick: () => { aberta ? abertas.delete(d.codigo) : abertas.add(d.codigo); desenharEscolhidas(); } },
           el('span', { class: 'cod' }, d.codigo), el('span', { class: 'nome' }, d.nome), tagPos(d),
           el('span', { class: 'info' }, `${d.creditos} cr · ${marcadas}/${d.turmas.length} turmas`)),
+        motivo ? el('span', { class: 'esc-alerta', role: 'img', tabindex: '0', title: motivo, 'aria-label': motivo }, '⚠') : null,
         el('button', { class: 'obr', 'aria-pressed': String(!!p.obrigatoria),
           title: p.obrigatoria ? 'Obrigatória: a grade só vale com ela. Clique para tornar opcional.' : 'Opcional: entra se couber. Clique para tornar obrigatória.',
           'aria-label': (p.obrigatoria ? 'Obrigatória: ' : 'Opcional: ') + d.codigo,
           onclick: () => { p.obrigatoria = !p.obrigatoria; delete p.opcional; recombinar(); } }),
         el('button', { class: 'leve', title: 'Tirar da lista', 'aria-label': 'Tirar ' + d.codigo, onclick: () => remover(idx) }, '×')));
-    if (fora.has(d.codigo)) {
-      const s = semTurma[d.codigo];
-      const porque = s ? Object.keys(s.porque).join(', ') : '';
-      const ch = (combos.choques || []).find(x => x.a === d.codigo || x.b === d.codigo);
-      const xc = foraEmChoque(c)[d.codigo];
-      li.append(el('div', { class: 'aviso' }, s ? (porque ? `Nenhuma turma serve (${porque}).`
-          : `Nenhuma turma marcada${p.professores ? ' com os professores escolhidos' : ''}.`)
-        : xc ? `Não cabe: ${textoChoqueCom(xc)}. Aparece listrada na grade.`
-        : ch ? `Choca com ${ch.a === d.codigo ? ch.b : ch.a}${ch.casa !== undefined ? ' (' + Grade.rotuloCasa(ch.casa) + ')' : ''} em todas as turmas.`
-        : 'Fica fora desta grade.'));
-    }
     if (aberta) li.append(listaTurmas(p, d, naGrade));
     ul.append(li);
   });
@@ -1056,7 +1063,8 @@ function itemSugestao(d, sub, dica, ja, fora) {
     el('button', { class: 'abre' + (ja ? ' ja' : ''), title: `Ver os horários de ${d.codigo} ${d.nome}` + (aviso ? '\n' + aviso : '') + (dica ? '\n' + dica : ''),
       onclick: () => abrirDetalhe(d.codigo) },
       el('span', { class: 'cod' }, d.codigo), el('span', { class: 'nome' }, d.nome, tagPos(d)),
-      el('span', { class: 'sub' }, x ? el('span', { class: 'choque' }, '⚠ ' + textoChoqueCom(x)) : null, x && sub ? ' · ' : null, sub || null),
+      el('span', { class: 'sub' }, sub || null),
+      aviso ? el('span', { class: 'alerta', role: 'img', 'aria-label': aviso }, '⚠') : null,
       el('span', { class: 'seta', 'aria-hidden': 'true' }, '›')),
     el('button', { class: 'acao' + (ja ? ' ja' : '') + (ja && !naGrade ? ' nao-cabe' : ''), 'aria-pressed': String(!!ja),
       'aria-label': (ja ? 'Tirar ' : 'Adicionar ') + d.codigo, title: ja ? `Tirar ${d.codigo} da grade` : `Adicionar ${d.codigo} (qualquer horário)`,
