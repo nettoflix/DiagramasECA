@@ -242,7 +242,11 @@ details summary { cursor: pointer; color: var(--suave); font-size: 13px; padding
 .sug-busca { width: 100%; margin: 2px 0 4px; padding: 2px 8px; min-height: 26px; font-size: 13px; }
 
 /* grade semanal */
-.semana { display: grid; grid-template-columns: 48px repeat(6, minmax(70px, 1fr)); gap: 2px; user-select: none; }
+.semana { display: grid; grid-template-columns: 48px repeat(6, minmax(70px, var(--col-dia))); gap: 2px; user-select: none; }
+/* colunas dos dias estreitas, mas com lugar para dois códigos lado a lado (casa dividida por choque);
+ * o rodapé e a lista acompanham a largura da grade */
+main { --col-dia: 112px; }
+.semana, .rodape, .sem-hora, .lista { max-width: calc(48px + 6 * var(--col-dia) + 12px); }
 .semana .dia { text-align: center; color: var(--suave); font-size: 12.5px; padding-bottom: 2px; }
 .semana .hora { text-align: right; padding-right: 4px; color: var(--suave); font-family: var(--fonte-mono); font-size: 12px; line-height: 34px; }
 .semana .hora.quebra, .semana .cel.quebra { margin-top: 8px; }
@@ -276,6 +280,20 @@ button.lista-alternar { align-self: flex-start; display: inline-flex; align-item
 .lista .cod i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 8px; vertical-align: -1px; }
 .lista .tu-cod { font-family: var(--fonte-mono); white-space: nowrap; }
 .lista .vazio { color: var(--cor-texto-2); }
+/* disciplina sob o mouse: acendem todas as referências a ela (grade, lista e coluna da esquerda),
+ * cada uma com a cor da própria disciplina (--df fundo, --dt forte); as outras da grade e da lista esmaecem */
+.cel, .cel .parte, .lista td, .esc, .sug li { transition: opacity .18s ease, filter .18s ease, background-color .18s ease, box-shadow .18s ease; }
+main.ligando [data-disc]:not(.aceso) { opacity: .35; filter: saturate(.35); }
+/* metade de casa dividida: sem transparência, senão o vermelho do choque (o fundo da casa) aparece por trás */
+main.ligando .cel .parte[data-disc]:not(.aceso) { opacity: 1; background: color-mix(in srgb, var(--df) 35%, var(--vazio)) !important; color: color-mix(in srgb, var(--dt) 40%, var(--vazio)) !important; }
+.semana .cel.aceso, .cel .parte.aceso { box-shadow: inset 0 0 0 2px var(--dt), 0 2px 8px -2px color-mix(in srgb, var(--dt) 55%, transparent); z-index: 1; }
+.cel .parte.aceso { box-shadow: inset 0 0 0 2px var(--dt); }
+.semana .cel.ocupada.risc.aceso { box-shadow: inset 0 0 0 2px var(--erro); }
+.lista tr.aceso td { background: color-mix(in srgb, var(--df) 70%, var(--cor-superficie)); }
+.lista tr.aceso td:first-child { box-shadow: inset 3px 0 0 var(--dt); }
+.esc.aceso { background: color-mix(in srgb, var(--df) 55%, var(--superficie)); box-shadow: 0 0 0 1.5px var(--dt); }
+.sug li.aceso { background: color-mix(in srgb, var(--df, var(--vazio)) 60%, transparent); box-shadow: inset 3px 0 0 var(--dt, transparent); }
+@media (prefers-reduced-motion: reduce) { .cel, .cel .parte, .lista td, .esc, .sug li { transition: none; } }
 .estado { padding: 40px; color: var(--suave); }
 .nota-dados { font-size: 12px; color: var(--suave); margin: 0; }
 
@@ -546,7 +564,7 @@ details.mais > div { display: flex; flex-direction: column; gap: 7px; }
         <button id="desfazer" class="leve" title="Desfazer a última mudança nas disciplinas (Ctrl+Z)" hidden>↶ Desfazer</button>
         <button id="limpar-grade" class="leve" title="Tirar todas as disciplinas deste plano" hidden>Limpar grade</button>
         <button id="limpar-risco" class="leve" hidden>Limpar riscos</button>
-        <button id="copiar" title="Copiar código da disciplina e turma, um por linha">Copiar turmas</button>
+        <button id="copiar" title="Copiar a grade e a lista de matérias, turmas e professores como imagem">Copiar imagem</button>
       </span>
     </div>
     <!-- lista da grade aberta: matéria, turma e professor -->
@@ -1013,6 +1031,8 @@ function apagarPlano() {
 }
 
 function corDe(p) { return { f: `var(--c${p.cor}f)`, t: `var(--c${p.cor}t)` }; }
+// as cores de uma disciplina como variáveis, para o destaque do mouse (data-disc + .aceso)
+const varsCor = cor => cor ? `--df:${cor.f};--dt:${cor.t}` : undefined;
 function proximaCor() {
   const usadas = plano().disciplinas.map(p => p.cor);
   for (let c = 0; c < CORES; c++) if (!usadas.includes(c)) return c;
@@ -1032,7 +1052,7 @@ function desenharEscolhidas() {
     const d = turmas.disciplinas[p.codigo];
     const cor = corDe(p);
     if (!d) {
-      ul.append(el('li', { class: 'esc fora', style: `border-left-color:${cor.t}` }, el('div', { class: 'esc-cab' },
+      ul.append(el('li', { class: 'esc fora', 'data-disc': p.codigo, style: `border-left-color:${cor.t};${varsCor(cor)}` }, el('div', { class: 'esc-cab' },
         el('span', { class: 'cod' }, p.codigo),
         el('span', { class: 'suave' }, 'sem turmas neste semestre'),
         el('button', { class: 'leve', 'aria-label': 'Tirar ' + p.codigo, onclick: () => remover(idx) }, '×'))));
@@ -1055,7 +1075,7 @@ function desenharEscolhidas() {
         : ch ? `Choca com ${ch.a === d.codigo ? ch.b : ch.a}${ch.casa !== undefined ? ' (' + Grade.rotuloCasa(ch.casa) + ')' : ''} em todas as turmas.`
         : 'Fica fora desta grade.';
     }
-    const li = el('li', { class: 'esc' + (fora.has(d.codigo) ? ' fora' : ''), style: `border-left-color:${cor.t}` },
+    const li = el('li', { class: 'esc' + (fora.has(d.codigo) ? ' fora' : ''), 'data-disc': d.codigo, style: `border-left-color:${cor.t};${varsCor(cor)}` },
       el('div', { class: 'esc-cab' },
         el('button', { class: 'abrir', 'aria-expanded': String(aberta), title: d.nome,
           onclick: () => { aberta ? abertas.delete(d.codigo) : abertas.add(d.codigo); salvar(); desenharEscolhidas(); } },
@@ -1226,7 +1246,7 @@ function desenharDetalhe() {
     el('div', { class: 'det-topo' },
       el('button', { class: 'leve', id: 'det-voltar', title: 'Voltar à lista (Esc)', onclick: fecharDetalhe }, '← Voltar'),
       p ? el('button', { class: 'mini', onclick: () => tirar(d.codigo) }, 'Tirar da grade') : null),
-    el('h3', { class: 'det-titulo' }, el('span', { class: 'cod' }, d.codigo), ' ', d.nome, tagPos(d)),
+    el('h3', { class: 'det-titulo', 'data-disc': d.codigo }, el('span', { class: 'cod' }, d.codigo), ' ', d.nome, tagPos(d)),
     el('p', { class: 'det-sub' }, `${d.creditos} créditos · ${gs.length} ${gs.length === 1 ? 'opção' : 'opções'} de horário · ${d.turmas.length} turma${d.turmas.length === 1 ? '' : 's'}`),
     el('button', { class: 'opcao qualquer', 'aria-pressed': String(!!p && !p.turmas), onclick: () => usarHorario(d.codigo, null) },
       el('b', {}, p && !p.turmas ? '✓ Qualquer horário' : 'Qualquer horário'), el('span', { class: 'suave' }, 'a grade escolhe a turma que encaixa')));
@@ -1268,7 +1288,8 @@ function itemSugestao(d, sub, dica, ja, fora) {
     if (com.length) x = { com, casas: fora[com[0]].casas };
   }
   const aviso = x ? (naGrade ? 'Na grade, mas ' : ja ? 'Não cabe na grade: ' : 'Nenhuma turma cabe na grade aberta: ') + textoChoqueCom(x) : '';
-  return el('li', {},
+  const p = ja && plano().disciplinas.find(q => q.codigo === d.codigo);
+  return el('li', { 'data-disc': d.codigo, style: p ? varsCor(corDe(p)) : undefined },
     el('button', { class: 'abre' + (ja ? ' ja' : ''), title: `Ver os horários de ${d.codigo} ${d.nome}` + (aviso ? '\n' + aviso : '') + (dica ? '\n' + dica : ''),
       onclick: () => abrirDetalhe(d.codigo) },
       el('span', { class: 'cod' }, d.codigo), el('span', { class: 'nome' }, d.nome, tagPos(d)),
@@ -1383,24 +1404,31 @@ $('desfazer').addEventListener('click', desfazer);
 
 // grade semanal
 const DIAS = [2, 3, 4, 5, 6, 7];
+// quem ocupa cada casa na combinação c: casa -> [{codigo, sala, turma, bim, fora}]
+// (as que não cabem aparecem também, listradas, dividindo a casa com quem choca)
+function ocupacao(c) {
+  const ocup = {};
+  const por = (codigo, grupo, fora) => grupo.horarios.forEach(h => h.casas.forEach(k => {
+    (ocup[k] = ocup[k] || []).push({ codigo, sala: grupo.turmas.length > 1 ? grupo.turmas.length + ' turmas' : h.sala,
+      turma: grupo.turmas[0].codigo, bim: h.bimestre, fora });
+  }));
+  if (c) c.escolha.forEach(e => por(e.codigo, e.grupo, false));
+  const fora = foraEmChoque(c);
+  Object.keys(fora).forEach(cod => por(cod, fora[cod].grupo, true));
+  return ocup;
+}
+// duas bimestrais de bimestres diferentes dividem a casa sem chocar
+const chocam = o => o.some((a, i) => o.some((b, j) => j > i && (!a.bim || !b.bim || a.bim === b.bim)));
 function desenharSemana() {
   const box = $('semana');
   box.hidden = false; $('rodape').hidden = false;
   box.innerHTML = '';
   box.append(el('div'));
   DIAS.forEach(d => box.append(el('div', { class: 'dia' }, Grade.DIAS[d])));
-  const ocup = {};   // casa -> [{codigo, sala, cor}]
   const c = atual();
+  const ocup = ocupacao(c);
   const corPor = {};
   plano().disciplinas.forEach(p => { corPor[p.codigo] = corDe(p); });
-  const por = (codigo, grupo, fora) => grupo.horarios.forEach(h => h.casas.forEach(k => {
-    (ocup[k] = ocup[k] || []).push({ codigo, sala: grupo.turmas.length > 1 ? grupo.turmas.length + ' turmas' : h.sala,
-      turma: grupo.turmas[0].codigo, bim: h.bimestre, fora });
-  }));
-  if (c) c.escolha.forEach(e => por(e.codigo, e.grupo, false));
-  // as que não cabem aparecem também, listradas, dividindo a casa com quem choca
-  const fora = foraEmChoque(c);
-  Object.keys(fora).forEach(cod => por(cod, fora[cod].grupo, true));
   const prev = new Set(previa ? previa.casas : []);
   const risc = new Set(estado.riscados);
   Grade.HORARIOS.forEach((hh, i) => {
@@ -1412,18 +1440,18 @@ function desenharSemana() {
       const cls = ['cel'];
       if (quebra) cls.push('quebra');
       if (risc.has(k)) cls.push('risc');
-      let style;
+      let style, disc;
       const filhos = [];
       if (o) {
         cls.push('ocupada');
-        // duas bimestrais de bimestres diferentes dividem a casa sem chocar
-        const choca = o.some((a, i) => o.some((b, j) => j > i && (!a.bim || !b.bim || a.bim === b.bim)));
+        const choca = chocam(o);
         if (choca) cls.push('choque');
         const tirarBt = cod => el('button', { class: 'tirar', title: `Tirar ${cod} da grade`, 'aria-label': 'Tirar ' + cod,
           onpointerdown: ev => ev.stopPropagation(), onclick: () => tirar(cod) }, '×');
         if (o.length === 1) {
           const cor = corPor[o[0].codigo];
-          style = `background:${cor.f};color:${cor.t}`;
+          style = `background:${cor.f};color:${cor.t};${varsCor(cor)}`;
+          disc = o[0].codigo;
           if (o[0].fora) cls.push('fora');
           filhos.push(o[0].codigo, el('span', { class: 's' }, o[0].bim ? `${o[0].sala} · ${o[0].bim}º bim` : o[0].sala), tirarBt(o[0].codigo));
         } else {
@@ -1433,13 +1461,13 @@ function desenharSemana() {
           const partes = o.slice().sort(choca ? (x, y) => x.fora - y.fora : (x, y) => x.bim - y.bim);
           partes.forEach(a => {
             const cor = corPor[a.codigo];
-            filhos.push(el('span', { class: 'parte' + (a.fora ? ' fora' : ''), 'data-cod': a.codigo, style: `background:${cor.f};color:${cor.t}` },
+            filhos.push(el('span', { class: 'parte' + (a.fora ? ' fora' : ''), 'data-disc': a.codigo, style: `background:${cor.f};color:${cor.t};${varsCor(cor)}` },
               el('span', { class: 'b', 'data-curto': a.codigo.replace(/^\D+/, '') + (choca ? '' : `·${a.bim}º`) }, choca ? a.codigo : `${a.codigo} · ${a.bim}º`), tirarBt(a.codigo)));
           });
         }
       }
       if (prev.has(k)) filhos.push(el('span', { class: 'previa' }));
-      box.append(el('div', { class: cls.join(' '), style, 'data-casa': k, 'data-cod': o && o.length === 1 ? o[0].codigo : undefined, title: (o ? o.map(x => `${x.codigo} · turma ${x.turma}${x.bim ? ` (${x.bim}º bimestre)` : ''}${x.fora ? ' · não cabe (choque)' : ''}`).join('\n') + '\n' : '') + 'Clique ou arraste para marcar "não posso"' }, filhos));
+      box.append(el('div', { class: cls.join(' '), style, 'data-casa': k, 'data-disc': disc, title: (o ? o.map(x => `${x.codigo} · turma ${x.turma}${x.bim ? ` (${x.bim}º bimestre)` : ''}${x.fora ? ' · não cabe (choque)' : ''}`).join('\n') + '\n' : '') + 'Clique ou arraste para marcar "não posso"' }, filhos));
     });
   });
   // sem horário (estágio, TCC) e medidas
@@ -1477,7 +1505,7 @@ function desenharLista(c) {
     const d = turmas.disciplinas[e.codigo] || { nome: '' };
     const ts = e.grupo.turmas;
     const linhas = f => ts.flatMap((t, i) => [i ? el('br') : '', f(t)]).filter(x => x !== '');
-    corpo.append(el('tr', {},
+    corpo.append(el('tr', { 'data-disc': e.codigo, style: varsCor(corPor[e.codigo]) },
       el('td', { class: 'cod' }, el('i', { style: `background:${(corPor[e.codigo] || {}).f}` }), e.codigo),
       el('td', {}, d.nome),
       el('td', { class: 'tu-cod' }, linhas(t => t.codigo)),
@@ -1518,8 +1546,8 @@ $('semana').addEventListener('click', ev => {
   if (ponteiro === 'mouse' || ponteiro === 'deslize' || ev.target.closest('.tirar')) return;
   const cel = ev.target.closest('.cel');
   if (!cel) return;
-  const alvo = ev.target.closest('[data-cod]');
-  if (alvo) { abrirAbaCel('materias'); abrirDetalhe(alvo.dataset.cod); return; }
+  const alvo = ev.target.closest('[data-disc]');
+  if (alvo) { abrirAbaCel('materias'); abrirDetalhe(alvo.dataset.disc); return; }
   const k = +cel.dataset.casa, s = new Set(estado.riscados);
   s.has(k) ? s.delete(k) : s.add(k);
   estado.riscados = [...s].sort((a, b) => a - b);
@@ -1539,6 +1567,30 @@ function pintar(cel) {
   cel.classList.toggle('risc', arrasto.riscar);
 }
 $('limpar-risco').addEventListener('click', () => { estado.riscados = []; recombinar(); });
+
+// mouse em cima de uma disciplina (casa da grade, linha da lista, item da coluna):
+// todas as referências a ela ganham .aceso; na grade e na lista as outras esmaecem (main.ligando)
+let foco = null;
+const corpoPag = document.querySelector('.corpo'), principal = document.querySelector('main');
+function aplicarFoco() {
+  let naGrade = false;
+  corpoPag.querySelectorAll('[data-disc]').forEach(e => {
+    const on = e.dataset.disc === foco;
+    if (e.classList.contains('aceso') !== on) e.classList.toggle('aceso', on);
+    if (on && principal.contains(e)) naGrade = true;
+  });
+  // só esmaece se a disciplina aparece na grade ou na lista (senão tudo ficaria apagado)
+  if (principal.classList.contains('ligando') !== naGrade) principal.classList.toggle('ligando', naGrade);
+}
+function focar(cod) { if (cod !== foco) { foco = cod; aplicarFoco(); } }
+corpoPag.addEventListener('pointerover', ev => {
+  if (ev.pointerType === 'touch') return;
+  const alvo = !arrasto && ev.target.closest('[data-disc]');
+  focar(alvo ? alvo.dataset.disc : null);
+});
+corpoPag.addEventListener('pointerleave', () => focar(null));
+// a grade e as listas são redesenhadas o tempo todo (prévia das turmas, recombinar): reaplica o destaque
+new MutationObserver(() => { if (foco) aplicarFoco(); }).observe(corpoPag, { childList: true, subtree: true });
 
 // navegação entre combinações
 function mover(passo) {
@@ -1618,17 +1670,203 @@ document.addEventListener('keydown', ev => {
   if (ev.key === 'ArrowRight') mover(1);
 });
 
-// copiar turmas
-$('copiar').addEventListener('click', async () => {
+// ---------- copiar como imagem: a semana e a lista de matérias, turmas e professores ----------
+// Desenhada num canvas (sem bibliotecas), com as cores do tema aberto. Só as linhas com aula
+// (do primeiro ao último horário usado) e o sábado só se tiver aula, para a imagem ficar enxuta.
+function corCss(v) {   // resolve var(), color-mix etc. para uma cor que o canvas entende
+  const sonda = corCss.sonda || (corCss.sonda = document.body.appendChild(el('span', { hidden: true })));
+  sonda.style.color = '';
+  sonda.style.color = v;
+  return getComputedStyle(sonda).color;
+}
+async function imagemDaGrade(c) {
+  await document.fonts.ready;
+  const R = 2;   // o dobro da resolução, para ficar nítida
+  const SANS = getComputedStyle(document.body).fontFamily;
+  const MONO = getComputedStyle(document.documentElement).getPropertyValue('--fonte-mono').trim() || 'monospace';
+  const K = { fundo: corCss('var(--cor-superficie)'), cab: corCss('var(--cor-superficie-2)'), vazio: corCss('var(--vazio)'),
+    texto: corCss('var(--cor-texto)'), suave: corCss('var(--cor-texto-2)'), divisor: corCss('var(--cor-divisor)'),
+    erro: corCss('var(--erro)'), risco: corCss('var(--risco)') };
+  const cores = {};
+  plano().disciplinas.forEach(p => { const k = corDe(p); cores[p.codigo] = { f: corCss(k.f), t: corCss(k.t) }; });
+  const corDa = cod => cores[cod] || { f: K.vazio, t: K.texto };
+  const ocup = ocupacao(c), risc = new Set(estado.riscados), H = Grade.HORARIOS;
+  const dias = DIAS.filter(d => d !== 7 || H.some((_, i) => ocup[Grade.casa(7, i)]));
+  const usadas = H.map((_, i) => i).filter(i => dias.some(d => ocup[Grade.casa(d, i)]));
+  const h0 = usadas.length ? usadas[0] : 0, h1 = usadas.length ? usadas[usadas.length - 1] : -1;
+  const PAD = 20, TOPO = 30, HORA = 44, COL = 116, LIN = 34, GAP = 2, CAB = 20, QUEBRA = 8;
+  const W = Math.max(PAD * 2 + HORA + dias.length * (COL + GAP), 620);
+
+  const cv = document.createElement('canvas');
+  let ctx = cv.getContext('2d');
+  const fonte = (peso, tam, fam) => { ctx.font = `${peso} ${tam}px ${fam}`; };
+  const corta = (t, w) => {
+    if (ctx.measureText(t).width <= w) return t;
+    while (t.length > 1 && ctx.measureText(t + '…').width > w) t = t.slice(0, -1);
+    return t + '…';
+  };
+  const quebrar = (t, w) => {
+    const out = [];
+    let lin = '';
+    t.split(/\s+/).forEach(p => {
+      const tent = lin ? lin + ' ' + p : p;
+      if (lin && ctx.measureText(tent).width > w) { out.push(lin); lin = p; } else lin = tent;
+    });
+    out.push(lin);
+    return out;
+  };
+
+  // lista: mede antes, para saber a altura da imagem
+  const TW = W - 2 * PAD, CC = 92, CT = 72, CM = Math.round((TW - CC - CT) * .44), CP = TW - CC - CT - CM;
+  const PX = 10, PY = 7, LH = 17, CABT = 28;
+  fonte(400, 13, SANS);
+  const tabela = c.escolha.map(e => {
+    const d = turmas.disciplinas[e.codigo] || { nome: '' };
+    const profs = e.grupo.turmas.map(t => ({ t, ls: quebrar(t.professores.length ? t.professores.join(', ') : SEM_PROF, CP - 2 * PX) }));
+    const nome = quebrar(d.nome, CM - 2 * PX);
+    const n = Math.max(nome.length, profs.reduce((s, x) => s + x.ls.length, 0));
+    return { e, nome, profs, h: n * LH + 2 * PY };
+  });
+  const altGrade = h1 < 0 ? 0 : CAB + (h1 - h0 + 1) * (LIN + GAP) + [5, 10].filter(q => q > h0 && q <= h1).length * QUEBRA;
+  const altTab = CABT + tabela.reduce((s, r) => s + r.h, 0);
+  const HT = PAD + TOPO + altGrade + (altGrade ? 16 : 0) + altTab + 26 + PAD;
+  cv.width = W * R; cv.height = HT * R;
+  ctx = cv.getContext('2d');
+  ctx.scale(R, R);
+  ctx.textBaseline = 'top';
+  ctx.fillStyle = K.fundo;
+  ctx.fillRect(0, 0, W, HT);
+
+  const listras = (x, y, w, h, cor, lw, passo) => {
+    ctx.save(); ctx.beginPath(); ctx.rect(x, y, w, h); ctx.clip();
+    ctx.strokeStyle = cor; ctx.lineWidth = lw;
+    for (let t = -h; t < w + h; t += passo) { ctx.beginPath(); ctx.moveTo(x + t, y + h); ctx.lineTo(x + t + h, y); ctx.stroke(); }
+    ctx.restore();
+  };
+  const anel = (x, y, w, h, r, cor, lw) => {
+    ctx.strokeStyle = cor; ctx.lineWidth = lw;
+    ctx.beginPath(); ctx.roundRect(x + lw / 2, y + lw / 2, w - lw, h - lw, r); ctx.stroke();
+  };
+  const parte = (x, y, w, h, a) => {
+    const k = corDa(a.codigo);
+    ctx.fillStyle = k.f; ctx.fillRect(x, y, w, h);
+    if (a.fora) listras(x, y, w, h, 'rgba(0,0,0,.13)', 3, 8);
+    anel(x, y, w, h, 3, k.t, 1.5);
+    ctx.fillStyle = k.t;
+  };
+  function casa(x, y, k) {
+    const o = ocup[k];
+    ctx.save();
+    ctx.beginPath(); ctx.roundRect(x, y, COL, LIN, 4); ctx.clip();
+    if (!o) {
+      ctx.fillStyle = K.vazio; ctx.fillRect(x, y, COL, LIN);
+      if (risc.has(k)) listras(x, y, COL, LIN, K.risco, 2, 7);
+      ctx.restore();
+      anel(x, y, COL, LIN, 4, K.divisor, 1);
+      return;
+    }
+    const choca = chocam(o);
+    if (o.length === 1) {
+      const a = o[0];
+      parte(x, y, COL, LIN, a);
+      fonte(500, 12, SANS); ctx.fillText(corta(a.codigo, COL - 12), x + 6, y + 4);
+      ctx.globalAlpha = .85; fonte(400, 11, SANS);
+      ctx.fillText(corta(a.bim ? `${a.sala} · ${a.bim}º bim` : a.sala, COL - 12), x + 6, y + 19);
+      ctx.globalAlpha = 1;
+    } else if (choca) {   // lado a lado, as da combinação primeiro, com o vermelho do choque entre elas
+      ctx.fillStyle = K.erro; ctx.fillRect(x, y, COL, LIN);
+      const ps = o.slice().sort((p, q) => p.fora - q.fora), w = (COL - (ps.length - 1)) / ps.length;
+      ps.forEach((a, j) => {
+        const px = x + j * (w + 1);
+        parte(px, y, w, LIN, a);
+        fonte(400, 11, SANS); ctx.fillText(corta(a.codigo, w - 6), px + 3, y + 4);
+      });
+    } else {   // bimestrais: 1º em cima, 2º embaixo
+      ctx.fillStyle = K.divisor; ctx.fillRect(x, y, COL, LIN);
+      const ps = o.slice().sort((p, q) => p.bim - q.bim), h = (LIN - 1) / 2;
+      ps.forEach((a, j) => {
+        const py = y + j * (h + 1);
+        parte(x, py, COL, h, a);
+        fonte(500, 10.5, SANS); ctx.fillText(corta(`${a.codigo} · ${a.bim}º`, COL - 8), x + 4, py + 3);
+      });
+    }
+    ctx.restore();
+    if (choca) anel(x, y, COL, LIN, 4, K.erro, 2);
+    else if (risc.has(k)) anel(x, y, COL, LIN, 4, K.erro, 2);
+  }
+
+  // título
+  ctx.fillStyle = K.texto; fonte(600, 15, SANS);
+  ctx.fillText(corta(`${plano().nome} · ${rotuloArquivo(arquivo)} · ${c.medidas.creditos} créditos`, W - 2 * PAD), PAD, PAD);
+  let y = PAD + TOPO;
+
+  // semana
+  if (altGrade) {
+    const x0 = PAD + HORA;
+    ctx.fillStyle = K.suave; fonte(400, 12.5, SANS); ctx.textAlign = 'center';
+    dias.forEach((d, j) => ctx.fillText(Grade.DIAS[d], x0 + j * (COL + GAP) + COL / 2, y + 1));
+    y += CAB;
+    for (let i = h0; i <= h1; i++) {
+      if ((i === 5 || i === 10) && i > h0) y += QUEBRA;
+      ctx.textAlign = 'right'; ctx.fillStyle = K.suave; fonte(500, 12, MONO);
+      ctx.fillText(H[i].slice(0, 2) + ':' + H[i].slice(2), x0 - 6, y + 10);
+      ctx.textAlign = 'left';
+      dias.forEach((d, j) => casa(x0 + j * (COL + GAP), y, Grade.casa(d, i)));
+      y += LIN + GAP;
+    }
+    y += 16 - GAP;
+  }
+
+  // lista
+  const xs = [PAD, PAD + CC, PAD + CC + CM, PAD + CC + CM + CT];
+  ctx.save();
+  ctx.beginPath(); ctx.roundRect(PAD, y, TW, altTab, 6); ctx.clip();
+  ctx.fillStyle = K.cab; ctx.fillRect(PAD, y, TW, CABT);
+  ctx.fillStyle = K.suave; fonte(600, 12, SANS);
+  ['Código', 'Matéria', 'Turma', 'Professor'].forEach((t, j) => ctx.fillText(t, xs[j] + PX, y + 8));
+  let ty = y + CABT;
+  tabela.forEach(r => {
+    ctx.fillStyle = K.divisor; ctx.fillRect(PAD, ty, TW, 1);
+    const k = corDa(r.e.codigo);
+    ctx.fillStyle = k.f; ctx.beginPath(); ctx.roundRect(xs[0] + PX, ty + PY + 3, 10, 10, 2); ctx.fill();
+    anel(xs[0] + PX, ty + PY + 3, 10, 10, 2, k.t, 1);
+    ctx.fillStyle = K.texto; fonte(500, 12, MONO); ctx.fillText(r.e.codigo, xs[0] + PX + 18, ty + PY + 2);
+    fonte(400, 13, SANS);
+    r.nome.forEach((l, j) => ctx.fillText(l, xs[1] + PX, ty + PY + j * LH));
+    let j = 0;
+    r.profs.forEach(({ t, ls }) => {
+      ctx.fillStyle = K.texto; fonte(500, 12, MONO); ctx.fillText(t.codigo, xs[2] + PX, ty + PY + j * LH + 1);
+      ctx.fillStyle = t.professores.length ? K.texto : K.suave; fonte(400, 13, SANS);
+      ls.forEach(l => { ctx.fillText(l, xs[3] + PX, ty + PY + j * LH); j++; });
+    });
+    ty += r.h;
+  });
+  ctx.restore();
+  anel(PAD, y, TW, altTab, 6, K.divisor, 1);
+
+  // de onde vêm os dados
+  ctx.fillStyle = K.suave; fonte(400, 11, SANS);
+  ctx.fillText(corta(`Turmas do CAGR em ${turmas.data}. Confira as vagas no CAGR antes de pedir.`, TW), PAD, y + altTab + 10);
+  return new Promise((ok, falha) => cv.toBlob(b => b ? ok(b) : falha(new Error('sem imagem')), 'image/png'));
+}
+$('copiar').addEventListener('click', () => {
   const c = atual();
   if (!c) return;
-  const linhas = c.escolha.map(e => {
-    const ts = e.grupo.turmas.map(t => t.codigo);
-    return `${e.codigo} ${ts[0]}${ts.length > 1 ? '  (ou ' + ts.slice(1).join(', ') + ')' : ''}`;
-  });
-  try { await navigator.clipboard.writeText(linhas.join('\n')); $('copiar').textContent = 'Copiado'; }
-  catch (e) { prompt('Copie as turmas:', linhas.join(' | ')); }
-  setTimeout(() => { $('copiar').textContent = 'Copiar turmas'; }, 1500);
+  const bt = $('copiar');
+  const avisar = t => { bt.textContent = t; clearTimeout(avisar.t); avisar.t = setTimeout(() => { bt.textContent = 'Copiar imagem'; }, 1800); };
+  const png = imagemDaGrade(c);
+  // sem acesso à área de transferência (navegador antigo, página sem https): baixa o arquivo
+  const baixarPng = async () => {
+    try {
+      const a = el('a', { href: URL.createObjectURL(await png), download: `grade ${rotuloArquivo(arquivo).replace(/[^\w]+/g, '-')} ${plano().nome}.png` });
+      a.click();
+      setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+      avisar('Imagem baixada');
+    } catch (e) { avisar('Não deu certo'); }
+  };
+  if (!navigator.clipboard || !navigator.clipboard.write || !window.ClipboardItem) { baixarPng(); return; }
+  // a promessa vai direto para o ClipboardItem: o Safari exige o write() ainda dentro do clique
+  navigator.clipboard.write([new ClipboardItem({ 'image/png': png })]).then(() => avisar('Imagem copiada'), baixarPng);
 });
 
 // busca

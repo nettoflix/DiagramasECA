@@ -954,10 +954,13 @@ function iniciar(DADOS, extra) {
   const MIGRAR = { DAS_5411: 'DAS_5412', DAS_5114: 'DAS_5214', DAS_5312: 'DAS_5320', DAS_5104: 'DAS_5105',
                    DAS_5310: 'DAS_5318', DAS_5401: 'DAS_5402', EPS_5211: 'EPS_7076', DAS_5501: 'DAS_5502',
                    DAS_5511: 'DAS_5512' };
+  // só troca o código que não existe no currículo aberto: no 19911 a DAS_5411 e as outras
+  // são as de verdade (trocadas, sumiam ao recarregar, porque a DAS_5412 não existe lá)
+  const migrar = id => porId.has(id) ? id : (MIGRAR[id] || id);
   let feitas = new Set();
   try {
     const salvo = JSON.parse(localStorage.getItem(CHAVE) || '[]');
-    salvo.map(id => MIGRAR[id] || id).forEach(id => porId.has(id) && feitas.add(id));
+    salvo.map(migrar).forEach(id => porId.has(id) && feitas.add(id));
   } catch (e) { /* armazenamento indisponível: começa vazio */ }
   // optativas (blocos como "Optativas Profissionalizantes"): dá para informar
   // parte das horas do bloco; o bloco só conta como concluído quando completo
@@ -1801,9 +1804,21 @@ function iniciar(DADOS, extra) {
     const { W, H } = tamanho();
     return Math.min(W / (limites.x1 - limites.x0 + 2 * MARGEM), H / (limites.y1 - limites.y0 + 2 * MARGEM));
   }
-  const sMin = () => escalaTudo() * 0.85;
+  // zoom mínimo: o de "Ver tudo" (todas as disciplinas na tela); afastar mais só mostraria vazio
+  const sMin = () => escalaTudo();
+  // A vista não sai do fluxograma: fica dentro da cena (mais a margem; embaixo, uma folga para
+  // tirar a última linha de baixo da legenda e do zoom). Num eixo em que a cena cabe inteira, centraliza.
+  const FOLGA_BAIXO = 56;   // px de tela
+  function limitar(c) {
+    const { W, H } = tamanho();
+    const prender = (v, a, b, t) => b - a <= t ? (a + b) / 2 : Math.min(b - t / 2, Math.max(a + t / 2, v));
+    c.cx = prender(c.cx, limites.x0 - MARGEM, limites.x1 + MARGEM, W / c.s);
+    c.cy = prender(c.cy, limites.y0 - MARGEM, limites.y1 + MARGEM + FOLGA_BAIXO / c.s, H / c.s);
+    return c;
+  }
   const elZoom = document.getElementById('zoom');
   function aplicar() {
+    limitar(cam);
     const { W, H } = tamanho();
     const w = W / cam.s, h = H / cam.s;
     mapa.setAttribute('viewBox', `${cam.cx - w / 2} ${cam.cy - h / 2} ${w} ${h}`);
@@ -1812,6 +1827,7 @@ function iniciar(DADOS, extra) {
   const reduzirMovimento = matchMedia('(prefers-reduced-motion: reduce)');
   function irPara(s, cx, cy, animar = true) {
     s = Math.min(S_MAX, Math.max(sMin(), s));
+    ({ cx, cy } = limitar({ s, cx, cy }));   // o destino já dentro dos limites: a animação termina sem tranco
     cancelAnimationFrame(anim);
     if (!animar || reduzirMovimento.matches) {
       Object.assign(cam, { s, cx, cy });
@@ -2030,7 +2046,7 @@ function iniciar(DADOS, extra) {
              + 'Só as disciplinas que existem nos dois serão importadas.\n\n' : '')
       + (temProgresso ? 'O progresso atual deste currículo será substituído pelo do arquivo. Continuar?' : 'Continuar?'))) return;
 
-    const idDe = x => { const id = typeof x === 'string' ? x : x && x.id; return MIGRAR[id] || id; };
+    const idDe = x => { const id = typeof x === 'string' ? x : x && x.id; return migrar(id); };
     let ignoradas = 0;
     feitas.clear();
     cursadas.clear();
@@ -2326,6 +2342,9 @@ function iniciar(DADOS, extra) {
       cam.cx = arrasto.cx - dx / cam.s;
       cam.cy = arrasto.cy - dy / cam.s;
       aplicar();
+      // na borda a vista para; o ponto de partida acompanha, para o mapa responder assim que o mouse voltar
+      arrasto.cx = cam.cx + dx / cam.s;
+      arrasto.cy = cam.cy + dy / cam.s;
     }
   });
   const soltar = ev => {
