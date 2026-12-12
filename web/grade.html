@@ -742,7 +742,7 @@ function desenharGeradas() {
     '',
     g.cortado ? el('span', { class: 'ger-aviso', title: 'A busca parou em 200 mil tentativas. Desmarque turmas ou aperte as restrições para garantir as melhores.' }, ' · busca parcial') : '');
   const corPor = {};
-  plano().disciplinas.forEach(p => { corPor[p.codigo] = corDe(p).f; });
+  plano().disciplinas.forEach(p => { corPor[p.codigo] = corDe(p).t; });   // miniatura: a cor forte, para ler de longe
   // até 5000 grades: mostra só as primeiras (e a aberta, se as setas levaram além)
   const mostrar = Math.min(nCartoes, g.combinacoes.length);
   g.combinacoes.forEach((c, i) => {
