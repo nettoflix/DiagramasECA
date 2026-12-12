@@ -325,7 +325,9 @@ button.ativa { border-color: var(--cor-acento); color: var(--cor-acento); box-sh
   pointer-events: none;
 }
 .msg {
-  background: var(--superficie);
+  /* meio transparente: dá para ver a lista atrás */
+  background: color-mix(in srgb, var(--superficie) 65%, transparent);
+  -webkit-backdrop-filter: blur(1.5px); backdrop-filter: blur(1.5px);   /* leve: o texto atrás ainda se lê */
   border: 1px solid var(--borda);
   border-radius: 8px;
   padding: 8px 12px;
