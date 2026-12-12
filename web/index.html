@@ -1719,9 +1719,21 @@ function iniciar(DADOS, extra) {
     const { W, H } = tamanho();
     return Math.min(W / (limites.x1 - limites.x0 + 2 * MARGEM), H / (limites.y1 - limites.y0 + 2 * MARGEM));
   }
-  const sMin = () => escalaTudo() * 0.85;
+  // zoom mínimo: o de "Ver tudo" (todas as disciplinas na tela); afastar mais só mostraria vazio
+  const sMin = () => escalaTudo();
+  // A vista não sai do fluxograma: fica dentro da cena (mais a margem; embaixo, uma folga para
+  // tirar a última linha de baixo da legenda e do zoom). Num eixo em que a cena cabe inteira, centraliza.
+  const FOLGA_BAIXO = 56;   // px de tela
+  function limitar(c) {
+    const { W, H } = tamanho();
+    const prender = (v, a, b, t) => b - a <= t ? (a + b) / 2 : Math.min(b - t / 2, Math.max(a + t / 2, v));
+    c.cx = prender(c.cx, limites.x0 - MARGEM, limites.x1 + MARGEM, W / c.s);
+    c.cy = prender(c.cy, limites.y0 - MARGEM, limites.y1 + MARGEM + FOLGA_BAIXO / c.s, H / c.s);
+    return c;
+  }
   const elZoom = document.getElementById('zoom');
   function aplicar() {
+    limitar(cam);
     const { W, H } = tamanho();
     const w = W / cam.s, h = H / cam.s;
     mapa.setAttribute('viewBox', `${cam.cx - w / 2} ${cam.cy - h / 2} ${w} ${h}`);
@@ -1730,6 +1742,7 @@ function iniciar(DADOS, extra) {
   const reduzirMovimento = matchMedia('(prefers-reduced-motion: reduce)');
   function irPara(s, cx, cy, animar = true) {
     s = Math.min(S_MAX, Math.max(sMin(), s));
+    ({ cx, cy } = limitar({ s, cx, cy }));   // o destino já dentro dos limites: a animação termina sem tranco
     cancelAnimationFrame(anim);
     if (!animar || reduzirMovimento.matches) {
       Object.assign(cam, { s, cx, cy });
@@ -2244,6 +2257,9 @@ function iniciar(DADOS, extra) {
       cam.cx = arrasto.cx - dx / cam.s;
       cam.cy = arrasto.cy - dy / cam.s;
       aplicar();
+      // na borda a vista para; o ponto de partida acompanha, para o mapa responder assim que o mouse voltar
+      arrasto.cx = cam.cx + dx / cam.s;
+      arrasto.cy = cam.cy + dy / cam.s;
     }
   });
   const soltar = ev => {
