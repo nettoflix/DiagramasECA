@@ -432,9 +432,10 @@ button.ativa { border-color: var(--cor-acento); color: var(--cor-acento); box-sh
 .lf-fases button[aria-selected="true"] .n { color: inherit; }
 .lf-trilho { flex: 1; min-height: 0; display: flex; overflow-x: auto; overflow-y: hidden; scroll-snap-type: x mandatory; overscroll-behavior-x: contain; scrollbar-width: none; }
 .lf-col { flex: 0 0 100%; box-sizing: border-box; scroll-snap-align: start; overflow-y: auto; display: flex; flex-direction: column; gap: 8px; padding: 12px 12px 72px; }
-.lf-col h3 { margin: 0 0 2px; display: flex; justify-content: space-between; align-items: baseline; font: 600 var(--fonte-3) var(--fonte-titulo); }
+.lf-col h3 { flex: none; margin: 0 0 2px; display: flex; justify-content: space-between; align-items: baseline; font: 600 var(--fonte-3) var(--fonte-titulo); }
 .lf-col h3 span { font: 500 var(--fonte-1) var(--fonte-mono); color: var(--cor-texto-2); }
 .lf-card {
+  flex: none;   /* a coluna rola; o cartão não encolhe para caber */
   display: flex; flex-direction: column; gap: 2px; text-align: left; min-height: 56px; padding: 10px 12px;
   border: 1.5px solid var(--est-bloq-borda); border-radius: var(--raio-m); background: var(--est-bloq-fundo); color: var(--est-bloq-texto);
   width: 100%; white-space: normal; overflow-wrap: anywhere;
