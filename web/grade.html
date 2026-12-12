@@ -249,6 +249,7 @@ details summary { cursor: pointer; color: var(--suave); font-size: 13px; padding
 .sug-enf-resumo:empty { display: none; }
 .tag-enf { flex: none; font-size: 10.5px; font-weight: 600; padding: 0 5px; border-radius: 4px; background: color-mix(in srgb, var(--erro) 18%, transparent); color: var(--tinta); margin-left: 4px; white-space: nowrap; }
 .tag-propria { flex: none; font-size: 10.5px; font-weight: 600; padding: 0 5px; border-radius: 4px; background: var(--vazio); border: 1px solid var(--borda); color: var(--tinta); margin-left: 4px; white-space: nowrap; }
+.esc .editar { font-size: 15px; }
 .bt-propria { width: 100%; margin-top: 6px; min-height: 30px; font-size: 13px; }
 /* janela da matéria própria */
 #janela-propria { width: min(520px, 94vw); max-height: 90vh; overflow-y: auto; box-sizing: border-box; border: 1px solid var(--cor-divisor); border-radius: var(--raio-g); box-shadow: var(--sombra-2); background: var(--superficie); color: var(--tinta); padding: 16px 18px; }
@@ -1148,17 +1149,19 @@ function desenharEscolhidas() {
     }
     const li = el('li', { class: 'esc' + (fora.has(d.codigo) ? ' fora' : ''), 'data-disc': d.codigo, style: `border-left-color:${cor.t};${varsCor(cor)}` },
       el('div', { class: 'esc-cab' },
-        el('button', { class: 'abrir', 'aria-expanded': String(aberta), title: d.nome,
-          onclick: () => { aberta ? abertas.delete(d.codigo) : abertas.add(d.codigo); salvar(); desenharEscolhidas(); } },
+        // matéria própria: tem uma turma só; clicar abre a janela para editar
+        el('button', { class: 'abrir', 'aria-expanded': d.propria ? undefined : String(aberta), title: d.propria ? `Editar ${d.nome}` : d.nome,
+          onclick: () => { if (d.propria) { abrirPropria(d.codigo); return; } aberta ? abertas.delete(d.codigo) : abertas.add(d.codigo); salvar(); desenharEscolhidas(); } },
           el('span', { class: 'cod' }, d.codigo), el('span', { class: 'nome' }, d.nome), tagPos(d),
-          el('span', { class: 'info' }, `${d.creditos} cr · ${marcadas}/${d.turmas.length} turmas`)),
+          el('span', { class: 'info' }, d.propria ? (d.creditos ? `${d.creditos} cr` : 'não conta') : `${d.creditos} cr · ${marcadas}/${d.turmas.length} turmas`)),
         motivo ? el('span', { class: 'esc-alerta', role: 'button', tabindex: '0', title: motivo, 'aria-label': 'Por que: ' + motivo, 'data-motivo': motivo }, '⚠') : null,
         el('button', { class: 'obr', 'aria-pressed': String(!!p.obrigatoria),
           title: p.obrigatoria ? 'Obrigatória: a grade só vale com ela. Clique para tornar opcional.' : 'Opcional: entra se couber. Clique para tornar obrigatória.',
           'aria-label': (p.obrigatoria ? 'Obrigatória: ' : 'Opcional: ') + d.codigo,
           onclick: () => { p.obrigatoria = !p.obrigatoria; delete p.opcional; recombinar(); } }),
+        d.propria ? el('button', { class: 'leve editar', title: 'Editar a matéria própria', 'aria-label': 'Editar ' + d.nome, onclick: () => abrirPropria(d.codigo) }, '✎') : null,
         el('button', { class: 'leve', title: 'Tirar da lista', 'aria-label': 'Tirar ' + d.codigo, onclick: () => remover(idx) }, '×')));
-    if (aberta) li.append(listaTurmas(p, d, naGrade));
+    if (aberta && !d.propria) li.append(listaTurmas(p, d, naGrade));
     ul.append(li);
   });
   $('vazio').hidden = plano().disciplinas.length > 0;
@@ -1271,7 +1274,8 @@ function desenharProfessores() {
 
 // ---------- horários de uma disciplina (aberto por "Disponíveis") ----------
 let detalhe = null;   // código da disciplina aberta no painel de horários
-function abrirDetalhe(cod) { detalhe = cod; previa = null; salvar(); desenhar(); $('painel-disc').scrollIntoView({ block: 'nearest' }); const v = $('det-voltar'); if (v) v.focus(); }
+function abrirDetalhe(cod) { if (turmas.disciplinas[cod] && turmas.disciplinas[cod].propria) { abrirPropria(cod); return; }   // matéria própria: abre a edição
+  detalhe = cod; previa = null; salvar(); desenhar(); $('painel-disc').scrollIntoView({ block: 'nearest' }); const v = $('det-voltar'); if (v) v.focus(); }
 function fecharDetalhe() { detalhe = null; previa = null; salvar(); desenhar(); }
 // com quem um grupo de turmas choca na combinação c (sem contar a própria disciplina)
 function choquesDoGrupo(g, c, cod) {
