@@ -131,6 +131,7 @@ var Grade = (function () {
   function turmaServe(t, r) {
     r = r || {};
     if (t.cancelada) return 'cancelada';
+    if (t.propria) return '';   // matéria própria: horário que a pessoa pôs de propósito, nenhuma restrição a tira
     if (r.soComVaga && !t.pos && t.saldo <= 0) return 'sem vaga';   // a pós não publica vagas
     if (!r.outrosCursos && t.cursos.length && !(r.curso && t.cursos.some(function (c) { return semAcento(c) === semAcento(r.curso); })))
       return 'reservada a ' + t.cursos.join(', ');
