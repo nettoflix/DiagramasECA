@@ -334,7 +334,7 @@ button.ativa { border-color: var(--cor-acento); color: var(--cor-acento); box-sh
   opacity: 0;
   transition: opacity 180ms;
 }
-.msg.visivel { opacity: 1; pointer-events: auto; }
+.msg.visivel { opacity: 1; pointer-events: auto; cursor: pointer; }
 .msg .msg-desfazer { margin-left: 10px; min-height: 32px; padding: 0 10px; font-weight: 600; color: var(--cor-acento); border-color: var(--cor-acento); background: none; }
 .painel-opt {
   position: absolute;
@@ -437,12 +437,12 @@ button.ativa { border-color: var(--cor-acento); color: var(--cor-acento); box-sh
 .lf-card {
   flex: none;   /* a coluna rola; o cartão não encolhe para caber */
   display: flex; flex-direction: column; gap: 2px; text-align: left; min-height: 56px; padding: 10px 12px;
-  border: 1.5px solid var(--est-bloq-borda); border-radius: var(--raio-m); background: var(--est-bloq-fundo); color: var(--est-bloq-texto);
+  border: 2px solid var(--est-bloq-borda); border-radius: var(--raio-m);   /* mesma borda em todo estado: marcar não muda o tamanho */ background: var(--est-bloq-fundo); color: var(--est-bloq-texto);
   width: 100%; white-space: normal; overflow-wrap: anywhere;
   font: inherit; -webkit-touch-callout: none; user-select: none; -webkit-user-select: none;
 }
 .lf-card .lf-cod { display: flex; gap: 6px; align-items: center; font: 500 var(--fonte-1) var(--fonte-mono); }
-.lf-card .lf-marca { margin-left: auto; font: 600 15px var(--fonte-ui); }
+.lf-card .lf-marca { margin-left: auto; font: 600 15px/1 var(--fonte-ui); height: 1em; margin-block: -2px; }   /* o ✓ não estica a linha */
 .lf-card .lf-nome { font-size: var(--fonte-3); font-weight: 500; line-height: var(--altura-3); }
 .lf-card .lf-sub { font-size: var(--fonte-1); line-height: var(--altura-1); }
 .lf-card.aberta { border: 2px solid var(--est-aberta-borda); background: var(--est-aberta-fundo); color: var(--est-aberta-texto); }
@@ -521,8 +521,10 @@ button.ativa { border-color: var(--cor-acento); color: var(--cor-acento); box-sh
   }
   .menu-disc button { min-height: 44px; }
   .aviso { right: 64px; left: 10px; bottom: 64px; }
-  .msg { font-size: var(--fonte-2); }
-  .msg .msg-desfazer { min-height: 40px; }
+  /* compacto: uma faixa de até 2 linhas, o Desfazer na mesma linha; tocar fecha */
+  .msg { display: flex; align-items: center; gap: 8px; padding: 6px 6px 6px 12px; font-size: var(--fonte-1); line-height: 1.35; }
+  .msg .msg-texto { flex: 1; min-width: 0; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
+  .msg .msg-desfazer { flex: none; margin-left: 0; min-height: 36px; }
 
   .abas {
     display: flex;
@@ -1335,9 +1337,17 @@ function iniciar(DADOS, extra) {
 
   const elMsg = document.getElementById('msg');
   let tMsg;
+  function fecharMensagem() { clearTimeout(tMsg); elMsg.classList.remove('visivel'); }
+  // tocar no aviso fecha na hora; rolar a lista também (para ver o que estava atrás)
+  elMsg.addEventListener('click', fecharMensagem);
+  // (pelo gesto, não pelo evento scroll: redesenhar a lista também rola)
+  ['touchmove', 'wheel'].forEach(t => document.getElementById('lista-fases').addEventListener(t, () => {
+    if (elMsg.classList.contains('visivel')) fecharMensagem();
+  }, { passive: true }));
   // desfazer: com um retrato do progresso de antes, o aviso ganha o botão Desfazer
   function mensagem(texto, antes) {
-    elMsg.textContent = texto;
+    elMsg.textContent = '';
+    elMsg.append(Object.assign(document.createElement('span'), { className: 'msg-texto', textContent: texto }));
     if (antes) {
       const bt = document.createElement('button');
       bt.type = 'button';
@@ -1351,11 +1361,12 @@ function iniciar(DADOS, extra) {
         atualizar();
         mensagem('Desfeito.');
       });
+      bt.addEventListener('click', ev => ev.stopPropagation());
       elMsg.append(bt);
     }
     elMsg.classList.add('visivel');
     clearTimeout(tMsg);
-    tMsg = setTimeout(() => elMsg.classList.remove('visivel'), antes ? 6000 : 4200);
+    tMsg = setTimeout(fecharMensagem, antes ? 4000 : 2500);
   }
   const retrato = () => ({ feitas: new Set(feitas), quebradas: new Set(quebradas), cursadas: new Map(cursadas) });
   const listar = nomes => nomes.length === 1 ? nomes[0]
