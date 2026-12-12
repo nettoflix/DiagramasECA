@@ -5,22 +5,35 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Editor de currículo</title>
 <meta name="author" content="Nettoflix">
+<script src="tema.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans+Condensed:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans+Condensed:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:wght@600&display=swap">
+<link rel="stylesheet" href="tema.css">
 <link rel="stylesheet" href="editor.css">
 </head>
 <body>
 
 <header class="topo">
-  <h1><a href="index.html" title="Voltar ao fluxograma">← Fluxograma</a>Editor de currículo</h1>
+  <div class="titulo"><a class="bt-icone voltar" href="index.html" aria-label="Voltar ao fluxograma" title="Voltar ao fluxograma"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M16 10H4.5M9.5 5l-5 5 5 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a><h1>Editor de currículo</h1></div>
   <div class="acoes">
-    <button id="abrir" type="button" title="Abrir um arquivo .txt de currículo para editar">Abrir arquivo…</button>
+    <div class="menu-ancora">
+      <button class="bt-icone" type="button" data-menu="menu-tema" aria-expanded="false" aria-haspopup="menu" aria-label="Tema" title="Tema">
+        <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><circle cx="10" cy="10" r="7" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10 3a7 7 0 0 1 0 14z" fill="currentColor"/></svg>
+      </button>
+      <div class="menu" id="menu-tema" role="menu" aria-label="Tema" hidden>
+        <button class="menu-item" type="button" role="menuitemradio" data-tema-valor="auto"><span class="marca">✓</span>Automático</button>
+        <button class="menu-item" type="button" role="menuitemradio" data-tema-valor="claro"><span class="marca">✓</span>Claro</button>
+        <button class="menu-item" type="button" role="menuitemradio" data-tema-valor="escuro"><span class="marca">✓</span>Escuro</button>
+        <button class="menu-item" type="button" role="menuitemradio" data-tema-valor="papel"><span class="marca">✓</span>Papel</button>
+      </div>
+    </div>
+    <button id="abrir" type="button">Abrir arquivo…</button>
     <input id="arquivo" type="file" accept=".txt,text/plain" hidden>
-    <button id="novo" type="button" class="leve" title="Começar um currículo vazio">Novo</button>
-    <button id="ver" type="button" title="Mostrar este currículo no fluxograma (fica guardado só neste navegador)">Ver no fluxograma</button>
-    <button id="enviar" type="button" title="Mandar este currículo para entrar na lista do fluxograma, para todo mundo">Enviar para a lista…</button>
-    <button id="baixar" type="button" class="principal" title="Salvar o currículo num arquivo .txt">Baixar .txt</button>
+    <button id="novo" type="button" class="leve" title="Currículo vazio">Novo</button>
+    <button id="ver" type="button" title="Só neste navegador">Ver no fluxograma</button>
+    <button id="enviar" type="button" title="Pedir inclusão no site">Enviar para a lista…</button>
+    <button id="baixar" type="button" class="principal">Baixar .txt</button>
   </div>
   <div class="estado" id="estado" role="status" aria-live="polite"></div>
 </header>
@@ -34,7 +47,7 @@
   <section class="cartao">
     <div class="cab-cartao">
       <h2>Arquivo</h2>
-      <p class="dica">As alterações ficam guardadas neste navegador enquanto você edita. Para publicar ou mandar para alguém, use <b>Baixar .txt</b>.</p>
+      <p class="dica">Salvo neste navegador enquanto você edita. Para publicar: <b>Baixar .txt</b>.</p>
     </div>
     <div class="campos" style="margin-top: 8px">
       <label class="campo w-arq">Nome do arquivo
@@ -50,7 +63,7 @@
   <section class="cartao" id="cartao-grupos">
     <div class="cab-cartao">
       <h2>Grupos temáticos</h2>
-      <p class="dica">Opcional. Cada grupo tem uma cor e aparece no modo “Colorir por: Grupo” do fluxograma. Marque os grupos de cada disciplina na lista abaixo.</p>
+      <p class="dica">Opcional. Cores do modo “Colorir por: Grupo”.</p>
       <button id="add-grupo" type="button">+ Grupo</button>
     </div>
     <div id="grupos"></div>

@@ -3,72 +3,70 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Montar grade · Fluxograma ECA</title>
+<title>Grade horária · Fluxograma ECA</title>
+<script src="tema.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans+Condensed:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans+Condensed:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:wght@600&display=swap">
+<link rel="stylesheet" href="tema.css">
 <style>
-/* Mesmas cores do fluxograma (index.html), claro e escuro pelo sistema. */
+/* Cores gerais em tema.css. Aqui só as cores das disciplinas: fundo e texto. */
 :root {
-  --chao: #e9edf1; --superficie: #ffffff; --tinta: #15202b; --suave: #5a6774;
-  --borda: #cbd3db; --foco: #2a60d0; --barra: #f7f9fa; --erro: #b3261e;
-  --risco: #9aa5b1; --vazio: #f3f5f7; --ok: #1d7a46;
-  /* cores das disciplinas: fundo e texto */
   --c0f: #e4e0fb; --c0t: #3a2f86; --c1f: #d9f2e8; --c1t: #0b5a43; --c2f: #fbe3d9; --c2t: #7a2e12;
   --c3f: #fae1ea; --c3t: #7a2342; --c4f: #dcebfb; --c4t: #17457a; --c5f: #f8efc8; --c5t: #6a5208;
   --c6f: #e2f0d2; --c6t: #3b5d14; --c7f: #f1def6; --c7t: #66237a; --c8f: #d8f1f5; --c8t: #12596a;
   --c9f: #efe6dc; --c9t: #5e4228;
-  color-scheme: light;
 }
-@media (prefers-color-scheme: dark) {
-  :root {
-    --chao: #0f151b; --superficie: #18212a; --tinta: #e4e9ee; --suave: #93a0ad;
-    --borda: #2b3642; --foco: #6f9bf2; --barra: #141b22; --erro: #f2867c;
-    --risco: #4b5764; --vazio: #1c252f; --ok: #6fd39a;
-    --c0f: #352f66; --c0t: #dcd7ff; --c1f: #154a3a; --c1t: #c4f0de; --c2f: #5a2a18; --c2t: #ffd8c8;
-    --c3f: #5a2236; --c3t: #ffd3e2; --c4f: #1d3d63; --c4t: #cfe3ff; --c5f: #4d3f0d; --c5t: #f8e7a8;
-    --c6f: #2f4a14; --c6t: #d6efb8; --c7f: #4d2259; --c7t: #f0d3fa; --c8f: #134a55; --c8t: #c6eef5;
-    --c9f: #4a3626; --c9t: #f0dcc8;
-    color-scheme: dark;
-  }
+:root[data-tema="escuro"] {
+  --c0f: #352f66; --c0t: #dcd7ff; --c1f: #154a3a; --c1t: #c4f0de; --c2f: #5a2a18; --c2t: #ffd8c8;
+  --c3f: #5a2236; --c3t: #ffd3e2; --c4f: #1d3d63; --c4t: #cfe3ff; --c5f: #4d3f0d; --c5t: #f8e7a8;
+  --c6f: #2f4a14; --c6t: #d6efb8; --c7f: #4d2259; --c7t: #f0d3fa; --c8f: #134a55; --c8t: #c6eef5;
+  --c9f: #4a3626; --c9t: #f0dcc8;
 }
 [hidden] { display: none !important; }
 * { box-sizing: border-box; }
 html, body { height: 100%; }
 body {
-  margin: 0; background: var(--chao); color: var(--tinta);
-  font: 500 14px/1.4 "IBM Plex Sans Condensed", "Arial Narrow", "Roboto Condensed", system-ui, sans-serif;
+  margin: 0; background: var(--cor-fundo); color: var(--cor-texto);
   display: flex; flex-direction: column;
 }
-.mono, .cod { font-family: "IBM Plex Mono", ui-monospace, monospace; font-size: 12px; }
+.mono, .cod { font-family: var(--fonte-mono); font-size: 12px; }
 .suave { color: var(--suave); }
 button, select, input {
-  font: inherit; color: var(--tinta); background: var(--superficie);
-  border: 1px solid var(--borda); border-radius: 6px; min-height: 30px;
+  font: inherit; font-size: var(--fonte-2); color: var(--cor-texto); background: var(--cor-superficie);
+  border: 1px solid var(--cor-borda); border-radius: var(--raio-m); min-height: 30px;
 }
+input, select { background: var(--cor-campo); }
 button { padding: 4px 10px; cursor: pointer; }
-button:hover { border-color: var(--suave); }
+button:hover { background: var(--cor-superficie-2); }
 button:disabled { opacity: .45; cursor: default; }
-:focus-visible { outline: 2px solid var(--foco); outline-offset: 1px; }
-button.leve { border-color: transparent; background: none; color: var(--suave); }
-button.leve:hover { color: var(--tinta); border-color: var(--borda); }
-a { color: var(--foco); }
+:focus-visible { outline: 2px solid var(--cor-foco); outline-offset: 2px; }
+button.leve { border-color: transparent; background: none; color: var(--cor-texto-2); }
+button.leve:hover { color: var(--cor-texto); background: var(--cor-superficie-2); }
+a { color: var(--cor-acento); }
 
 /* topo */
 header {
-  display: flex; align-items: center; gap: 8px 14px; flex-wrap: wrap;
-  padding: 8px 16px; background: var(--barra); border-bottom: 1px solid var(--borda);
+  display: flex; align-items: center; gap: var(--esp-2) var(--esp-3); flex-wrap: wrap;
+  min-height: 56px; box-sizing: border-box; padding: var(--esp-2) var(--esp-4);
+  background: var(--cor-superficie); border-bottom: 1px solid var(--cor-divisor);
 }
-h1 { margin: 0; font-size: 20px; font-weight: 700; white-space: nowrap; }
+.titulo { display: flex; align-items: center; gap: var(--esp-1); margin-left: calc(-1 * var(--esp-2)); }
+h1 { margin: 0; font: 600 18px/24px var(--fonte-titulo); letter-spacing: -0.01em; white-space: nowrap; }
+:root[data-tema="papel"] h1 { font-size: 21px; }
+header select { height: var(--controle); font-weight: 500; }
 .planos { display: flex; gap: 4px; align-items: center; flex-wrap: wrap; }
 .planos button[aria-pressed="true"] { border: 1.5px solid var(--foco); font-weight: 600; }
-.combos { display: inline-flex; align-items: center; gap: 6px; margin-left: auto; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.combos { display: inline-flex; align-items: center; gap: 2px; margin-left: auto; padding: 2px; font-variant-numeric: tabular-nums; white-space: nowrap;
+  border: 1px solid var(--cor-divisor); border-radius: var(--raio-m); font-size: var(--fonte-2); }
+.combos button { min-width: 28px; min-height: 28px; padding: 0; font-size: 16px; }
+.combos span { padding: 0 var(--esp-1); }
 .combos strong { font-weight: 600; }
 
 /* corpo */
 .corpo { flex: 1; min-height: 0; display: grid; grid-template-columns: 360px minmax(0, 1fr); }
-aside { border-right: 1px solid var(--borda); background: var(--chao); overflow: auto; padding: 12px; display: flex; flex-direction: column; gap: 12px; }
-main { overflow: auto; padding: 12px 16px; display: flex; flex-direction: column; gap: 8px; }
+aside { border-right: 1px solid var(--cor-divisor); background: var(--cor-superficie); overflow: auto; padding: 12px; display: flex; flex-direction: column; gap: 12px; }
+main { overflow: auto; padding: var(--esp-4) var(--esp-5); display: flex; flex-direction: column; gap: 8px; }
 h2 { margin: 0 0 6px; font-size: 12px; font-weight: 600; color: var(--suave); text-transform: uppercase; letter-spacing: .05em; display: flex; justify-content: space-between; align-items: center; gap: 8px; min-height: 22px; }
 
 /* busca */
@@ -105,8 +103,7 @@ h2 { margin: 0 0 6px; font-size: 12px; font-weight: 600; color: var(--suave); te
 .tu.sem-prof { opacity: .45; }
 .tu.sem-prof { cursor: default; }
 /* janela Professores */
-#janela-rest { width: min(560px, 94vw); height: min(620px, 86vh); box-sizing: border-box; border: 1px solid var(--borda); border-radius: 10px; background: var(--superficie); color: var(--tinta); padding: 16px 18px; }
-#janela-rest::backdrop { background: rgb(0 0 0 / .35); }
+#janela-rest { width: min(560px, 94vw); height: min(620px, 86vh); box-sizing: border-box; border: 1px solid var(--cor-divisor); border-radius: var(--raio-g); box-shadow: var(--sombra-2); background: var(--superficie); color: var(--tinta); padding: 16px 18px; }
 #janela-rest h2 { font-size: 16px; text-transform: none; letter-spacing: 0; color: var(--tinta); margin: 0 0 4px; }
 #janela-rest .fechar { position: absolute; top: 12px; right: 12px; }
 #janela-rest .expl { margin: 0 0 10px; font-size: 12.5px; color: var(--suave); }
@@ -180,7 +177,7 @@ h2 { margin: 0 0 6px; font-size: 12px; font-weight: 600; color: var(--suave); te
 .op-st.nao { color: var(--suave); }
 .opcao .op-turmas { display: flex; flex-direction: column; color: var(--suave); font-size: 12px; }
 .tag-agora, .tag-esc { font-size: 11px; font-weight: 600; padding: 0 6px; border-radius: 4px; background: var(--vazio); color: var(--suave); }
-.tag-esc { background: var(--foco); color: #fff; }
+.tag-esc { background: var(--cor-acento); color: var(--cor-sobre-acento); }
 
 /* abas da coluna */
 .abas-col { display: flex; border-bottom: 1px solid var(--borda); margin: 0 -12px; padding: 0 12px; }
@@ -193,8 +190,6 @@ h2 { margin: 0 0 6px; font-size: 12px; font-weight: 600; color: var(--suave); te
 .mini, h2 .mini { min-height: 22px; padding: 0 6px; font-size: 12px; text-transform: none; letter-spacing: 0; white-space: nowrap; flex: none; }
 /* restrições */
 .rest-topo { display: inline-flex; align-items: center; gap: 6px; }
-#rest-abrir, #rest-abrir:hover { border-color: transparent; }
-#rest-abrir:hover { background: var(--vazio); }
 .rest-topo .liga { display: inline-flex; align-items: center; gap: 5px; font-size: 13px; color: var(--suave); cursor: pointer; white-space: nowrap; }
 .rest-topo .liga input { margin: 0; accent-color: var(--foco); }
 .rest-topo.ligadas .liga { color: var(--tinta); }
@@ -208,7 +203,7 @@ h2 { margin: 0 0 6px; font-size: 12px; font-weight: 600; color: var(--suave); te
 .rest input.txt { flex: 1; min-width: 140px; padding: 1px 8px; min-height: 28px; background: var(--chao); }
 .chip { min-height: 28px; padding: 0 9px; font-size: 13px; border-radius: 14px; background: var(--chao); color: var(--suave); }
 .chip:hover { color: var(--tinta); }
-.chip[aria-pressed="true"] { border-color: var(--foco); background: var(--foco); color: #fff; font-weight: 600; }
+.chip[aria-pressed="true"] { border-color: var(--cor-acento); background: var(--cor-acento); color: var(--cor-sobre-acento); font-weight: 600; }
 #janela-rest .abas-top { display: flex; gap: 2px; margin: 8px 0 12px; border-bottom: 1px solid var(--borda); }
 #janela-rest .abas-top button { border: 0; border-bottom: 2px solid transparent; border-radius: 0; background: none; color: var(--suave); font-weight: 600; padding: 4px 12px; min-height: 32px; }
 #janela-rest .abas-top button[aria-selected="true"] { color: var(--tinta); border-bottom-color: var(--foco); }
@@ -224,6 +219,8 @@ h2 { margin: 0 0 6px; font-size: 12px; font-weight: 600; color: var(--suave); te
 .bola { color: var(--foco); }
 
 /* grades geradas */
+.geradas { display: flex; flex-direction: column; gap: var(--esp-2); margin-top: var(--esp-3); padding-top: var(--esp-4); border-top: 1px solid var(--cor-divisor); }
+.ger-aviso-topo { color: var(--cor-texto-2); font-size: var(--fonte-2); }
 .ger-topo { display: flex; gap: 8px; align-items: baseline; flex-wrap: wrap; color: var(--suave); font-size: 13px; }
 .ger-topo strong { color: var(--tinta); }
 .cartoes { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 6px; }
@@ -245,7 +242,7 @@ details summary { cursor: pointer; color: var(--suave); font-size: 13px; padding
 /* grade semanal */
 .semana { display: grid; grid-template-columns: 48px repeat(6, minmax(70px, 1fr)); gap: 2px; user-select: none; }
 .semana .dia { text-align: center; color: var(--suave); font-size: 12.5px; padding-bottom: 2px; }
-.semana .hora { text-align: right; padding-right: 4px; color: var(--suave); font-family: "IBM Plex Mono", ui-monospace, monospace; font-size: 11.5px; line-height: 34px; }
+.semana .hora { text-align: right; padding-right: 4px; color: var(--suave); font-family: var(--fonte-mono); font-size: 12px; line-height: 34px; }
 .semana .hora.quebra, .semana .cel.quebra { margin-top: 8px; }
 .cel { height: 34px; border-radius: 4px; background: var(--vazio); position: relative; padding: 2px 5px; overflow: hidden; font-size: 12px; line-height: 1.2; cursor: crosshair; }
 .cel .s { display: block; font-size: 11px; opacity: .85; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
@@ -255,20 +252,32 @@ details summary { cursor: pointer; color: var(--suave); font-size: 13px; padding
 .cel .tirar { position: absolute; top: 1px; right: 1px; min-height: 0; width: 18px; height: 18px; padding: 0; border: 0; border-radius: 4px; background: rgb(0 0 0 / .12); color: inherit; font-size: 13px; line-height: 18px; display: none; cursor: pointer; }
 .cel.ocupada:not(.dividida):hover .tirar, .cel .parte:hover .tirar, .cel .tirar:focus-visible { display: block; z-index: 2; }
 .cel.dupla .tirar { top: 50%; transform: translateY(-50%); height: 15px; line-height: 15px; }
-.cel .tirar:hover { background: var(--erro); color: #fff; }
+.cel .tirar:hover { background: var(--cor-perigo); color: var(--cor-sobre-acento); }
 .cel .previa { position: absolute; inset: 0; border: 2px dashed var(--suave); border-radius: 4px; pointer-events: none; }
 .rodape { display: flex; gap: 6px 16px; flex-wrap: wrap; align-items: center; color: var(--suave); font-size: 13px; }
 .rodape .dir { margin-left: auto; display: flex; gap: 6px; }
 .legenda-risco { display: inline-flex; gap: 6px; align-items: center; }
 .legenda-risco i { width: 14px; height: 14px; border-radius: 3px; background: repeating-linear-gradient(45deg, var(--risco) 0 2px, transparent 2px 7px), var(--vazio); }
 .sem-hora { font-size: 13px; color: var(--suave); }
+button.lista-alternar { align-self: flex-start; display: inline-flex; align-items: center; gap: 6px; margin-left: -10px; font-weight: 600; color: var(--cor-texto); }
+.lista-alternar[hidden] { display: none; }
+.lista-alternar svg { transition: transform .15s; transform: rotate(-90deg); }
+.lista-alternar[aria-expanded="true"] svg { transform: none; }
+.lista { width: 100%; border-collapse: collapse; font-size: 13px; background: var(--cor-superficie); border: 1px solid var(--cor-divisor); border-radius: var(--raio-m); overflow: hidden; }
+.lista th { text-align: left; font-weight: 600; font-size: 12px; color: var(--cor-texto-2); padding: 6px 10px; border-bottom: 1px solid var(--cor-divisor); background: var(--cor-superficie-2); }
+.lista td { padding: 6px 10px; border-bottom: 1px solid var(--cor-divisor); vertical-align: top; }
+.lista tr:last-child td { border-bottom: 0; }
+.lista .cod { font-family: var(--fonte-mono); white-space: nowrap; }
+.lista .cod i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 8px; vertical-align: -1px; }
+.lista .tu-cod { font-family: var(--fonte-mono); white-space: nowrap; }
+.lista .vazio { color: var(--cor-texto-2); }
 .estado { padding: 40px; color: var(--suave); }
 .nota-dados { font-size: 12px; color: var(--suave); margin: 0; }
 
 /* ajuda */
-#ajuda { max-width: 440px; border: 1px solid var(--borda); border-radius: 10px; background: var(--superficie); color: var(--tinta); padding: 16px 18px; }
-#ajuda::backdrop { background: rgb(0 0 0 / .35); }
-#ajuda h2 { font-size: 16px; text-transform: none; letter-spacing: 0; color: var(--tinta); margin: 0 0 8px; }
+#ajuda { max-width: 480px; border: 1px solid var(--cor-divisor); border-radius: var(--raio-g); background: var(--cor-superficie); color: var(--cor-texto); padding: var(--esp-5); box-shadow: var(--sombra-2); }
+#ajuda::backdrop, #janela-rest::backdrop { background: var(--veu-modal); }
+#ajuda h2, #janela-rest h2 { font: 600 var(--fonte-4)/var(--altura-4) var(--fonte-titulo); text-transform: none; letter-spacing: 0; color: var(--cor-texto); margin: 0 0 var(--esp-3); }
 #ajuda dl { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 6px 10px; font-size: 13.5px; }
 #ajuda dt { font-weight: 600; white-space: nowrap; }
 #ajuda dd { margin: 0; }
@@ -289,7 +298,7 @@ details.mais > div { display: flex; flex-direction: column; gap: 7px; }
 </head>
 <body>
 <header>
-  <h1>Montar grade</h1>
+  <div class="titulo"><a class="bt-icone voltar" href="index.html" aria-label="Voltar ao fluxograma" title="Voltar ao fluxograma"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M16 10H4.5M9.5 5l-5 5 5 5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a><h1>Grade horária</h1></div>
   <select id="semestre" title="Semestre e campus (turmas da página pública do CAGR)"></select>
   <div class="planos" id="planos" role="group" aria-label="Planos"></div>
   <div class="combos" aria-live="polite">
@@ -298,28 +307,39 @@ details.mais > div { display: flex; flex-direction: column; gap: 7px; }
     <button id="prox" class="leve" title="Próxima combinação (→)" aria-label="Próxima combinação">›</button>
   </div>
   <div class="rest-topo">
-    <button id="rest-abrir" class="leve" title="Créditos, turnos, dias livres, vagas e professores de cada matéria">Restrições</button>
-    <label class="liga" title="Ligadas: as grades seguem as restrições e os professores escolhidos"><input type="checkbox" id="rest-ligar" role="switch" aria-label="Restrições ligadas"> <span id="rest-ligar-txt">ligadas</span></label>
+    <button id="rest-abrir" class="bt">Restrições</button>
+    <label class="liga"><input type="checkbox" id="rest-ligar" role="switch" aria-label="Restrições ligadas"> <span id="rest-ligar-txt">ligadas</span></label>
   </div>
-  <button id="ajuda-abrir" class="leve" title="Como usar esta página">? Ajuda</button>
-  <a href="index.html" title="Voltar ao fluxograma">← Fluxograma</a>
+  <div class="menu-ancora">
+    <button class="bt-icone" type="button" data-menu="menu-tema" aria-expanded="false" aria-haspopup="menu" aria-label="Tema" title="Tema">
+      <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><circle cx="10" cy="10" r="7" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10 3a7 7 0 0 1 0 14z" fill="currentColor"/></svg>
+    </button>
+    <div class="menu" id="menu-tema" role="menu" aria-label="Tema" hidden>
+      <button class="menu-item" type="button" role="menuitemradio" data-tema-valor="auto"><span class="marca">✓</span>Automático</button>
+      <button class="menu-item" type="button" role="menuitemradio" data-tema-valor="claro"><span class="marca">✓</span>Claro</button>
+      <button class="menu-item" type="button" role="menuitemradio" data-tema-valor="escuro"><span class="marca">✓</span>Escuro</button>
+      <button class="menu-item" type="button" role="menuitemradio" data-tema-valor="papel"><span class="marca">✓</span>Papel</button>
+    </div>
+  </div>
+  <button id="ajuda-abrir" class="bt-icone" aria-label="Ajuda" title="Ajuda">
+    <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><circle cx="10" cy="10" r="7.25" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 8a2 2 0 1 1 2.9 1.8c-.5.3-.9.7-.9 1.3v.4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="10" cy="14" r=".9" fill="currentColor"/></svg>
+  </button>
 </header>
 
 <dialog id="ajuda" aria-labelledby="ajuda-titulo">
   <button class="leve fechar" id="ajuda-fechar" aria-label="Fechar">×</button>
   <h2 id="ajuda-titulo">Como usar</h2>
   <dl>
-    <dt>Grades</dt><dd>Escolha as disciplinas (busca ou sugeridas pelo fluxograma). As grades aparecem nos cartões, da melhor para a pior, com o maior número de disciplinas que cabe; passe por elas com ‹ › ou as setas do teclado. Menos janelas e mais dias livres pesam a favor.</dd>
-    <dt>Restrições</dt><dd>No botão "Restrições": créditos, turnos, dias livres, aulas por dia, vagas, seu curso, professor a evitar e os professores aceitos em cada matéria. A chave ao lado liga ou desliga todas de uma vez.</dd>
-    <dt><i class="bola"></i> <i class="bola vazia"></i></dt><dd>Cada disciplina é opcional (vazia: entra se couber) ou obrigatória (cheia: a grade só vale com ela). Clique para trocar.</dd>
-    <dt>Turmas</dt><dd>Clique numa disciplina para ver as turmas. Só as marcadas entram nas combinações. Passe o mouse para ver as salas.</dd>
-    <dt>Tirar</dt><dd>Clique de novo numa disciplina em "Posso pegar", no × dela em "Minha grade" ou no × que aparece ao passar o mouse na grade. "Limpar grade" tira todas; "↶ Desfazer" (Ctrl+Z) volta a última mudança.</dd>
-    <dt>Choque</dt><dd>Disciplina que não cabe aparece listrada na grade, dividindo o horário com a que ocupa o mesmo lugar, com borda vermelha. Em "Posso pegar", "choca com …" diz com quem.</dd>
-    <dt>▨</dt><dd>Clique ou arraste na grade para marcar "não posso". A turma que estiver ali sai da combinação.</dd>
-    <dt>Planos</dt><dd>Plano 1, 2… guardam escolhas diferentes. Duplo clique renomeia.</dd>
-    <dt><span class="tag-pos">pós</span></dt><dd>Disciplinas da PósAutomação, lidas do horário em PDF do site do programa (não têm vagas publicadas). As bimestrais duram meio semestre: duas de bimestres diferentes podem usar o mesmo horário sem chocar.</dd>
-    <dt>Horários</dt><dd>Clique numa disciplina de "Posso pegar" para ver as opções de horário dela, se cada uma cabe na grade aberta e com quem choca. Escolha uma para fixar a turma, ou "Qualquer horário" para a grade escolher.</dd>
-    <dt>Sugeridas</dt><dd>Vêm do fluxograma: disciplinas com pré-requisitos cumpridos e turma no semestre, por fase. "Destrava" é quantas outras dependem dela.</dd>
+    <dt>Grades</dt><dd>Da melhor para a pior, com o máximo de disciplinas que cabe. Trocar: ‹ › ou as setas.</dd>
+    <dt>Restrições</dt><dd>Créditos, turnos, dias livres, vagas e professores. A chave liga ou desliga todas.</dd>
+    <dt><i class="bola"></i> <i class="bola vazia"></i></dt><dd>Obrigatória (a grade só vale com ela) ou opcional. Clique para trocar.</dd>
+    <dt>Turmas</dt><dd>Clique na disciplina. Só as turmas marcadas entram.</dd>
+    <dt>Tirar</dt><dd>× na disciplina ou na grade. Desfazer: <kbd>Ctrl</kbd>+<kbd>Z</kbd>.</dd>
+    <dt>Choque</dt><dd>Listrada, com borda vermelha.</dd>
+    <dt>▨</dt><dd>Clique ou arraste na grade: "não posso" nesse horário.</dd>
+    <dt>Planos</dt><dd>Escolhas separadas. Duplo clique renomeia.</dd>
+    <dt><span class="tag-pos">pós</span></dt><dd>Disciplina da pós. Bimestrais de bimestres diferentes não chocam.</dd>
+    <dt>Destrava</dt><dd>Quantas outras dependem dela.</dd>
   </dl>
   <p class="rodape-ajuda" id="ajuda-dados"></p>
 </dialog>
@@ -369,35 +389,31 @@ details.mais > div { display: flex; flex-direction: column; gap: 7px; }
       </div>
     </section>
     <div class="abas-col" role="tablist" aria-label="Disciplinas">
-      <button role="tab" id="aba-pegar" aria-controls="sugestoes" aria-selected="true">Posso pegar<span class="n" id="n-pegar">0</span></button>
-      <button role="tab" id="aba-minha" aria-controls="painel-minha" aria-selected="false">Minha grade<span class="n" id="n-minha">0</span></button>
+      <button role="tab" id="aba-pegar" aria-controls="sugestoes" aria-selected="true">Disponíveis<span class="n" id="n-pegar">0</span></button>
+      <button role="tab" id="aba-minha" aria-controls="painel-minha" aria-selected="false">Selecionadas<span class="n" id="n-minha">0</span></button>
     </div>
     <section id="sugestoes" role="tabpanel" aria-labelledby="aba-pegar">
-      <div class="painel-topo"><span id="sug-titulo">Pré-requisitos cumpridos e turma no semestre</span><button id="sug-todas" class="mini" title="Adicionar todas as disponíveis que têm turma">+ todas</button></div>
+      <div class="painel-topo" id="sug-topo"><span id="sug-titulo"></span><button id="sug-todas" class="mini" title="Adicionar todas as disponíveis que têm turma">+ todas</button></div>
       <p id="sug-vazio" class="vazio-lista"></p>
       <ul id="sug-lista" class="sug"></ul>
-      <p id="sug-nota" class="nota-dados" hidden></p>
       <details id="sug-opt" hidden>
-        <summary id="sug-opt-titulo">Optativas do rol com turma</summary>
+        <summary id="sug-opt-titulo">Optativas</summary>
         <input id="sug-opt-busca" class="sug-busca" type="search" placeholder="Filtrar optativas" aria-label="Filtrar optativas">
         <ul id="sug-opt-lista" class="sug"></ul>
       </details>
     </section>
     <section id="painel-minha" role="tabpanel" aria-labelledby="aba-minha" hidden>
-      <div class="painel-topo"><strong id="creditos"></strong><span>clique para ver as turmas</span><button id="limpar-tudo" class="mini" title="Tirar todas as disciplinas deste plano" hidden>Limpar tudo</button></div>
+      <div class="painel-topo"><strong id="creditos"></strong><span></span><button id="limpar-tudo" class="mini" title="Tirar todas as disciplinas deste plano" hidden>Limpar tudo</button></div>
       <ul id="escolhidas" class="escolhidas"></ul>
       <p class="leg-obr" id="leg-obr" hidden><i class="bola"></i> obrigatória · <i class="bola vazia"></i> opcional</p>
-      <p id="vazio" class="vazio-lista">Nada escolhido ainda. Adicione em "Posso pegar" ou pela busca.</p>
+      <p id="vazio" class="vazio-lista">Nenhuma disciplina escolhida.</p>
     </section>
     <section id="painel-disc" aria-label="Horários da disciplina" hidden></section>
   </aside>
 
   <main>
     <div id="estado" class="estado">Carregando as turmas…</div>
-    <div id="geradas" hidden>
-      <div class="ger-topo" id="ger-topo"></div>
-      <div class="cartoes" id="cartoes"></div>
-    </div>
+    <div id="ger-aviso" class="ger-aviso-topo" hidden></div>
     <div id="semana" class="semana" hidden></div>
     <div id="sem-hora" class="sem-hora" hidden></div>
     <div class="rodape" id="rodape" hidden>
@@ -410,6 +426,17 @@ details.mais > div { display: flex; flex-direction: column; gap: 7px; }
         <button id="copiar" title="Copiar código da disciplina e turma, um por linha">Copiar turmas</button>
       </span>
     </div>
+    <!-- lista da grade aberta: matéria, turma e professor -->
+    <button id="lista-alternar" class="leve lista-alternar" aria-expanded="true" aria-controls="lista" hidden>Lista<svg viewBox="0 0 10 10" width="10" height="10" aria-hidden="true"><path d="M1.5 3.5 5 7l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    <table id="lista" class="lista" aria-label="Matérias da grade" hidden>
+      <thead><tr><th>Código</th><th>Matéria</th><th>Turma</th><th>Professor</th></tr></thead>
+      <tbody id="lista-corpo"></tbody>
+    </table>
+    <!-- grades geradas: embaixo da semana, para a semana não mudar de lugar quando a lista cresce -->
+    <section id="geradas" class="geradas" aria-label="Grades geradas" hidden>
+      <div class="ger-topo" id="ger-topo"></div>
+      <div class="cartoes" id="cartoes"></div>
+    </section>
   </main>
 </div>
 
@@ -666,7 +693,7 @@ function desenhar() {
   desenharAbas();
 }
 
-// abas da coluna: "Posso pegar" e "Minha grade"
+// abas da coluna: "Disponíveis" e "Selecionadas"
 function desenharAbas() {
   const aba = estado.aba === 'minha' ? 'minha' : 'pegar';
   $('aba-pegar').setAttribute('aria-selected', String(aba === 'pegar'));
@@ -687,9 +714,14 @@ function desenharGeradas() {
   const box = $('geradas');
   box.hidden = !turmas;
   if (box.hidden) return;
-  const topo = $('ger-topo'), cards = $('cartoes');
-  topo.innerHTML = ''; cards.innerHTML = '';
-  if (!plano().disciplinas.length) { topo.append('Escolha as disciplinas na lista ou em "Posso pegar".'); return; }
+  const topo = $('ger-topo'), cards = $('cartoes'), aviso = $('ger-aviso');
+  topo.innerHTML = ''; cards.innerHTML = ''; aviso.innerHTML = ''; aviso.hidden = true;
+  if (!plano().disciplinas.length) {
+    box.hidden = true;
+    aviso.hidden = false;
+    aviso.append('Escolha as disciplinas na busca ou em "Disponíveis".');
+    return;
+  }
   const g = combos, iAberta = plano().combinacao;
   if (!g.total) {
     const box = el('div', { class: 'ger-diag' }, el('strong', {}, 'Não há grade com todas as obrigatórias.'));
@@ -701,15 +733,16 @@ function desenharGeradas() {
     if (ligadas() && contarRestricoes()) itens.push('Ou desligue as restrições, na chave do topo.');
     if (!itens.length) itens.push(g.motivo || 'Afrouxe as restrições.');
     box.append(el('ul', {}, itens.map(t => el('li', {}, t))));
-    if (g.combinacoes.length) box.append(el('span', {}, 'Abaixo, as melhores grades com o máximo de disciplinas que cabe.'));
-    topo.append(box);
-    if (!g.combinacoes.length) return;
+    if (g.combinacoes.length) box.append(el('span', {}, 'Abaixo da semana, as melhores grades com o máximo de disciplinas que cabe.'));
+    aviso.append(box);
+    aviso.hidden = false;
+    if (!g.combinacoes.length) { $('geradas').hidden = true; return; }
   }
   topo.append(el('strong', {}, g.total ? `${g.total}${g.cortado ? '+' : ''} grade${g.total === 1 ? '' : 's'}` : `${g.parcial}${g.cortado ? '+' : ''} grade${g.parcial === 1 ? '' : 's'} parcia${g.parcial === 1 ? 'l' : 'is'}`),
-    g.combinacoes.length < (g.total || g.parcial) ? ' · as melhores' : '',
+    '',
     g.cortado ? el('span', { class: 'ger-aviso', title: 'A busca parou em 200 mil tentativas. Desmarque turmas ou aperte as restrições para garantir as melhores.' }, ' · busca parcial') : '');
   const corPor = {};
-  plano().disciplinas.forEach(p => { corPor[p.codigo] = corDe(p).f; });
+  plano().disciplinas.forEach(p => { corPor[p.codigo] = corDe(p).t; });   // miniatura: a cor forte, para ler de longe
   // até 5000 grades: mostra só as primeiras (e a aberta, se as setas levaram além)
   const mostrar = Math.min(nCartoes, g.combinacoes.length);
   g.combinacoes.forEach((c, i) => {
@@ -721,11 +754,10 @@ function desenharGeradas() {
       const k = Grade.casa(d, h);
       mini.append(el('i', { style: pinta[k] ? `background:${pinta[k]}` : (estado.riscados.includes(k) ? 'background:var(--risco)' : undefined) }));
     }
-    cards.append(el('button', { class: 'cartao', 'aria-pressed': String(i === iAberta), title: c.motivos.join(' · '),
+    cards.append(el('button', { class: 'cartao', 'aria-pressed': String(i === iAberta), title: c.escolha.map(e => `${e.codigo} ${(turmas.disciplinas[e.codigo] || {}).nome || ''}`).join('\n'),
       onclick: () => { plano().combinacao = i; salvar(); desenhar(); } },
       mini, el('span', { class: 'txt' }, el('b', {}, `${i + 1}º · ${c.medidas.creditos} créditos`),
-        el('span', {}, c.motivos.filter(m => !m.startsWith('destrava')).join(' · ')),
-        c.fora.length ? el('span', {}, 'sem ' + c.fora.join(', ')) : null)));
+        el('span', {}, c.escolha.map(e => e.codigo).join(', ')))));
   });
   if (g.combinacoes.length > mostrar)
     cards.append(el('button', { class: 'leve', onclick: () => { nCartoes += 2 * CARTOES; desenharGeradas(); } },
@@ -929,7 +961,7 @@ function desenharProfessores() {
   corpo.append(ul);
 }
 
-// ---------- horários de uma disciplina (aberto por "Posso pegar") ----------
+// ---------- horários de uma disciplina (aberto por "Disponíveis") ----------
 let detalhe = null;   // código da disciplina aberta no painel de horários
 function abrirDetalhe(cod) { detalhe = cod; previa = null; desenhar(); $('painel-disc').scrollIntoView({ block: 'nearest' }); const v = $('det-voltar'); if (v) v.focus(); }
 function fecharDetalhe() { detalhe = null; previa = null; desenhar(); }
@@ -1003,7 +1035,6 @@ function desenharDetalhe() {
       el('span', { class: 'op-turmas' }, g.turmas.map(t => el('span', {},
         `Turma ${t.codigo} · ${t.professores.join(', ') || 'professor a definir'} · ${vagas(t)}${t.cursos.length ? ' · reservada' : ''}${t.cancelada ? ' · cancelada' : ''}`)))));
   });
-  box.append(el('p', { class: 'nota-dados' }, 'Passe o mouse numa opção para vê-la tracejada na grade. Escolher uma opção fixa a turma.'));
 }
 
 // ---------- sugeridas pelo fluxograma ----------
@@ -1035,37 +1066,33 @@ function itemSugestao(d, sub, dica, ja, fora) {
 function desenharSugestoes() {
   const ponte = lerPonte();
   const escolhidas = new Set(plano().disciplinas.map(p => p.codigo));
-  const lista = $('sug-lista'), nota = $('sug-nota'), vazio = $('sug-vazio');
+  const lista = $('sug-lista'), vazio = $('sug-vazio');
   lista.innerHTML = '';
   if (!ponte) {
     vazio.hidden = false;
     vazio.innerHTML = '';
     vazio.append('Abra o ', el('a', { href: 'index.html' }, 'fluxograma'), ' e marque o que já fez: as disciplinas disponíveis aparecem aqui.');
-    $('sug-todas').hidden = nota.hidden = $('sug-opt').hidden = true;
+    $('sug-todas').hidden = $('sug-topo').hidden = $('sug-opt').hidden = true;
     $('n-pegar').textContent = '–';
     return;
   }
   const comTurma = ponte.disponiveis.filter(d => turmas.disciplinas[d.codigo]);
-  const semTurma = ponte.disponiveis.filter(d => !turmas.disciplinas[d.codigo]);
   // as já escolhidas ficam no lugar (marcadas): clicar de novo tira
   const fora = foraEmChoque(atual());
   const ordem = comTurma.slice().sort((a, b) => (a.fase - b.fase) || (b.destrava - a.destrava));
   const faltam = ordem.filter(d => !escolhidas.has(d.codigo));
   ordem.forEach(d => lista.append(itemSugestao(turmas.disciplinas[d.codigo],
-    d.destrava ? `destrava ${d.destrava}` : '',
+    '',
     `${d.fase}ª fase · ${turmas.disciplinas[d.codigo].creditos} créditos` + (d.quebrada ? ' · pré-requisito quebrado' : ''),
     escolhidas.has(d.codigo), fora)));
   $('n-pegar').textContent = faltam.length;
   vazio.hidden = comTurma.length > 0;
   vazio.textContent = 'Nenhuma disciplina disponível tem turma neste semestre.';
-  $('sug-todas').hidden = faltam.length < 2;
-  nota.hidden = !semTurma.length;
-  nota.textContent = semTurma.length ? `Sem turma neste semestre: ${semTurma.map(d => d.codigo).join(', ')}.` : '';
-  $('sug-titulo').title = `Do fluxograma: ${ponte.curriculo}`;
+  $('sug-todas').hidden = $('sug-topo').hidden = faltam.length < 2;
   // optativas do rol que têm turma
   const opts = (ponte.optativas || []).filter(o => turmas.disciplinas[o.codigo]);
   $('sug-opt').hidden = !opts.length;
-  $('sug-opt-titulo').textContent = `Optativas do rol com turma (${opts.length})`;
+  $('sug-opt-titulo').textContent = `Optativas (${opts.length})`;
   const q = Grade.semAcento($('sug-opt-busca').value).trim();
   const ol = $('sug-opt-lista');
   ol.innerHTML = '';
@@ -1084,8 +1111,8 @@ $('sug-todas').addEventListener('click', () => {
   recombinar();
 });
 // voltou do fluxograma (outra aba ou o botão voltar): relê as sugestões
-window.addEventListener('storage', ev => { if (turmas && ev.key === 'fluxograma-eca:para-grade:v1') desenharSugestoes(); });
-window.addEventListener('pageshow', () => { if (turmas) desenharSugestoes(); });
+window.addEventListener('storage', ev => { if (turmas && estado && ev.key === 'fluxograma-eca:para-grade:v1') desenharSugestoes(); });
+window.addEventListener('pageshow', () => { if (turmas && estado) desenharSugestoes(); });
 
 function adicionar(codigo) {
   if (plano().disciplinas.some(p => p.codigo === codigo)) return;
@@ -1201,15 +1228,47 @@ function desenharSemana() {
   $('sem-hora').textContent = semHora.length ? 'Sem horário na grade: ' + semHora.join(', ') : '';
   if (c) {
     const m = c.medidas;
-    $('medidas').textContent = `${m.creditos} créditos · ${c.motivos.join(' · ')}`;
+    $('medidas').textContent = `${m.creditos} créditos`;
   } else {
     $('medidas').textContent = plano().disciplinas.length ? (ativo().motivo || 'Nenhuma combinação.') : '';
   }
   $('copiar').disabled = !c;
+  desenharLista(c);
   $('limpar-risco').hidden = !estado.riscados.length;
   $('limpar-grade').hidden = $('limpar-tudo').hidden = !plano().disciplinas.length;
   $('desfazer').hidden = !pilhaDesfazer.length;
 }
+
+// lista da grade aberta: uma linha por matéria; turmas de mesmo horário ficam uma embaixo da outra
+const CHAVE_LISTA = 'fluxograma-eca:grade:lista:v1';
+let listaAberta = localStorage.getItem(CHAVE_LISTA) !== '0';
+function desenharLista(c) {
+  const bt = $('lista-alternar');
+  bt.hidden = !c;
+  bt.setAttribute('aria-expanded', String(listaAberta));
+  bt.title = listaAberta ? 'Esconder a lista de matérias e professores' : 'Mostrar a lista de matérias e professores';
+  $('lista').hidden = !c || !listaAberta;
+  const corpo = $('lista-corpo');
+  corpo.innerHTML = '';
+  if (!c) return;
+  const corPor = {};
+  plano().disciplinas.forEach(p => { corPor[p.codigo] = corDe(p); });
+  c.escolha.forEach(e => {
+    const d = turmas.disciplinas[e.codigo] || { nome: '' };
+    const ts = e.grupo.turmas;
+    const linhas = f => ts.flatMap((t, i) => [i ? el('br') : '', f(t)]).filter(x => x !== '');
+    corpo.append(el('tr', {},
+      el('td', { class: 'cod' }, el('i', { style: `background:${(corPor[e.codigo] || {}).f}` }), e.codigo),
+      el('td', {}, d.nome),
+      el('td', { class: 'tu-cod' }, linhas(t => t.codigo)),
+      el('td', {}, linhas(t => t.professores.length ? t.professores.join(', ') : el('span', { class: 'vazio' }, SEM_PROF)))));
+  });
+}
+$('lista-alternar').addEventListener('click', () => {
+  listaAberta = !listaAberta;
+  try { localStorage.setItem(CHAVE_LISTA, listaAberta ? '1' : '0'); } catch (e) { /* bloqueado */ }
+  desenharLista(atual());
+});
 
 // riscar "não posso": clique ou arraste nos horários vazios
 let arrasto = null;

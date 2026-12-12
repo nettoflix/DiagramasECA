@@ -1,74 +1,28 @@
 /* Estilo dos editores (editor.html e enfases.html). */
-:root {
-  --chao: #e9edf1;
-  --superficie: #ffffff;
-  --campo: #ffffff;
-  --tinta: #15202b;
-  --suave: #5a6774;
-  --borda: #cbd3db;
-  --barra: #f7f9fa;
-  --foco: #2a60d0;
-  --sobre-foco: #ffffff;
-  --erro: #b8322a;
-  --erro-fundo: #fbeceb;
-  --ok: #1b8656;
-  color-scheme: light;
-}
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
-    --chao: #0f151b;
-    --superficie: #18212a;
-    --campo: #111920;
-    --tinta: #e4e9ee;
-    --suave: #93a0ad;
-    --borda: #2b3642;
-    --barra: #141b22;
-    --foco: #6f9bf2;
-    --sobre-foco: #0b1220;
-    --erro: #f08a80;
-    --erro-fundo: #3a1d1b;
-    --ok: #3cc184;
-    color-scheme: dark;
-  }
-}
-:root[data-theme="dark"] {
-  --chao: #0f151b;
-  --superficie: #18212a;
-  --campo: #111920;
-  --tinta: #e4e9ee;
-  --suave: #93a0ad;
-  --borda: #2b3642;
-  --barra: #141b22;
-  --foco: #6f9bf2;
-  --sobre-foco: #0b1220;
-  --erro: #f08a80;
-  --erro-fundo: #3a1d1b;
-  --ok: #3cc184;
-  color-scheme: dark;
-}
+/* Cores, fontes e espaçamentos em tema.css. */
 
 [hidden] { display: none !important; }
 body {
   margin: 0;
-  background: var(--chao);
-  color: var(--tinta);
-  font: 500 14px/1.4 "IBM Plex Sans Condensed", "Arial Narrow", "Roboto Condensed", system-ui, sans-serif;
+  background: var(--cor-fundo);
+  color: var(--cor-texto);
 }
 .topo {
   position: sticky;
   top: 0;
   z-index: 2;
-  background: var(--barra);
-  border-bottom: 1px solid var(--borda);
-  padding: 10px 16px 8px;
+  background: var(--cor-superficie);
+  border-bottom: 1px solid var(--cor-divisor);
+  min-height: 56px;
+  box-sizing: border-box;
+  padding: var(--esp-2) var(--esp-4);
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   gap: 8px 20px;
 }
-h1 { margin: 0; font-size: 20px; font-weight: 700; }
-h1 a { color: var(--suave); text-decoration: none; font-size: 14px; font-weight: 500; margin-right: 8px; }
-h1 a:hover { color: var(--tinta); }
+h1 { margin: 0; font: 600 18px/24px var(--fonte-titulo); letter-spacing: -0.01em; }
+.titulo { display: flex; align-items: center; gap: var(--esp-1); margin-left: calc(-1 * var(--esp-2)); }
 .acoes { display: flex; flex-wrap: wrap; gap: 6px; margin-left: auto; }
 .estado { width: 100%; font-size: 13px; color: var(--suave); font-variant-numeric: tabular-nums; }
 .estado strong { color: var(--ok); }
@@ -78,59 +32,62 @@ button {
   font: inherit;
   color: var(--tinta);
   background: var(--superficie);
-  border: 1px solid var(--borda);
-  border-radius: 6px;
+  font-size: var(--fonte-2);
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio-m);
   padding: 4px 10px;
   min-height: 30px;
   cursor: pointer;
   white-space: nowrap;
 }
-button:hover { border-color: var(--suave); }
+button:hover { background: var(--cor-superficie-2); }
 button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible, summary:focus-visible {
-  outline: 2px solid var(--foco);
-  outline-offset: 1px;
+  outline: 2px solid var(--cor-foco);
+  outline-offset: 2px;
 }
-button.principal { background: var(--foco); border-color: var(--foco); color: var(--sobre-foco); }
-button.leve { color: var(--suave); }
+button.principal { background: var(--cor-acento); border-color: var(--cor-acento); color: var(--cor-sobre-acento); font-weight: 600; }
+button.principal:hover, a.botao.principal:hover { background: var(--cor-acento); color: var(--cor-sobre-acento); filter: brightness(1.08); }
+button.leve { color: var(--cor-texto-2); border-color: transparent; background: none; }
+button.leve:hover { color: var(--cor-texto); background: var(--cor-superficie-2); }
 button.icone { min-width: 30px; padding: 4px 6px; }
 
 main {
   max-width: 1120px;
   margin: 0 auto;
-  padding: 16px;
+  padding: var(--esp-5) var(--esp-4);
   display: flex;
   flex-direction: column;
-  gap: 16px;
+  gap: var(--esp-4);
 }
 .cartao {
   background: var(--superficie);
-  border: 1px solid var(--borda);
-  border-radius: 8px;
-  padding: 12px 14px;
+  border: 1px solid var(--cor-divisor);
+  border-radius: var(--raio-g);
+  padding: var(--esp-4) var(--esp-5);
 }
-h2 { margin: 0; font-size: 17px; font-weight: 700; }
+h2 { margin: 0; font: 600 var(--fonte-4)/var(--altura-4) var(--fonte-titulo); }
 .cab-cartao { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; }
 .cab-cartao .dica { flex: 1 1 20em; }
-.dica { color: var(--suave); font-size: 12.5px; margin: 4px 0 0; }
+.dica { color: var(--cor-texto-2); font-size: var(--fonte-1); line-height: var(--altura-1); margin: 4px 0 0; }
 
 input, select, textarea {
   font: inherit;
   color: var(--tinta);
   background: var(--campo);
-  border: 1px solid var(--borda);
-  border-radius: 5px;
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio-p);
   padding: 4px 6px;
   min-height: 30px;
   box-sizing: border-box;
   width: 100%;
 }
-textarea { font: 500 12.5px/1.45 "IBM Plex Mono", ui-monospace, monospace; resize: vertical; }
-input.mono { font-family: "IBM Plex Mono", ui-monospace, monospace; font-size: 13px; }
+textarea { font: 500 12.5px/1.45 var(--fonte-mono); resize: vertical; }
+input.mono { font-family: var(--fonte-mono); font-size: 13px; }
 input[type="color"] { padding: 2px; width: 44px; }
 .ruim input, .ruim select, input.ruim { border-color: var(--erro); box-shadow: inset 0 0 0 1px var(--erro); }
 
 .campos { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 6px 8px; }
-label.campo { display: flex; flex-direction: column; gap: 2px; font-size: 11.5px; color: var(--suave); }
+label.campo { display: flex; flex-direction: column; gap: 2px; font-size: var(--fonte-1); color: var(--cor-texto-2); }
 label.campo > input, label.campo > select { font-size: 14px; }
 label.campo > input.mono { font-size: 13px; }
 .w-cod { flex: 0 0 8.5em; }
@@ -157,8 +114,8 @@ label.campo > input.mono { font-size: 13px; }
   border: 1px solid var(--borda);
   border-radius: 999px;
   padding: 1px 2px 1px 9px;
-  font: 500 12.5px "IBM Plex Mono", ui-monospace, monospace;
-  background: var(--chao);
+  font: 500 12.5px var(--fonte-mono);
+  background: var(--cor-superficie-2);
 }
 .chip.ruim { border-color: var(--erro); color: var(--erro); }
 .chip button { min-height: 22px; padding: 0 6px; border: none; background: none; color: var(--suave); border-radius: 999px; }
@@ -185,7 +142,7 @@ h3 .dica { font-weight: 500; margin: 0; }
 .w-filtro { flex: 0 1 16em; }
 .w-antigo { flex: 0 0 9em; }
 .w-para { flex: 0 0 11em; }
-.igual { align-self: center; padding-top: 14px; color: var(--suave); font: 500 15px "IBM Plex Mono", ui-monospace, monospace; }
+.igual { align-self: center; padding-top: 14px; color: var(--suave); font: 500 15px var(--fonte-mono); }
 .destino { flex: 1 1 14em; align-self: center; padding-top: 14px; color: var(--suave); font-size: 13px; }
 .destino.ruim { color: var(--erro); }
 
@@ -202,7 +159,7 @@ pre#texto, pre.texto {
   overflow: auto;
   background: var(--chao);
   border-radius: 6px;
-  font: 500 12px/1.45 "IBM Plex Mono", ui-monospace, monospace;
+  font: 500 12px/1.45 var(--fonte-mono);
 }
 
 .msg {
@@ -215,9 +172,9 @@ pre#texto, pre.texto {
   max-width: 70ch;
   background: var(--superficie);
   border: 1px solid var(--borda);
-  border-radius: 8px;
+  border-radius: var(--raio-m);
   padding: 8px 12px;
-  box-shadow: 0 4px 16px rgb(0 0 0 / 0.14);
+  box-shadow: var(--sombra-1);
   opacity: 0;
   pointer-events: none;
   transition: opacity 180ms;
@@ -230,28 +187,29 @@ a.botao {
   font: inherit;
   color: var(--tinta);
   background: var(--superficie);
-  border: 1px solid var(--borda);
-  border-radius: 6px;
+  font-size: var(--fonte-2);
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio-m);
   padding: 4px 12px;
   min-height: 30px;
   box-sizing: border-box;
   text-decoration: none;
   cursor: pointer;
 }
-a.botao:hover { border-color: var(--suave); }
-a.botao.principal { background: var(--foco); border-color: var(--foco); color: var(--sobre-foco); }
+a.botao:hover { background: var(--cor-superficie-2); }
+a.botao.principal { background: var(--cor-acento); border-color: var(--cor-acento); color: var(--cor-sobre-acento); font-weight: 600; }
 a.botao[aria-disabled="true"] { opacity: 0.45; pointer-events: none; }
 dialog {
   width: min(560px, calc(100vw - 32px));
   box-sizing: border-box;
   color: var(--tinta);
   background: var(--superficie);
-  border: 1px solid var(--borda);
-  border-radius: 10px;
-  padding: 16px 18px;
-  box-shadow: 0 12px 40px rgb(0 0 0 / 0.25);
+  border: 1px solid var(--cor-divisor);
+  border-radius: var(--raio-g);
+  padding: var(--esp-5);
+  box-shadow: var(--sombra-2);
 }
-dialog::backdrop { background: rgb(0 0 0 / 0.35); }
+dialog::backdrop { background: var(--veu-modal); }
 dialog h2 { margin-bottom: 4px; }
 .passos { margin: 12px 0 0; padding-left: 20px; display: flex; flex-direction: column; gap: 12px; }
 .passos li > div { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }

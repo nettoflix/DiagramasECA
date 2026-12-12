@@ -21,7 +21,7 @@ quê. O padrão é **Engenharia de Controle e Automação** (currículo 20241).
 - **Ênfases** (ECA): créditos e obrigatórias que faltam em cada uma.
 - **Importar do histórico:** lê o PDF do CAGR (e a declaração do CAPG) no
   próprio navegador e propõe o que marcar, para você conferir antes.
-- **Montar a grade do semestre** com as turmas do CAGR e da pós.
+- **Grade horária**: montar a grade do semestre com as turmas do CAGR e da pós.
 - **Trocar de currículo**, carregar um arquivo próprio ou editar um
   currículo num formulário, sem mexer no texto.
 
