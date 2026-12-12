@@ -259,6 +259,18 @@ details summary { cursor: pointer; color: var(--suave); font-size: 13px; padding
 .legenda-risco { display: inline-flex; gap: 6px; align-items: center; }
 .legenda-risco i { width: 14px; height: 14px; border-radius: 3px; background: repeating-linear-gradient(45deg, var(--risco) 0 2px, transparent 2px 7px), var(--vazio); }
 .sem-hora { font-size: 13px; color: var(--suave); }
+button.lista-alternar { align-self: flex-start; display: inline-flex; align-items: center; gap: 6px; margin-left: -10px; font-weight: 600; color: var(--cor-texto); }
+.lista-alternar[hidden] { display: none; }
+.lista-alternar svg { transition: transform .15s; transform: rotate(-90deg); }
+.lista-alternar[aria-expanded="true"] svg { transform: none; }
+.lista { width: 100%; border-collapse: collapse; font-size: 13px; background: var(--cor-superficie); border: 1px solid var(--cor-divisor); border-radius: var(--raio-m); overflow: hidden; }
+.lista th { text-align: left; font-weight: 600; font-size: 12px; color: var(--cor-texto-2); padding: 6px 10px; border-bottom: 1px solid var(--cor-divisor); background: var(--cor-superficie-2); }
+.lista td { padding: 6px 10px; border-bottom: 1px solid var(--cor-divisor); vertical-align: top; }
+.lista tr:last-child td { border-bottom: 0; }
+.lista .cod { font-family: var(--fonte-mono); white-space: nowrap; }
+.lista .cod i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 8px; vertical-align: -1px; }
+.lista .tu-cod { font-family: var(--fonte-mono); white-space: nowrap; }
+.lista .vazio { color: var(--cor-texto-2); }
 .estado { padding: 40px; color: var(--suave); }
 .nota-dados { font-size: 12px; color: var(--suave); margin: 0; }
 
@@ -415,6 +427,12 @@ details.mais > div { display: flex; flex-direction: column; gap: 7px; }
         <button id="copiar" title="Copiar código da disciplina e turma, um por linha">Copiar turmas</button>
       </span>
     </div>
+    <!-- lista da grade aberta: matéria, turma e professor -->
+    <button id="lista-alternar" class="leve lista-alternar" aria-expanded="true" aria-controls="lista" hidden>Lista<svg viewBox="0 0 10 10" width="10" height="10" aria-hidden="true"><path d="M1.5 3.5 5 7l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    <table id="lista" class="lista" aria-label="Matérias da grade" hidden>
+      <thead><tr><th>Código</th><th>Matéria</th><th>Turma</th><th>Professor</th></tr></thead>
+      <tbody id="lista-corpo"></tbody>
+    </table>
     <!-- grades geradas: embaixo da semana, para a semana não mudar de lugar quando a lista cresce -->
     <section id="geradas" class="geradas" aria-label="Grades geradas" hidden>
       <div class="ger-topo" id="ger-topo"></div>
@@ -1222,10 +1240,42 @@ function desenharSemana() {
     $('medidas').textContent = plano().disciplinas.length ? (ativo().motivo || 'Nenhuma combinação.') : '';
   }
   $('copiar').disabled = !c;
+  desenharLista(c);
   $('limpar-risco').hidden = !estado.riscados.length;
   $('limpar-grade').hidden = $('limpar-tudo').hidden = !plano().disciplinas.length;
   $('desfazer').hidden = !pilhaDesfazer.length;
 }
+
+// lista da grade aberta: uma linha por matéria; turmas de mesmo horário ficam uma embaixo da outra
+const CHAVE_LISTA = 'fluxograma-eca:grade:lista:v1';
+let listaAberta = localStorage.getItem(CHAVE_LISTA) !== '0';
+function desenharLista(c) {
+  const bt = $('lista-alternar');
+  bt.hidden = !c;
+  bt.setAttribute('aria-expanded', String(listaAberta));
+  bt.title = listaAberta ? 'Esconder a lista de matérias e professores' : 'Mostrar a lista de matérias e professores';
+  $('lista').hidden = !c || !listaAberta;
+  const corpo = $('lista-corpo');
+  corpo.innerHTML = '';
+  if (!c) return;
+  const corPor = {};
+  plano().disciplinas.forEach(p => { corPor[p.codigo] = corDe(p); });
+  c.escolha.forEach(e => {
+    const d = turmas.disciplinas[e.codigo] || { nome: '' };
+    const ts = e.grupo.turmas;
+    const linhas = f => ts.flatMap((t, i) => [i ? el('br') : '', f(t)]).filter(x => x !== '');
+    corpo.append(el('tr', {},
+      el('td', { class: 'cod' }, el('i', { style: `background:${(corPor[e.codigo] || {}).f}` }), e.codigo),
+      el('td', {}, d.nome),
+      el('td', { class: 'tu-cod' }, linhas(t => t.codigo)),
+      el('td', {}, linhas(t => t.professores.length ? t.professores.join(', ') : el('span', { class: 'vazio' }, SEM_PROF)))));
+  });
+}
+$('lista-alternar').addEventListener('click', () => {
+  listaAberta = !listaAberta;
+  try { localStorage.setItem(CHAVE_LISTA, listaAberta ? '1' : '0'); } catch (e) { /* bloqueado */ }
+  desenharLista(atual());
+});
 
 // riscar "não posso": clique ou arraste nos horários vazios
 let arrasto = null;
