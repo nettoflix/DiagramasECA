@@ -69,7 +69,8 @@ carregado pelo botão).
     intervalo;
   - atalhos de teclado `0`, `+` e `-`.
 - Arrastar move o mapa.
-- Marcar ou desmarcar mostra um aviso com *Desfazer* (inclusive a cascata).
+- Marcar e desmarcar não mostram aviso; só aparece um quando desmarcar
+  leva outras disciplinas junto (cascata) ou a disciplina está bloqueada.
 - No celular (até 640 px): abas embaixo e, no lugar do mapa, uma lista
   com uma fase por tela (o botão do canto troca entre Lista e Mapa). A
   Grade horária também tem abas (Matérias, Grade, Opções, Mais) e a semana

@@ -286,8 +286,10 @@ Regras comuns:
 - Nada só no hover: o que no computador aparece na dica (⚠, motivo de
   choque) aparece escrito no celular.
 - Janelas, menus e painéis viram folhas que sobem de baixo, com alça.
-- Toda ação de um toque que mexe no progresso mostra o aviso com
-  **Desfazer** (6 s), acima das abas.
+- Avisos só quando dizem algo novo (cascata, bloqueada, importar,
+  erro); marcar e desmarcar simples não avisam. No celular o aviso
+  aparece em cima, abaixo da faixa das fases, meio transparente, e
+  some com um toque ou ao arrastar a lista.
 
 Fluxograma:
 
