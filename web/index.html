@@ -325,7 +325,9 @@ button.ativa { border-color: var(--cor-acento); color: var(--cor-acento); box-sh
   pointer-events: none;
 }
 .msg {
-  background: var(--superficie);
+  /* meio transparente: dá para ver a lista atrás */
+  background: color-mix(in srgb, var(--superficie) 65%, transparent);
+  -webkit-backdrop-filter: blur(1.5px); backdrop-filter: blur(1.5px);   /* leve: o texto atrás ainda se lê */
   border: 1px solid var(--borda);
   border-radius: 8px;
   padding: 8px 12px;
@@ -334,8 +336,7 @@ button.ativa { border-color: var(--cor-acento); color: var(--cor-acento); box-sh
   opacity: 0;
   transition: opacity 180ms;
 }
-.msg.visivel { opacity: 1; pointer-events: auto; }
-.msg .msg-desfazer { margin-left: 10px; min-height: 32px; padding: 0 10px; font-weight: 600; color: var(--cor-acento); border-color: var(--cor-acento); background: none; }
+.msg.visivel { opacity: 1; pointer-events: auto; cursor: pointer; }
 .painel-opt {
   position: absolute;
   z-index: 5;
@@ -437,12 +438,12 @@ button.ativa { border-color: var(--cor-acento); color: var(--cor-acento); box-sh
 .lf-card {
   flex: none;   /* a coluna rola; o cartão não encolhe para caber */
   display: flex; flex-direction: column; gap: 2px; text-align: left; min-height: 56px; padding: 10px 12px;
-  border: 1.5px solid var(--est-bloq-borda); border-radius: var(--raio-m); background: var(--est-bloq-fundo); color: var(--est-bloq-texto);
+  border: 2px solid var(--est-bloq-borda); border-radius: var(--raio-m);   /* mesma borda em todo estado: marcar não muda o tamanho */ background: var(--est-bloq-fundo); color: var(--est-bloq-texto);
   width: 100%; white-space: normal; overflow-wrap: anywhere;
   font: inherit; -webkit-touch-callout: none; user-select: none; -webkit-user-select: none;
 }
 .lf-card .lf-cod { display: flex; gap: 6px; align-items: center; font: 500 var(--fonte-1) var(--fonte-mono); }
-.lf-card .lf-marca { margin-left: auto; font: 600 15px var(--fonte-ui); }
+.lf-card .lf-marca { margin-left: auto; font: 600 15px/1 var(--fonte-ui); height: 1em; margin-block: -2px; }   /* o ✓ não estica a linha */
 .lf-card .lf-nome { font-size: var(--fonte-3); font-weight: 500; line-height: var(--altura-3); }
 .lf-card .lf-sub { font-size: var(--fonte-1); line-height: var(--altura-1); }
 .lf-card.aberta { border: 2px solid var(--est-aberta-borda); background: var(--est-aberta-fundo); color: var(--est-aberta-texto); }
@@ -520,9 +521,11 @@ button.ativa { border-color: var(--cor-acento); color: var(--cor-acento); box-sh
     max-height: 85%; overflow-y: auto; border-radius: 16px 16px 0 0; z-index: 8;
   }
   .menu-disc button { min-height: 44px; }
-  .aviso { right: 64px; left: 10px; bottom: 64px; }
-  .msg { font-size: var(--fonte-2); }
-  .msg .msg-desfazer { min-height: 40px; }
+  /* aviso em cima, longe do dedo: logo abaixo da faixa das fases (ou do topo, no mapa) */
+  .aviso { left: 10px; right: 10px; top: 8px; bottom: auto; justify-content: center; align-items: flex-start; }
+  body[data-vista="lista"] .aviso { top: 60px; }
+  .msg { padding: 6px 12px; font-size: var(--fonte-1); line-height: 1.35; }
+  .msg .msg-texto { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 4; overflow: hidden; }
 
   .abas {
     display: flex;
@@ -885,8 +888,16 @@ dialog.importacao::backdrop { background: rgb(0 0 0 / 0.45); }
 </nav>
 
 <dialog class="ajuda" id="ajuda" aria-labelledby="ajuda-titulo">
-  <h2 id="ajuda-titulo">Atalhos</h2>
-  <dl>
+  <h2 id="ajuda-titulo"><span class="so-mouse">Atalhos</span><span class="so-toque">Como usar</span></h2>
+  <dl class="so-toque">
+    <dt>Marcar ou desmarcar</dt><dd>Toque na disciplina</dd>
+    <dt>Quebrar pré-requisito</dt><dd>Toque longo → Quebrar pré-requisito</dd>
+    <dt>Optativa: informar horas</dt><dd>Toque na disciplina</dd>
+    <dt>Trocar de fase</dt><dd>Deslize para os lados ou toque na fase, em cima</dd>
+    <dt>Lista ou mapa</dt><dd>Botão do canto, embaixo</dd>
+    <dt>No mapa</dt><dd>Arraste para mover · pinça para o zoom</dd>
+  </dl>
+  <dl class="so-mouse">
     <dt>Marcar ou desmarcar</dt><dd>Clique · <kbd>Enter</kbd></dd>
     <dt>Quebrar pré-requisito</dt><dd><kbd>Ctrl</kbd>+clique · botão direito · toque longo</dd>
     <dt>Optativa: informar horas</dt><dd>Clique na caixa</dd>
@@ -1335,29 +1346,21 @@ function iniciar(DADOS, extra) {
 
   const elMsg = document.getElementById('msg');
   let tMsg;
-  // desfazer: com um retrato do progresso de antes, o aviso ganha o botão Desfazer
-  function mensagem(texto, antes) {
-    elMsg.textContent = texto;
-    if (antes) {
-      const bt = document.createElement('button');
-      bt.type = 'button';
-      bt.className = 'msg-desfazer';
-      bt.textContent = 'Desfazer';
-      bt.addEventListener('click', () => {
-        feitas.clear(); antes.feitas.forEach(x => feitas.add(x));
-        quebradas.clear(); antes.quebradas.forEach(x => quebradas.add(x));
-        cursadas.clear(); antes.cursadas.forEach((v, k) => cursadas.set(k, v));
-        salvar();
-        atualizar();
-        mensagem('Desfeito.');
-      });
-      elMsg.append(bt);
-    }
+  function fecharMensagem() { clearTimeout(tMsg); elMsg.classList.remove('visivel'); }
+  // tocar no aviso fecha na hora; rolar a lista também (para ver o que estava atrás)
+  elMsg.addEventListener('click', fecharMensagem);
+  // (pelo gesto, não pelo evento scroll: redesenhar a lista também rola)
+  ['touchmove', 'wheel'].forEach(t => document.getElementById('lista-fases').addEventListener(t, () => {
+    if (elMsg.classList.contains('visivel')) fecharMensagem();
+  }, { passive: true }));
+  // só avisos que dizem algo novo: marcar e desmarcar simples não avisam (o cartão já mostra)
+  function mensagem(texto) {
+    elMsg.textContent = '';
+    elMsg.append(Object.assign(document.createElement('span'), { className: 'msg-texto', textContent: texto }));
     elMsg.classList.add('visivel');
     clearTimeout(tMsg);
-    tMsg = setTimeout(() => elMsg.classList.remove('visivel'), antes ? 6000 : 4200);
+    tMsg = setTimeout(fecharMensagem, Math.min(7000, 2500 + texto.length * 40));   // texto longo fica mais
   }
-  const retrato = () => ({ feitas: new Set(feitas), quebradas: new Set(quebradas), cursadas: new Map(cursadas) });
   const listar = nomes => nomes.length === 1 ? nomes[0]
     : nomes.slice(0, -1).join(', ') + ' e ' + nomes[nomes.length - 1];
 
@@ -1403,24 +1406,25 @@ function iniciar(DADOS, extra) {
     if (fh) partes.push(`faltam ${fmt(fh)} h/a obrigatórias (exige ${fmt(d.preCH)}, você tem ${fmt(horasOb())})`);
     return partes.join('; ');
   }
-  const ATALHO_QUEBRA = matchMedia('(pointer: coarse)').matches ? 'toque longo'
-    : /Mac|iPhone|iPad/.test(navigator.platform) ? '⌘+clique' : 'Ctrl+clique';
+  // o texto segue o que a pessoa está usando agora: o último toque ou clique
+  // (notebook com tela de toque usa os dois); antes do primeiro, o tipo do aparelho
+  let usandoToque = matchMedia('(hover: none) and (pointer: coarse)').matches;
+  addEventListener('pointerdown', ev => { usandoToque = ev.pointerType === 'touch'; }, true);
+  const CLIQUE_QUEBRA = /Mac|iPhone|iPad/.test(navigator.platform) ? '⌘+clique' : 'Ctrl+clique';
+  const atalhoQuebra = () => usandoToque ? 'toque longo' : CLIQUE_QUEBRA;
 
   function alternar(id) {
     const d = porId.get(id);
     if (!d.ob && (aberta(d) || quebradas.has(id))) { abrirPainel(d, quebradas.has(id)); return; }
-    const antes = retrato();
     if (feitas.has(id)) {
-      const eraQuebra = quebrada(d);
       feitas.delete(id);
       quebradas.delete(id);
       const removidas = cascata();
-      mensagem(((eraQuebra ? `${d.nome} desmarcada (pré-requisito quebrado desfeito).` : `${d.nome} desmarcada.`) + avisoCascata(removidas)).trim(), antes);
+      if (removidas.length) mensagem(`${d.nome} desmarcada.${avisoCascata(removidas)}`);   // só avisa a cascata
     } else if (aberta(d)) {
       feitas.add(id);
-      mensagem(`${d.nome} concluída.`, antes);
     } else {
-      mensagem(`${d.nome} está bloqueada: ${pendencias(d)}. Para marcar mesmo assim, ${ATALHO_QUEBRA} ou botão direito → Quebrar pré-requisito.`);
+      mensagem(`${d.nome} está bloqueada: ${pendencias(d)}. Para marcar mesmo assim, ${usandoToque ? 'toque longo' : CLIQUE_QUEBRA + ' ou botão direito'} → Quebrar pré-requisito.`);
       const g = grupos.get(id);
       g.classList.remove('tremer');
       void g.getBoundingClientRect();
@@ -1437,12 +1441,11 @@ function iniciar(DADOS, extra) {
     if (feitas.has(id) || cursadas.has(id) || aberta(d)) { alternar(id); return; }
     if (!d.ob) { abrirPainel(d, true); return; }
     const motivo = pendencias(d, 'faltava');
-    const antes = retrato();
     feitas.add(id);
     quebradas.add(id);
     salvar();
     atualizar();
-    mensagem(`${d.nome} marcada com pré-requisito quebrado (${motivo}).`, antes);
+    mensagem(`${d.nome} marcada com pré-requisito quebrado (${motivo}).`);
   }
 
   // destaque de pré-requisitos e dependentes (mouse e teclado)
@@ -1749,7 +1752,7 @@ function iniciar(DADOS, extra) {
     const itens = [];
     if (!d.ob) {
       if (ab || quebradas.has(id)) itens.push(['Informar horas cursadas…', () => abrirPainel(d, quebradas.has(id))]);
-      else itens.push(['Quebrar pré-requisito e informar horas…', () => abrirPainel(d, true), 'md-quebra', ATALHO_QUEBRA]);
+      else itens.push(['Quebrar pré-requisito e informar horas…', () => abrirPainel(d, true), 'md-quebra', atalhoQuebra()]);
       if (emAndamento) itens.push([quebradas.has(id) ? 'Zerar (desfazer quebra)' : 'Zerar horas', () => {
         const removidas = definirCursadas(d, 0);
         mensagem(`${d.nome}: horas zeradas.${avisoCascata(removidas)}`);
@@ -1759,7 +1762,7 @@ function iniciar(DADOS, extra) {
     } else if (ab) {
       itens.push(['Marcar como concluída', () => alternar(id)]);
     } else {
-      itens.push(['Quebrar pré-requisito (marcar como concluída)', () => forcar(id), 'md-quebra', ATALHO_QUEBRA]);
+      itens.push(['Quebrar pré-requisito (marcar como concluída)', () => forcar(id), 'md-quebra', atalhoQuebra()]);
     }
     mdItens.replaceChildren(...itens.map(([texto, acao, classe, atalho]) => {
       const b = document.createElement('button');
