@@ -240,3 +240,10 @@ dialog.ajuda::backdrop { background: var(--veu-modal); }
 @media (prefers-reduced-motion: reduce) {
   .bt, .bt-principal, .bt-discreto, .bt-icone { transition: none; }
 }
+
+/* textos de ajuda: teclado e mouse no computador, toque no celular (tela estreita ou dedo) */
+.so-toque { display: none !important; }
+@media (max-width: 640px), (pointer: coarse) {
+  .so-mouse { display: none !important; }
+  .so-toque { display: revert !important; }
+}

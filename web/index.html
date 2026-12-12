@@ -888,8 +888,16 @@ dialog.importacao::backdrop { background: rgb(0 0 0 / 0.45); }
 </nav>
 
 <dialog class="ajuda" id="ajuda" aria-labelledby="ajuda-titulo">
-  <h2 id="ajuda-titulo">Atalhos</h2>
-  <dl>
+  <h2 id="ajuda-titulo"><span class="so-mouse">Atalhos</span><span class="so-toque">Como usar</span></h2>
+  <dl class="so-toque">
+    <dt>Marcar ou desmarcar</dt><dd>Toque na disciplina</dd>
+    <dt>Quebrar pré-requisito</dt><dd>Toque longo → Quebrar pré-requisito</dd>
+    <dt>Optativa: informar horas</dt><dd>Toque na disciplina</dd>
+    <dt>Trocar de fase</dt><dd>Deslize para os lados ou toque na fase, em cima</dd>
+    <dt>Lista ou mapa</dt><dd>Botão do canto, embaixo</dd>
+    <dt>No mapa</dt><dd>Arraste para mover · pinça para o zoom</dd>
+  </dl>
+  <dl class="so-mouse">
     <dt>Marcar ou desmarcar</dt><dd>Clique · <kbd>Enter</kbd></dd>
     <dt>Quebrar pré-requisito</dt><dd><kbd>Ctrl</kbd>+clique · botão direito · toque longo</dd>
     <dt>Optativa: informar horas</dt><dd>Clique na caixa</dd>
@@ -1398,7 +1406,9 @@ function iniciar(DADOS, extra) {
     if (fh) partes.push(`faltam ${fmt(fh)} h/a obrigatórias (exige ${fmt(d.preCH)}, você tem ${fmt(horasOb())})`);
     return partes.join('; ');
   }
-  const ATALHO_QUEBRA = matchMedia('(pointer: coarse)').matches ? 'toque longo'
+  // celular (tela estreita ou dedo): sem Ctrl nem botão direito, é o toque longo
+  const TOQUE = matchMedia('(max-width: 640px), (pointer: coarse)');
+  const ATALHO_QUEBRA = TOQUE.matches ? 'toque longo'
     : /Mac|iPhone|iPad/.test(navigator.platform) ? '⌘+clique' : 'Ctrl+clique';
 
   function alternar(id) {
@@ -1412,7 +1422,7 @@ function iniciar(DADOS, extra) {
     } else if (aberta(d)) {
       feitas.add(id);
     } else {
-      mensagem(`${d.nome} está bloqueada: ${pendencias(d)}. Para marcar mesmo assim, ${ATALHO_QUEBRA} ou botão direito → Quebrar pré-requisito.`);
+      mensagem(`${d.nome} está bloqueada: ${pendencias(d)}. Para marcar mesmo assim, ${TOQUE.matches ? 'toque longo' : ATALHO_QUEBRA + ' ou botão direito'} → Quebrar pré-requisito.`);
       const g = grupos.get(id);
       g.classList.remove('tremer');
       void g.getBoundingClientRect();
