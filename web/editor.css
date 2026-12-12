@@ -46,6 +46,7 @@ button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-
   outline-offset: 2px;
 }
 button.principal { background: var(--cor-acento); border-color: var(--cor-acento); color: var(--cor-sobre-acento); font-weight: 600; }
+button.principal:hover, a.botao.principal:hover { background: var(--cor-acento); color: var(--cor-sobre-acento); filter: brightness(1.08); }
 button.leve { color: var(--cor-texto-2); border-color: transparent; background: none; }
 button.leve:hover { color: var(--cor-texto); background: var(--cor-superficie-2); }
 button.icone { min-width: 30px; padding: 4px 6px; }

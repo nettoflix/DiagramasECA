@@ -614,7 +614,8 @@ dialog.importacao::backdrop { background: rgb(0 0 0 / 0.45); }
 .imp-acoes label { font-size: 13px; color: var(--suave); display: inline-flex; gap: 6px; align-items: center; }
 .imp-falta { color: var(--destaque); font-size: 13px; }
 .imp-acoes .imp-espaco { flex: 1; }
-.imp-acoes button[value="aplicar"] { border-color: var(--aberta); background: var(--aberta); color: #fff; font-weight: 700; }
+.imp-acoes button[value="aplicar"], .imp-acoes button[value="aplicar"]:hover { border-color: var(--cor-acento); background: var(--cor-acento); color: var(--cor-sobre-acento); font-weight: 700; }
+.imp-acoes button[value="aplicar"]:hover { filter: brightness(1.08); }
 .imp-acoes button:disabled { opacity: 0.5; cursor: not-allowed; }
 </style>
 </head>

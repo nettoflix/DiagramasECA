@@ -190,7 +190,7 @@ a.bt, a.bt-principal, a.bt-discreto { text-decoration: none; box-sizing: border-
 .bt { color: var(--cor-texto); background: var(--cor-superficie); border: 1px solid var(--cor-borda); }
 .bt:hover { background: var(--cor-superficie-2); border-color: var(--cor-texto-2); }
 .bt-principal { color: var(--cor-sobre-acento); background: var(--cor-acento); border: 1px solid var(--cor-acento); font-weight: 600; }
-.bt-principal:hover { filter: brightness(1.08); }
+.bt-principal:hover, button.bt-principal:hover, a.bt-principal:hover { color: var(--cor-sobre-acento); background: var(--cor-acento); filter: brightness(1.08); }
 .bt-discreto { color: var(--cor-texto-2); background: transparent; border: 1px solid transparent; }
 .bt-discreto:hover { color: var(--cor-texto); background: var(--cor-superficie-2); }
 .bt-icone { width: var(--controle); padding: 0; color: var(--cor-texto-2); background: transparent; border: 1px solid transparent; }
