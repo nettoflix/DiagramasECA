@@ -144,7 +144,7 @@ h2 { margin: 0 0 6px; font-size: 12px; font-weight: 600; color: var(--suave); te
 .sug { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; }
 .sug li { border-bottom: 1px solid var(--borda); }
 .sug li:last-child { border-bottom: 0; }
-.sug li { display: flex; align-items: center; gap: 4px; }
+.sug li { display: flex; align-items: center; gap: 4px; padding-block: 3px; }
 .sug .abre { flex: 1; min-width: 0; text-align: left; border: 0; background: none; border-radius: 0; padding: 6px 4px; display: grid; grid-template-columns: auto 1fr auto auto; gap: 1px 8px; align-items: center; min-height: 44px; font-size: 14px; }
 .sug .abre:hover { background: var(--vazio); }
 .sug .alerta { grid-row: 1 / 3; grid-column: 3; color: var(--erro); font-size: 15px; line-height: 1; }
@@ -301,7 +301,12 @@ details.mais > div { display: flex; flex-direction: column; gap: 7px; }
 }
 
 /* ---------- celular (até 640 px): abas embaixo, uma tela por aba, uma rolagem só ---------- */
-.painel-mais, .lugar-rest, .barra-cel, .abas-cel, .esc-motivo { display: none; }
+.painel-mais, .lugar-rest, .barra-cel, .abas-cel { display: none; }
+/* balão com o motivo do ⚠ (clique ou toque no sinal) */
+[data-motivo] { cursor: pointer; }
+.bolha { position: fixed; z-index: 20; max-width: min(300px, calc(100vw - 16px)); box-sizing: border-box; padding: 10px 12px;
+  background: var(--cor-superficie); color: var(--cor-texto); border: 1px solid var(--cor-perigo); border-radius: var(--raio-m);
+  box-shadow: var(--sombra-2); font-size: var(--fonte-2); line-height: var(--altura-2); }
 @media (max-width: 640px) {
   header { flex-wrap: nowrap; height: 56px; min-height: 0; padding: 0 var(--esp-2) 0 var(--esp-3); gap: var(--esp-1); }
   .titulo { flex: 1; min-width: 0; margin-left: calc(-1 * var(--esp-2)); }
@@ -354,16 +359,24 @@ details.mais > div { display: flex; flex-direction: column; gap: 7px; }
 
   /* semana compacta: as 6 colunas cabem na tela, só o código da matéria */
   .semana { grid-template-columns: 32px repeat(6, minmax(0, 1fr)); gap: 2px; touch-action: pan-y; }
-  .semana .hora { font-size: 10px; line-height: 32px; padding-right: 3px; }
+  .semana .hora { font-size: 10px; line-height: 36px; padding-right: 3px; }
   .semana .dia { font-size: var(--fonte-1); }
-  .cel { height: 32px; padding: 0 1px; display: flex; align-items: center; justify-content: center; text-align: center;
+  .cel { height: 36px; padding: 0 1px; display: flex; align-items: center; justify-content: center; text-align: center;
     font: 500 10px/1.1 var(--fonte-mono); letter-spacing: -0.03em; white-space: nowrap; cursor: pointer; }
   .cel .s, .cel .tirar { display: none !important; }
   .cel .parte { padding: 0 1px; display: flex; align-items: center; justify-content: center; }
   /* casa dividida: só os números do código (choque) ou o bimestre */
-  .cel .parte .b { font-size: 0; }
-  .cel .parte .b::after { content: attr(data-curto); font-size: 10px; }
+  .cel.dividida .parte .b { font-size: 0; }
+  .cel.dividida .parte .b::after { content: attr(data-curto); font-size: 10px; }
   .esc-cab .abrir { align-items: center; }
+  /* duas matérias em choque: risco na diagonal, a 1ª no canto de cima, a 2ª no de baixo */
+  .cel.lado.diag { display: block; padding: 0; }
+  .cel.lado.diag .parte { position: absolute; inset: 0; display: block; padding: 2px 4px; }
+  .cel.lado.diag .parte:first-child { clip-path: polygon(0 0, calc(100% - 2px) 0, 0 calc(100% - 2px)); }
+  .cel.lado.diag .parte:nth-child(2) { clip-path: polygon(100% 2px, 100% 100%, 2px 100%); }
+  .cel.lado.diag .parte:nth-child(2) .b { position: absolute; right: 4px; bottom: 2px; }
+  .cel.lado.diag .parte .b { overflow: visible; }
+  .cel.lado.diag .parte .b::after { font-size: 11px; }
   .rodape { font-size: var(--fonte-2); }
   .rodape .dir { margin-left: 0; width: 100%; flex-wrap: wrap; }
   .lista { font-size: var(--fonte-1); }
@@ -381,13 +394,14 @@ details.mais > div { display: flex; flex-direction: column; gap: 7px; }
   .esc-cab { min-height: 52px; }
   .esc-cab .leve, .obr { min-width: 44px; }
   .tu { grid-template-columns: 24px auto auto 1fr; padding: 10px 6px; font-size: var(--fonte-2); }
-  .sug .acao { min-height: 44px; }
+  .sug li { padding-block: 5px; }
+  .sug .acao { min-height: 38px; }
+  .sug .abre { min-height: 48px; }
   .opcao { padding: 12px; }
   .cartao { padding: 10px 12px; }
   .resultados li { min-height: 44px; align-items: center; }
-  /* o ⚠ não tem dica no toque: o motivo aparece escrito no cartão */
-  .esc-motivo { display: block; padding: 0 10px 8px; color: var(--erro); font-size: var(--fonte-1); }
-  .esc-alerta { cursor: default; }
+  /* o ⚠ não tem dica no toque: tocar nele abre o balão com o motivo */
+  .esc-alerta, .sug .alerta { display: inline-flex; align-items: center; justify-content: center; min-width: 36px; min-height: 36px; font-size: 17px; }
 
   /* janelas viram folhas que sobem de baixo */
   #ajuda, #janela-rest {
@@ -559,6 +573,7 @@ details.mais > div { display: flex; flex-direction: column; gap: 7px; }
 
 <!-- só no celular: setas das grades, logo acima das abas -->
 <div id="barra-cel" class="barra-cel"></div>
+<div id="bolha" class="bolha" role="status" hidden></div>
 <nav class="abas-cel" id="abas-cel" aria-label="Seções">
   <button type="button" data-aba-cel="materias" aria-pressed="false"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 5h12M4 10h12M4 15h8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>Matérias<span class="n" id="n-cel-materias"></span></button>
   <button type="button" data-aba-cel="grade" aria-pressed="false"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="3" y="4" width="14" height="13" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M3 8h14M7.7 8v9M12.3 8v9" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>Grade</button>
@@ -835,6 +850,36 @@ function desenhar() {
   $('n-cel-opcoes').textContent = plano().disciplinas.length && n ? n + (A.cortado ? '+' : '') : '';
 }
 
+// ---------- balão do ⚠: o motivo, ao clicar ou tocar no sinal ----------
+// Captura: o ⚠ das Disponíveis fica dentro do botão que abre a matéria, e o
+// toque no sinal não deve abrir a matéria.
+function fecharBolha() { $('bolha').hidden = true; }
+function abrirBolha(alvo) {
+  const b = $('bolha');
+  b.textContent = alvo.dataset.motivo;
+  b.hidden = false;
+  const r = alvo.getBoundingClientRect(), m = 8;
+  const w = b.offsetWidth, h = b.offsetHeight;
+  let top = r.bottom + 6;
+  if (top + h > innerHeight - m) top = r.top - h - 6;
+  b.style.left = Math.max(m, Math.min(r.left + r.width / 2 - w / 2, innerWidth - w - m)) + 'px';
+  b.style.top = Math.max(m, top) + 'px';
+}
+document.addEventListener('click', ev => {
+  const alvo = ev.target.closest && ev.target.closest('[data-motivo]');
+  if (!alvo) { fecharBolha(); return; }
+  ev.preventDefault();
+  ev.stopPropagation();
+  if (!$('bolha').hidden && $('bolha').textContent === alvo.dataset.motivo) fecharBolha();
+  else abrirBolha(alvo);
+}, true);
+document.addEventListener('keydown', ev => {
+  if (ev.key === 'Escape') fecharBolha();
+  const alvo = ev.target.closest && ev.target.closest('.esc-alerta[data-motivo]');
+  if (alvo && (ev.key === 'Enter' || ev.key === ' ')) { ev.preventDefault(); abrirBolha(alvo); }
+});
+document.addEventListener('scroll', fecharBolha, true);
+
 // ---------- celular: abas embaixo (Matérias, Grade, Opções, Mais) ----------
 // O semestre e os planos saem do cabeçalho para a aba Mais; as restrições vão
 // para o topo de Opções; as setas das grades, para a barra acima das abas.
@@ -1016,13 +1061,12 @@ function desenharEscolhidas() {
           onclick: () => { aberta ? abertas.delete(d.codigo) : abertas.add(d.codigo); salvar(); desenharEscolhidas(); } },
           el('span', { class: 'cod' }, d.codigo), el('span', { class: 'nome' }, d.nome), tagPos(d),
           el('span', { class: 'info' }, `${d.creditos} cr · ${marcadas}/${d.turmas.length} turmas`)),
-        motivo ? el('span', { class: 'esc-alerta', role: 'img', tabindex: '0', title: motivo, 'aria-label': motivo }, '⚠') : null,
+        motivo ? el('span', { class: 'esc-alerta', role: 'button', tabindex: '0', title: motivo, 'aria-label': 'Por que: ' + motivo, 'data-motivo': motivo }, '⚠') : null,
         el('button', { class: 'obr', 'aria-pressed': String(!!p.obrigatoria),
           title: p.obrigatoria ? 'Obrigatória: a grade só vale com ela. Clique para tornar opcional.' : 'Opcional: entra se couber. Clique para tornar obrigatória.',
           'aria-label': (p.obrigatoria ? 'Obrigatória: ' : 'Opcional: ') + d.codigo,
           onclick: () => { p.obrigatoria = !p.obrigatoria; delete p.opcional; recombinar(); } }),
-        el('button', { class: 'leve', title: 'Tirar da lista', 'aria-label': 'Tirar ' + d.codigo, onclick: () => remover(idx) }, '×')),
-      motivo ? el('div', { class: 'esc-motivo', 'aria-hidden': 'true' }, motivo) : null);
+        el('button', { class: 'leve', title: 'Tirar da lista', 'aria-label': 'Tirar ' + d.codigo, onclick: () => remover(idx) }, '×')));
     if (aberta) li.append(listaTurmas(p, d, naGrade));
     ul.append(li);
   });
@@ -1229,7 +1273,7 @@ function itemSugestao(d, sub, dica, ja, fora) {
       onclick: () => abrirDetalhe(d.codigo) },
       el('span', { class: 'cod' }, d.codigo), el('span', { class: 'nome' }, d.nome, tagPos(d)),
       el('span', { class: 'sub' }, sub || null),
-      aviso ? el('span', { class: 'alerta', role: 'img', 'aria-label': aviso }, '⚠') : null,
+      aviso ? el('span', { class: 'alerta', role: 'img', 'aria-label': aviso, 'data-motivo': aviso }, '⚠') : null,
       el('span', { class: 'seta', 'aria-hidden': 'true' }, '›')),
     el('button', { class: 'acao' + (ja ? ' ja' : '') + (ja && !naGrade ? ' nao-cabe' : ''), 'aria-pressed': String(!!ja),
       'aria-label': (ja ? 'Tirar ' : 'Adicionar ') + d.codigo, title: ja ? `Tirar ${d.codigo} da grade` : `Adicionar ${d.codigo} (qualquer horário)`,
@@ -1385,6 +1429,7 @@ function desenharSemana() {
         } else {
           // choque: lado a lado (as da combinação primeiro); bimestrais sem choque: 1º em cima, 2º embaixo
           cls.push('dividida', choca ? 'lado' : 'dupla');
+          if (choca && o.length === 2) cls.push('diag');   // celular: uma em cima, outra embaixo, na diagonal
           const partes = o.slice().sort(choca ? (x, y) => x.fora - y.fora : (x, y) => x.bim - y.bim);
           partes.forEach(a => {
             const cor = corPor[a.codigo];
