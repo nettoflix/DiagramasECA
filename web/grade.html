@@ -593,7 +593,7 @@ details.mais > div { display: flex; flex-direction: column; gap: 7px; }
     <div id="profs-corpo"></div>
   </section>
   <section id="jr-turmas" role="tabpanel" aria-labelledby="jr-aba-turmas" hidden>
-    <p class="expl">Marque os horários que você aceita em cada matéria: um só fixa a turma; dois ou mais deixam a grade escolher entre eles. Vale mesmo com as restrições desligadas.</p>
+    <p class="expl">Desmarque os horários que você não quer em cada matéria: deixar um só fixa a turma; deixar mais deixa a grade escolher entre eles. Vale mesmo com as restrições desligadas.</p>
     <div id="turmas-corpo"></div>
   </section>
   <div class="jr-rodape">
@@ -1289,13 +1289,15 @@ function desenharTurmasRest() {
     el('span', { class: 'suave' }, `${gs.length} ${gs.length === 1 ? 'opção' : 'opções'} de horário`)));
   const ul = el('ul', { role: 'tabpanel', 'aria-label': 'Horários de ' + d.codigo });
   gs.forEach((g, i) => {
-    const on = !qualquer && marcadoEm(p, g);
+    const on = qualquer || marcadoEm(p, g);   // qualquer horário = todos marcados
     const parcial = !qualquer && !on && g.turmas.some(t => p.turmas.includes(t.codigo));
     const cb = el('input', { type: 'checkbox', checked: on, 'aria-label': `Aceitar a opção ${i + 1} de ${d.codigo}` });
     cb.indeterminate = parcial;
     cb.addEventListener('change', () => {
       const cods = g.turmas.map(t => t.codigo);
-      const cur = qualquer ? [] : p.turmas.filter(x => !cods.includes(x));
+      const cur = (qualquer ? d.turmas.map(t => t.codigo) : p.turmas).filter(x => !cods.includes(x));
+      // desmarcar o único que sobrou deixaria a matéria sem turma: não deixa
+      if (!cb.checked && !cur.length) { cb.checked = true; return; }
       usarTurmas(d.codigo, cb.checked ? cur.concat(cods) : cur);
     });
     // problema (não passa nas restrições ou choca): só o ícone; o motivo abre ao clicar nele
