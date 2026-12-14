@@ -1,0 +1,117 @@
+# Matemática - Licenciatura [campus Blumenau] (curso 756), currículo 20231
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=756
+#   (texto em files/ufsc/fontes/756_20231.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 756
+# curriculo: 20231
+# habilitacao: Licenciatura em Matemática
+# situacao: automatico
+# ch_obrigatoria_pdf: 3870
+# ch_obrigatoria_grade: 3726
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - 1 obrigatória(s) fora das fases (títulos: de Extensão III - Cursos). (Redação retificada pela Portaria nº 152/2025/PROGRAD)); ficaram na fase 9
+
+[Fase 1]
+CEE4001 | Introdução à Educação Matemática (PCC 18h-a)  | ha: 72
+MAT4101 | Elementos de Aritmética e Álgebra (PCC 36h-a) | ha: 108
+MAT4111 | Geometria Plana (PCC 18h-a)                   | ha: 108
+MAT4121 | Fundamentos de Matemática                     | ha: 72
+
+[Fase 2]
+CEE4002 | Metodologia do Ensino da Matemática (PPC 18h-a) | ha: 72 | pre: CEE4001
+CEE7307 | Organização e Gestão Escolar (PCC 18h-a)        | ha: 72
+MAT4201 | Introdução ao Cálculo (PCC 36h-a)               | ha: 108 | pre: MAT4101
+MAT4211 | Construções Geométricas (PCC 36h-a)             | ha: 72 | pre: MAT4111
+MAT4231 | Análise Combinatória (PCC 18h-a)                | ha: 72
+
+[Fase 3]
+CEE7207 | Fundamentos Histórico-Filosóficos da Educação (PCC 18h-a)                      | ha: 72
+CEE7208 | Psicologia Educacional: Desenvolvimento e Aprendizagem (PCC 18h-a e EXT 18h-a) | ha: 72
+MAT4301 | Cálculo I (PCC 18h-a)                                                          | ha: 72 | pre: MAT4201
+MAT4311 | Geometria Espacial (PCC 18h-a)                                                 | ha: 72 | pre: MAT4211
+MAT4331 | Probabilidade e Estatística (PCC 18h-a)                                        | ha: 72 | pre: MAT4231
+
+[Fase 4]
+CEE4004 | Tecnologias no Ensino de Matemática (PCC 54h-a) | ha: 72 | pre: CEE4002
+CEE7506 | Educação Inclusiva (PCC 18h-a/EXT 18h-a)        | ha: 72
+MAT4401 | Cálculo II                                      | ha: 108 | pre: MAT4301
+MAT4441 | Geometria Analítica (PCC 36h-a)                 | ha: 108
+
+[Fase 5]
+CEE4005 | Laboratório de Ensino de Matemática | ha: 72 | pre: CEE4004
+CEE7106 | Didática (PCC 18h-a)                | ha: 72
+CEE7924 | Libras (PCC 36h-a)                  | ha: 72
+MAT4501 | Cálculo III                         | ha: 72 | pre: MAT4401
+MAT4541 | Álgebra Linear I (PCC 18h-a)        | ha: 72 | pre: MAT4441
+
+[Fase 6]
+CEE4006 | Estágio Supervisionado I                       | ha: 162 | pre: CEE4005, CEE7106, MAT4201, MAT4311, MAT4331, MAT4441
+MAT4601 | Introdução às Equações Diferenciais Ordinárias | ha: 72 | pre: MAT4401, MAT4541
+MAT4621 | Álgebra I (PCC 18h-a)                          | ha: 72 | pre: MAT4101, MAT4121
+MAT4641 | Álgebra Linear II                              | ha: 72 | pre: MAT4541
+MAT4642 | Introdução à Matemática Computacional          | ha: 72 | pre: MAT4541
+
+[Fase 7]
+CEE4007 | Estágio Supervisionado II                                          | ha: 162 | pre: CEE4006
+CEE7900 | Educação, Direitos Humanos e Diversidade Sociocultural (EXT 18h-a) | ha: 36
+MAT4701 | Análise na Reta                                                    | ha: 108 | pre: MAT4401
+MAT4721 | Álgebra II                                                         | ha: 72 | pre: MAT4621
+MAT4741 | Métodos Numéricos                                                  | ha: 72 | pre: MAT4401, MAT4642
+MAT4791 | Trabalho de Conclusão de Curso I                                   | ha: 108 | preCH: 2070
+
+[Fase 8]
+CEE4008 | Estágio Supervisionado III         | ha: 162 | pre: CEE4007
+CEE4010 | História e Filosofia da Matemática | ha: 72 | pre: MAT4401, MAT4541
+CEE6106 | Física I                           | ha: 72 | pre: MAT4301
+MAT4891 | Trabalho de Conclusão II           | ha: 216 | pre: MAT4791 | preCH: 2070
+
+[Fase 9]
+MAT8305 | Ações de Extensão (EXT 360h-a) | ha: 360
+OPT        | Optativas | ha: 144 | optativa
+
+[Optativas Profissionalizantes]
+CEE4020 | Educação Estatística e em Ciência de Dados                  | ha: 72
+CEE4021 | Fundamentos Filosóficos da Educação Matemática e Científica | ha: 72
+CEE7206 | Pesquisa em Educação Matemática                             | ha: 72
+MAT4001 | Tópicos em Análise na Reta                                  | ha: 72
+MAT4002 | Introdução à Teoria dos Números                             | ha: 72
+MAT4003 | Funções de Variáveis Complexas                              | ha: 72
+MAT4004 | Teoria dos Jogos                                            | ha: 72
+MAT4005 | Introdução à Análise Funcional                              | ha: 72
+MAT4011 | Espaços Métricos                                            | ha: 72
+MAT4012 | Introdução às Geometrias não-Euclidianas                    | ha: 72
+MAT4021 | Álgebra III                                                 | ha: 72
+MAT4022 | Teoria de Galois                                            | ha: 72
+MAT4041 | Álgebra Linear Aplicada                                     | ha: 72
+MAT4051 | Resolução de Problemas                                      | ha: 72
+
+[Equivalências]
+CEE4499 = CEE4004
+CEE4699 = CEE4005
+CEE4790 = CEE4010
+CEE7105 = CEE4002
+CEE7191 = CEE7207
+CEE7192 = CEE7208
+CEE7194 = CEE7506
+CEE7195 = CEE6106
+CEE7196 = CEE7307
+MAT1101 = MAT4101
+MAT1111 = MAT4111
+MAT1121 = MAT4121
+MAT1201 = MAT4201
+MAT1301 = MAT4301
+MAT1331 = MAT4441
+MAT1431 = MAT4541
+MAT1441 = MAT4231
+MAT1531 = MAT4641
+MAT1541 = MAT4331
+MAT1601 = MAT4501
+MAT1602 = MAT4601
+MAT1621 = MAT4621
+MAT1721 = MAT4721
+MAT1911 = MAT4012

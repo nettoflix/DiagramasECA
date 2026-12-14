@@ -63,6 +63,57 @@ h1 {
 .escolha select:hover { background: var(--cor-superficie-2); }
 .escolha select:focus-visible { outline: 2px solid var(--cor-foco); outline-offset: 2px; }
 .lateral .escolha, .lateral .escolha select, .menu-curso .escolha, .menu-curso .escolha select { width: 100%; }
+/* seletor de currículo com busca */
+.curso-escolha { position: relative; display: flex; flex-direction: column; align-items: stretch; }
+.curso-bt {
+  display: flex; align-items: center; gap: var(--esp-2); width: 100%; min-width: 0; height: var(--controle);
+  padding: 0 var(--esp-2); box-sizing: border-box; cursor: pointer; text-align: left;
+  font: 500 var(--fonte-2)/var(--altura-2) var(--fonte-ui); color: var(--cor-texto);
+  background: var(--cor-superficie); border: 1px solid var(--cor-borda); border-radius: var(--raio-m);
+}
+.curso-bt:hover, .curso-bt[aria-expanded="true"] { background: var(--cor-superficie-2); }
+.curso-bt:focus-visible { outline: 2px solid var(--cor-foco); outline-offset: 2px; }
+.curso-bt-nome { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.curso-bt svg { flex: none; color: var(--cor-texto-2); }
+.curso-pop {
+  position: absolute; top: calc(100% + 6px); left: 0; z-index: 40;
+  width: min(380px, calc(100vw - 24px)); box-sizing: border-box; padding: var(--esp-1);
+  display: flex; flex-direction: column;
+  background: var(--cor-superficie); border: 1px solid var(--cor-divisor);
+  border-radius: var(--raio-g); box-shadow: var(--sombra-1);
+}
+.curso-busca {
+  display: flex; align-items: center; gap: var(--esp-2); height: var(--controle); padding: 0 var(--esp-2);
+  margin-bottom: var(--esp-1); color: var(--cor-texto-2);
+  background: var(--cor-campo); border: 1px solid var(--cor-borda); border-radius: var(--raio-m);
+}
+.curso-busca:focus-within { outline: 2px solid var(--cor-foco); outline-offset: 1px; }
+.curso-busca input {
+  flex: 1; min-width: 0; height: 100%; padding: 0; border: 0; outline: 0; background: transparent;
+  font: 400 var(--fonte-2)/var(--altura-2) var(--fonte-ui); color: var(--cor-texto);
+}
+.curso-busca input::-webkit-search-cancel-button { cursor: pointer; }
+.curso-lista { list-style: none; margin: 0; padding: 0; max-height: min(420px, 60vh); overflow-y: auto; overscroll-behavior: contain; }
+.curso-grupo {
+  position: sticky; top: 0; padding: var(--esp-2) var(--esp-2) var(--esp-1);
+  font: 600 var(--fonte-1)/var(--altura-1) var(--fonte-ui); color: var(--cor-texto-2);
+  text-transform: uppercase; letter-spacing: 0.04em; background: var(--cor-superficie);
+}
+.curso-item {
+  display: flex; align-items: center; gap: var(--esp-2); min-height: var(--controle); padding: 2px var(--esp-2);
+  font-size: var(--fonte-2); line-height: var(--altura-2); color: var(--cor-texto);
+  border-radius: var(--raio-p); cursor: pointer;
+}
+.curso-item .marca { width: 14px; flex: none; color: var(--cor-acento); visibility: hidden; }
+.curso-item[aria-selected="true"] .marca { visibility: visible; }
+.curso-item.ativo { background: var(--cor-superficie-2); }
+.curso-item.extra { color: var(--cor-texto-2); }
+.janela-curso { width: min(440px, calc(100vw - 24px)); box-sizing: border-box; }
+.janela-curso .curso-pop { position: static; width: 100%; padding: 0; border: 0; box-shadow: none; background: none; }
+.janela-curso .curso-grupo { background: var(--cor-superficie); }
+.janela-curso .curso-lista { max-height: min(400px, 55vh); }
+.janela-curso .janela-acoes { margin-top: var(--esp-3); }
+.curso-vazio { padding: var(--esp-3) var(--esp-2); color: var(--cor-texto-2); font-size: var(--fonte-2); }
 .sec-curso { padding-top: var(--esp-4); }
 .menu-curso { display: none; flex-direction: column; gap: var(--esp-2); padding: 0 var(--esp-2) var(--esp-3); margin-bottom: var(--esp-1); border-bottom: 1px solid var(--cor-divisor); }
 .menu-titulo { font: 600 var(--fonte-1)/var(--altura-1) var(--fonte-ui); color: var(--cor-texto-2); text-transform: uppercase; letter-spacing: 0.06em; }
@@ -460,7 +511,12 @@ button.ativa { border-color: var(--cor-acento); color: var(--cor-acento); box-sh
   .topo { height: 56px; padding: 0 var(--esp-2) 0 var(--esp-3); gap: var(--esp-2); }
   #lateral-alternar, .so-largo { display: none; }
   .menu-curso { display: flex; }
-  .menu-curso .escolha select { height: 44px; font-size: var(--fonte-3); }
+  .menu-curso .curso-bt { height: 44px; font-size: var(--fonte-3); }
+  .menu-curso .curso-pop { position: static; width: 100%; margin-top: var(--esp-2); padding: 0; border: 0; box-shadow: none; }
+  .menu-curso .curso-busca { height: 44px; }
+  .menu-curso .curso-busca input, .menu-curso .curso-item { font-size: var(--fonte-3); }
+  .menu-curso .curso-item { min-height: 44px; }
+  .menu-curso .curso-lista { max-height: 50vh; }
   .resumo-topo { display: inline-flex; }
   .resumo-topo .trilho { display: none; }
   .area .enfases { width: 100%; border-left: 0; }
@@ -714,6 +770,9 @@ dialog.importacao::backdrop { background: rgb(0 0 0 / 0.45); }
       <button class="menu-item" type="button" role="menuitemradio" data-tema-valor="papel"><span class="marca">✓</span>Papel</button>
     </div>
   </div>
+  <button id="relato-abrir" class="bt-icone" type="button" aria-label="Reportar problema" title="Reportar problema">
+    <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M5 17.5V3.5 M5 4h9.5l-2 3.25 2 3.25H5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
   <button id="ajuda-abrir" class="bt-icone" type="button" aria-label="Ajuda e atalhos" title="Ajuda e atalhos">
     <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><circle cx="10" cy="10" r="7.25" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 8a2 2 0 1 1 2.9 1.8c-.5.3-.9.7-.9 1.3v.4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="10" cy="14" r=".9" fill="currentColor"/></svg>
   </button>
@@ -724,9 +783,22 @@ dialog.importacao::backdrop { background: rgb(0 0 0 / 0.45); }
   <section class="sec sec-curso" data-sec="curso" aria-labelledby="sec-curso">
     <h2 id="sec-curso">Curso</h2>
     <!-- a lista de currículos fica aqui no computador e vai para o menu Mais no celular -->
-    <label class="escolha" id="escolha-curso"><span class="rotulo">Currículo</span>
-      <select id="curriculo"></select>
-    </label>
+    <div class="escolha curso-escolha" id="escolha-curso">
+      <!-- o select guarda a escolha (o resto da página lê e muda ele); quem aparece é o botão com busca -->
+      <select id="curriculo" hidden tabindex="-1" aria-hidden="true"></select>
+      <button class="curso-bt" id="curso-bt" type="button" aria-haspopup="listbox" aria-expanded="false" aria-controls="curso-pop" aria-label="Currículo">
+        <span class="curso-bt-nome" id="curso-bt-nome"></span>
+        <svg viewBox="0 0 20 20" width="14" height="14" aria-hidden="true"><path d="m5 8 5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      <div class="curso-pop" id="curso-pop" hidden>
+        <div class="curso-busca">
+          <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.25" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m12.5 12.5 4.5 4.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          <input id="curso-busca" type="search" placeholder="Buscar curso" aria-label="Buscar curso" autocomplete="off" spellcheck="false"
+                 role="combobox" aria-controls="curso-lista" aria-expanded="true" aria-autocomplete="list">
+        </div>
+        <ul class="curso-lista" id="curso-lista" role="listbox" aria-label="Currículos"></ul>
+      </div>
+    </div>
   </section>
   <section class="sec" data-sec="progresso" aria-labelledby="sec-progresso">
     <h2 id="sec-progresso">Progresso</h2>
@@ -907,6 +979,53 @@ dialog.importacao::backdrop { background: rgb(0 0 0 / 0.45); }
     <dt>Várias fases</dt><dd><kbd>Shift</kbd>+clique nas fases</dd>
   </dl>
   <form method="dialog"><button class="bt" value="ok">Fechar</button></form>
+</dialog>
+
+<dialog class="janela janela-curso" id="primeira" aria-labelledby="primeira-titulo">
+  <h2 id="primeira-titulo">Qual é o seu curso?</h2>
+  <div id="primeira-lista"></div>
+  <form method="dialog" class="janela-acoes"><button class="bt-discreto" value="depois" type="submit">Agora não</button></form>
+</dialog>
+
+<dialog class="janela" id="aviso-auto" aria-labelledby="aviso-auto-titulo">
+  <h2 id="aviso-auto-titulo">Atenção</h2>
+  <p>Este currículo veio direto do CAGR e pode ter pré-requisito, fase ou carga horária fora do lugar.</p>
+  <p>Achou algo estranho? Reportando você ajuda toda a comunidade da UFSC a se organizar 🙂</p>
+  <form method="dialog" class="janela-acoes">
+    <button class="bt" value="reportar" type="submit">Reportar problema</button>
+    <button class="bt-principal" value="ok" type="submit" autofocus>Entendi</button>
+  </form>
+</dialog>
+
+<dialog class="janela" id="relato" aria-labelledby="relato-titulo">
+  <form method="dialog" id="relato-form">
+    <h2 id="relato-titulo">Reportar problema</h2>
+    <p class="janela-sub" id="relato-curriculo"></p>
+    <label class="campo">Tipo
+      <select id="relato-tipo">
+        <option>Pré-requisito errado</option>
+        <option>Disciplina faltando ou sobrando</option>
+        <option>Fase ou carga horária errada</option>
+        <option>Erro no site</option>
+        <option>Outro</option>
+      </select>
+    </label>
+    <label class="campo">Disciplina
+      <input id="relato-disciplina" class="mono" list="relato-codigos" placeholder="ex.: DAS5334" autocomplete="off" spellcheck="false">
+      <datalist id="relato-codigos"></datalist>
+    </label>
+    <label class="campo">O que está errado
+      <textarea id="relato-descricao" required placeholder="ex.: no CAGR, DAS5214 exige só DAS5210"></textarea>
+    </label>
+    <!-- armadilha contra robôs: ninguém vê nem marca -->
+    <input type="checkbox" id="relato-robo" tabindex="-1" autocomplete="off" hidden>
+    <p class="janela-nota" id="relato-status" role="status">Cada relato ajuda toda a comunidade da UFSC a se organizar 🙂</p>
+    <div class="janela-acoes">
+      <button class="bt-discreto" value="cancelar" type="submit" formnovalidate>Cancelar</button>
+      <a class="bt" id="relato-github" href="#" target="_blank" rel="noopener">Abrir issue</a>
+      <button class="bt-principal" id="relato-enviar" type="button">Enviar</button>
+    </div>
+  </form>
 </dialog>
 
 <dialog class="importacao" id="imp" aria-labelledby="imp-titulo">
@@ -2815,6 +2934,133 @@ function iniciar(DADOS, extra) {
     gravar(CHAVE_SELECAO, escolha.value);
     location.reload();
   });
+
+  // ---------- seletor de currículo com busca (mostra o select acima) ----------
+  {
+    const bt = document.getElementById('curso-bt');
+    const pop = document.getElementById('curso-pop');
+    const busca = document.getElementById('curso-busca');
+    const ul = document.getElementById('curso-lista');
+    const sem = t => t.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+    // os da lista de files/curriculos/ (sem grupo) entram em Florianópolis ou nos antigos, pelo ano do nome
+    const ORDEM = ['Florianópolis', 'Araranguá', 'Blumenau', 'Curitibanos', 'Joinville', 'EaD', 'Currículos antigos'];
+    const grupoDe = c => {
+      if (c.grupo && c.grupo !== 'Revisados') return c.grupo;
+      const ano = /\((\d{4})/.exec(c.nome);
+      return ano && +ano[1] < 2015 ? 'Currículos antigos' : 'Florianópolis';
+    };
+    const posGrupo = g => (ORDEM.includes(g) ? ORDEM.indexOf(g) : ORDEM.length);
+    const opcoes = [...escolha.options].map(o => {
+      const c = extra.lista.find(x => 'lista:' + x.arquivo === o.value);
+      const grupo = c ? grupoDe(c) : '';
+      return { valor: o.value, nome: o.text, grupo,
+               chave: sem(o.text + ' ' + grupo + ' ' + (c ? c.arquivo.replace(/_/g, ' ') : '')) };
+    }).sort((a, b) => (!a.grupo - !b.grupo) || (posGrupo(a.grupo) - posGrupo(b.grupo))
+                      || sem(a.nome).localeCompare(sem(b.nome)));
+    document.getElementById('curso-bt-nome').textContent = escolha.selectedOptions[0] ? escolha.selectedOptions[0].text : '';
+    bt.title = document.getElementById('curso-bt-nome').textContent;
+    let visiveis = [], ativo = -1;
+
+    function desenhar() {
+      const termos = sem(busca.value).split(/\s+/).filter(Boolean);
+      visiveis = opcoes.filter(o => !o.grupo || termos.every(t => o.chave.includes(t)));
+      if (termos.length) visiveis = visiveis.filter(o => o.grupo || o.valor === 'novo');
+      ul.replaceChildren();
+      let grupo = null;
+      visiveis.forEach((o, i) => {
+        if (o.grupo && o.grupo !== grupo) {
+          grupo = o.grupo;
+          ul.append(Object.assign(document.createElement('li'), { className: 'curso-grupo', textContent: grupo, role: 'presentation' }));
+        }
+        const li = document.createElement('li');
+        li.className = 'curso-item' + (o.grupo ? '' : ' extra');
+        li.id = 'curso-op-' + i;
+        li.setAttribute('role', 'option');
+        li.setAttribute('aria-selected', String(o.valor === escolha.value));
+        li.append(Object.assign(document.createElement('span'), { className: 'marca', textContent: '✓' }), o.nome);
+        li.addEventListener('click', () => escolher(o));
+        li.addEventListener('mousemove', () => marcar(i, false));
+        ul.append(li);
+      });
+      if (!visiveis.some(o => o.grupo))
+        ul.prepend(Object.assign(document.createElement('li'), { className: 'curso-vazio', textContent: 'Nenhum curso encontrado', role: 'presentation' }));
+      marcar(termos.length ? visiveis.findIndex(o => o.grupo) : visiveis.findIndex(o => o.valor === escolha.value), true);
+    }
+    function marcar(i, rolar) {
+      ul.querySelectorAll('.curso-item.ativo').forEach(li => li.classList.remove('ativo'));
+      ativo = i;
+      const li = i >= 0 && document.getElementById('curso-op-' + i);
+      if (!li) { busca.removeAttribute('aria-activedescendant'); return; }
+      li.classList.add('ativo');
+      busca.setAttribute('aria-activedescendant', li.id);
+      if (rolar) li.scrollIntoView({ block: 'nearest' });
+    }
+    function escolher(o) {
+      if (naJanela() && o.valor !== 'novo') gravar(CHAVE_SELECAO, o.valor);  // escolher o mesmo também vale
+      fechar(false);
+      if (o.valor === escolha.value) return;
+      escolha.value = o.valor;
+      escolha.dispatchEvent(new Event('change', { bubbles: true }));
+    }
+    const casa = pop.parentNode;
+    const dlgPrimeira = document.getElementById('primeira');
+    const naJanela = () => pop.parentNode !== casa;
+    function posicionar() {
+      // no computador a lista flutua sobre a página (o painel lateral corta o que passa dele);
+      // no celular ela fica dentro do menu (CSS de .menu-curso)
+      if (bt.closest('.menu-curso')) { pop.style.cssText = ''; ul.style.maxHeight = ''; return; }
+      const r = bt.getBoundingClientRect();
+      pop.style.cssText = `position: fixed; left: ${Math.max(8, r.left)}px; top: ${r.bottom + 6}px;`;
+      ul.style.maxHeight = Math.max(160, innerHeight - r.bottom - 80) + 'px';
+    }
+    function abrir() {
+      posicionar();
+      pop.hidden = false;
+      bt.setAttribute('aria-expanded', 'true');
+      busca.value = '';
+      desenhar();
+      busca.focus();
+    }
+    function fechar(focar) {
+      if (naJanela()) { dlgPrimeira.close('depois'); return; }
+      if (pop.hidden) return;
+      pop.hidden = true;
+      bt.setAttribute('aria-expanded', 'false');
+      if (focar) bt.focus();
+    }
+    bt.addEventListener('click', () => (pop.hidden ? abrir() : fechar(true)));
+    busca.addEventListener('input', desenhar);
+    busca.addEventListener('keydown', ev => {
+      const passo = { ArrowDown: 1, ArrowUp: -1 }[ev.key];
+      if (passo) {
+        ev.preventDefault();
+        if (!visiveis.length) return;
+        marcar((ativo + passo + visiveis.length) % visiveis.length, true);
+      } else if (ev.key === 'Enter') {
+        ev.preventDefault();
+        if (visiveis[ativo]) escolher(visiveis[ativo]);
+      } else if (ev.key === 'Escape') {
+        ev.preventDefault();
+        ev.stopPropagation();
+        fechar(true);
+      }
+    });
+    addEventListener('resize', () => { if (!naJanela()) fechar(false); });
+
+    // primeira visita (nada salvo): a mesma lista, dentro da janela "Qual é o seu curso?"
+    if (extra.primeiraVisita) {
+      document.getElementById('primeira-lista').append(pop);
+      pop.style.cssText = '';
+      ul.style.maxHeight = '';
+      pop.hidden = false;
+      busca.value = '';
+      desenhar();
+      dlgPrimeira.addEventListener('close', () => { casa.append(pop); pop.hidden = true; }, { once: true });
+      dlgPrimeira.showModal();
+      busca.focus();
+    }
+    document.addEventListener('pointerdown', ev => { if (!pop.hidden && !pop.contains(ev.target) && !bt.contains(ev.target)) fechar(false); });
+  }
   document.title = `Fluxograma · ${extra.rotulo}`;
   if (extra.carregado) {
     const aviso = document.getElementById('aviso-curriculo');
@@ -2822,6 +3068,88 @@ function iniciar(DADOS, extra) {
     aviso.title = 'Dados lidos do arquivo carregado (ou montado no editor), guardado só neste navegador.';
   }
   if (extra.aviso) mensagem(extra.aviso);
+
+  // ---------- reportar problema (Web3Forms, sem login; ou issue no GitHub) ----------
+  {
+    const ISSUES = 'https://github.com/nettoflix/DiagramasECA/issues/new';
+    // chave pública do Web3Forms (web3forms.com): só serve para mandar mensagens ao e-mail da equipe
+    const WEB3FORMS = '09c5005d-512e-4e4f-a570-8401baca5dea';
+    const NOTA = 'Cada relato ajuda toda a comunidade da UFSC a se organizar 🙂';
+    const dlg = document.getElementById('relato');
+    const elTipo = document.getElementById('relato-tipo');
+    const elDisc = document.getElementById('relato-disciplina');
+    const elDesc = document.getElementById('relato-descricao');
+    const btGithub = document.getElementById('relato-github');
+    const btEnviar = document.getElementById('relato-enviar');
+    const elStatus = document.getElementById('relato-status');
+    document.getElementById('relato-curriculo').textContent = extra.rotulo;
+    document.getElementById('relato-codigos').replaceChildren(...DADOS.disciplinas.filter(d => d.codigo)
+      .map(d => Object.assign(document.createElement('option'), { value: d.codigo, label: d.nome })));
+    const relato = () => {
+      const disc = elDisc.value.trim().toUpperCase();
+      return {
+        disc, titulo: `${elTipo.value}${disc ? ' · ' + disc : ''} · ${extra.rotulo}`,
+        contexto: [`Arquivo: ${extra.nomeArquivo}`, `Página: ${location.href}`,
+          `Tela: ${innerWidth}×${innerHeight}`, `Navegador: ${navigator.userAgent}`].join('\n'),
+      };
+    };
+    const montar = () => {
+      const r = relato();
+      btGithub.href = ISSUES + '?' + new URLSearchParams({ template: 'problema.yml', title: 'Problema: ' + r.titulo,
+        curso: extra.rotulo, disciplina: r.disc, descricao: elDesc.value.trim(), contexto: r.contexto });
+    };
+    const status = (texto, erro) => { elStatus.textContent = texto; elStatus.classList.toggle('erro', !!erro); };
+    const limpar = () => { elDesc.value = ''; elDisc.value = ''; status(NOTA); };
+    [elTipo, elDisc, elDesc].forEach(el => el.addEventListener('input', montar));
+    btGithub.addEventListener('click', ev => {
+      if (!elDesc.value.trim()) { ev.preventDefault(); elDesc.reportValidity(); return; }
+      montar();
+      setTimeout(() => { dlg.close(); limpar(); }, 0);
+    });
+    btEnviar.addEventListener('click', async () => {
+      if (!elDesc.value.trim()) { elDesc.reportValidity(); return; }
+      const r = relato();
+      btEnviar.disabled = true;
+      btEnviar.textContent = 'Enviando…';
+      try {
+        const resp = await fetch('https://api.web3forms.com/submit', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+          body: JSON.stringify({
+            access_key: WEB3FORMS, subject: 'Fluxograma: ' + r.titulo, from_name: 'Fluxograma',
+            botcheck: document.getElementById('relato-robo').checked,
+            'Tipo': elTipo.value, 'Currículo': extra.rotulo, 'Disciplina': r.disc || '—',
+            'O que está errado': elDesc.value.trim(), 'Detalhes': r.contexto,
+          }),
+        });
+        const res = await resp.json().catch(() => ({}));
+        if (!resp.ok || !res.success) throw new Error(res.message || 'HTTP ' + resp.status);
+        status('Enviado, obrigado 🙂');
+        elDesc.value = ''; elDisc.value = '';
+        setTimeout(() => { if (dlg.open) dlg.close(); status(NOTA); }, 1600);
+      } catch (e) {
+        status('Não deu para enviar. Confira a internet e tente de novo.', true);
+      } finally {
+        btEnviar.disabled = false;
+        btEnviar.textContent = 'Enviar';
+      }
+    });
+    const abrirRelato = () => { montar(); status(NOTA); dlg.showModal(); elDesc.focus(); };
+    document.getElementById('relato-abrir').addEventListener('click', abrirRelato);
+
+    // aviso, uma vez por currículo, para os que ninguém revisou ("# situacao: automatico")
+    const CHAVE_AVISO = 'fluxograma-eca:aviso-automatico:v1';
+    const vistos = lerChave(CHAVE_AVISO) || [];
+    if (/^#\s*situacao:\s*automatico\s*$/m.test(extra.texto || '') && !vistos.includes(extra.nomeArquivo)) {
+      const dlgAviso = document.getElementById('aviso-auto');
+      dlgAviso.addEventListener('close', () => {
+        gravar(CHAVE_AVISO, [...vistos, extra.nomeArquivo]);
+        if (dlgAviso.returnValue === 'reportar') abrirRelato();
+      }, { once: true });
+      dlgAviso.showModal();
+    }
+  }
+
   btCarregar.addEventListener('click', () => inArquivo.click());
   inArquivo.addEventListener('change', async () => {
     const arquivo = inArquivo.files[0];
@@ -2862,6 +3190,7 @@ function iniciar(DADOS, extra) {
 // Um disciplinas.txt carregado pelo botão ou montado no editor fica guardado
 // no navegador e aparece na lista como "Arquivo carregado".
 const PASTA = '../files/curriculos/';
+const PASTA_UFSC = '../files/ufsc/curriculos/';  // gerados por ferramentas/baixar_curriculos.py
 const ARQUIVO_PADRAO = 'engenharia_de_controle_e_automacao_20241.txt';  // sem lista: o equivalente a DADOS
 const CHAVE_CURRICULO = 'fluxograma-eca:curriculo:v1';                    // arquivo carregado: {nome, texto}
 const CHAVE_CURRICULO_DADOS = 'fluxograma-eca:curriculo-dados:v1';        // + ':<arquivo>' para os da lista
@@ -2874,10 +3203,10 @@ function lerChave(chave) {
 function gravar(chave, valor) {
   try { localStorage.setItem(chave, JSON.stringify(valor)); return true; } catch (e) { return false; }
 }
-function lerLista(texto) {
+function lerLista(texto, pasta, grupoPadrao) {
   return texto.split(/\r?\n/).map(l => l.trim()).filter(l => l && !l.startsWith('#')).map(l => {
-    const [arquivo, nome] = l.split('|').map(c => c.trim());
-    return { arquivo, nome: nome || arquivo.replace(/\.txt$/i, '') };
+    const [arquivo, nome, grupo] = l.split('|').map(c => c.trim());
+    return { arquivo, nome: nome || arquivo.replace(/\.txt$/i, ''), grupo: grupo || grupoPadrao, pasta };
   }).filter(c => /^[^/\\]+\.txt$/i.test(c.arquivo));
 }
 async function baixar(caminho) {
@@ -2890,7 +3219,12 @@ const essencia = texto => { const l = Curriculo.ler(texto); return JSON.stringif
 (async () => {
   let lista = null, aviso = null;
   try {
-    lista = lerLista(await baixar(PASTA + 'lista.txt'));
+    lista = lerLista(await baixar(PASTA + 'lista.txt'), PASTA, '');
+    // os gerados do CAGR (files/ufsc/), depois dos revisados; sem eles, a lista segue
+    try {
+      const nomes = new Set(lista.map(c => c.arquivo));
+      lista.push(...lerLista(await baixar('../files/ufsc/lista.txt'), PASTA_UFSC, 'Outros').filter(c => !nomes.has(c.arquivo)));
+    } catch (e) { /* sem a lista da UFSC: só os revisados */ }
     gravar(CHAVE_LISTA, lista);
   } catch (e) {
     lista = lerChave(CHAVE_LISTA);
@@ -2898,6 +3232,12 @@ const essencia = texto => { const l = Curriculo.ler(texto); return JSON.stringif
   if (!lista || !lista.length) lista = [{ arquivo: ARQUIVO_PADRAO, nome: 'Engenharia de Controle e Automação (2024)' }];
 
   const salvo = lerChave(CHAVE_CURRICULO);
+  // primeira visita: nem escolha nem progresso salvos (quem já usava o ECA 2024 tem progresso e não vê a janela)
+  let primeiraVisita = false;
+  try {
+    primeiraVisita = !localStorage.getItem(CHAVE_SELECAO) && !salvo
+      && !Object.keys(localStorage).some(k => /^fluxograma-eca:(concluidas|optativas|quebras|optativas-lista):/.test(k));
+  } catch (e) {}
   // quem já tinha um arquivo carregado antes da lista continua nele
   let escolha = lerChave(CHAVE_SELECAO) || (salvo ? 'carregado' : null);
   if (escolha === 'carregado' ? !salvo : !lista.some(c => 'lista:' + c.arquivo === escolha)) escolha = 'lista:' + lista[0].arquivo;
@@ -2909,7 +3249,7 @@ const essencia = texto => { const l = Curriculo.ler(texto); return JSON.stringif
   let texto = null;
   if (carregado) texto = salvo.texto;
   else {
-    try { texto = await baixar(PASTA + item.arquivo); }
+    try { texto = await baixar((item.pasta || PASTA) + item.arquivo); }
     catch (e) {
       texto = cache ? cache.texto : null;  // sem rede: a última versão vista
       if (!texto && item.arquivo !== ARQUIVO_PADRAO)
@@ -2943,6 +3283,7 @@ const essencia = texto => { const l = Curriculo.ler(texto); return JSON.stringif
   iniciar(dados, {
     escolha, carregado, lista, aviso, texto,
     rotulo: carregado ? salvo.nome : item.nome,
+    primeiraVisita,
     nomeArquivo: carregado ? salvo.nome : item.arquivo,
     salvoNome: salvo && salvo.nome,
     // o progresso é por currículo; o de DADOS mantém a chave original

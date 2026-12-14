@@ -1,0 +1,274 @@
+# Pedagogia (curso 308), currículo 20091
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=308
+#   (texto em files/ufsc/fontes/308_20091.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 308
+# curriculo: 20091
+# habilitacao: Licenciatura em Pedagogia
+# situacao: automatico
+# ch_obrigatoria_pdf: 4128
+# ch_obrigatoria_grade: 5778
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - 36 obrigatória(s) fora das fases (títulos: Portaria nº 225/PROGRAD/2022.); ficaram na fase 10
+#   - MEN2063: pré-requisito ilegível: (MEN2034 ou MEN5121 ou MEN5131 ou MEN5601 ou MEN5602 ou
+#   - MEN2081: pré-requisito ilegível: (MEN2021 eh MEN2034 eh MEN2042 eh MEN2043 eh MEN2044 eh MEN2045 eh MEN2052 eh MEN2053 eh MEN2054 eh MEN2056 eh MEN2061 eh MEN2063 eh MEN2064 eh MEN2065 eh MEN2072) ou (MEN7101 eh MEN7110 eh MEN7121 eh MEN7122 eh MEN7130 eh MEN7131 eh MEN7132 eh MEN7133 eh MEN7134 eh MEN7135 eh MEN7136 eh MEN7137 eh MEN7138 eh MEN7139) ou (MEN2061 eh MEN2063 eh MEN2064 eh MEN2065 eh MEN7101 eh MEN7110 eh MEN7121 eh MEN7130 eh MEN7131 eh MEN7133 eh
+
+[Fase 1]
+EED2011 | Introdução à Pedagogia (PCC 9h-a)                       | ha: 54
+EED2012 | Educação e Relações Étnico-raciais (PCC 9h-a)           | ha: 54
+EED2013 | Filosofia da Educação I                                 | ha: 72
+EED2014 | Educação e Sociedade I                                  | ha: 72
+EED2015 | Educação, Estado e Políticas Públicas                   | ha: 72
+EED2016 | Iniciação à Pesquisa e à Produção Acadêmica (PCC 16h-a) | ha: 72
+MEN2017 | História da Educação                                    | ha: 54
+
+[Fase 2]
+EED2022 | Organização da Educação Nacional (PCC 9h-a)                | ha: 54
+EED2023 | Filosofia da Educação II                                   | ha: 54 | pre: EED2013
+EED2024 | Educação e Sociedade II                                    | ha: 54 | pre: EED2014
+EED2026 | Trabalho e Educação (PCC 12h-a)                            | ha: 72
+EED2027 | História da Educação Brasileira                            | ha: 72 | pre: MEN2017
+MEN2021 | Educação e Infância I: Conceitos e Fundamentos (PCC 12h-a) | ha: 72
+PSI2025 | Psicologia, Educação e Docência (PCC 12h-a)                | ha: 72
+
+[Fase 3]
+EED2032 | Organização Escolar e Currículo (PCC 9h- a)                             | ha: 54
+EED2033 | Teorias da Educação                                                     | ha: 72
+EED2036 | Educacação Especial I: Políticas e Práticas Pedagógicas (PCC 9h-a)      | ha: 54 | pre: EED2015
+EED2037 | Pesquisa e Educação I (PCC 9h-a)                                        | ha: 54 | pre: EED2016
+MEN2031 | Educação e Infância II: escola, cultura e pesquisa (PCC 28h-a)          | ha: 72 | pre: MEN2021
+MEN2034 | Didática I : Fundamentos da Teoria Pedagógica para o Ensino (PCC 12h-a) | ha: 72
+MEN2035 | Aprendizagem e Desenvolvimento                                          | ha: 72 | pre: PSI2025
+
+[Fase 4]
+EED2046 | Educação Especial II: Conceitos, Concepcões e Sujeitos (PCC 12h-a)   | ha: 72 | pre: EED2036
+MEN2041 | Educação e Infância III: Fundamentos da Educação Infantil (PCC16h-a) | ha: 72 | pre: MEN2021, MEN2031
+MEN2042 | Fundamentos da Educação Matemática e Infância (PCC 16h-a)            | ha: 72 | pre: MEN2034
+MEN2043 | Fundamentos e Metodologia do Ensino de Ciências (PCC 23h-a)          | ha: 90 | pre: MEN2034
+MEN2044 | Linguagem Verbal e Criança                                           | ha: 72
+MEN2045 | Literatura e Ensino (PCC 12h-a)                                      | ha: 72
+
+[Fase 5]
+MEN2051 | Organização dos Processos Educativos na Educação Infantil I (PCC 12h-a) | ha: 72 | pre: MEN2021, MEN2031, MEN2041
+MEN2052 | Fundamentos e Metodologia do Ensino da Matemática (PCC 16h-a)           | ha: 72 | pre: MEN2034
+MEN2053 | Fundamentos e Metodologia do Ensino de História (PCC 23h-a)             | ha: 90 | pre: MEN2034
+MEN2054 | Alfabetização (PCC 12h-a)                                               | ha: 72 | pre: MEN2044
+MEN2055 | Educação de Jovens e adultos-EJA (PCC 16h-a)                            | ha: 72
+MEN2056 | Didática II: Organização do Trabalho Docente (PCC 12h-a)                | ha: 72 | pre: MEN2034
+
+[Fase 6]
+EED2066 | Pesquisa em Educação II (PCC 12h-a)                                             | ha: 72 | pre: EED2016, EED2037
+MEN2061 | Educação e Infância IV: conhecimento, jogo, brincadeira e linguagem (PCC 25h-a) | ha: 72 | pre: MEN2021, MEN2031, MEN2041
+MEN2062 | Organização dos Processos Educativos na Educação Infantil II (PCC 16h-a)        | ha: 72 | pre: MEN2041, MEN2051
+# pre (CAGR): (MEN2034 ou MEN5121 ou MEN5131 ou MEN5601 ou MEN5602 ou
+MEN2063 | Fundamentos e Medodologia do Ensino de Geografia (PCC 23h-a)                    | ha: 90
+MEN2064 | Língua Portuguesa e Ensino (PCC 16h-a)                                          | ha: 72
+MEN2065 | Arte, Imaginação e Educação (PCC 16h-a)                                         | ha: 72
+
+[Fase 7]
+MEN2071 | Educação e Infância V: Estágio em Educação Infantil | ha: 252 | pre: MEN2035, MEN2041, MEN2045, MEN2051, MEN2061, MEN2062
+MEN2072 | Infância e Educação Corporal (PCC 12h-a)            | ha: 72 | pre: MEN2034
+MEN2073 | Educação e Comunicação (PCC 16h-a)                  | ha: 72
+
+[Fase 8]
+EED2082 | Organização dos Processos Coletivos do Trabalho Escolar (PCC 12h-a) | ha: 72 | pre: EED2022, EED2032
+# pre (CAGR): (MEN2021 eh MEN2034 eh MEN2042 eh MEN2043 eh MEN2044 eh MEN2045 eh MEN2052 eh MEN2053 eh MEN2054 eh MEN2056 eh MEN2061 eh MEN2063 eh MEN2064 eh MEN2065 eh MEN2072) ou (MEN7101 eh MEN7110 eh MEN7121 eh MEN7122 eh MEN7130 eh MEN7131 eh MEN7132 eh MEN7133 eh MEN7134 eh MEN7135 eh MEN7136 eh MEN7137 eh MEN7138 eh MEN7139) ou (MEN2061 eh MEN2063 eh MEN2064 eh MEN2065 eh MEN7101 eh MEN7110 eh MEN7121 eh MEN7130 eh MEN7131 eh MEN7133 eh
+MEN2081 | Educação e Infância VI: Exercício da Docência nos anos iniciais.    | ha: 252
+
+[Fase 9]
+EED2091 | Trabalho de Conclusão de Curso                     | ha: 216 | pre: EED2066, MEN2071, MEN2081
+LSB7244 | Língua Brasileira de Sinais - Libras I (PCC 18h-a) | ha: 72
+
+[Fase 10]
+EED2083 | NADE- Metodologias de Pesquisa com                                                                                                                                                                                                                                                                                                            | ha: 54
+EED2084 | NADE- Práticas pedagógicas e relações étnico-raciais (PCC 12h-a)                                                                                                                                                                                                                                                                              | ha: 54
+EED2085 | NADE - Educação e Trabalho                                                                                                                                                                                                                                                                                                                    | ha: 54 | pre: EED2026
+EED2086 | NADE -Corpo e gênero na educação infantil                                                                                                                                                                                                                                                                                                     | ha: 54
+EED2341 | NADE- Práticas Pedagógicas para a Promoção da Igualdade Étnico-Racial (PCC 36h-a)                                                                                                                                                                                                                                                             | ha: 72 | pre: EED2033
+EED2342 | NADE - Alfabetização em perspectiva discursive (PCC 12h-a)                                                                                                                                                                                                                                                                                    | ha: 72
+EED7155 | NADE-Políticas Intern p/a Educ, Formação de Professores e Form. de Gestores                                                                                                                                                                                                                                                                   | ha: 54
+EED7156 | NADE - Educação Popular, Arte e Cidadania                                                                                                                                                                                                                                                                                                     | ha: 54
+EED7157 | NADE- Os Clássicos e a Educação                                                                                                                                                                                                                                                                                                               | ha: 54
+EED7158 | NADE- Alfabetização na Perspectiva do Letramento                                                                                                                                                                                                                                                                                              | ha: 54
+EED7159 | NADE - Pesquisa em Educação Especial no Brasil                                                                                                                                                                                                                                                                                                | ha: 54
+EED7170 | NADE -História da educação catarinense e sua relação com a formação de professores                                                                                                                                                                                                                                                            | ha: 72
+EED7171 | NADE-Modalidade Pesquisa (EED7171)                                                                                                                                                                                                                                                                                                            | ha: 54
+EED7172 | NADE - Modalidade Extensão NADE -Práticas Educativas e Relações Étnico-Raciais                                                                                                                                                                                                                                                                | ha: 54
+EED7173 | NADE -Práticas Educativas e Relações Étnico-Raciais                                                                                                                                                                                                                                                                                           | ha: 54
+EED7174 | NADE - Educação Integral                                                                                                                                                                                                                                                                                                                      | ha: 54
+EED7175 | NADE - A escola no cinema                                                                                                                                                                                                                                                                                                                     | ha: 72
+EED7176 | NADE - Educação em tempos de pandemia (PCC 12h-a)                                                                                                                                                                                                                                                                                             | ha: 72
+EED7257 | NADE - Os Clássicos e a Educação -Educação de Jovens e Adultos e Idosos: campo de                                                                                                                                                                                                                                                             | ha: 72
+MEN2084 | NADE - Educação de Jovens e Adultos (PCC 9h-a) -Apropriação de conceitos, recursos didáticos e metodologias de ensino das áreas das ciências da natureza voltadas à infância. Educação Ambiental e suas intersecções com o Ensino de Ciências e a infância. Desenvolvimento de atividades práticas de ensino de ciências voltadas à infância. | ha: 54
+MEN2085 | NADE - Ciências, Infância e Ensino (PCC 9h-a)                                                                                                                                                                                                                                                                                                 | ha: 54
+MEN7155 | Nade-Educação de Jovens e Adultos                                                                                                                                                                                                                                                                                                             | ha: 54
+MEN7156 | Nade-Práticas Educativas e Relações Étnico-Raciais                                                                                                                                                                                                                                                                                            | ha: 54
+MEN7157 | Nade-Yoga na Aprendizagem                                                                                                                                                                                                                                                                                                                     | ha: 54
+MEN7158 | Nade-Educação Patrimonial, Memória, Linguagens                                                                                                                                                                                                                                                                                                | ha: 54
+MEN7159 | Nade-Avaliação dos processos Educativos                                                                                                                                                                                                                                                                                                       | ha: 54
+MEN7170 | NADE-Narração de Histórias e Educação                                                                                                                                                                                                                                                                                                         | ha: 54
+MEN7171 | NADE - Produção de Linguagem Audiovisual, Digital e Hipermidiática na Educação                                                                                                                                                                                                                                                                | ha: 54
+MEN7172 | NADE - Cinema, Infância e Educação                                                                                                                                                                                                                                                                                                            | ha: 54
+MEN7173 | NADE - Alfabetização Cartográfica                                                                                                                                                                                                                                                                                                             | ha: 54
+MEN7174 | NADE-Modalidade Pesquisa (MEN7174)                                                                                                                                                                                                                                                                                                            | ha: 54
+MEN7175 | NADE-Modalidade Extensão                                                                                                                                                                                                                                                                                                                      | ha: 54
+MEN7176 | NADE - Arte e Criação de Materiais Pedagógicos na Educação Infantil                                                                                                                                                                                                                                                                           | ha: 54
+MEN7177 | NADE - Brinquedoteca e Espaços Lúdicos na Prática Pedagógica                                                                                                                                                                                                                                                                                  | ha: 54
+MEN7178 | NADE - Infância, Educaçao, Escola e Direitos da Criança                                                                                                                                                                                                                                                                                       | ha: 54
+MEN7181 | NADE - Produção da Linguagem Audiovisual, Digital e Hipermidiática na Educação                                                                                                                                                                                                                                                                | ha: 72
+
+[Optativas Profissionalizantes]
+ANT5309 | Antropologia Cultural B                                                                                                                                                                                                                                                                                                                                                                                                     | ha: 72
+EED2092 | Relações Raciais na Sociedade Brasileira (PCC 20h-a)                                                                                                                                                                                                                                                                                                                                                                        | ha: 72
+EED2093 | Financiamento da Educação (PCC 20h-a)                                                                                                                                                                                                                                                                                                                                                                                       | ha: 72
+EED2094 | Seminário de Aprofundamento em Política (pcc 12h-a)                                                                                                                                                                                                                                                                                                                                                                         | ha: 72
+EED2095 | Coordenação Pedagógica na Escola Pública (PCC 12h-a)                                                                                                                                                                                                                                                                                                                                                                        | ha: 72
+EED2096 | História de Instituições Escolares: Teoria e Metodologia de Pesquisa (PCC16h-a)                                                                                                                                                                                                                                                                                                                                             | ha: 72
+EED2097 | Escola e Pedagogia Socialista                                                                                                                                                                                                                                                                                                                                                                                               | ha: 72
+EED5110 | Capitalismo e Educação                                                                                                                                                                                                                                                                                                                                                                                                      | ha: 72
+EED5116 | Economia da Educação                                                                                                                                                                                                                                                                                                                                                                                                        | ha: 54
+EED5220 | Educação Popular                                                                                                                                                                                                                                                                                                                                                                                                            | ha: 72
+EED5221 | Estudos da Juventude Contemporânea                                                                                                                                                                                                                                                                                                                                                                                          | ha: 54
+EED5222 | Educação Biocêntrica                                                                                                                                                                                                                                                                                                                                                                                                        | ha: 72
+EED5224 | Percepção, Corpo e Cegueira                                                                                                                                                                                                                                                                                                                                                                                                 | ha: 72
+EED5225 | Dança no Espaço Escolar                                                                                                                                                                                                                                                                                                                                                                                                     | ha: 72
+EED5226 | Educação de Surdos                                                                                                                                                                                                                                                                                                                                                                                                          | ha: 72
+EED5227 | Corpo, Gênero e Sexualidade: Implicações p/Práticas Pedagógicas                                                                                                                                                                                                                                                                                                                                                             | ha: 72
+EED5228 | Educação e Movimentos Sociais                                                                                                                                                                                                                                                                                                                                                                                               | ha: 36
+EED5229 | Educação, Pobreza e Desigualdade                                                                                                                                                                                                                                                                                                                                                                                            | ha: 72
+EED5306 | Funda mentos de Língua de Sinais Brasileira II                                                                                                                                                                                                                                                                                                                                                                              | ha: 72
+EED5603 | Patologia da Linguagem                                                                                                                                                                                                                                                                                                                                                                                                      | ha: 54
+EED7145 | Educação do Campo                                                                                                                                                                                                                                                                                                                                                                                                           | ha: 72
+EED7146 | Infância e Violência                                                                                                                                                                                                                                                                                                                                                                                                        | ha: 72
+EED7147 | Educação e Movimentos Sociais                                                                                                                                                                                                                                                                                                                                                                                               | ha: 72
+EED7148 | Leituras histórico-filosóficas da educação no Brasil Colonial                                                                                                                                                                                                                                                                                                                                                               | ha: 72
+EED7149 | Educação Especial na Educação Básica                                                                                                                                                                                                                                                                                                                                                                                        | ha: 72
+LLV5622 | Aquisição e Desenvolvimento da Língua Infantil                                                                                                                                                                                                                                                                                                                                                                              | ha: 72
+MEN2091 | Gênero, Sexualidade e Educação (PCC12h- a) -Aspectos históricos e conceituais cinema/audiovisual, cultura e educação; fruição, análise e produção de filmes; escola, currículo e cinema; multiletramentos, literacia midiática e audiovisual; possibilidades didáticas do cinema na educação formal e informal.                                                                                                             | ha: 72
+MEN2092 | Cinema e Educação (PCC 12h-a)                                                                                                                                                                                                                                                                                                                                                                                               | ha: 72
+MEN2093 | Yoga na Aprendizagem I (PCC 12h-a) -Aprofundamentos teórico-práticos da implementação de exercícios de yoga, em sala de aula, como estímulo ao processo de ensino-aprendizagem. . Planejamento de aulas e avaliação. Aprofundamentos do Yoga na sua dimensão filosófica e prática.                                                                                                                                          | ha: 72
+MEN2094 | Yoga na Aprendizagem II (PCC 12h-a) -O desenvolvimento da linguagem do desenho na educação formal das crianças de 0 a 5 anos de idade. O desenho na arte: artistas, obras e conceitos. Investigações e criações                                                                                                                                                                                                             | ha: 72
+MEN2095 | Arte e Educação Infantil I: Desenho (PCC 18h-a) -O desenvolvimento da linguagem da escultura na educação formal das crianças de 0 a 5 anos de idade. Escultura: artistas, obras e conceitos. Investigações e criações poéticas na linguagem da escultura na formação do(a) pedagogo(a). A organização dos tempos, espaços e materialidades para a criação escultórica entre as crianças nos contextos de Educação Infantil. | ha: 36
+MEN2096 | Arte e Educação Infantil II: Escultura (PCC 18h-a) -Jogos, brinquedos, brincadeiras, imaginação. Brinquedoteca e espaços lúdicos e criativos. Práticas e mediações lúdico-educativas                                                                                                                                                                                                                                        | ha: 36
+MEN2097 | Brinquedoteca e Espaços Lúdicos na Prática Pedagógica (PCC 36h-a) -Encontros temáticos e discussões em torno de assuntos sobre educações, ciências, artes e culturas contemporâneas. Produção de conhecimento na universidade e divulgação científica. Desafios e exigências da educação atual.                                                                                                                             | ha: 72
+MEN2099 | Diálogos e Polêmicas Contemporâneas (PCC 36h-a)                                                                                                                                                                                                                                                                                                                                                                             | ha: 72
+MEN5102 | Ensino de Literatura Infantil nas Séries Iniciais                                                                                                                                                                                                                                                                                                                                                                           | ha: 36
+MEN5104 | Pedagogia Libertaria                                                                                                                                                                                                                                                                                                                                                                                                        | ha: 36
+MEN5105 | Tecnologia de Comunicação Digital e Transposições Didáticas                                                                                                                                                                                                                                                                                                                                                                 | ha: 72
+MEN5107 | Estudos-Educação dos Negros-Brasil                                                                                                                                                                                                                                                                                                                                                                                          | ha: 72
+MEN5108 | Danças Circulares Sagradas e Formação de Professores                                                                                                                                                                                                                                                                                                                                                                        | ha: 72
+MEN5141 | Tecnologia Educacional                                                                                                                                                                                                                                                                                                                                                                                                      | ha: 72
+MEN5910 | Educação à Distância                                                                                                                                                                                                                                                                                                                                                                                                        | ha: 72
+MEN5912 | Introdução à Pedagogia Freinet (PCC 36h- a)                                                                                                                                                                                                                                                                                                                                                                                 | ha: 72
+MEN5913 | Avaliação Educacional: Políticas e Práticas (PCC 27h-a)                                                                                                                                                                                                                                                                                                                                                                     | ha: 72
+MEN5914 | Vigotski, escola, arte e ensino na infância (PCC 27h-a)                                                                                                                                                                                                                                                                                                                                                                     | ha: 72
+AEC2001 | Atividades Técnico-Científicas ou Culturais: Ensino e Formação
+AEC2002 | Atividades Técnico- Científicas ou Culturais: Pesquisa
+AEC2003 | Atividades Técnico-Científicas ou Culturais: Extensão
+AEC2005 | Atividades Técnico-Científicas ou
+AEC2006 | Atividades Técnico-Científicas ou Culturais: Artísticas
+
+[Equivalências]
+AEC5102 = EED2011
+CSO1128 = EED2014
+CSO1134 = EED2024
+CSO5126 = EED2014
+CSO5128 = EED2014
+CSO5134 = EED2024
+EED1121 = EED2015
+EED1180 = EED2022
+EED1191 = EED2022
+EED1312 = EED2016
+EED5100 = EED2011
+EED5102 = EED2011
+EED5103 = EED2027
+EED5104 = EED2027
+EED5113 = EED2015
+EED5115 = EED2093
+EED5121 = EED2015
+EED5180 = EED2022
+EED5181 = EED2022
+EED5183 = EED2082
+EED5185 = EED2022
+EED5186 = EED2032
+EED5187 = EED2022
+EED5302 = EED2013
+EED5303 = EED2024
+EED5304 = EED2023
+EED5305 = EED2026
+EED5308 = EED2013
+EED5309 = EED2023
+EED5311 = EED2016
+EED5312 = EED2016
+EED5331 = EED2033
+EED7100 = EED2011
+EED7101 = EED2015
+EED7102 = EED2012
+EED7103 = EED2026
+EED7104 = EED2033
+EED7105 = EED2027
+EED7111 = EED2014
+EED7112 = EED2024
+EED7121 = EED2013
+EED7122 = EED2023
+EED7131 = EED2022
+EED7132 = EED2032
+EED7133 = EED2082
+EED7140 = EED2016
+EED7141 = EED2037
+EED7142 = EED2066
+EED7144 = EED2091
+EED7150 = EED2036
+EED7151 = EED2046
+EED8005 = EED2022
+EED8006 = EED2032
+EED8007 = EED2022
+FIL5301 = EED2013
+FIL5302 = EED2023
+FIL5307 = EED2023
+FIL5680 = EED2013
+HST1180 = MEN2017
+HST5180 = MEN2017
+LSB7904 = LSB7244
+MEN1393 = MEN2071
+MEN1394 = MEN2071
+MEN5106 = MEN2093
+MEN5112 = MEN2053
+MEN5115 = MEN2072
+MEN5116 = MEN2065
+MEN5118 = MEN2094
+MEN5121 = MEN2034
+MEN5122 = MEN2056
+MEN5325 = MEN2081
+MEN5392 = MEN2071
+MEN5394 = MEN2071
+MEN7101 = MEN2021
+MEN7104 = MEN2041
+MEN7107 = MEN2071
+MEN7108 = MEN2081
+MEN7111 = MEN2017
+MEN7112 = MEN2035
+MEN7113 = MEN2073
+MEN7122 = MEN2056
+MEN7130 = MEN2044
+MEN7131 = MEN2054
+MEN7132 = MEN2045
+MEN7135 = MEN2042
+MEN7136 = MEN2052
+MEN7137 = MEN2063
+MEN7138 = MEN2053
+MEN7139 = MEN2072
+MEN7140 = MEN2055
+MEN7151 = MEN2051
+MEN7152 = MEN2062
+PSI5117 = PSI2025
+PSI5120 = EED2026
+PSI5137 = PSI2025
+PSI7001 = PSI2025
+PSI7012 = PSI2025
+SPO5126 = EED2014

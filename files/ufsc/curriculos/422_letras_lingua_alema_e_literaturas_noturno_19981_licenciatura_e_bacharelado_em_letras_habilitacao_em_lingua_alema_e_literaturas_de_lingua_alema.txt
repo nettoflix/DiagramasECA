@@ -1,0 +1,85 @@
+# Letras - Língua Alemã e Literaturas (Noturno) (curso 422), currículo 19981 — Licenciatura e Bacharelado em Letras, habilitação em Língua Alemã e Literaturas de Língua Alemã
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=422
+#   (texto em files/ufsc/fontes/422_19981.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 422
+# curriculo: 19981
+# habilitacao: Licenciatura e Bacharelado em Letras, habilitação em Língua Alemã e Literaturas de Língua Alemã
+# situacao: automatico
+# ch_obrigatoria_pdf: 4584
+# ch_obrigatoria_grade: 1020
+# blocos do PDF usados: Licenciatura e Bacharelado em Letras, habilitação em Língua Alemã e Literaturas de Língua Alemã
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - 1 obrigatória(s) fora das fases (títulos: Disciplinas Optativas); ficaram na fase 5
+
+[Fase 1]
+LLE5701 | Língua Alemã I                                                                      | ha: 150
+LLV5101 | Introdução aos Estudos Gramaticais História de Roma. Panorama da literatura latina. | ha: 60
+LLV5801 | Língua e Cultura Latina I                                                           | ha: 30
+LLV5931 | Teoria da Literatura I                                                              | ha: 60
+
+[Fase 2]
+LLE5440 | Estudos Culturais                             | ha: 30
+LLE5702 | Língua Alemã II                               | ha: 150 | pre: LLE5701
+LLV5240 | Introdução ao Estudo da Literatura Brasileira | ha: 60
+LLV5802 | Língua e Cultura Latina II                    | ha: 30 | pre: LLV5801
+
+[Fase 3]
+LLE5445 | Estudos Literários                            | ha: 30 | pre: LLE5440
+LLE5703 | Língua Alemã III                              | ha: 120 | pre: LLE5702
+LLV5260 | Introdução ao Estudo da Literatura Portuguesa | ha: 60
+
+[Fase 4]
+LLE5446 | Tópico Especial de Literatura Alemã I | ha: 60 | pre: LLE5440, LLE5445, LLV5931
+LLE5704 | Língua Alemã IV                       | ha: 120 | pre: LLE5703
+
+[Fase 5]
+LLE5045 | Lingüística Aplicada Língua Estrangeira Tradução de textos de ciências humanas para o Português. | ha: 60
+OPT        | Optativas | ha: 180 | optativa
+
+[Optativas Profissionalizantes]
+LLE5442 | Literatura e Cultura II                                                    | ha: 36
+LLE5716 | Literatura e Cultura Alemã                                                 | ha: 30
+LLE5717 | Literatura e Filosofia Concepções de linguagem na lingüística e filosofia. | ha: 30
+LLE5718 | Linguagem e Filosofia                                                      | ha: 30
+LLE5719 | Estudos Culturais Contemporâneos                                           | ha: 30
+LLE5721 | Lingüística Aplicada ao Alemão I                                           | ha: 60
+LLE5722 | Lingüística Aplicada Alemão II                                             | ha: 30
+LLE5731 | Tópico Especial Linguagem Comercial Alemã I                                | ha: 30
+LLE5732 | Tópico Especial Linguagem Comercial Alemã II                               | ha: 30
+LLE5741 | Tópico Especial Tradução do Alemão I                                       | ha: 30
+LLE5745 | Tópico Especial Língua Oficial do Alemão                                   | ha: 30
+LLE5751 | Conversação I                                                              | ha: 60
+LLE5752 | Conversação II Criação e desenvolvimento de narrativas curtas: O Conto.    | ha: 60
+LLV5357 | Experiências de Criação Literárias II - O Conto                            | ha: 45
+LLV5650 | Introdução a Política Lingüística                                          | ha: 30
+
+[Equivalências]
+LLE5401 = LLE5731
+LLE5402 = LLE5732
+LLE5403 = LLE5745
+LLE5411 = LLE5701
+LLE5412 = LLE5702
+LLE5413 = LLE5703
+LLE5414 = LLE5704
+LLE5419 = LLE5751
+LLE5430 = LLE5440
+LLE5431 = LLE5719
+LLE5432 = LLE5716
+LLE5435 = LLE5719
+LLE5436 = LLE5716
+LLE5450 = LLE5440
+LLE5451 = LLE5446
+LLE5462 = LLE5741
+LLE5463 = LLE5442
+LLE5711 = LLE5701
+LLV5241 = LLV5240
+LLV5651 = LLV5101
+LLV5851 = LLV5802
+LLV5852 = LLV5802
+LLV5853 = LLV5802

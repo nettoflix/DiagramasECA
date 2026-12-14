@@ -1,0 +1,166 @@
+# Sistemas de Informação (Noturno) (curso 238), currículo 20111
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=238
+#   (texto em files/ufsc/fontes/238_20111.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 238
+# curriculo: 20111
+# habilitacao: Sistemas de Informação
+# situacao: automatico
+# ch_obrigatoria_pdf: 3600
+# ch_obrigatoria_grade: 3024
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - INE5673 (Atividades Complementares: Ensino) sem h/a no PDF; ficou de fora
+#   - INE5674 (Atividades Complementares: Pesquisa) sem h/a no PDF; ficou de fora
+#   - INE5675 (Atividades Complementares: Extensão) sem h/a no PDF; ficou de fora
+#   - INE5676 (Atividades Complementares: Vivência Profissional) sem h/a no PDF; ficou de fora
+#   - INE5677 (Atividades Complementares: Voluntariado) sem h/a no PDF; ficou de fora
+#   - 1 obrigatória(s) fora das fases (títulos: CARGA MÍNIMA OBRIGATÓRIA - 288 HORAS-AULA (240 horas).); ficaram na fase 10
+
+[Fase 1]
+CAD5240 | Aspectos Comportamentais do Empreendedor     | ha: 36
+EGC5015 | Teoria Geral de Sistemas                     | ha: 72
+INE5601 | Fundamentos Matemáticos da Informática       | ha: 72
+INE5602 | Introdução à Informática                     | ha: 72
+INE5603 | Introdução à Programação Orientada a Objetos | ha: 108
+
+[Fase 2]
+CAD5103 | Administração I                                    | ha: 72
+EGC5036 | Marketing Pessoal e Empreendedorismo               | ha: 36
+INE5605 | Desenvolvimento de Sistemas Orientados a Objetos I | ha: 108 | pre: INE5603
+INE5606 | Probabilidade e Estatística                        | ha: 72 | pre: INE5601
+INE5607 | Organização e Arquitetura de Computadores          | ha: 72 | pre: INE5602, INE5603
+
+[Fase 3]
+EGC5009 | Geração de Idéias e Criatividade em Informática | ha: 54
+EPS7076 | Gestão Econômica e de Investimentos             | ha: 54
+INE5609 | Estruturas de Dados                             | ha: 108 | pre: INE5605
+INE5646 | Programação para Web                            | ha: 72 | pre: INE5605
+INE5649 | Técnicas Estatísticas de Predição               | ha: 72 | pre: INE5606
+
+[Fase 4]
+INE5608 | Análise e Projeto de Sistemas                               | ha: 72 | pre: INE5609
+INE5611 | Sistemas Operacionais                                       | ha: 72 | pre: INE5607, INE5609
+INE5613 | Bancos de Dados I                                           | ha: 72 | pre: INE5609
+INE5659 | Gestão Estratégica de Tecnologias, Informação e Comunicação | ha: 72
+INE5670 | Desenvolvimento de Sistemas Móveis e Embarcados             | ha: 72 | pre: INE5646
+
+[Fase 5]
+INE5614 | Engenharia de Software                         | ha: 72 | pre: INE5608
+INE5615 | Redes de Computadores                          | ha: 72 | pre: INE5611
+INE5616 | Bancos de Dados II                             | ha: 72 | pre: INE5613
+INE5645 | Programação Paralela e Distribuída             | ha: 72 | pre: INE5611
+INE5681 | Modelagem e Automação de Processos de Negócios | ha: 72 | pre: INE5608
+
+[Fase 6]
+INE5600 | Bancos de Dados III                               | ha: 36 | pre: INE5616
+INE5619 | Administração e Gerência de Redes de Computadores | ha: 72 | pre: INE5615
+INE5621 | Informática e Sociedade                           | ha: 36
+INE5622 | Introdução a Compiladores                         | ha: 72 | pre: INE5609
+INE5624 | Engenharia de Usabilidade                         | ha: 72 | pre: INE5614, INE5670
+INE5625 | Computação Distribuída                            | ha: 72 | pre: INE5615, INE5645
+
+[Fase 7]
+INE5617 | Gerência de Projetos               | ha: 72 | pre: INE5614
+INE5633 | Sistemas Inteligentes              | ha: 72 | pre: INE5670
+INE5638 | Introdução a Projetos              | ha: 18 | pre: INE5614
+INE5664 | Aprendizado de Máquina             | ha: 72 | pre: INE5606
+INE5680 | Segurança da Informação e de Redes | ha: 72 | pre: INE5615, INE5645
+
+[Fase 8]
+EGC5010 | Plano de Negócios em Informática | ha: 36 | pre: CAD5103, CAD5240
+INE5631 | Projetos I                       | ha: 144 | pre: INE5617, INE5638
+INE5687 | Projeto em Ciência de Dados      | ha: 72 | pre: INE5606, INE5613, INE5664
+
+[Fase 9]
+INE5660 | Projetos II | ha: 234 | pre: INE5631
+
+[Fase 10]
+INE5639 | Sistemas Multimídia | ha: 72 | pre: INE5615
+OPT        | Optativas | ha: 288 | optativa
+
+[Optativas Profissionalizantes]
+ANT7003 | Relações Inter-étnicas                                                                                 | ha: 72
+CAD5106 | Teoria Geral da Administração                                                                          | ha: 72
+CAD5213 | Organização, Sistemas e Métodos                                                                        | ha: 72
+CAD5241 | Recursos Humanos em Informática                                                                        | ha: 72
+CAD8051 | Direitos Humanos nas Organizações                                                                      | ha: 36
+DAS5316 | Integração de Sistemas Corporativos                                                                    | ha: 72
+EGC5000 | Inteligência Artificial Generativa: uso, aplicações e implicações                                      | ha: 72
+EGC5001 | Fundamentos de Gestão do Conhecimento                                                                  | ha: 72
+EGC5003 | Fundamentos de Engenharia do Conhecimento                                                              | ha: 72
+EGC5008 | Qualidade da Informação                                                                                | ha: 72
+EGC5011 | Web Semântica, Ontologias e Sistemas de Informação                                                     | ha: 72
+EGC5016 | Planejamento de Sistemas de Informação e Conhecimento                                                  | ha: 36
+EGC5017 | Comércio Eletrônico                                                                                    | ha: 72
+EGC5018 | Introdução a Gestão da Inovação                                                                        | ha: 72
+EGC5028 | Habitats de Inovação                                                                                   | ha: 72
+EGC5029 | Gestão da Sustentabilidade                                                                             | ha: 36
+EGC5038 | Governança da Informação e Conhecimento                                                                | ha: 72
+EPS7052 | Tópicos Especiais em Engenharia Organizacional                                                         | ha: 54
+INE5376 | Tópicos Especiais em Software Aplicativo I                                                             | ha: 36
+INE5413 | Grafos                                                                                                 | ha: 72
+INE5451 | Tópicos Especiais em Algoritmos I                                                                      | ha: 72
+INE5452 | Tópicos Especiais em Algoritmos II                                                                     | ha: 72
+INE5454 | Tópicos Especiais em Gerência de Dados                                                                 | ha: 72
+INE5455 | Testes de Software                                                                                     | ha: 72
+INE5458 | Tecnologias Blockchain e Criptomoedas                                                                  | ha: 72
+INE5628 | Sistemas Multiagentes                                                                                  | ha: 72
+INE5636 | Paradigmas de Programação                                                                              | ha: 72
+INE5640 | Computação Móvel                                                                                       | ha: 72
+INE5642 | Gerência de Redes de Telecomunicações                                                                  | ha: 72
+INE5648 | Gerenciamento do Relacionamento com o Cliente                                                          | ha: 36
+INE5653 | Introdução à Internacionalização e Localização de Software                                             | ha: 36
+INE5656 | Introdução à Lógica Simbólica                                                                          | ha: 36
+INE5658 | Lógica Simbólica II Ementa livre.                                                                      | ha: 36
+INE5661 | Tópicos Avançados em Sistemas de Informação I Ementa livre.                                            | ha: 36
+INE5662 | Tópicos Avançados em Sistemas de Informação II                                                         | ha: 72
+INE5682 | Desenvolvimento Orientado a Componentes com UML                                                        | ha: 180
+INE5683 | Introdução à Pesquisa Operacional                                                                      | ha: 72
+INE5684 | Tópicos Especiais em Modelagem Estatística Noções de Lógica Simbólica. Uma breve História e principais | ha: 72
+INE5685 | Teoria dos Conjuntos                                                                                   | ha: 72
+INE5686 | Metodologia Científica                                                                                 | ha: 54
+LSB7244 | Língua Brasileira de Sinais - Libras I (PCC 18h-a)                                                     | ha: 72
+PSI5910 | Temas em psicologia: Orientação e Planejamento de Carreira                                             | ha: 36
+PSI7002 | Psicologia Organizacional                                                                              | ha: 72
+INE5671 | Programa de Intercâmbio I
+INE5672 | Programa de Intercâmbio II
+INE5678 | Porgrama de Intercâmbio III
+
+[Equivalências]
+CAD5146 = EGC5036
+CAD7001 = CAD5103
+CAD7213 = CAD5213
+INE5111 = INE5606
+INE5382 = INE5603
+INE5383 = INE5605
+INE5384 = INE5609
+INE5402 = INE5603
+INE5403 = INE5601
+INE5404 = INE5605
+INE5405 = INE5606
+INE5408 = INE5609
+INE5411 = INE5607
+INE5416 = INE5636
+INE5417 = INE5608
+INE5419 = INE5614
+INE5423 = INE5613
+INE5427 = INE5617
+INE5428 = INE5621
+INE5429 = INE5680
+INE5431 = INE5639
+INE5432 = INE5616
+INE5453 = INE5638
+INE5604 = EGC5015
+INE5610 = EGC5009
+INE5612 = INE5670
+INE5618 = INE5649
+INE5623 = INE5600
+INE5629 = EGC5010
+INE5647 = EGC5008
+INE5655 = INE5659
+LSB7904 = LSB7244

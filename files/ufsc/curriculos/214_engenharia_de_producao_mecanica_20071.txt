@@ -1,0 +1,262 @@
+# Engenharia de Produção Mecânica (curso 214), currículo 20071
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=214
+#   (texto em files/ufsc/fontes/214_20071.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 214
+# curriculo: 20071
+# habilitacao: Engenharia de Produção Mecânica
+# situacao: automatico
+# ch_obrigatoria_pdf: 4338
+# ch_obrigatoria_grade: 4212
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+
+[Fase 1]
+EGR5213 | Representação Gráfica Espacial      | ha: 54
+EPS5120 | Introdução a Engenharia de Produção | ha: 54
+EQA5116 | Química Tecnológica                 | ha: 72
+FSC5101 | Física I                            | ha: 72
+MTM3110 | Cálculo 1                           | ha: 72
+
+[Fase 2]
+EGR5214 | Desenho e Modelagem Geométrica          | ha: 108 | pre: EGR5213
+EPS5234 | Análise de Sistemas de Produção         | ha: 36 | pre: EPS5120
+EPS7001 | Informática para Engenharia de Produção | ha: 72
+FSC5002 | Física II                               | ha: 72 | pre: FSC5101, MTM3110
+FSC5122 | Física Experimental I                   | ha: 54 | pre: FSC5101
+MTM3120 | Cálculo 2                               | ha: 72 | pre: MTM3110
+MTM3121 | Álgebra Linear                          | ha: 72
+
+[Fase 3]
+EMC5201 | Materiais de Engenharia              | ha: 72 | pre: EQA5116
+EPS7002 | Probabilidade e Modelos Estocásticos | ha: 72 | pre: MTM3120, MTM3121
+FSC5103 | Estática para Engenharia             | ha: 72 | pre: FSC5101, MTM3110
+FSC5113 | Física III                           | ha: 72 | pre: FSC5002, MTM3120
+INE5202 | Cálculo Numérico em Computadores     | ha: 72 | pre: EPS7001
+MTM3103 | Cálculo 3                            | ha: 72 | pre: MTM3120
+MTM3131 | Equações Diferenciais Ordinárias     | ha: 72
+
+[Fase 4]
+EMC5128 | Mecânica dos Sólidos A            | ha: 72 | pre: FSC5103, MTM3121
+EMC5405 | Fundamentos da Termodinâmica      | ha: 72 | pre: FSC5002
+EPS7000 | Estatística e Modelos de Previsão | ha: 72 | pre: EPS7002
+EPS7009 | Teoria de Decisão                 | ha: 54 | pre: EPS7002
+EPS7060 | Gestão Ambiental                  | ha: 36 | pre: EPS5120
+FSC5207 | Mecânica II - Dinâmica            | ha: 54 | pre: FSC5101, MTM3120
+MTM3104 | Cálculo 4                         | ha: 72 | pre: MTM3131
+
+[Fase 5]
+EMC5138 | Mecânica dos Sólidos B         | ha: 108 | pre: EMC5128
+EMC5236 | Medição de Grandezas Mecânicas | ha: 72 | pre: EPS7000
+EMC5407 | Mecânica dos Fluidos I         | ha: 72 | pre: EMC5405, FSC5103, MTM3103
+EMC5418 | Termodinâmica Aplicada         | ha: 54 | pre: EMC5405
+EPS7005 | Pesquisa Operacional           | ha: 72 | pre: EPS7001, EPS7009
+EPS7010 | Gestão Patrimonial             | ha: 54 | pre: EPS5234
+EPS7020 | Ergonomia                      | ha: 54 | pre: EPS7000
+
+[Fase 6]
+EMC5110 | Laboratório em Propriedades Mecânicas         | ha: 54 | pre: EMC5138, EMC5201
+EMC5123 | Mecanismos                                    | ha: 54 | pre: FSC5207
+EMC5202 | Usinagem dos Materiais                        | ha: 72 | pre: EMC5201
+EMC5203 | Conformação de Metais e Moldagem de Polímeros | ha: 72 | pre: EMC5201, EMC5236
+EMC5410 | Laboratório em Ciências Térmicas              | ha: 36 | pre: EMC5405
+EMC5417 | Transmissão de Calor                          | ha: 72 | pre: EMC5405, MTM3103
+EMC5419 | Mecânica de Fluidos II                        | ha: 54 | pre: EMC5407, FSC5207, MTM3104
+EPS7018 | Análise Gerencial de Custos                   | ha: 54 | pre: EPS7010
+EPS7019 | Engenharia Econômica                          | ha: 54 | pre: EPS7009
+
+[Fase 7]
+EEL5113 | Eletrotécnica Geral                    | ha: 36 | pre: FSC5113
+EMC5210 | Laboratório em Manufatura e Metrologia | ha: 72 | pre: EMC5202, EMC5203, EMC5236
+EMC5335 | Elementos de Máquinas                  | ha: 90 | pre: EMC5123
+EMC5404 | Transmissão de Calor II                | ha: 54 | pre: EMC5407, EMC5417
+EPS5222 | Modelos Econômicos Quantitativos       | ha: 54 | pre: EPS7005, EPS7018
+EPS5235 | Planejamento e Controle da Produção    | ha: 54 | pre: EPS7000, EPS7005
+EPS7021 | Planejamento e Projeto do Produto      | ha: 72 | pre: EPS7018, EPS7020
+
+[Fase 8]
+EMC5140 | Controle de Vibrações                          | ha: 72 | pre: EMC5138, FSC5207, MTM3104
+EMC5204 | Soldagem                                       | ha: 36 | pre: EEL5113, EMC5201
+EPS5227 | Planejamento Industrial                        | ha: 54 | pre: EPS7019
+EPS5240 | Gerenciamento de Projetos                      | ha: 54 | pre: EPS7000, EPS7018
+EPS7008 | Gestão Estratégica da Tecnologia da Informação | ha: 54 | pre: EPS5235
+EPS7022 | Engenharia do Trabalho                         | ha: 72 | pre: EPS7020
+EPS7023 | Gestão e Avaliação da Qualidade                | ha: 54 | pre: EPS5235
+EPS7031 | Monografia I                                   | ha: 18
+
+[Fase 9]
+EPS7080 | Estágio Supervisionado em Engenharia de Produção | ha: 306 | pre: EPS5235, EPS7021 | preCH: 3000
+
+[Fase 10]
+EPS7024 | Métodos Quantitativos na Gestão da Produção Industrial | ha: 72 | pre: EPS5235
+EPS7025 | Projeto de Instalações                                 | ha: 72 | pre: EPS5227, EPS7022
+EPS7026 | Logística Empresarial                                  | ha: 54 | pre: EPS5235, EPS7018
+EPS7028 | Planejamento Estratégico                               | ha: 54 | pre: EPS7018
+EPS7029 | Ética e Exercício Profissional                         | ha: 36 | preCH: 1200
+EPS7032 | Monografia II                                          | ha: 18 | pre: EPS7031
+OPT        | Optativas | ha: 270 | optativa
+
+[Optativas Profissionalizantes]
+CAD7232 | Estratégia Mercadológica                                          | ha: 72
+EGC5013 | Gestão do Conhecimento nas Organizações                           | ha: 72
+EGC5263 | Finanças Pessoais                                                 | ha: 72
+EMC5003 | Tecnologia e Desenvolvimento                                      | ha: 54
+EMC5010 | Tópicos Especiais - Projeto Fabricação Térmica e Materiais        | ha: 54
+EMC5139 | Mecânica dos Sólidos C                                            | ha: 72
+EMC5141 | Vibrações Mecânicas em Sistemas Lineares                          | ha: 54
+EMC5209 | Processos de Conformação Contínua                                 | ha: 36
+EMC5211 | Administração-Produção-Fundamentos da Manufatura Enxuta           | ha: 72
+EMC5212 | Textura-Integridade de Superfícies Usinadas                       | ha: 36
+EMC5213 | Tecnologia-Conformação-Metais- Modelagem de Polímeros             | ha: 72
+EMC5217 | Trabalho em Chapas                                                | ha: 54
+EMC5218 | Comando Numérico                                                  | ha: 54
+EMC5224 | Metalurgia do Pó e Materiais Conjugados                           | ha: 54
+EMC5237 | Processamento de Polímeros                                        | ha: 54
+EMC5239 | Forjamento em Matriz                                              | ha: 54
+EMC5242 | Projeto do Experimento para Produtos e Processos Técnica- Taguchi | ha: 72
+EMC5243 | Tópicos Especiais em Fabricação                                   | ha: 54
+EMC5244 | Dinâmica e Controle de Sistemas                                   | ha: 54
+EMC5253 | Introdução ao Processamento de Materiais por Laser                | ha: 72
+EMC5272 | Processos de Soldagem                                             | ha: 54
+EMC5273 | Especificação de Procedimentos de Soldagem                        | ha: 54
+EMC5274 | Tecnologia da Usinagem com Ferramentas de Geometria não Definida  | ha: 72
+EMC5275 | Tecnologia da Usinagem com Ferramentas de Geometria Definida      | ha: 54
+EMC5277 | Tecnologia de Processos Especiais de Usinagem                     | ha: 72
+EMC5278 | Economia e Planejamento da Usinagem                               | ha: 54
+EMC5279 | Projeto de Sistemas de Qualidade                                  | ha: 54
+EMC5280 | Planejamento do Processo                                          | ha: 54
+EMC5310 | Projeto de Estruturas                                             | ha: 54
+EMC5315 | Tribologia                                                        | ha: 54
+EMC5317 | Controle de Ruído                                                 | ha: 54
+EMC5318 | Dinâmica Veicular                                                 | ha: 54
+EMC5321 | Sistemas CAE/CAD/CAM em Engenharia                                | ha: 54
+EMC5323 | Transportadores Industriais                                       | ha: 54
+EMC5325 | Projeto de Máquinas Ferramenta                                    | ha: 54
+EMC5336 | Controle de Sistemas Dinâmicos                                    | ha: 72
+EMC5341 | Otimização                                                        | ha: 54
+EMC5343 | Projeto Estrutural com Materiais Compostos                        | ha: 54
+EMC5351 | Engenharia de Manutenção e Mantenabilidade                        | ha: 54
+EMC5352 | Introdução ao Projeto Aeronáutico                                 | ha: 54
+EMC5353 | Mecânica dos Sólidos Computacional I                              | ha: 72
+EMC5354 | Mecânica dos Sólidos Computacional II                             | ha: 72
+EMC5355 | Projeto de Redutores e Variadores de Velocidade                   | ha: 72
+EMC5356 | Veículos Automotores I                                            | ha: 72
+EMC5357 | Construção de Automóveis                                          | ha: 72
+EMC5409 | Escoamento de Fluídos em Meios Porosos                            | ha: 54
+EMC5411 | Introdução a Microfluidodinâmica                                  | ha: 54
+EMC5412 | Transferência-Calor-Mecânica dos Fluidos Computacional            | ha: 54
+EMC5413 | Introdução aos Escoamentos Multifásicos                           | ha: 54
+EMC5414 | Geradores de Vapor                                                | ha: 36
+EMC5428 | Projeto de Motores a Combustão Interna                            | ha: 54
+EMC5429 | Maquinas de Fluxo                                                 | ha: 54
+EMC5437 | Experimentos Básicos em Ciências Térmicas                         | ha: 54
+EMC5443 | Fundamentos de Sistemas Hidráulicos e Pneumáticos                 | ha: 54
+EMC5444 | Projeto de Sistemas Térmicos                                      | ha: 54
+EMC5447 | Tubulações Industriais                                            | ha: 54
+EMC5452 | Conservação de e Energia                                          | ha: 54
+EMC5453 | Projeto em Refrigeração e Ar Condicionado                         | ha: 54
+EMC5457 | Ventilação Industrial                                             | ha: 54
+EMC5458 | Transporte de Massa                                               | ha: 54
+EMC5459 | Energia Solar                                                     | ha: 54
+EMC5464 | Tópicos de Sistemas Hidráulicos                                   | ha: 54
+EMC5471 | Geração e Distribuição de Vapor                                   | ha: 54
+EMC5472 | Princípios de Refrigeração e Condicionamento de Ar                | ha: 54
+EMC5473 | Motores a Combustão Interna                                       | ha: 36
+EMC5482 | Tópicos Especiais Ciências Térmicas II                            | ha: 54
+EMC5483 | Tópicos Especiais Ciências Térmicas III                           | ha: 54
+EMC5489 | Energias Renováveis                                               | ha: 54
+EMC5602 | Projeto de Componentes de Mecânica de Precisão I                  | ha: 54
+EMC5603 | Projeto de Componente Mecânica Precisão II                        | ha: 54
+EMC5605 | Fabricação Experimental                                           | ha: 72
+EMC5606 | Metrologia Experimental                                           | ha: 72
+EMC5609 | Componentes e Projeto de Controles                                | ha: 54
+EMC5614 | Automação e Controle Experimental                                 | ha: 54
+EPS2383 | Manutenção e Confiabilidade                                       | ha: 54
+EPS5115 | Pesquisa Operacional III                                          | ha: 54
+EPS5141 | Tópicos Especiais em Pesquisa Operacional                         | ha: 54
+EPS7011 | Programa de Intercâmbio I
+EPS7012 | Programa de Intercâmbio II
+EPS7013 | Empreendedorismo                                                  | ha: 54
+EPS7014 | Redes de Empresa                                                  | ha: 54
+EPS7015 | Engenharia de Serviços                                            | ha: 54
+EPS7030 | Finanças                                                          | ha: 54
+EPS7033 | Gestão da Inovação                                                | ha: 54
+EPS7035 | Avaliação de Desempenho                                           | ha: 72
+EPS7036 | Atividades Complementares A                                       | ha: 54
+EPS7037 | Atividades Complementares B                                       | ha: 54
+EPS7038 | Sistemas de Produção Enxutos                                      | ha: 54
+EPS7039 | Projeto para Manufatura Enxuta                                    | ha: 54
+EPS7043 | Usabilidade e Projeto de Produtos                                 | ha: 54
+EPS7044 | Sistemas de Gestão e Garantia da Qualidade e Meio Ambiente        | ha: 54
+EPS7045 | Princípios do Programa Seis Sigma                                 | ha: 36
+EPS7050 | Tópicos Especiais em Gestão da Produção                           | ha: 54
+EPS7051 | Tópicos Especiais em Engenharia Econômica                         | ha: 54
+EPS7052 | Tópicos Especiais em Engenharia Organizacional                    | ha: 54
+EPS7053 | Tópicos Especiais em Engenharia da Qualidade                      | ha: 54
+EPS7054 | Tópicos Especiais em Transporte e Logística                       | ha: 54
+EPS7055 | Tópicos Especiais em Engenharia do Produto                        | ha: 54
+EPS7056 | Jogos de Empresas                                                 | ha: 54
+EPS7062 | Desenvolvimento de Ideias e Modelagem Prática do Negócio          | ha: 36
+EPS7065 | Análise de Dados e Introdução ao Aprendizado - Máquina            | ha: 54
+EPS7066 | Introduction to Data Science and Machine Learning                 | ha: 54
+EPS7067 | Principles of Six Sigma Program                                   | ha: 36
+EPS7068 | Gerenciamento de Projetos II                                      | ha: 36
+EPS7070 | Tópicos Especiais em Simulação                                    | ha: 54
+EPS7075 | Economia Circular                                                 | ha: 36
+FIL5123 | Metodologia Científica e Filosofia da Ciência                     | ha: 36
+LLV5178 | Redação Técnica                                                   | ha: 36
+LSB7904 | Língua Brasileira de Sinais I (PCC 18horas-                       | ha: 72
+PSI5112 | Relações Humanas                                                  | ha: 36
+PSI5205 | Psicologia Organizacional                                         | ha: 72
+
+[Equivalências]
+EEL5115 = EEL5113
+EGR5212 = EGR5213
+EMC5132 = FSC5103
+EMC5222 = EMC5236
+EMC5240 = EMC5202
+EMC5262 = EMC5204
+EMC5401 = EMC5405
+EMC5403 = EMC5417
+EMC5406 = EMC5418
+EMC5408 = EMC5419
+EMC5445 = EMC5407
+EPS0323 = EPS7067
+EPS2301 = EPS7001
+EPS2302 = EPS5120
+EPS2320 = EPS5234
+EPS2330 = EPS5222
+EPS2340 = EPS7009
+EPS2350 = EPS7010
+EPS2351 = EPS5240
+EPS2361 = EPS7008
+EPS2362 = EPS7020
+EPS2363 = EPS7018
+EPS2370 = EPS7026
+EPS2372 = EPS7022
+EPS2375 = EPS5227
+EPS2382 = EPS7021
+EPS2384 = EPS7031
+EPS5229 = EPS5234
+EPS7003 = EPS7000
+EPS7017 = EPS7080
+EPS7040 = EPS7080
+EQA5113 = EQA5116
+FSC5050 = FSC5103
+FSC5102 = FSC5101
+FSC5124 = FSC5122
+FSC5132 = FSC5002
+FSC5133 = FSC5113
+FSC5137 = FSC5002
+INE5232 = INE5202
+LLE7881 = LSB7904
+MTM3102 = MTM3131
+MTM3112 = MTM3121
+MTM5161 = MTM3110
+MTM5162 = MTM3131
+MTM5163 = MTM3103
+MTM5164 = MTM3104
+MTM5245 = MTM3121
+PSI7002 = PSI5205

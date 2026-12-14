@@ -1,0 +1,101 @@
+# Ead_uab Letras - Licenciatura em Língua Portuguesa (curso 710), currículo 20171
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=710
+#   (texto em files/ufsc/fontes/710_20171.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 710
+# curriculo: 20171
+# habilitacao: Licenciatura em Língua Portuguesa e Literaturas de Língua Portuguesa
+# situacao: automatico
+# ch_obrigatoria_pdf: 3354
+# ch_obrigatoria_grade: 3534
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - 10 obrigatória(s) fora das fases (títulos: Atividadesaacadêmico-Científico-Cultural, das quais 80 hs deverá ser obrig. das oficinas comtemplando nesse rol.); ficaram na fase 10
+
+[Fase 1]
+LLV9139 | Tecnologias na Educação              | ha: 90
+LLV9140 | Leitura e Produção Textual Acadêmica | ha: 90
+LLV9421 | Estudos de Teoria da Literatura I    | ha: 90
+LLV9861 | Língua Latina                        | ha: 90
+
+[Fase 2]
+EED9502 | Organização Escolar - PCC 12 horas/aula        | ha: 72
+LLV9141 | Gramática do Português I                       | ha: 90
+LLV9321 | Literatura de Expressão em Língua Portuguesa I | ha: 90
+LLV9422 | Estudos de Teoria da Literatura II             | ha: 90
+
+[Fase 3]
+LLV9142 | Gramática do Português II                                                  | ha: 90
+LLV9221 | Literatura Brasileira I                                                    | ha: 90
+LLV9322 | Literatura de Expressão em Língua Portuguesa II                            | ha: 90
+PSI9403 | Psicologia Educacional: Desenvolvimento e Aprendizagem (PCC 12 horas/aula) | ha: 72
+
+[Fase 4]
+LLV9143 | Gramática do Português III                                               | ha: 90
+LLV9222 | Literatura Brasileira II                                                 | ha: 90
+LLV9323 | Literatura de Expressão em Língua Portuguesa III                         | ha: 90
+MEN9102 | Didática do Ensino de Língua Portuguesa e Literatura - PCC 12 horas/aula | ha: 72
+
+[Fase 5]
+LLV9144 | Aquisição da Língua Oral e Escrita                               | ha: 90
+LLV9145 | Lingüística Textual                                              | ha: 90
+LLV9223 | Literatura Brasileira III                                        | ha: 90
+MEN9120 | Metodologia do Ensino de Língua portuguesa e Literatura (PCC 36) | ha: 126
+
+[Fase 6]
+LLV9146 | Lingüística Aplicada:Ensino e Apredizagem de Língua Materna I (PCC 50) | ha: 90
+LLV9151 | Língua e Ensino I (PCC-90)                                             | ha: 90
+LLV9511 | Literatura e Ensino I (PCC 60)                                         | ha: 90
+MEN9121 | Estágio Supervisionado em Língua Portuguesa I                          | ha: 100 | preCH: 1080
+
+[Fase 7]
+LLV9147 | Lingüística Aplicada:Ensino e Aprendizagem de Língua Materna II (PCC 50) | ha: 90
+LLV9148 | Sociolinguística                                                         | ha: 90
+LLV9149 | História da Língua e Norma Linguística                                   | ha: 90
+MEN9122 | Estágio Supervisionado em Língua Portuguesa II                           | ha: 100 | pre: MEN9121
+
+[Fase 8]
+LLV9150 | Análise do Discurso                             | ha: 90
+LLV9152 | Língua e Ensino II (PCC 90)                     | ha: 90
+LLV9522 | Literatura e Ensino II (PCC 90)                 | ha: 90
+MEN9123 | Estágio Supervisionado em Língua Portuguesa III | ha: 100 | pre: MEN9122 | preCH: 1800
+
+[Fase 9]
+LLV9153 | Estudos Linguísticos e Literários                 | ha: 90
+LSB9904 | Língua Brasileira de Sinais I (PCC 18 horas-aula) | ha: 72
+MEN9124 | Estágio Supervisionado em Língua Portuguesa IV    | ha: 100 | pre: MEN9123
+
+[Fase 10]
+LLV9030 | Ensino em Letras I           | ha: 50
+LLV9031 | Ensino em Letras II          | ha: 50
+LLV9036 | Pesquisa Extensão I          | ha: 50
+LLV9037 | Pesquisa Extensão II         | ha: 50
+LLV9038 | Pesquisa Extensão III        | ha: 50
+LLV9039 | Pesquisa Extensão IV         | ha: 50
+LLV9040 | Oficina de Educação Especial | ha: 20
+LLV9041 | Oficina de Cultura Africana  | ha: 20
+LLV9042 | Oficina da Cultura Indígena  | ha: 20
+LLV9043 | Oficna de Educação Ambiental | ha: 20
+
+[Equivalências]
+LLV9125 = LLV9145
+LLV9126 = LLV9148
+LLV9129 = LLV9144
+LLV9130 = LLV9152
+LLV9131 = LLV9146
+LLV9132 = LLV9147
+LLV9133 = LLV9150
+LLV9211 = LLV9221
+LLV9212 = LLV9222
+LLV9213 = LLV9223
+LLV9311 = LLV9321
+LLV9312 = LLV9322
+LLV9313 = LLV9323
+LLV9512 = LLV9522
+MEN9103 = MEN9120
+MEN9104 = MEN9122
+MEN9105 = MEN9124

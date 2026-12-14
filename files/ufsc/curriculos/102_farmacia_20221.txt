@@ -1,0 +1,240 @@
+# Farmácia (curso 102), currículo 20221
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=102
+#   (texto em files/ufsc/fontes/102_20221.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 102
+# curriculo: 20221
+# habilitacao: Farmácia
+# situacao: automatico
+# ch_obrigatoria_pdf: 5220
+# ch_obrigatoria_grade: 5112
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - 2 obrigatória(s) fora das fases (títulos: Rol de Atividades Complementares; Rol de Atividades de Extensão); ficaram na fase 11
+
+[Fase 1]
+ACL5144 | Biossegurança e Boas Práticas de Laboratório               | ha: 36
+BEG5113 | Biologia Celular e Embriologia                             | ha: 54
+CIF5113 | Introdução à Farmácia (EXT = 54h-a)                        | ha: 54
+CIF5612 | Comunicação Interprofissional e com o Paciente (EXT=36h-a) | ha: 36
+MOR5121 | Histologia                                                 | ha: 54
+MOR5232 | Anatomia                                                   | ha: 54
+QMC5154 | Química Geral e Inorgânica                                 | ha: 72
+QMC5237 | Química Orgânica I                                         | ha: 72
+SPB5146 | Bioestatística                                             | ha: 36
+SPB5211 | Políticas Públicas de Saúde                                | ha: 36
+
+[Fase 2]
+BEG5442 | Genética e Biologia Molecular                   | ha: 54 | pre: BEG5113
+CFS5171 | Fisiologia I                                    | ha: 54 | pre: MOR5121, MOR5232
+CIF5354 | Atenção à Saúde                                 | ha: 36 | pre: SPB5211
+CIF5355 | Políticas Públicas na Assistênciaa Farmacêutica | ha: 36 | pre: SPB5211
+QMC5246 | Química Orgânica II                             | ha: 36 | pre: QMC5237
+QMC5354 | Química Analítica Experimental                  | ha: 54 | pre: QMC5154
+QMC5355 | Química Analítica Teórica                       | ha: 72 | pre: QMC5154
+QMC5454 | Físico-Química Experimental                     | ha: 36 | pre: QMC5154
+QMC5455 | Físico-Química Teórica                          | ha: 36 | pre: QMC5154
+
+[Fase 3]
+# conjunto (CAGR): CFS5172
+BQA5141 | Bioquímica I                                                   | ha: 72 | pre: QMC5455
+CFS5172 | Fisiologia II                                                  | ha: 54 | pre: CFS5171
+# conjunto (CAGR): QMC5247
+CIF5132 | Operações Unitárias                                            | ha: 36
+CIF5133 | Estágio em Fármacos, Medicamentos e Assistência Farmacêutica I | ha: 72 | pre: CIF5113, CIF5354, CIF5355, CIF5612
+MIP5133 | Microbiologia Básica                                           | ha: 54 | pre: ACL5144, BEG5113
+MIP5321 | Parasitologia Básica                                           | ha: 54 | pre: ACL5144, BEG5113
+QMC5247 | Química Orgânica Experimental                                  | ha: 72 | pre: QMC5246
+SPB5147 | Epidemiologia                                                  | ha: 36 | pre: SPB5146
+SPB7120 | Planejamento e Avaliação em Saúde                              | ha: 36 | pre: CIF5355
+
+[Fase 4]
+ACL5145 | Laboratório Móvel de Educação em Saúde (EXT= 72h-a) | ha: 72 | pre: BQA5141, CFS5172, MIP5133, MIP5321
+BQA5142 | Bioquímica II                                       | ha: 54 | pre: BQA5141
+CIF5134 | Farmacotécnica                                      | ha: 108 | pre: CIF5132, QMC5454
+CIF5356 | Análise de Fármacos e Medicamentos                  | ha: 54 | pre: QMC5247, QMC5454
+CIF5357 | Gestão da Assistência Farmacêutica                  | ha: 36 | pre: SPB7120
+FMC7011 | Farmacologia I                                      | ha: 54 | pre: BQA5141, CFS5172
+MIP5216 | Imunologia                                          | ha: 54 | pre: BQA5141, MIP5133
+MIP5217 | Virologia Básica                                    | ha: 36 | pre: BEG5113, BEG5442, MIP5133
+PTL5133 | Patologia                                           | ha: 54 | pre: BEG5442, BQA5141, CFS5171, CFS5172, MOR5121, MOR5232
+
+[Fase 5]
+ACL5146 | Parasitologia Clínica                            | ha: 72 | pre: MIP5216, MIP5321, PTL5133
+ACL5147 | Bioquímica Clínica                               | ha: 108 | pre: CFS5172, PTL5133, QMC5246, QMC5454
+CAL5310 | Bromatologia                                     | ha: 72 | pre: QMC5354, QMC5355
+CIF5135 | Controle de Qualidade de Fármacos e Medicamentos | ha: 90 | pre: CIF5134, CIF5356, QMC5247, QMC5354, QMC5355, QMC5454, QMC5455
+CIF5338 | Química Farmacêutica e Medicinal I               | ha: 36 | pre: BQA5142, CIF5356, FMC7011
+FMC7012 | Farmacologia II                                  | ha: 54 | pre: FMC7011
+
+[Fase 6]
+ACL5148 | Imunologia Clínica                          | ha: 108 | pre: ACL5147, MIP5216
+# conjunto (CAGR): ACL5148 PTL5134
+ACL5164 | Estágio em Análises Clínico-Laboratóriais I | ha: 108 | pre: ACL5147, FMC7012, MIP5216
+CAL5522 | Processos Bioquímicos na Área de Alimentos  | ha: 36 | pre: BQA5141
+CIF5136 | Farmacognosia                               | ha: 108 | pre: CIF5356
+CIF5339 | Tecnologia Farmacêutica I                   | ha: 36 | pre: CIF5134
+CIF5340 | Química Farmacêutica e Medicinal II         | ha: 36 | pre: CIF5338
+FMC7013 | Farmacologia III                            | ha: 36 | pre: FMC7012
+PTL5134 | Toxicologia                                 | ha: 90 | pre: FMC7012
+
+[Fase 7]
+ACL5149 | Citologia Clínica                                            | ha: 90 | pre: ACL5148, PTL5133
+CIF5343 | Cuidados Farmacêuticos (Ext=18h-a)                           | ha: 90 | pre: FMC7012
+CIF5344 | Biofarmácia                                                  | ha: 36 | pre: CIF5134
+# conjunto (CAGR): CIF5348
+CIF5345 | Farmácia Hospitalar (Ext=18h-a)                              | ha: 90 | pre: CIF5134, CIF5339, CIF5357, FMC7013
+CIF5346 | Química Farmacêutica e Medicinal III                         | ha: 36 | pre: CIF5340
+CIF5347 | Deontologia e Legislação Farmacêutica                        | ha: 54 | pre: ACL5164, CIF5133
+# conjunto (CAGR): CIF5343 CIF5347
+CIF5348 | Assistência Farmacêutica - Centro de Referência (Ext=126h-a) | ha: 126 | pre: CIF5133, FMC7012
+CIF5418 | Cosmetologia I                                               | ha: 36 | pre: CIF5134
+CIF5613 | Farmácia Clínica I                                           | ha: 36 | pre: FMC7013, SPB5146, SPB5147
+
+[Fase 8]
+ACL5150 | Micologia Clínica                                               | ha: 54 | pre: ACL5148, ACL5149, MIP5133
+ACL5151 | Uroanálise                                                      | ha: 54 | pre: ACL5147, ACL5149
+ACL5152 | Microbiologia Clínica                                           | ha: 108 | pre: ACL5147, FMC7013, MIP5133
+ACL5153 | Hematologia Clínica                                             | ha: 108 | pre: ACL5149, BQA5142
+ACL5154 | Diagnóstico Laboratorial na Vigilância em Saúde (Ext = 54h-a)   | ha: 54 | pre: ACL5145, ACL5148, FMC7013, SPB5147, SPB7120
+CIF5137 | Estágio em Fármacos, Medicamentos e Assistência Farmacêutica II | ha: 180 | pre: CIF5133, CIF5343
+
+[Fase 9]
+ACL5155 | Gestão da Qualidade em Análises Clínico- Laboratoriais                              | ha: 36 | pre: ACL5152, CIF5347
+ACL5156 | Serviço de Acompanhamento em Ambulatório de Fisiopatologia Hospitalar (Ext = 36h-a) | ha: 36 | pre: ACL5146, ACL5150, ACL5151, ACL5152, ACL5153, CIF5613
+ACL5157 | Estágio em Análises Clínico-Laboratoriais II                                        | ha: 288 | pre: ACL5146, ACL5148, ACL5150, ACL5151, ACL5152, ACL5153, ACL5164, BQA5141, CIF5113
+CAL5132 | Microbiologia de Alimentos                                                          | ha: 90 | pre: BQA5141, MIP5133
+CIF5349 | Trabalho de Conclusão de Curso I                                                    | ha: 18 | pre: ACL5150, ACL5151, ACL5152, ACL5153, ACL5154, CIF5137, CIF5345, CIF5348, CIF5418, CIF5613
+
+[Fase 10]
+ACL5158 | Trabalho de Conclusão de Curso II                                | ha: 18 | pre: ACL5155, ACL5156, ACL5157, CAL5132, CIF5349
+CIF5138 | Estágio em Fármacos, Medicamentos e Assistência Farmacêutica III | ha: 396 | pre: ACL5145, CIF5348, CIF5354, CIF5356, MOR5232, SPB5146
+
+[Fase 11]
+CIF5513 | Atividades Complementares                                  | ha: 54
+ACL5165 | Ações de Extensão-Projetos, Cursos e Eventos (Ext= 108h-a) | ha: 108
+
+[Optativas Profissionalizantes]
+ACL5159 | Tópicos Avançados em Hormônios                                                                  | ha: 54
+ACL5160 | Comunicação e Informação para o SUS                                                             | ha: 72
+ACL5161 | Doenças Infecciosa, Emergentes, Reemergentes e Negligenciadas                                   | ha: 36
+ACL5162 | Hematologia Clínica Veterinária                                                                 | ha: 36
+ACL5163 | Diagnóstico, Prognóstico e Monitoramento de Neoplasias                                          | ha: 36
+BEG7230 | Mecanismos Moleculares e Celulares de Teratogênese                                              | ha: 54
+BQA7019 | Bioquímica Computacional Aplicada à Pesquisa de Fármacos: Estudos in silico e Alvos Moleculares | ha: 54
+CAL5133 | Biologia Molecular e Biotecnologia                                                              | ha: 72
+CIF5139 | Métodos Instrumentais na Análise de Fármacos                                                    | ha: 36
+CIF5140 | Ensaios In Vitro e o Desenvolvimento de Fármacos de Origem Natural                              | ha: 36
+CIF5141 | Novas Tecnologias Aplicadas a Administração de Fármacos                                         | ha: 36
+CIF5142 | Planejamento e Síntese de Fármacos                                                              | ha: 72
+CIF5350 | Biotecnologia Farmacêutica                                                                      | ha: 36
+CIF5360 | Tecnologia Farmacêutica II                                                                      | ha: 72
+CIF5361 | Tópicos Avançados em Química Farmacêutica e Medicinal                                           | ha: 54
+CIF5419 | Empreendedorismo e Administração Farmacêutica                                                   | ha: 36
+CIF5420 | Plantas Mediicinais e Fitoterapia (Ext =18h-                                                    | ha: 54
+CIF5421 | Controle de Qualidade Microbiológico                                                            | ha: 36
+CIF5422 | Interações Medicamentosas                                                                       | ha: 36
+CIF5423 | Farmácia Homeopática (Ext=18h-a)                                                                | ha: 72
+CIF5424 | Química de Produtos Naturais                                                                    | ha: 54
+CIF5425 | Cosmetologia II                                                                                 | ha: 54
+CIF5509 | Tópicos em Vigilância Sanitária                                                                 | ha: 72
+CIF5510 | Ética e Medicalização                                                                           | ha: 36
+CIF5511 | Farmacoepidemiologia                                                                            | ha: 90
+CIF5512 | Seguimento Farmacoterapêutico (Ext=18h- a)                                                      | ha: 36
+CIF5614 | Cálculos Farmacêuticos                                                                          | ha: 36
+CIF5615 | Seminários e Vivências no Sistema Único de Saúde (Ext=36h-a)                                    | ha: 72
+CIF5616 | Comunicação Científica Digital (Ext=54h-a)                                                      | ha: 108
+CIF5617 | Farmácia Clínica II - Caráter teórico-prático                                                   | ha: 36
+FMC7014 | Farmacologia IV                                                                                 | ha: 36
+FMC7015 | Drogas e Comportamento                                                                          | ha: 36
+FMC7016 | Farmacologia dos medicamentos isentos de prescrição                                             | ha: 36
+LSB7244 | Língua Brasileira de Sinais - Libras I (PCC 18h-a)                                              | ha: 72
+PTL7011 | Introdução à Toxicologia Forense                                                                | ha: 36
+PTL7012 | Introdução à Saúde Digital                                                                      | ha: 36
+QMC5238 | Química Orgânica Biológica                                                                      | ha: 54
+QMC5240 | Química Orgânica Biológica Experimental I                                                       | ha: 36
+SPB7115 | Balneoterapia e Termalismo Social                                                               | ha: 72
+SPB7116 | Epidemiologia Clínica                                                                           | ha: 36
+SPB7117 | Minorias, Interseccionalidades e Atenção à Saúde                                                | ha: 54
+SPB7118 | Saúde do Trabalhador                                                                            | ha: 36
+SPB7119 | Saúde Prisional                                                                                 | ha: 54
+
+[Equivalências]
+ACL5006 = ACL5163
+ACL5104 = ACL5150
+ACL5105 = ACL5149
+ACL5106 = ACL5146
+ACL5107 = ACL5152
+ACL5108 = ACL5148
+ACL5109 = ACL5151
+ACL5110 = ACL5153
+ACL5111 = ACL5162
+ACL5130 = ACL5144
+ACL5131 = ACL5146
+ACL5132 = ACL5149
+ACL5133 = ACL5147
+ACL5135 = ACL5153
+ACL5136 = ACL5151
+ACL5137 = ACL5150
+ACL5138 = ACL5152
+ACL5139 = ACL5155
+ACL5140 = ACL5148
+ACL5142 = ACL5158
+ACL5204 = ACL5161
+ACL5209 = ACL5159
+ACL5210 = ACL5160
+BEG5111 = BEG5113
+BEG5441 = BEG5442
+BEG7213 = BEG7230
+BQA5131 = BQA5141
+CAL5104 = CAL5132
+CAL5304 = CAL5310
+CAL5504 = CAL5133
+CFS5154 = CFS5172
+CFS5161 = CFS5171
+CFS5162 = CFS5172
+CIF5131 = CIF5132
+CIF5311 = CIF5356
+CIF5314 = CIF5344
+CIF5315 = CIF5347
+CIF5321 = CIF5355
+CIF5342 = CIF5346
+CIF5351 = CIF5349
+CIF5402 = CIF5139
+CIF5404 = CIF5422
+CIF5406 = CIF5141
+CIF5407 = CIF5142
+CIF5409 = CIF5350
+CIF5416 = CIF5419
+CIF5502 = CIF5510
+CIF5505 = CIF5511
+CIF5508 = CIF5509
+CIF5610 = CIF5354
+FMC5231 = FMC7011
+FMC5232 = FMC7013
+LSB7904 = LSB7244
+MIP5215 = MIP5216
+MOR5220 = MOR5232
+PTL5132 = PTL5134
+QMC5150 = QMC5154
+QMC5152 = QMC5154
+QMC5228 = QMC5246
+QMC5230 = QMC5247
+QMC5232 = QMC5247
+QMC5302 = QMC5355
+QMC5304 = QMC5355
+QMC5305 = QMC5355
+QMC5307 = QMC5354
+QMC5325 = QMC5355
+QMC5326 = QMC5354
+QMC5331 = QMC5354
+QMC5411 = QMC5454
+QMC5451 = QMC5455
+QMC5452 = QMC5455
+QMC5453 = QMC5454
+SPB5520 = SPB5146
+SPB5523 = SPB7120

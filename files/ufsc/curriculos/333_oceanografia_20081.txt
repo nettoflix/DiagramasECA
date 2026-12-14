@@ -1,0 +1,193 @@
+# Oceanografia (curso 333), currículo 20081
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=333
+#   (texto em files/ufsc/fontes/333_20081.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 333
+# curriculo: 20081
+# habilitacao: Oceanografia
+# situacao: automatico
+# ch_obrigatoria_pdf: 3966
+# ch_obrigatoria_grade: 3750
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - MTM3121 e MTM5245 são equivalentes na mesma fase; ficou MTM3121 (MTM5245 vira equivalência)
+#   - 2 obrigatória(s) fora das fases (títulos: (100horas) devem ser de Atividades Acadêmico Cientifico Culturais, cfe normas est. pelo Col. do Curso.); ficaram na fase 11
+
+[Fase 1]
+BEG7004 | Biologia Celular                 | ha: 36
+BEG7005 | Genética Básica                  | ha: 36
+DGL8005 | Geologia Geral                   | ha: 72
+ECZ7110 | Fundamentos de Zoologia Marinha  | ha: 72
+MTM3110 | Cálculo 1                        | ha: 72
+OCN7027 | Introdução à Oceanografia        | ha: 36
+QMC5125 | Química Geral Experimental A     | ha: 36
+QMC5151 | Química Básica para Oceanografia | ha: 72
+
+[Fase 2]
+BOT5150 | Fundamentos da Botânica                     | ha: 90 | pre: BEG7004
+FSC5101 | Física I                                    | ha: 72
+MIP7100 | Microbiologia Marinha                       | ha: 54 | pre: BEG7004
+MTM3121 | Álgebra Linear                              | ha: 72
+OCN7010 | Navegação e Marinharia                      | ha: 36
+OCN7029 | Fisiografia e Evolução dos Fundos Oceânicos | ha: 54 | pre: DGL8005
+QMC5327 | Química Analítica Teórica para Oceanografia | ha: 36 | pre: QMC5125, QMC5151
+
+[Fase 3]
+ECZ7002 | Ecologia Geral                                   | ha: 72 | pre: BOT5150, ECZ7110
+FSC5002 | Física II                                        | ha: 72
+MTM3120 | Cálculo 2                                        | ha: 72 | pre: MTM3110
+OCN7041 | Oceanografia Física Descritiva                   | ha: 72 | pre: MTM3110
+OCN7108 | Análise de Dados Oceanográficos                  | ha: 72 | pre: MTM3110
+QMC5206 | Química Orgânica Básica                          | ha: 54
+QMC5328 | Química Análitica Experimental para Oceanografia | ha: 54 | pre: QMC5327
+
+[Fase 4]
+BOT7009 | Fitoplâncton                      | ha: 54 | pre: BOT5150, ECZ7110
+BQA7007 | Bioquímica Marinha                | ha: 72 | pre: BEG7004, MIP7100
+ECZ7010 | Zooplâncton                       | ha: 36 | pre: ECZ7002
+MTM3131 | Equações Diferenciais Ordinárias  | ha: 72 | pre: MTM3120, MTM3121
+OCN7011 | Biogeoquímica Marinha             | ha: 72 | pre: ECZ7002, QMC5328
+OCN7015 | Geomática                         | ha: 72 | pre: OCN7108
+OCN7019 | Métodos em Oceanografia Geológica | ha: 72 | pre: OCN7108
+
+[Fase 5]
+BOT7011 | Fitobentos                      | ha: 36 | pre: ECZ7002
+ECZ7020 | Zoobentos                       | ha: 36 | pre: ECZ7002
+ECZ7037 | Fisiologia dos Animais Marinhos | ha: 54
+OCN7012 | Geoquímica Orgânica             | ha: 72 | pre: OCN7011
+OCN7042 | Fenômeno de Transporte          | ha: 72 | pre: FSC5101, MTM3120
+OCN7043 | Interação Oceano Atmosfera      | ha: 72 | pre: OCN7041
+OCN7103 | Sedimentologia Marinha          | ha: 72 | pre: OCN7019
+
+[Fase 6]
+ECZ7004 | Ecossistemas Marinhos e Conservação | ha: 72 | preCH: 2000
+ECZ7030 | Necton                              | ha: 72 | pre: ECZ7002
+OCN7013 | Poluição Marinha                    | ha: 72 | pre: OCN7011
+OCN7044 | Oceanografia Dinâmica               | ha: 72 | pre: OCN7042
+OCN7104 | Geofísica Marinha                   | ha: 72
+
+[Fase 7]
+BEG7000 | Genética de Populações e Processos Evolutivos nos Oceanos | ha: 36 | preCH: 2000
+ECZ7005 | Ecologia Pesqueira                                        | ha: 72 | pre: ECZ7030, MTM3110, OCN7108
+OCN7014 | Recursos Minerais Marinhos                                | ha: 72
+OCN7016 | Prática de Extensão                                       | ha: 72 | preCH: 1800
+OCN7045 | Ondas e Marés                                             | ha: 72 | pre: OCN7042
+
+[Fase 8]
+OCN7017 | Gestão Costeira Integrada                     | ha: 72 | preCH: 1800
+OCN7018 | Metodologia Científica                        | ha: 72 | pre: ECZ7004, OCN7013, OCN7042, OCN7103 | preCH: 2300
+OCN7020 | Evolução Morfodinâmica de Ambientes Costeiros | ha: 72 | preCH: 2300
+# pre (CAGR): MTM3131 ou OCN7042
+OCN7046 | Hidrodinâmica Costeira e Estuarina            | ha: 72
+
+[Fase 9]
+OCN7021 | Trabalho de Conclusão do Curso I | ha: 180 | pre: OCN7018
+
+[Fase 10]
+OCN7022 | Trabalho de Conclusão de Curso II | ha: 180 | pre: OCN7021
+
+[Fase 11]
+OCN7031 | Embarque Obrigatório                    | ha: 120
+OCN7032 | Atividades Técnico-Científico-Culturais | ha: 120
+
+[Optativas Profissionalizantes]
+ANT7003 | Relações Inter-étnicas                              | ha: 72
+AQI7003 | Fundamentos de Aquicultura                          | ha: 54
+BEG7006 | Embriologia de Animais Marinhos                     | ha: 36
+BOT7023 | Ecotoxicologia e Biorremediação                     | ha: 90
+ECZ5110 | Ecologia de Ecossistemas Marinhos                   | ha: 54
+ECZ7003 | Oceanografia por Satélite                           | ha: 54
+GCN7058 | Geologia Costeira                                   | ha: 72
+LSB7904 | Língua Brasileira de Sinais I (PCC 18horas- aula)   | ha: 72
+OCN7047 | Modelagem Numérica                                  | ha: 72
+OCN7048 | Análise de Séries Temporais                         | ha: 72
+OCN7051 | Energias Renováveis Geofísicas                      | ha: 72
+OCN7052 | Paleoceanografia                                    | ha: 72
+OCN7053 | Geotecnia Submarina                                 | ha: 54
+OCN7054 | Análise de dados não paramétricos                   | ha: 36
+OCN7055 | Princípios de Transporte de Sedimentos Não-Coesivos | ha: 54
+OCN7056 | Instrumentos de Planejamento de Gestão Costeira     | ha: 72
+OCN7057 | Gestão de Praias e Turismo                          | ha: 72
+OCN7901 | Intercâmbio I                                       | ha: 1644
+OCN7902 | Intercâmbio II
+OCN7903 | Intercâmbio III
+OCN7904 | Intercâmbio IV
+OCN7940 | Tópicos Especiais em Oceanografia I                 | ha: 54
+OCN7941 | Tópicos Especiais em Oceanografia II                | ha: 72
+OCN7942 | Tópicos Especiais em Oceanografia III               | ha: 36
+OCN7943 | Tópicos Especiais em Oceanografia IV                | ha: 36
+OCN7944 | Tópicos Especiais em Oceanografia VI                | ha: 36
+OCN7945 | Tópicos Especiais em Oceanografia VII               | ha: 36
+OCN7946 | Tópicos Especiais em Oceanografia VIII              | ha: 72
+OCN7947 | Tópicos Especiais em Oceanografia IX                | ha: 72
+OCN7948 | Tópicos Especiais em Oceanografia X                 | ha: 72
+QMC5351 | Química Analítica Instrumental                      | ha: 72
+
+[Equivalências]
+BEG7003 = BEG7000
+BOT7010 = BOT7009
+BQA7004 = BQA7007
+BQA7009 = BQA7007
+ECZ7001 = ECZ7110
+ECZ7036 = ECZ7037
+ECZ7203 = ECZ7037
+ENS5104 = OCN7042
+ENS5321 = OCN7043
+ENS5322 = OCN7044
+ENS5323 = OCN7045
+ENS5324 = OCN7046
+ENS5330 = OCN7047
+ENS5332 = OCN7048
+FSC5112 = FSC5002
+GCN7000 = OCN7027
+GCN7002 = OCN7029
+GCN7003 = OCN7103
+GCN7004 = OCN7104
+GCN7008 = OCN7108
+GCN7010 = OCN7010
+GCN7011 = OCN7011
+GCN7012 = OCN7012
+GCN7013 = OCN7013
+GCN7014 = OCN7014
+GCN7015 = OCN7015
+GCN7016 = OCN7016
+GCN7017 = OCN7017
+GCN7018 = OCN7018
+GCN7019 = OCN7019
+GCN7020 = OCN7020
+GCN7021 = OCN7021
+GCN7022 = OCN7022
+GCN7027 = OCN7027
+GCN7028 = DGL8005
+GCN7029 = OCN7029
+GCN7031 = OCN7031
+GCN7032 = OCN7032
+GCN7041 = OCN7041
+GCN7042 = OCN7042
+GCN7043 = OCN7043
+GCN7044 = OCN7044
+GCN7045 = OCN7045
+GCN7046 = OCN7046
+GCN7047 = OCN7047
+GCN7048 = OCN7048
+GCN7051 = OCN7051
+GCN7053 = OCN7053
+GCN7054 = OCN7054
+GCN7055 = OCN7055
+GCN7056 = OCN7056
+GCN7057 = OCN7057
+GCN7940 = OCN7940
+GCN7941 = OCN7941
+GCN8005 = DGL8005
+MTM3101 = MTM3110
+MTM3102 = MTM3131
+MTM3112 = MTM3121
+MTM5161 = MTM3110
+MTM5163 = MTM3131
+MTM5245 = MTM3121
+OCN7005 = ECZ7002
+QMC5313 = QMC5328

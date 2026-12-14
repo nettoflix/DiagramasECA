@@ -1,0 +1,159 @@
+# Antropologia (curso 337), currículo 20271
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=337
+#   (texto em files/ufsc/fontes/337_20271.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 337
+# curriculo: 20271
+# habilitacao: Bacharelado em Antropologia
+# situacao: automatico
+# ch_obrigatoria_pdf: 2880
+# ch_obrigatoria_grade: 2376
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - 2 obrigatória(s) fora das fases (títulos: Antropologia obrigatoriamente.; O aluno deverá cumprir 288h-a em atividades de extensão, sendo 144h-a em disciplinas obrigatórias e 144h-a em ações de extensão (projetos).); ficaram na fase 9
+
+[Fase 1]
+ANT2401 | INTRODUÇÃO À ANTROPOLOGIA           | ha: 72
+ANT2402 | HISTÓRIA DA ANTROPOLOGIA            | ha: 72
+ANT2403 | PRÁTICAS DE ESCRITA EM ANTROPOLOGIA | ha: 72
+ANT2409 | IDENTIDADES E DIVERSIDADE           | ha: 72
+
+[Fase 2]
+ANT2404 | TEORIA ANTROPOLÓGICA I          | ha: 72 | pre: ANT2401
+ANT2407 | LEITURAS ETNOGRÁFICAS CLÁSSICAS | ha: 72 | pre: ANT2401
+ANT2410 | RELAÇÕES ÉTNICO-RACIAIS         | ha: 72
+ANT2411 | SOCIEDADE E AMBIENTE            | ha: 72
+
+[Fase 3]
+ANT2405 | TEORIA ANTROPOLÓGICA II                          | ha: 72 | pre: ANT2401
+ANT2412 | ETNOLOGIA INDÍGENA                               | ha: 72
+ANT2413 | RELAÇÕES DE GÊNERO                               | ha: 72
+ANT2414 | EXTENSÃO, ANTROPOLOGIA E CIDADANIA I (EXT 72h-a) | ha: 72
+
+[Fase 4]
+ANT2406 | TEORIA ANTROPOLÓGICA III                          | ha: 72 | pre: ANT2401
+ANT2408 | LEITURAS ETNOGRÁFICAS CONTEMPORÂNEAS              | ha: 72 | pre: ANT2401
+ANT2415 | EXTENSÃO, ANTROPOLOGIA E CIDADANIA II (EXT 72h-a) | ha: 72
+
+[Fase 5]
+ANT2420 | METODOLOGIA DA PESQUISA | ha: 72 | pre: ANT2401
+
+[Fase 6]
+ANT2421 | ATUAÇÃO E ÉTICA EM ANTROPOLOGIA | ha: 72 | pre: ANT2401
+ANT2422 | SEMINÁRIO DE PESQUISA           | ha: 108 | pre: ANT2404, ANT2405, ANT2406, ANT2420
+
+[Fase 7]
+ANT2423 | TCC I - PRÁTICA DE PESQUISA | ha: 360 | pre: ANT2421
+
+[Fase 8]
+ANT2424 | TCC II - TRABALHO DE CONCLUSÃO DO CURSO Redação, leitura e discussão do texto da monografia. | ha: 360 | pre: ANT2423
+ANT2425 | SEMINÁRIO DE ESCRITA                                                                         | ha: 108 | pre: ANT2423
+
+[Fase 9]
+ANT2416 | AÇÕES DE EXTENSÃO - PROJETOS (EXT 144h-a) | ha: 144
+ANT2458 | ATIVIDADES COMPLEMENTARES                 | ha: 72
+OPT        | Optativas | ha: 504 | optativa
+
+[Optativas Livres]
+ANT2426 | ORGANIZAÇÃO SOCIAL E PARENTESCO                                                    | ha: 72
+ANT2427 | ANTROPOLOGIA URBANA                                                                | ha: 72
+ANT2428 | ANTROPOLOGIA DO MUNDO RURAL                                                        | ha: 72
+ANT2429 | IMAGEM, SOM E ANTROPOLOGIA                                                         | ha: 72
+ANT2430 | ANTROPOLOGIA DA MÍDIA                                                              | ha: 72
+ANT2431 | ANTROPOLOGIA E ARTE                                                                | ha: 72
+ANT2432 | INDIVÍDUO E SOCIEDADE                                                              | ha: 72
+ANT2433 | ANTROPOLOGIA POLÍTICA                                                              | ha: 72
+ANT2434 | ANTROPOLOGIA BRASILEIRA                                                            | ha: 72
+ANT2435 | ANTROPOLOGIA E EDUCAÇÃO                                                            | ha: 72
+ANT2436 | ANTROPOLOGIA DO CORPO E DOS SENTIDOS                                               | ha: 72
+ANT2437 | VIOLÊNCIA E CONFLITOS Estudo de temas específicos na Antropologia                  | ha: 72
+ANT2438 | TÓPICOS ESPECIAIS EM ANTROPOLOGIA I Estudo de temas específicos na Antropologia    | ha: 72
+ANT2439 | TÓPICOS ESPECIAIS EM ANTROPOLOGIA II Estudo de temas específicos na Antropologia   | ha: 72
+ANT2440 | TÓPICOS ESPECIAIS EM ANTROPOLOGIA III Estudo de temas específicos na Antropologia  | ha: 72
+ANT2441 | TÓPICOS ESPECIAIS EM ANTROPOLOGIA                                                  | ha: 72
+ANT2442 | TÓPICOS ESPECIAIS EM ANTROPOLOGIA V Estudo de temas específicos na Antropologia    | ha: 72
+ANT2443 | TÓPICOS ESPECIAIS EM ANTROPOLOGIA VI Estudo de temas específicos na Antropologia   | ha: 72
+ANT2444 | TÓPICOS ESPECIAIS EM ANTROPOLOGIA VII Estudo de temas específicos na Antropologia  | ha: 72
+ANT2445 | TÓPICOS ESPECIAIS EM ANTROPOLOGIA VIII Estudo de temas específicos na Antropologia | ha: 72
+ANT2446 | TÓPICOS ESPECIAIS EM ANTROPOLOGIA IX Estudo de temas específicos na Antropologia   | ha: 72
+ANT2447 | TÓPICOS ESPECIAIS EM ANTROPOLOGIA X                                                | ha: 72
+ANT2448 | GÊNERO E SEXUALIDADE                                                               | ha: 72
+ANT2449 | ANTROPOLOGIA E FEMINISMO                                                           | ha: 72
+ANT2450 | ANTROPOLOGIA E RELIGIÃO                                                            | ha: 72
+ANT2451 | ANTROPOLOGIA DA CIÊNCIA E DA TÉCNICA                                               | ha: 72
+ANT2452 | ANTROPOLOGIA E LINGUAGEM                                                           | ha: 72
+ANT2453 | ANTROPOLOGIA DOS OBJETOS                                                           | ha: 72
+ANT2454 | SIMBOLISMO E RITUAL                                                                | ha: 72
+ANT2455 | ANTROPOLOGIA ECONÔMICA                                                             | ha: 72
+ANT2456 | ANTROPOLOGIA DA SAÚDE                                                              | ha: 72
+ANT2457 | ANTROPOLOGIA E PERFORMANCE                                                         | ha: 72
+ANT2459 | PROGRAMA DE INTERCÂMBIO I
+ANT2460 | PROGRAMA DE INTERCÂMBIO II
+ANT2461 | PROGRAMA DE INTERCÂMBIO III
+ANT2462 | PATRIMÔNIO HISTÓRICO E CULTURAL                                                    | ha: 72
+ANT2463 | TUTORIAL OPTATIVA I                                                                | ha: 36
+ANT2464 | TUTORIAL OPTATIVA II                                                               | ha: 36
+ANT2465 | - ESTUDOS AFRO-BRASILEIROS                                                         | ha: 72
+ANT2466 | ANTROPOLOGIA E COLONIALISMO                                                        | ha: 72
+LSB7244 | Língua Brasileira de Sinais - Libras I (PCC 18h-a)                                 | ha: 72
+
+[Equivalências]
+ANT7002 = ANT2413
+ANT7003 = ANT2410
+ANT7004 = ANT2412
+ANT7005 = ANT2426
+ANT7006 = ANT2427
+ANT7007 = ANT2428
+ANT7008 = ANT2429
+ANT7010 = ANT2430
+ANT7014 = ANT2431
+ANT7016 = ANT2432
+ANT7017 = ANT2411
+ANT7019 = ANT2433
+ANT7021 = ANT2434
+ANT7022 = ANT2435
+ANT7023 = ANT2436
+ANT7024 = ANT2437
+ANT7027 = ANT2438
+ANT7028 = ANT2439
+ANT7029 = ANT2440
+ANT7030 = ANT2441
+ANT7031 = ANT2442
+ANT7032 = ANT2443
+ANT7033 = ANT2444
+ANT7034 = ANT2445
+ANT7035 = ANT2446
+ANT7036 = ANT2447
+ANT7050 = ANT2448
+ANT7051 = ANT2449
+ANT7053 = ANT2450
+ANT7054 = ANT2451
+ANT7058 = ANT2452
+ANT7062 = ANT2453
+ANT7063 = ANT2454
+ANT7065 = ANT2455
+ANT7066 = ANT2456
+ANT7067 = ANT2457
+ANT7068 = ANT2409
+ANT7071 = ANT2459
+ANT7101 = ANT2401
+ANT7104 = ANT2462
+ANT7110 = ANT2420
+ANT7201 = ANT2404
+ANT7202 = ANT2402
+ANT7203 = ANT2407
+ANT7206 = ANT2422
+ANT7207 = ANT2423
+ANT7208 = ANT2424
+ANT7210 = ANT2403
+ANT7211 = ANT2408
+ANT7301 = ANT2405
+ANT7401 = ANT2406
+ANT7501 = ANT2463
+ANT7502 = ANT2464
+ANT7701 = ANT2465
+LSB7904 = LSB7244

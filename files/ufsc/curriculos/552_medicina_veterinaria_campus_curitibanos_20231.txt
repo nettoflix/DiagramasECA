@@ -1,0 +1,214 @@
+# Medicina Veterinária [campus Curitibanos] (curso 552), currículo 20231
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=552
+#   (texto em files/ufsc/fontes/552_20231.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 552
+# curriculo: 20231
+# habilitacao: Bacharelado em Medicina Veterinária
+# situacao: automatico
+# ch_obrigatoria_pdf: 5490
+# ch_obrigatoria_grade: 5436
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - 1 obrigatória(s) fora das fases (títulos: estabelecida pelo Colegiado do Curso.); ficaram na fase 11
+#   - BSU7225: pré-requisito ilegível: (ABF7103 eh ABF7104 eh ABF7604 eh ABF7605 eh ABF7607 eh ABF7860 eh ABF7861 eh ABF7862 eh ABF7863 eh ABF7864 eh ABF7865 eh ABF7866 eh ABF7867 eh
+#   - BSU7227: pré-requisito ilegível: (ABF7103 eh ABF7104 eh ABF7604 eh ABF7605 eh ABF7607 eh ABF7860 eh ABF7861 eh ABF7862 eh ABF7863 eh ABF7864 eh ABF7865 eh ABF7866 eh ABF7867 eh
+#   - BSU7220: pré-requisito BSU7706 não está na grade desta habilitação; ficou de fora
+
+[Fase 1]
+ABF7103 | Ecologia Geral                           | ha: 72
+ABF7104 | Bioquímica                               | ha: 72
+ABF7604 | Histologia Veterinária I                 | ha: 72
+ABF7860 | Anatomia Animal I                        | ha: 108
+ABF7861 | Etologia e Bem-estar Animal              | ha: 18
+BSU7200 | Genética Veterinária                     | ha: 54
+BSU7201 | Introdução à Medicina Veterinária        | ha: 18
+BSU7202 | Conceitos                                | ha: 36
+CBA7834 | Biologia Celular                         | ha: 72
+CNS7320 | Ciência, Ética e Metodologia da Pesquisa | ha: 36
+
+[Fase 2]
+ABF7605 | Histologia Veterinária II          | ha: 72 | pre: ABF7604
+ABF7862 | Fisiologia Veterinária I           | ha: 90 | pre: ABF7104, ABF7604, ABF7860, CBA7834
+ABF7863 | Parasitologia Veterinária          | ha: 72
+ABF7864 | Anatomia Animal II                 | ha: 108 | pre: ABF7860
+BSU7203 | Fundamentos do Melhoramento Animal | ha: 36 | pre: BSU7200
+BSU7204 | Farmacologia Veterinária I         | ha: 36
+BSU7205 | Saúde Ambiental                    | ha: 54
+CNS7321 | Microbiologia Geral                | ha: 36 | pre: ABF7104, CBA7834
+CNS7322 | Antropologia                       | ha: 36
+
+[Fase 3]
+ABF7865 | Fisiologia Veterinária II    | ha: 72 | pre: ABF7104, ABF7604, ABF7860, CBA7834
+ABF7866 | Anatomia Animal Aplicada     | ha: 72 | pre: ABF7862, ABF7864
+BSU7206 | Imunologia Veterinária       | ha: 54 | pre: ABF7104, ABF7605, ABF7864, CBA7834
+BSU7207 | Farmacologia Veterinária II  | ha: 72 | pre: ABF7862, BSU7204
+BSU7208 | Microbiologia Clínica        | ha: 90 | pre: CNS7321
+BSU7506 | Epidemiologia Veterinária    | ha: 72
+CNS7314 | Estatística Básica           | ha: 72
+CNS7323 | Sociologia Rural e Ambiental | ha: 36
+
+[Fase 4]
+ABF7607 | Patologia Veterinária Geral (EXT 18h-a)        | ha: 72 | pre: ABF7865, ABF7866, BSU7206
+ABF7867 | Laboratório Clínico Veterinário (EXT 36h-a)    | ha: 54 | pre: ABF7862
+BSU7115 | Nutrição Animal                                | ha: 54 | pre: ABF7104, ABF7862
+BSU7209 | Semiologia Veterinária                         | ha: 54 | pre: ABF7865, ABF7866
+BSU7210 | Anestesiologia Veterinária                     | ha: 36 | pre: ABF7862, BSU7204, BSU7207
+BSU7211 | Diagnóstico por Imagem em Medicina Veterinária | ha: 36 | pre: ABF7866
+BSU7212 | Técnica Cirúrgica Veterinária                  | ha: 54 | pre: ABF7866
+BSU7509 | Saúde Pública                                  | ha: 72 | pre: BSU7506
+CNS7324 | Fundamentos da Economia                        | ha: 36
+CNS7416 | Estatística Experimental                       | ha: 54 | pre: CNS7314
+
+[Fase 5]
+BSU7213 | Educação em Saúde                                      | ha: 36
+BSU7222 | Módulo - Medicina e Criação de Ruminantes (EXT 144h-a) | ha: 504 | pre: ABF7103, ABF7104, ABF7604, ABF7605, ABF7607, ABF7860, ABF7861, ABF7862, ABF7863, ABF7864, ABF7865, ABF7866, ABF7867, BSU7115, BSU7200, BSU7201, BSU7202, BSU7203, BSU7204, BSU7205, BSU7206, BSU7207, BSU7208, BSU7209, BSU7210, BSU7211, BSU7212, BSU7506, BSU7509, CBA7834, CNS7314, CNS7320, CNS7321, CNS7322, CNS7323, CNS7324, CNS7416
+CNS7325 | Desenvolvimento Rural                                  | ha: 18
+
+[Fase 6]
+BSU7214 | Comunicação e Saúde                            | ha: 18
+BSU7223 | Módulo - Medicina de Cães e Gatos (Ext 126h-a) | ha: 522 | pre: ABF7103, ABF7104, ABF7604, ABF7605, ABF7607, ABF7860, ABF7861, ABF7862, ABF7863, ABF7864, ABF7865, ABF7866, ABF7867, BSU7115, BSU7200, BSU7201, BSU7202, BSU7203, BSU7204, BSU7205, BSU7206, BSU7207, BSU7208, BSU7209, BSU7210, BSU7211, BSU7212, BSU7506, BSU7509, CBA7834, CNS7314, CNS7320, CNS7321, CNS7322, CNS7323, CNS7324, CNS7416
+CNS7326 | Administração e Gestão                         | ha: 18
+
+[Fase 7]
+BSU7215 | Gestão em Saúde                                                               | ha: 54
+BSU7224 | Módulo - Medicina e Produção de Não Ruminantes (EXT 36h-a)                    | ha: 306 | pre: ABF7103, ABF7104, ABF7604, ABF7605, ABF7607, ABF7860, ABF7861, ABF7862, ABF7863, ABF7864, ABF7865, ABF7866, ABF7867, BSU7115, BSU7200, BSU7201, BSU7202, BSU7203, BSU7204, BSU7205, BSU7206, BSU7207, BSU7208, BSU7209, BSU7210, BSU7211, BSU7212, BSU7506, BSU7509, CBA7834, CNS7314, CNS7320, CNS7321, CNS7322, CNS7323, CNS7324, CNS7416
+# pre (CAGR): (ABF7103 eh ABF7104 eh ABF7604 eh ABF7605 eh ABF7607 eh ABF7860 eh ABF7861 eh ABF7862 eh ABF7863 eh ABF7864 eh ABF7865 eh ABF7866 eh ABF7867 eh
+BSU7225 | Módulo - Medicina de Animais Selvagens, Exóticos e de Laboratório (EXT 36h-a) | ha: 180
+CNS7327 | Adminstração e Marketing                                                      | ha: 18
+
+[Fase 8]
+BSU7216 | Relações humano/animal/ambiente                                         | ha: 18
+BSU7226 | Módulo - Medicina e Criação de Equinos (EXT 54h-a)                      | ha: 288 | pre: ABF7103, ABF7104, ABF7604, ABF7605, ABF7607, ABF7860, ABF7861, ABF7862, ABF7863, ABF7864, ABF7865, ABF7866, ABF7867, BSU7115, BSU7200, BSU7201, BSU7202, BSU7203, BSU7204, BSU7205, BSU7206, BSU7207, BSU7208, BSU7209, BSU7210, BSU7211, BSU7212, BSU7506, BSU7509, CBA7834, CNS7314, CNS7320, CNS7321, CNS7322, CNS7323, CNS7324, CNS7416
+# pre (CAGR): (ABF7103 eh ABF7104 eh ABF7604 eh ABF7605 eh ABF7607 eh ABF7860 eh ABF7861 eh ABF7862 eh ABF7863 eh ABF7864 eh ABF7865 eh ABF7866 eh ABF7867 eh
+BSU7227 | Módulo - Inspeção e Tecnologia de Produtos de Origem Animal (EXT 18h-a) | ha: 216
+CNS7716 | Extensão Rural (EXT 18h-a)                                              | ha: 54
+
+[Fase 9]
+# pre (CAGR): ABF7103 e ABF7104 e ABF7604 e ABF7605 e ABF7607 e ABF7860 e ABF7861 e ABF7862 e ABF7863 e ABF7864 e ABF7865 e ABF7866 e ABF7867 e BSU7115 e BSU7200 e BSU7201 e BSU7202 e BSU7203 e BSU7204 e BSU7205 e BSU7206 e BSU7207 e BSU7208 e BSU7209 e BSU7210 e BSU7211 e BSU7212 e BSU7213 e BSU7214 e BSU7215 e BSU7216 e BSU7222 e BSU7223 e BSU7224 e BSU7225 e BSU7226 e BSU7227 e BSU7509 e BSU7706 e CBA7834 e CNS7314 e CNS7320 e CNS7321 e CNS7322 e CNS7323 e CNS7324 e CNS7325 e CNS7326 e CNS7327 e CNS7416 e CNS7716
+BSU7220 | Estágio Curricular Obrigatório em Medicina Veterinária I | ha: 432 | pre: ABF7103, ABF7104, ABF7604, ABF7605, ABF7607, ABF7860, ABF7861, ABF7862, ABF7863, ABF7864, ABF7865, ABF7866, ABF7867, BSU7115, BSU7200, BSU7201, BSU7202, BSU7203, BSU7204, BSU7205, BSU7206, BSU7207, BSU7208, BSU7209, BSU7210, BSU7211, BSU7212, BSU7213, BSU7214, BSU7215, BSU7216, BSU7222, BSU7223, BSU7224, BSU7225, BSU7226, BSU7227, BSU7509, CBA7834, CNS7314, CNS7320, CNS7321, CNS7322, CNS7323, CNS7324, CNS7325, CNS7326, CNS7327, CNS7416, CNS7716
+
+[Fase 10]
+BSU7217 | Trabalho de Conclusão de Curso                            | ha: 18
+BSU7221 | Estágio Curricular Obrigatório em Medicina Veterinária II | ha: 432 | pre: BSU7220
+BSU7232 | Ações de Extensão                                         | ha: 72
+
+[Fase 11]
+BSU7228 | Atividades Complementares | ha: 72
+
+[Optativas Profissionalizantes]
+ABF7610 | Anatomia de Animais Selvagens                                               | ha: 72
+ABF7611 | Medicina Veterinária Legal                                                  | ha: 54
+ABF7724 | Reprodução e Inseminação Artificial                                         | ha: 72
+ABF7828 | Embriologia Veterinária                                                     | ha: 36
+ABF7829 | Práticas em Análises Clínicas Veterinárias                                  | ha: 36
+BSU7004 | Endocanabinologia                                                           | ha: 36
+BSU7106 | Tópicos Avançados em Saúde Pública                                          | ha: 72
+BSU7111 | Intercâmbio I
+BSU7114 | Biologia Molecular                                                          | ha: 72
+BSU7116 | Intercâmbio II
+BSU7184 | Bases Teóricas Gerais para a Cinesioterapia                                 | ha: 36
+BSU7185 | Práticas Integrativas e Complementares em Saúde                             | ha: 72
+BSU7186 | Desenvolvimento, Saúde e Qualidade de Vida no Meio Rural                    | ha: 72
+BSU7187 | Odontologia Veterinária: inter-relação entre saúde bucal e bem-estar animal | ha: 36
+BSU7407 | Práticas Laboratóriais                                                      | ha: 18
+BSU7718 | Homeopatia e Fitoterapia Veterinária                                        | ha: 72
+BSU7720 | Práticas Hospitalares I                                                     | ha: 18
+BSU7812 | Práticas Zootécnicas I                                                      | ha: 36
+BSU7819 | Cuidados Paliativos em Medicina Veterinária                                 | ha: 36
+BSU7820 | Introdução às Modalidades Terapêuticas em Reabilitação                      | ha: 36
+BSU7821 | Introdução a Metodologia da Pesquisa Qualitativa                            | ha: 36
+CNS7007 | Relações e Interações Humano-Animal: mudança de paradigma e novos desafios  | ha: 36
+CNS7010 | Gestão de Impactos Ambientais                                               | ha: 54
+CNS7016 | Relações Inter-étnicas                                                      | ha: 72
+CNS7018 | Educação Ambiental nas Ciências Agrárias                                    | ha: 36
+CNS7021 | Sistemas Agroalimentares                                                    | ha: 36
+CNS7412 | Legislação e Gestão Ambiental                                               | ha: 54
+CNS7615 | Saneamento Ambiental                                                        | ha: 54
+LSB7904 | Língua Brasileira de Sinais I (PCC 18horas- aula)                           | ha: 72
+
+[Equivalências]
+ABF7111 = ABF7865
+ABF7112 = ABF7862
+ABF7508 = ABF7863
+ABF7601 = ABF7860
+ABF7602 = ABF7864
+ABF7603 = ABF7866
+ABF7713 = ABF7867
+ABF7802 = ABF7861
+AGC7101 = CBA7834
+AGC7206 = CNS7321
+BSU7112 = BSU7200
+BSU7113 = BSU7206
+BSU7141 = BSU7204
+BSU7151 = BSU7207
+BSU7404 = BSU7201
+BSU7507 = BSU7208
+BSU7702 = BSU7210
+BSU7709 = BSU7211
+BSU7714 = BSU7209
+BSU7715 = BSU7212
+BSU7804 = BSU7203
+BSU7805 = BSU7115
+CBA7101 = CBA7834
+CBV7103 = ABF7103
+CBV7104 = ABF7104
+CBV7110 = ABF7862
+CBV7111 = ABF7865
+CBV7112 = BSU7200
+CBV7113 = BSU7206
+CBV7404 = BSU7201
+CBV7405 = CNS7320
+CBV7507 = BSU7208
+CBV7508 = ABF7863
+CBV7601 = ABF7860
+CBV7602 = ABF7864
+CBV7603 = ABF7866
+CBV7604 = ABF7604
+CBV7605 = ABF7605
+CBV7607 = ABF7607
+CBV7702 = BSU7210
+CBV7709 = BSU7211
+CBV7712 = ABF7867
+CBV7714 = BSU7209
+CBV7715 = BSU7212
+CBV7804 = BSU7203
+CBV7805 = BSU7115
+CBV7817 = BSU7203
+CNS7115 = CNS7320
+CNS7206 = CNS7321
+CNS7215 = CNS7314
+CRC7101 = ABF7103
+CRC7105 = CNS7320
+CRC7205 = CNS7322
+CRC7209 = CBA7834
+CRC7213 = ABF7104
+CRC7304 = CNS7314
+CRC7311 = BSU7200
+CRC7401 = CNS7321
+MVC7100 = CNS7320
+MVC7101 = BSU7201
+MVC7102 = ABF7860
+MVC7103 = ABF7604
+MVC7200 = ABF7864
+MVC7201 = ABF7605
+MVC7301 = ABF7862
+MVC7302 = ABF7866
+MVC7304 = BSU7203
+MVC7311 = BSU7200
+MVC7400 = BSU7208
+MVC7401 = ABF7865
+MVC7402 = ABF7863
+MVC7404 = ABF7607
+MVC7405 = BSU7206
+MVC7501 = ABF7867
+MVC7502 = BSU7209
+MVC7503 = BSU7211
+MVC7505 = BSU7115
+MVC7604 = BSU7115
+MVC7700 = BSU7210
+MVC7703 = BSU7212

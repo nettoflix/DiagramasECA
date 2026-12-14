@@ -1,0 +1,132 @@
+# Matemática - Bacharelado (curso 222), currículo 20241
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=222
+#   (texto em files/ufsc/fontes/222_20241.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 222
+# curriculo: 20241
+# habilitacao: Bacharelado em Matemática
+# situacao: automatico
+# ch_obrigatoria_pdf: 2970
+# ch_obrigatoria_grade: 2304
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+
+[Fase 1]
+MTM3400 | Introdução ao Cálculo                    | ha: 108
+MTM3411 | Laboratório de Matemática I (PCC 72h-a)* | ha: 72
+MTM3450 | Fundamentos de Aritmética                | ha: 108
+MTM3475 | Geometria Analítica                      | ha: 72
+
+[Fase 2]
+FSC5101 | Física I                                  | ha: 72 | pre: MTM3400
+MTM3401 | Cálculo I                                 | ha: 108 | pre: MTM3400
+MTM3421 | Álgebra Linear I                          | ha: 108 | pre: MTM3475
+MTM3510 | Introdução à Combinatória e Probabilidade | ha: 72 | pre: MTM3411
+
+[Fase 3]
+FSC5002 | Física II         | ha: 72 | pre: FSC5101, MTM3401
+MTM3402 | Cálculo II        | ha: 108 | pre: MTM3401, MTM3475
+MTM3422 | Álgebra Linear II | ha: 72 | pre: MTM3421
+
+[Fase 4]
+FSC5113 | Física III      | ha: 72 | pre: FSC5002, MTM3402
+MTM3403 | Cálculo III     | ha: 108 | pre: MTM3402
+MTM3430 | Análise na Reta | ha: 72 | pre: MTM3402
+MTM3451 | Álgebra I       | ha: 108 | pre: MTM3450
+
+[Fase 5]
+MTM3452 | Álgebra II                              | ha: 72 | pre: MTM3450
+MTM3490 | Introdução à Topologia                  | ha: 108 | pre: MTM3430
+MTM3501 | Equações Diferenciais Ordinárias        | ha: 72 | pre: MTM3402
+MTM3520 | Laboratório de Matemática Computacional | ha: 72 | pre: MTM3422
+
+[Fase 6]
+INE5405 | Probabilidade e Estatística | ha: 90 | pre: MTM3402
+MTM3431 | Análise I                   | ha: 72 | pre: MTM3490
+MTM3435 | Variável Complexa           | ha: 72 | pre: MTM3403
+MTM3521 | Métodos Numéricos           | ha: 72 | pre: MTM3501, MTM3520
+
+[Fase 7]
+MTM3432 | Análise II                     | ha: 72 | pre: MTM3431
+MTM3503 | Equações Diferenciais Parciais | ha: 72 | pre: MTM3431, MTM3501
+MTM3597 | TCC I                          | ha: 18 | preCH: 1800
+
+[Fase 8]
+MTM3482 | Geometria Diferencial        | ha: 72 | pre: MTM3403
+MTM3524 | Álgebra Linear Computacional | ha: 72 | pre: MTM3422, MTM3521
+MTM3598 | TCC II                       | ha: 36 | pre: MTM3597
+
+[Optativas Profissionalizantes]
+ANT7701 | Estudos Afro-Brasileiros - PCC 18 horas/aula                       | ha: 72
+BEG7012 | Biologia Celular (PCC 4 horas/aula)                                | ha: 108
+DAS5102 | Fundamentos da Estrutura da Informação                             | ha: 72
+DIR5933 | Direitos Humanos                                                   | ha: 36
+ECZ5102 | Conservação de Recursos Naturais                                   | ha: 36
+EMC5407 | Mecânica dos Fluidos I                                             | ha: 72
+EMC5419 | Mecânica de Fluidos II                                             | ha: 54
+EPS7005 | Pesquisa Operacional                                               | ha: 72
+EPS7009 | Teoria de Decisão                                                  | ha: 54
+FIL6021 | Lógica I (PCC18h-a)                                                | ha: 90
+FIL6025 | Lógica II (PCC 18h-a)                                              | ha: 90
+FIL7017 | Filosofia da Matemática (PCC 18h-a)                                | ha: 90
+FIL7029 | Teoria dos Conjuntos                                               | ha: 90
+FSC5114 | Física IV                                                          | ha: 72
+FSC5131 | Termodinâmica                                                      | ha: 72
+FSC5218 | Mecânica Geral                                                     | ha: 72
+FSC5219 | Mecânica Analítica                                                 | ha: 108
+FSC5290 | Relatividade Restrita                                              | ha: 72
+FSC5302 | Mecânica Estatística                                               | ha: 72
+FSC5506 | Estrutura da Matéria I                                             | ha: 108
+FSC5511 | Mecânica Quântica I                                                | ha: 72
+FSC5512 | Mecânica Quântica II                                               | ha: 72
+FSC5515 | Física das Mudanças Climáticas                                     | ha: 36
+FSC5909 | Introdução à Astronomia                                            | ha: 54
+FSC7105 | Meteorologia Dinâmica I                                            | ha: 72
+FSC7108 | Meteorologia Dinâmica II                                           | ha: 72
+FSC7115 | Modelagem Numérica da Atmosfera                                    | ha: 72
+INE5118 | Probabilidade Estatística e Processos Estocásticos                 | ha: 72
+INE5201 | Introdução à Ciência da Computação                                 | ha: 54
+INE5402 | Programação Orientada a Objetos I                                  | ha: 108
+INE5404 | Programação Orientada a Objetos II                                 | ha: 108
+INE5408 | Estruturas de Dados                                                | ha: 108
+INE5413 | Grafos                                                             | ha: 72
+INE5420 | Computação Gráfica                                                 | ha: 72
+INE5423 | Banco de Dados I                                                   | ha: 72
+INE5425 | Modelagem e Simulação                                              | ha: 72
+LSB7244 | Língua Brasileira de Sinais - Libras I (PCC 18h-a)                 | ha: 72
+MTM3441 | Medida e Integração                                                | ha: 108
+MTM3453 | Introdução à Teoria de Galois                                      | ha: 108
+MTM3454 | Estruturas Algébricas                                              | ha: 108
+MTM3455 | Introdução à Teoria de Galois                                      | ha: 72
+MTM3456 | Estruturas Algébricas                                              | ha: 72
+MTM3474 | Geometria Euclidiana                                               | ha: 72
+MTM3491 | Topologia                                                          | ha: 108
+MTM3525 | Computação Científica                                              | ha: 108
+MTM3533 | Programação Linear                                                 | ha: 72
+MTM3534 | Programação Não Linear                                             | ha: 72
+MTM3561 | Matemática Financeira                                              | ha: 72
+MTM3587 | Aprendizado da Máquina                                             | ha: 72
+MTM4101 | Tutoria em Matemática Anos 1-5 (EXT 72h- a)                        | ha: 72
+MTM4102 | Tutoria em Matemática Anos 6-9 (EXT 72h- a)                        | ha: 72
+MTM4103 | Tutoria em Matemática (Ensino Médio) (EXT 72h-a)                   | ha: 72
+MTM4111 | Círculo Matemático I (EXT 72h-a)                                   | ha: 72
+MTM4112 | Círculo Matemático II (EXT 72h-a)                                  | ha: 72
+MTM4113 | Círculo Matemático III (EXT 72h-a)                                 | ha: 72
+MTM4121 | Treinamento para as Olimpíadas de Matemática (Nível 1) (EXT 72h-a) | ha: 72
+MTM4122 | Treinamento para as Olimpíadas de Matemática (Nível 2) (EXT 72h-a) | ha: 72
+MTM4123 | Treinamento para as Olimpíadas de Matemática (Nível 3) (EXT 72h-a) | ha: 72
+MTM7305 | História da Matemática                                             | ha: 72
+OCN7041 | Oceanografia Física Descritiva                                     | ha: 72
+OCN7043 | Interação Oceano Atmosfera                                         | ha: 72
+OCN7044 | Oceanografia Dinâmica                                              | ha: 72
+QMC5427 | Introdução à Programação com Python                                | ha: 72
+QMC5517 | Química Geral I                                                    | ha: 72
+QMC5519 | Química Geral II                                                   | ha: 72
+
+[Equivalências]
+MTM3436 = MTM3435
+MTM3476 = MTM3475
+MTM3506 = MTM3503
+MTM3581 = MTM3482

@@ -1,0 +1,56 @@
+# Magister - Física - Licenciatura Plena [bahia] (curso 976), currículo 20001
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=976
+#   (texto em files/ufsc/fontes/976_20001.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 976
+# curriculo: 20001
+# habilitacao: Licenciatura Plena em Física do Programa Especial de Formação Pedagógica de Docentes
+# situacao: automatico
+# ch_obrigatoria_pdf: 2880
+# ch_obrigatoria_grade: 2484
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+
+[Fase 1]
+CEM5111 | Lingua Estrangeira I | ha: 180
+CEM5140 | Teoria da Literatura | ha: 90
+CEM5141 | Lingua Portuguesa I  | ha: 90
+
+[Fase 2]
+CEM5112 | Lingua Estrangeira II | ha: 180
+CEM5142 | Lingua Portuguesa II  | ha: 90
+CEM5150 | Linguistica Geral     | ha: 90
+
+[Fase 3]
+CEM5113 | Lingua Estrangeira III | ha: 180
+CEM5143 | Lingua Portuguesa III  | ha: 90
+CEM5153 | Literatura Brasileira  | ha: 90
+
+[Fase 4]
+CEM5114 | Lingua Estrangeira IV | ha: 180
+CEM5154 | Literatura Portuguesa | ha: 72
+CEM5155 | Lingua Latina         | ha: 54
+
+[Fase 5]
+CEM5115 | Lingua Estrangeira V           | ha: 108
+CEM5129 | Literatura Estrangeira I       | ha: 72
+CEM5519 | Estrutura e Func. 1. e 2. Grau | ha: 72
+CEM5608 | Psicologia da Educacao         | ha: 36
+
+[Fase 6]
+CEM5116 | Lingua Estrangeira VI      | ha: 108
+CEM5130 | Literatura Estrangeira II  | ha: 72
+CEM5152 | Linguistica Aplicada L.e.. | ha: 54
+CEM5509 | Didática Geral             | ha: 72
+
+[Fase 7]
+CEM5117 | Lingua Estrangeira VII     | ha: 72
+CEM5131 | Literatura Estrangeira III | ha: 72
+CEM5514 | Metodologia Ensino L.e.    | ha: 108
+
+[Fase 8]
+CEM5118 | Lingua Estrangeira VIII   | ha: 72
+CEM5133 | Literatura Estrangeira IV | ha: 72
+CEM5526 | Pratica Ensino L. E.      | ha: 108

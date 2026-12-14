@@ -1,0 +1,76 @@
+# Ead_uab - Ciências Econômicas (curso 706), currículo 20132
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=706
+#   (texto em files/ufsc/fontes/706_20132.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 706
+# curriculo: 20132
+# habilitacao: Bacharelado em Ciências Econômicas
+# situacao: automatico
+# ch_obrigatoria_pdf: 3000
+# ch_obrigatoria_grade: 2880
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - 49 obrigatória(s) fora das fases (títulos: 1ª. Fase; 2ª. Fase; 3ª. Fase; 4ª. Fase; 5ª. Fase; 6ª. Fase; 7ª. Fase; 8ª. Fase; 9ª. Fase); ficaram na fase 1
+
+[Fase 1]
+CNM9100 | Introdução à Educação a Distância                | ha: 60
+CNM9103 | Introdução à Economia                            | ha: 60
+CNM9167 | Técnicas de Estudo                               | ha: 30
+CNM9418 | Economia Matemática I                            | ha: 60
+DIR9952 | Instituições do Direito Público                  | ha: 30
+HST9148 | História Econômica Geral                         | ha: 60
+CCN9189 | Contabilidade e Análise de Balanços              | ha: 60
+CNM9107 | Introdução à Micro e à Macroeconomia             | ha: 60
+CNM9126 | Economia Clássica                                | ha: 60
+CNM9148 | Contabilidade Social                             | ha: 60
+CNM9419 | Economia Matemática II                           | ha: 60
+CNM9160 | Teoria Microeconômica I                          | ha: 60
+CNM9417 | Economia Marxista I                              | ha: 60
+DIR9953 | Instituições de Direito Privado                  | ha: 30
+INE9116 | Introdução a Estatística                         | ha: 60
+SPO9110 | Introdução às Ciências Sociais                   | ha: 60
+SPO9233 | Ciência Política                                 | ha: 60
+CNM9121 | Seminário de Economia Aplicada I                 | ha: 30
+CNM9149 | Teoria Macroeconômica I                          | ha: 60
+CNM9161 | Teoria Microeconômica II                         | ha: 60
+CNM9206 | Economia Regional e Urbana                       | ha: 60
+CNM9312 | Análise de Investimentos                         | ha: 60
+CNM9331 | Estatística Econômica e Introdução a Econometria | ha: 60
+CNM9110 | Econometria                                      | ha: 60
+CNM9122 | Seminário de Economia Aplicada II                | ha: 30
+CNM9150 | Teoria Macroeconômica II                         | ha: 60
+CNM9162 | Economia Industrial                              | ha: 60
+CNM9208 | Economia do Setor Público                        | ha: 60
+CNM9220 | Economia de Empresas I                           | ha: 60
+CNM9119 | Formação Econômica do Brasil I                   | ha: 60
+CNM9123 | Seminário de Economia Aplicada III               | ha: 30
+CNM9154 | Teoria Macroeconômica III                        | ha: 60
+CNM9219 | Economia de Empresas II                          | ha: 60
+CNM9266 | Economia Monetária                               | ha: 60
+CNM9338 | Desenvolvimento Sócio-Econômico                  | ha: 60
+CNM9120 | Formação Econômica do Brasil II                  | ha: 60
+CNM9163 | Custo Industrial                                 | ha: 60
+CNM9203 | Economia Agrícola                                | ha: 60
+CNM9223 | Economia Internacional                           | ha: 60
+CNM9383 | Política e Planejamento Econômico                | ha: 60
+CNM9413 | Elaboração e Análise de Projetos                 | ha: 60
+CNM9109 | Evolução do Pensamento Econômico                 | ha: 60
+CNM9124 | Seminário de Economia Aplicada IV                | ha: 30
+CNM9136 | Evolução Econômica do Capitalismo Contemporâneo  | ha: 60
+CNM9307 | Introdução ao Mercado de Capitais                | ha: 60
+CNM9353 | Economia Brasileira Contemporânea                | ha: 60
+CNM9367 | Técnicas de Pesquisa em Economia                 | ha: 30
+CAD9145 | Administração                                    | ha: 60
+CNM9125 | Monografia                                       | ha: 240
+
+[Optativas Profissionalizantes]
+CNM9601 | Atividades Complementares I: Participação em Cursos               | ha: 60
+CNM9602 | Atividades Complementares I: Participação em Eventos              | ha: 30
+CNM9603 | Atividades Complementares: Participação em Estágio Supervisionado | ha: 60
+CNM9604 | Atividades Complementares II: Participação em Cursos              | ha: 60
+CNM9605 | Atividades Complementares II: Participação em Eventos             | ha: 30
+LSB9904 | Língua Brasileira de Sinais I (PCC 18 horas-aula)                 | ha: 72

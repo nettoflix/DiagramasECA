@@ -1,0 +1,286 @@
+# Geologia (curso 336), currículo 20181
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=336
+#   (texto em files/ufsc/fontes/336_20181.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 336
+# curriculo: 20181
+# habilitacao: Bacharelado em Geologia
+# situacao: automatico
+# ch_obrigatoria_pdf: 4752
+# ch_obrigatoria_grade: 4806
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - DGL7110 e GCN7110 são equivalentes na mesma fase; ficou DGL7110 (GCN7110 vira equivalência)
+#   - DGL7211 e GCN7211 são equivalentes na mesma fase; ficou DGL7211 (GCN7211 vira equivalência)
+#   - DGL7213 e GCN7213 são equivalentes na mesma fase; ficou DGL7213 (GCN7213 vira equivalência)
+#   - MTM3100 e MTM3101 são equivalentes na mesma fase; ficou MTM3100 (MTM3101 vira equivalência)
+#   - DGL7112 e GCN7112 são equivalentes na mesma fase; ficou DGL7112 (GCN7112 vira equivalência)
+#   - DGL7505 e GCN7505 são equivalentes na mesma fase; ficou DGL7505 (GCN7505 vira equivalência)
+#   - DGL7115 e GCN7115 são equivalentes na mesma fase; ficou DGL7115 (GCN7115 vira equivalência)
+#   - DGL7506 e GCN7506 são equivalentes na mesma fase; ficou DGL7506 (GCN7506 vira equivalência)
+#   - DGL7507 e GCN7507 são equivalentes na mesma fase; ficou DGL7507 (GCN7507 vira equivalência)
+#   - DGL7508 e GCN7508 são equivalentes na mesma fase; ficou DGL7508 (GCN7508 vira equivalência)
+#   - DGL7509 e GCN7509 são equivalentes na mesma fase; ficou DGL7509 (GCN7509 vira equivalência)
+#   - DGL7127 e GCN7127 são equivalentes na mesma fase; ficou DGL7127 (GCN7127 vira equivalência)
+#   - DGL7510 e GCN7510 são equivalentes na mesma fase; ficou DGL7510 (GCN7510 vira equivalência)
+#   - DGL7511 e GCN7511 são equivalentes na mesma fase; ficou DGL7511 (GCN7511 vira equivalência)
+#   - DGL7512 e GCN7512 são equivalentes na mesma fase; ficou DGL7512 (GCN7512 vira equivalência)
+#   - DGL7513 e GCN7513 são equivalentes na mesma fase; ficou DGL7513 (GCN7513 vira equivalência)
+#   - DGL7514 e GCN7514 são equivalentes na mesma fase; ficou DGL7514 (GCN7514 vira equivalência)
+#   - DGL7515 e GCN7515 são equivalentes na mesma fase; ficou DGL7515 (GCN7515 vira equivalência)
+#   - DGL7133 e GCN7133 são equivalentes na mesma fase; ficou DGL7133 (GCN7133 vira equivalência)
+#   - DGL7136 e GCN7136 são equivalentes na mesma fase; ficou DGL7136 (GCN7136 vira equivalência)
+#   - DGL7516 e GCN7516 são equivalentes na mesma fase; ficou DGL7516 (GCN7516 vira equivalência)
+#   - DGL7520 e GCN7520 são equivalentes na mesma fase; ficou DGL7520 (GCN7520 vira equivalência)
+#   - DGL7151 e GCN7151 são equivalentes na mesma fase; ficou DGL7151 (GCN7151 vira equivalência)
+#   - DGL7152 e GCN7152 são equivalentes na mesma fase; ficou DGL7152 (GCN7152 vira equivalência)
+#   - DGL7155 e GCN7155 são equivalentes na mesma fase; ficou DGL7155 (GCN7155 vira equivalência)
+#   - DGL7158 e GCN7158 são equivalentes na mesma fase; ficou DGL7158 (GCN7158 vira equivalência)
+#   - DGL7156 e GCN7156 são equivalentes na mesma fase; ficou DGL7156 (GCN7156 vira equivalência)
+#   - DGL7160 e GCN7160 são equivalentes na mesma fase; ficou DGL7160 (GCN7160 vira equivalência)
+#   - DGL7182 e GCN7182 são equivalentes na mesma fase; ficou DGL7182 (GCN7182 vira equivalência)
+#   - DGL7183 e GCN7183 são equivalentes na mesma fase; ficou DGL7183 (GCN7183 vira equivalência)
+#   - 3 obrigatória(s) fora das fases (títulos: Carga Horária Mínima Obrigatória -72 horas/aula(60hora), a serem validadas de acordo com normas estabelecidas pelo Colegiado do Curso.; ESTÁGIO SUPERVISIONADO OBRIGATÓRIO; O aluno deve cumprir, para efeito de integralização curricular, 360 horas-aula de disciplinas optativas.); ficaram na fase 11
+#   - DGL7514: pré-requisito FSC5071 não está na grade desta habilitação; ficou de fora
+#   - DGL7140: pré-requisito DGL7516 está na mesma fase ou depois; ficou de fora
+#   - DGL7522: pré-requisito DGL7133 está na mesma fase ou depois; ficou de fora
+#   - DGL7522: pré-requisito DGL7136 está na mesma fase ou depois; ficou de fora
+#   - DGL7522: pré-requisito FSC5071 não está na grade desta habilitação; ficou de fora
+#   - DGL7523: pré-requisito DGL7133 está na mesma fase ou depois; ficou de fora
+#   - GCN7125: pré-requisito GCN7111 não está na grade desta habilitação; ficou de fora
+#   - GCN7125: pré-requisito GCN7119 não está na grade desta habilitação; ficou de fora
+#   - GCN7125: pré-requisito GCN7126 não está na grade desta habilitação; ficou de fora
+
+[Fase 1]
+DGL7110 | Cartografia Aplicada    | ha: 72
+DGL7211 | Fundamentos de Geologia | ha: 90
+DGL7213 | Mineralogia I           | ha: 72
+FSC5101 | Física I                | ha: 72
+INE7302 | Introdução à Computação | ha: 36
+MTM3100 | Pré-Cálculo             | ha: 72
+MTM5512 | Geometria Analítica     | ha: 72
+QMC5108 | Química Geral A         | ha: 72
+
+[Fase 2]
+DGL7112 | Geologia Instrumental                                          | ha: 90 | pre: DGL7110, DGL7211
+# pre (CAGR): DGL7213 ou GCN7213
+DGL7505 | Mineralogia II Levantamentos expedidos. Levantamento regular a | ha: 72 | pre: DGL7213
+# pre (CAGR): DGL7110 ou GCN7110
+ECV5131 | Topografia                                                     | ha: 72 | pre: DGL7110
+FSC5002 | Física II                                                      | ha: 72 | pre: FSC5101
+INE5113 | Introdução à Estatística                                       | ha: 72
+MTM3102 | Cálculo 2                                                      | ha: 72 | pre: MTM3100
+QMC5404 | Soluções e Equilíbrio entre Fases                              | ha: 72 | pre: QMC5108
+
+[Fase 3]
+DGL7115 | Mineralogia III   | ha: 72 | pre: DGL7213, DGL7505
+DGL7506 | Sedimentologia    | ha: 72 | pre: DGL7112, DGL7211
+DGL7507 | Petrografia Ígnea | ha: 72 | pre: DGL7112, DGL7213, DGL7505
+DGL7508 | Paleontologia     | ha: 72 | pre: DGL7112, DGL7211
+DGL7509 | Geomorfologia     | ha: 72 | pre: DGL7112, DGL7211
+FSC5113 | Física III        | ha: 72 | pre: FSC5002, FSC5101, MTM3100, MTM3102
+GCN7157 | Geoestatística    | ha: 72
+
+[Fase 4]
+DGL7127 | Geoquímica Endógena       | ha: 72 | pre: DGL7213, DGL7505, DGL7507
+DGL7510 | Ambientes de Sedimentação | ha: 72 | pre: DGL7112, DGL7211, DGL7506, DGL7508
+DGL7511 | Petrologia Sedimentar     | ha: 108 | pre: DGL7213, DGL7505, DGL7507, DGL7508
+# pre (CAGR): DGL7213 ou GCN7213
+DGL7512 | Petrologia Ígnea          | ha: 108 | pre: DGL7213
+DGL7513 | Geologia Estrutural       | ha: 72 | pre: DGL7112
+# pre (CAGR): FSC5071 e INE5113
+DGL7514 | Sensoriamento Remoto      | ha: 72 | pre: INE5113
+DGL7515 | Geofísica I               | ha: 72 | pre: FSC5002, FSC5101, MTM3100, MTM3102
+
+[Fase 5]
+DGL7125 | Geologia de Engenharia (DGL7125)             | ha: 72 | pre: DGL7112, DGL7211, MTM3100, MTM3102
+DGL7133 | Petrologia Metamórfica                       | ha: 108 | pre: DGL7127, DGL7511, DGL7512
+DGL7136 | Análise Tectônica                            | ha: 72 | pre: DGL7112, DGL7211, DGL7509, DGL7513
+# pre (CAGR): (DGL7506 ou GCN7506) e (DGL7510 ou GCN7510) e (DGL7516 ou GCN7516)
+DGL7140 | Recursos Naturais Energéticos (DGL7140)      | ha: 36 | pre: DGL7506, DGL7510
+# pre (CAGR): DGL7211 ou GCN7211
+DGL7516 | Estratigrafia                                | ha: 72 | pre: DGL7211
+DGL7517 | Geoquímica de Superfície (DGL7517)           | ha: 72
+DGL7518 | Sistema de Informações Geográficas (DGL7518) | ha: 72
+DGL7519 | Geofísica II (DGL7519)                       | ha: 72
+DGL7521 | Geologia Histórica (DGL7521)                 | ha: 72
+# pre (CAGR): (DGL7516 ou GCN7515) e (DGL7511 ou GCN7511) e (DGL7513 ou GCN7513) e (DGL7133 ou GCN7133) e (DGL7136 ou GCN7136) e FSC5071
+DGL7522 | Geofísica Global e Geotectônica (DGL7522)    | ha: 72 | pre: DGL7511, DGL7513
+# pre (CAGR): (DGL7115 ou GCN7115) e (DGL7517 ou GCN7517) e (DGL7513 ou GCN7513) e (DGL7133 ou GCN7133) e (DGL7511 ou GCN7511)
+DGL7523 | Geologia de Depósitos Minerais Metálicos     | ha: 72 | pre: DGL7115, DGL7511, DGL7513
+# pre (CAGR): GCN7111 e GCN7112 e GCN7119 e GCN7126 e MTM3101 e MTM3102
+GCN7125 | Geologia de Engenharia (GCN7125)             | ha: 72 | pre: DGL7112, MTM3100, MTM3102
+GCN7517 | Geoquímica de Superfície (GCN7517)           | ha: 72
+GCN7518 | Sistema de Informações Geográficas (GCN7518) | ha: 72
+GCN7519 | Geofísica II (GCN7519)                       | ha: 72
+
+[Fase 6]
+DGL7520 | Análise de Imagens Aéreas e Orbitais                    | ha: 72
+DGL7524 | Geologia de Depósitos Minerais Não- Metálicos (DGL7524) | ha: 54
+GCN7140 | Recursos Naturais Energéticos (GCN7140)                 | ha: 36
+GCN7141 | Hidrogeologia                                           | ha: 72
+GCN7521 | Geologia Histórica (GCN7521)                            | ha: 72
+GCN7522 | Geofísica Global e Geotectônica (GCN7522)               | ha: 72
+GCN7523 | Geologia de Depóstos Minerais Metálicos                 | ha: 72
+GCN7524 | Geologia de Depósitos Minerais Não- Metálicos (GCN7524) | ha: 54
+
+[Fase 7]
+DGL7151 | Geologia Ambiental                                 | ha: 72 | pre: GCN7141, GCN7157
+DGL7152 | Geologia do Brasil                                 | ha: 72 | pre: DGL7516, DGL7522
+DGL7155 | Mapeamento Geológico I                             | ha: 144 | pre: DGL7133, DGL7136, DGL7507, DGL7511, DGL7513, DGL7520
+DGL7158 | Prospecção Mineral                                 | ha: 72 | pre: DGL7520, GCN7157
+GCN7525 | Indígenas, Afrodescendentes e os Recursos Naturais | ha: 36 | pre: GCN7140
+
+[Fase 8]
+# pre (CAGR): DGL7155 ou GCN7155
+DGL7156 | Mapeamento Geológico II       | ha: 144 | pre: DGL7155
+# pre (CAGR): DGL7155 ou GCN7155
+DGL7160 | Projeto de Conclusão de Curso | ha: 72 | pre: DGL7155
+
+[Fase 9]
+# pre (CAGR): DGL7160 ou GCN7160
+DGL7182 | Trabalho de Conclusão de Curso I | ha: 90 | pre: DGL7160
+
+[Fase 10]
+# pre (CAGR): DGL7182 ou GCN7182
+DGL7183 | Trabalho de Conclusão de Curso II | ha: 90 | pre: DGL7182
+
+[Fase 11]
+LSB7904 | Língua Brasileira de Sinais I (PCC 18horas- aula) | ha: 72
+DGL7175 | Atividades Complementares                         | ha: 72
+DGL7180 | Estágio Supervisionado Obrigatório                | ha: 126
+
+[Optativas Profissionalizantes]
+DGL7525 | Indígenas, Afrodescendentes e os Recursos Naturais                    | ha: 36
+DGL7004 | Geofísica Marinha                                                     | ha: 72
+DGL7012 | Geoquímica Orgânica                                                   | ha: 72
+DGL7014 | Recursos Minerais Marinhos                                            | ha: 72
+DGL7123 | Rochas Minerais Industriais                                           | ha: 72
+DGL7130 | História da Geologia                                                  | ha: 36
+DGL7135 | Geotecnia                                                             | ha: 72
+DGL7138 | Estratigrafia de Sequência                                            | ha: 72
+DGL7145 | Geologia Marinha e Costeira                                           | ha: 72
+DGL7146 | Estrutura e Estratigrafia de Sequências Vulcânicas                    | ha: 36
+DGL7149 | Estabilidade de Taludes                                               | ha: 72
+DGL7154 | Introdução à Geocronologia                                            | ha: 36
+DGL7161 | Legislação e Política Mineral                                         | ha: 36
+DGL7162 | Geologia do Petróleo                                                  | ha: 36
+DGL7163 | Geologia do Carvão                                                    | ha: 36
+DGL7164 | Geologia Médica                                                       | ha: 36
+DGL7165 | Geodiversidade e Geoturismo                                           | ha: 54
+DGL7166 | Mapeamento Geológico de Áreas de Risco                                | ha: 108
+DGL7167 | Tópicos Especiais em Geologia I                                       | ha: 36
+DGL7168 | Geologia de Campo                                                     | ha: 90
+DGL7176 | Tópicos Especiais em Geociências I                                    | ha: 72
+DGL7178 | Introdução à Petrofísica                                              | ha: 72
+DGL7179 | Métodos Elétricos e Eletromagnéticos Aplicados a Problemas Ambientais | ha: 126
+DGL7181 | Estágio Supervisionado                                                | ha: 72
+DGL7526 | Micropalentologia                                                     | ha: 72
+DGL7527 | Avaliação de Recursos Minerais                                        | ha: 72
+DGL7528 | Tópicos Especiais em Geologia II                                      | ha: 36
+DGL7529 | Tópicos Especiais em Geociências II                                   | ha: 72
+DGL7915 | Geomorfologia do Quartenário e Mudanças Climáticas Globais            | ha: 72
+DGL7927 | Programa de Intercâmbio I
+DGL7928 | Programa de Intercâmbio II
+DGL7939 | Programa de Intercâmbio III
+DIR5555 | Direito Ambiental                                                     | ha: 36
+DIR5933 | Direitos Humanos                                                      | ha: 36
+DIR5934 | Informática Jurídica                                                  | ha: 36
+ECZ5102 | Conservação de Recursos Naturais                                      | ha: 36
+ENR5516 | Classificação dos Solos                                               | ha: 54
+GCN5206 | Química Orgânica Básica                                               | ha: 54
+GCN7004 | Geofísica Marinha                                                     | ha: 72
+GCN7012 | Geoquímica Orgânica                                                   | ha: 72
+GCN7014 | Recursos Minerais Marinhos                                            | ha: 72
+GCN7123 | Rochas e Minerais Industriais                                         | ha: 72
+GCN7130 | História da Geologia                                                  | ha: 36
+GCN7135 | Geotécnica                                                            | ha: 72
+GCN7138 | Estratigrafia de Sequências                                           | ha: 72
+GCN7145 | Geologia Marinha e Costeira                                           | ha: 72
+GCN7146 | Estrutura e Estratigrafia de Sequências Vulcânicas                    | ha: 36
+GCN7149 | Estabilidade de Taludes                                               | ha: 36
+GCN7154 | Introdução à Geocronologia                                            | ha: 36
+GCN7161 | Legislação e Política Mineral                                         | ha: 1
+GCN7162 | Geologia do Petróleo                                                  | ha: 36
+GCN7163 | Geologia do Carvão                                                    | ha: 36
+GCN7164 | Geologia Médica                                                       | ha: 36
+GCN7165 | Geodiversidade e Geoturismo                                           | ha: 54
+GCN7166 | Mapeamento Geológico de Áreas de Risco                                | ha: 180
+GCN7167 | Tópicos Especiais em Geologia                                         | ha: 36
+GCN7176 | Tópicos Especiais em Geociências I                                    | ha: 72
+GCN7178 | Introdução à Petrofísica                                              | ha: 72
+GCN7179 | Métodos Elétricos e Eletromagnéticos Aplicados a Problemas Ambientais | ha: 72
+GCN7181 | Estágio Supervisionado                                                | ha: 126
+GCN7526 | Micropaentologia                                                      | ha: 72
+GCN7527 | Geoquímica Endógenas                                                  | ha: 72
+GCN7528 | Tópicos Especiais em Geologia II                                      | ha: 36
+GCN7530 | Gestão de Águas                                                       | ha: 108
+GCN7700 | Análise Ambiental II                                                  | ha: 108
+GCN7915 | Geomorfologia do Quaternário e Mudanças Climáticas Globais            | ha: 108
+GCN7927 | Programa de Intercâmbio I
+GCN7928 | Programa de Intercâmbio II
+GCN7939 | Programa de Intercâmbio III
+QMC5206 | Química Orgânica Básica                                               | ha: 54
+
+[Equivalências]
+FSC5071 = FSC5101
+GCN7110 = DGL7110
+GCN7111 = DGL7211
+GCN7112 = DGL7112
+GCN7113 = DGL7213
+GCN7114 = DGL7505
+GCN7115 = DGL7115
+GCN7116 = DGL7506
+GCN7121 = DGL7511
+GCN7122 = DGL7526
+GCN7124 = DGL7514
+GCN7126 = DGL7513
+GCN7127 = DGL7127
+GCN7131 = DGL7516
+GCN7132 = DGL7520
+GCN7133 = DGL7133
+GCN7136 = DGL7136
+GCN7137 = DGL7517
+GCN7139 = DGL7521
+GCN7142 = DGL7518
+GCN7143 = GCN7004
+GCN7144 = DGL7522
+GCN7150 = GCN7161
+GCN7151 = DGL7151
+GCN7152 = DGL7152
+GCN7155 = DGL7155
+GCN7156 = DGL7156
+GCN7158 = DGL7158
+GCN7159 = DGL7527
+GCN7160 = DGL7160
+GCN7168 = DGL7168
+GCN7171 = DGL7182
+GCN7172 = DGL7183
+GCN7180 = GCN7181
+GCN7182 = DGL7182
+GCN7183 = DGL7183
+GCN7200 = DGL7110
+GCN7211 = DGL7211
+GCN7213 = DGL7213
+GCN7302 = DGL7509
+GCN7505 = DGL7505
+GCN7506 = DGL7506
+GCN7507 = DGL7507
+GCN7508 = DGL7508
+GCN7509 = DGL7509
+GCN7510 = DGL7510
+GCN7511 = DGL7511
+GCN7512 = DGL7512
+GCN7513 = DGL7513
+GCN7514 = DGL7514
+GCN7515 = DGL7515
+GCN7516 = DGL7516
+GCN7520 = DGL7520
+GCN7901 = INE5113
+INE5201 = INE7302
+MTM3101 = MTM3100
+MTM5161 = MTM3100

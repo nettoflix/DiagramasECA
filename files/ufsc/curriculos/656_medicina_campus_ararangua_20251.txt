@@ -1,0 +1,178 @@
+# Medicina [campus Araranguá] (curso 656), currículo 20251
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=656
+#   (texto em files/ufsc/fontes/656_20251.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 656
+# curriculo: 20251
+# habilitacao: Medicina
+# situacao: automatico
+# ch_obrigatoria_pdf: 9144
+# ch_obrigatoria_grade: 8910
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+
+[Fase 1]
+DCM1101 | Módulo Sequencial I (EXT 18h-a) (*) Módulo Sequencial            | ha: 432
+DCM1102 | Habilidades e Humanidades I (*) Módulo Habilidades e Humanidades | ha: 144
+DCM1103 | Saúde Coletiva I (*) Módulo Saúde Coletiva                       | ha: 72
+
+[Fase 2]
+DCM1201 | Módulo Sequencial II (EXT 36h-a) (*) Módulo Sequencial            | ha: 432 | pre: DCM1101
+DCM1202 | Habilidades e Humanidades II (*) Módulo Habilidades e Humanidades | ha: 144 | pre: DCM1102
+DCM1203 | Saúde Coletiva II (EXT 36h-a) (*) Módulo Saúde Coletiva           | ha: 72 | pre: DCM1103
+
+[Fase 3]
+DCM1301 | Módulo Sequencial III (EXT 36h-a) (*) Módulo Sequencial            | ha: 432 | pre: DCM1201
+DCM1302 | Habilidades e Humanidades III (*) Módulo Habilidades e Humanidades | ha: 144 | pre: DCM1202
+DCM1303 | Saúde Coletiva III (EXT 36h-a) (*) Módulo Saúde Coletiva           | ha: 144 | pre: DCM1203
+
+[Fase 4]
+DCM1401 | Módulo Sequencial IV (EXT 36h-a) (*) Módulo Sequencial            | ha: 432 | pre: DCM1301
+DCM1402 | Habilidades e Humanidades IV (*) Módulo Habilidades e Humanidades | ha: 144 | pre: DCM1302
+DCM1403 | Saúde Coletiva IV (EXT 36h-a) (*) Módulo Saúde Coletiva           | ha: 144 | pre: DCM1303
+
+[Fase 5]
+DCM1501 | Módulo Sequencial V (EXT 36-a) (*) Módulo Sequencial                               | ha: 432 | pre: DCM1401
+DCM1502 | Habilidades e Humanidades V (*) Módulo Habilidades e Humanidades                   | ha: 144 | pre: DCM1402
+DCM1503 | Saúde Coletiva V e Metodologia da Pesquisa I (EXT 54h-a) (*) Módulo Saúde Coletiva | ha: 144 | pre: DCM1403
+
+[Fase 6]
+DCM1601 | Módulo Sequencial VI (EXT 36h-a) (*) Módulo Sequencial                                                                  | ha: 432 | pre: DCM1501
+DCM1602 | Habilidades e Humanidades VI (EXT 36h-a) (*) Módulo Habilidades e Humanidades                                           | ha: 144 | pre: DCM1502
+DCM1603 | Medicina de Família e Comunidade I e Metodologia da Pesquisa II (EXT 54h-a) (*) Módulo Medicina de Família e Comunidade | ha: 144 | pre: DCM1503
+DCM1604 | Trabalho de Conclusão de Curso I                                                                                        | ha: 18 | pre: DCM1501
+
+[Fase 7]
+DCM1701 | Módulo Sequencial VII (EXT 126h-a) (*) Módulo Sequencial                                         | ha: 432 | pre: DCM1601
+DCM1702 | Habilidades e Humanidades VII (*) Módulo Habilidades e Humanidades Atenção Primária em Saúde III | ha: 144 | pre: DCM1602
+DCM1703 | Medicina de Família e Comunidade II (EXT 72h-a) (*) Módulo Medicina de Família e Comunidade      | ha: 72 | pre: DCM1603
+DCM1704 | Trabalho de Conclusão de Curso II                                                                | ha: 18 | pre: DCM1604
+
+[Fase 8]
+DCM1801 | Módulo Sequencial VIII (EXT 126h-a) (*) Módulo Sequencial                                         | ha: 432 | pre: DCM1701
+DCM1802 | Habilidades e Humanidades VIII (*) Módulo Habilidades e Humanidades Atenção Primária em Saúde IV. | ha: 144 | pre: DCM1702
+DCM1803 | Medicina de Família e Comunidade III (EXT 144h-a) (*) Módulo Medicina de Família e Comunidade     | ha: 144 | pre: DCM1703
+DCM1804 | Trabalho de Conclusão de Curso III                                                                | ha: 18 | pre: DCM1704
+
+[Fase 9]
+DCM1901 | Internato Médico I | ha: 828 | preCH: 5598
+
+[Fase 10]
+DCM1902 | Internato Médico II | ha: 828 | pre: DCM1901 | preCH: 5598
+
+[Fase 11]
+DCM1903 | Internato Médico III | ha: 828 | preCH: 7488
+
+[Fase 12]
+DCM1904 | Internato Médico IV | ha: 828 | pre: DCM1903
+OPT        | Optativas | ha: 72 | optativa
+
+[Optativas Profissionalizantes]
+CIT7122 | Elaboração de Trabalhos Acadêmicos                         | ha: 36
+CIT7212 | Empreendedorismo                                           | ha: 72
+CIT7224 | Gestão do Conhecimento                                     | ha: 72
+CIT7590 | Ciências, Tecnologia e Sociedade Programa de Intercâmbio I | ha: 72
+DCM1001 | Programa de Intercâmbio I Programa de Intercâmbio II
+DCM1002 | Programa de Intercâmbio II Bases para o Raciocínio Clínico
+DCM1003 | Raciocínio Clínico                                         | ha: 18
+DCM1004 | Emergências Pediátricas                                    | ha: 36
+DCM1008 | Medicina e educação para as relações étnico-raciais        | ha: 72
+DCM1009 | Anatomia Topográfica Bases para o Raciocínio Clínico.      | ha: 36
+DCM1010 | Raciocínio Clínico                                         | ha: 36
+DFT1105 | Saúde Coletiva I                                           | ha: 54
+DFT1201 | Saúde Coletiva II                                          | ha: 36
+DFT1305 | Psicologia                                                 | ha: 36
+DFT1405 | Metodologia de Pesquisa                                    | ha: 54
+LSB7244 | Língua Brasileira de Sinais - Libras I (PCC 18h-a)         | ha: 72
+DCM1000 | Atividades Complementares                                  | ha: 162
+
+[Equivalências]
+DCM8104 = DCM1401
+DCM8105 = DCM1501
+DCM8106 = DCM1601
+DCM8107 = DCM1701
+DCM8108 = DCM1801
+DCM8116 = DCM1602
+DCM8200 = DCM1101
+DCM8203 = DCM1201
+DCM8305 = DCM1203
+DCM8324 = DCM1403
+DCM8325 = DCM1503
+DCM8326 = DCM1603
+DCM8328 = DCM1803
+DCM8329 = DCM1703
+DCS7001 = DCM1001
+DCS7002 = DCM1002
+DCS7405 = DFT1105
+DCS7429 = DFT1201
+DCS7437 = DFT1405
+DCS7443 = DFT1305
+DCS7490 = DFT1305
+DCS7980 = DCM1003
+DCS7981 = DCM1004
+DCS8026 = DCM1000
+DCS8100 = DCM1101
+DCS8101 = DCM1101
+DCS8102 = DCM1201
+DCS8103 = DCM1301
+DCS8104 = DCM1401
+DCS8105 = DCM1501
+DCS8106 = DCM1601
+DCS8107 = DCM1701
+DCS8108 = DCM1801
+DCS8110 = DCM1201
+DCS8111 = DCM1102
+DCS8112 = DCM1202
+DCS8113 = DCM1302
+DCS8114 = DCM1402
+DCS8115 = DCM1502
+DCS8116 = DCM1602
+DCS8117 = DCM1702
+DCS8118 = DCM1802
+DCS8119 = DCM1602
+DCS8120 = DCM1301
+DCS8121 = DCM1103
+DCS8122 = DCM1203
+DCS8123 = DCM1303
+DCS8124 = DCM1403
+DCS8125 = DCM1503
+DCS8126 = DCM1603
+DCS8127 = DCM1703
+DCS8128 = DCM1803
+DCS8129 = DCM1702
+DCS8130 = DCM1401
+DCS8131 = DCM1604
+DCS8132 = DCM1704
+DCS8133 = DCM1804
+DCS8140 = DCM1501
+DCS8145 = DCM1901
+DCS8146 = DCM1902
+DCS8147 = DCM1903
+DCS8148 = DCM1904
+DCS8150 = DCM1601
+DCS8160 = DCM1701
+DCS8170 = DCM1801
+DCS8200 = DCM1101
+DCS8201 = DCM1102
+DCS8202 = DCM1103
+DCS8203 = DCM1201
+DCS8204 = DCM1202
+DCS8205 = DCM1203
+DCS8302 = DCM1103
+DCS8303 = DCM1203
+DCS8304 = DCM1303
+DCS8305 = DCM1203
+DCS8306 = DCM1403
+DCS8307 = DCM1503
+DCS8309 = DCM1703
+DCS8310 = DCM1803
+DCS8323 = DCM1303
+DCS8324 = DCM1403
+DCS8325 = DCM1503
+DCS8326 = DCM1603
+DCS8327 = DCM1703
+DCS8328 = DCM1803
+DCS8329 = DCM1703
+LSB7904 = LSB7244

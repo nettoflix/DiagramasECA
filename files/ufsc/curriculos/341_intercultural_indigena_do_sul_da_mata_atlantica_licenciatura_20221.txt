@@ -1,0 +1,102 @@
+# Intercultural Indigena do Sul da Mata Atlântica - Licenciatura (curso 341), currículo 20221
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=341
+#   (texto em files/ufsc/fontes/341_20221.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 341
+# curriculo: 20221
+# habilitacao: Licenciatura Intercultural Indígena do Sul da Mata Atlântica
+# situacao: automatico
+# ch_obrigatoria_pdf: 3870
+# ch_obrigatoria_grade: 6102
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - 2 obrigatória(s) fora das fases (títulos: O aluno deve cumprir obrigatoriamente 252h-a de ativdades acadêmico-científico-culturais de extensão para efeito de integralização curricular.); ficaram na fase 9
+
+[Fase 1]
+ANT8104 | Memória Viva I                                                          | ha: 72
+ANT8304 | Antropologia I                                                          | ha: 72
+HST8117 | Projetos de Ensino, Pesquisae ação I (PCC de 54h-a e Extensão de 36h-a) | ha: 144
+HST8322 | História Indígena Pré e Pós-Colonial I                                  | ha: 108
+MUS7924 | Patrimônio Material e Imaterial                                         | ha: 72
+
+[Fase 2]
+ANT8404 | Antropologia II                                                                               | ha: 108
+EED8007 | Organização Escolar (PCC 18h-a)                                                               | ha: 90
+ENS8602 | Gestão da Água                                                                                | ha: 72
+HST8217 | Fundamentos da Educação: Teorias e Práticas de Ensino/Aprendizagem na Diversidade (PCC 54h-a) | ha: 108
+HST8402 | História Indígena Pré e Pós-colonial II                                                       | ha: 108
+
+[Fase 3]
+DIR8302 | Direitos Indígenas I                                 | ha: 108
+HST8120 | Língua Guarani I                                     | ha: 108
+HST8121 | Língua Kaingang I                                    | ha: 108
+HST8122 | Língua Laklãnõ-Xokleng I                             | ha: 108
+HST8123 | Língua Português-Brasileiro I: Turma Guarani         | ha: 72
+HST8124 | Língua Português-Braileiro I: Turma Kaingang         | ha: 72
+HST8125 | Língua Português-Brasilleiro I: Laklãnõ- Xokleng     | ha: 72
+HST8218 | Projetos de Ensino, Pesquisa e Ação II (PCC 54h-a)   | ha: 108
+PSI5161 | Psicologia Educacional e Povos Indígenas (PCC 12h-a) | ha: 72
+
+[Fase 4]
+DIR8402 | Direitos Indígenas II                                      | ha: 108
+GCN8501 | Cartografia e Reconhecimento do Espaço Geográfico Indígena | ha: 144
+HST8220 | Língua Guarani II                                          | ha: 72
+HST8221 | Língua Kaingang II                                         | ha: 72
+HST8222 | Língua Laklãnõ-Xokleng II                                  | ha: 72
+HST8223 | Língua Português-Brasilleiro II: Turma Guarani             | ha: 72
+HST8224 | Língua Português II: Turma Kaingang                        | ha: 72
+HST8225 | Língua Português-Brasileiro II: Turma Laklãnõ-Xokleng      | ha: 72
+MEN8510 | Metodologia de Ensino (PCC 36h-a)                          | ha: 108
+
+[Fase 5]
+ANT8522 | Artes I                                            | ha: 72
+ANT8523 | Literatura I                                       | ha: 72
+HST8330 | Língua Guarani III                                 | ha: 72
+HST8331 | Língua Kaingang III                                | ha: 72
+HST8332 | Língua Laklãnõ-Xokleng III                         | ha: 72
+LSB7244 | Língua Brasileira de Sinais - Libras I (PCC 18h-a) | ha: 72
+MEN8511 | Estágio Guarani I                                  | ha: 108
+MEN8512 | Estágio Kaingang I                                 | ha: 108
+MEN8513 | Estágio Laklãnõ-Xokleng I                          | ha: 108
+ANT8511 | Controle e Monitoramento de Áreas Indígenas        | ha: 72
+ECZ8511 | Saberes Tradicionais no Bioma Mata Atlântica       | ha: 72
+
+[Fase 6]
+ART8001 | Audiovisual I (PCC 36h-a e EXT 36h-a)              | ha: 72
+HST8406 | Projeto de Ensino, Pesquisa e ação III (PCC 54h-a) | ha: 108
+HST8420 | Língua Guarani IV                                  | ha: 72
+HST8421 | Língua Kaingang IV                                 | ha: 72
+HST8422 | Língua Laklãnõ-Xokleng IV                          | ha: 72
+MEN8611 | Estágio Guarani II                                 | ha: 144
+MEN8612 | Estágio Kaingang II                                | ha: 144
+MEN8613 | Estágio Laklãnõ-Xokleng II                         | ha: 144
+ANT8611 | Saúde Indígena                                     | ha: 72
+ECZ8611 | Projetos para Sustentabilidade (EXT 36h-a)         | ha: 72
+ANT8622 | Artes II (EXT 36h-a)                               | ha: 72
+ANT8623 | Literatura II                                      | ha: 72
+
+[Fase 7]
+ANT8204 | Memória Viva II                         | ha: 108
+ART8002 | Audiovisual II ( PCC 36h-a e EXT 36h-a) | ha: 72
+HST8417 | Projetos de Ensino, Ação IV (PCC 54h-a) | ha: 108
+MEN8711 | Estágio III (Turma Guarani)             | ha: 108
+MEN8712 | Estágio III (Turma Kaingang)            | ha: 108
+MEN8713 | Estágio III (Turma Laklãnõ-Xokleng)     | ha: 108
+
+[Fase 8]
+HST8033 | TCC - Trabalho de Conclusão de Curso | ha: 108
+HST8617 | Projetos de Ensino, Pesquisa Ação V  | ha: 108
+MEN8811 | Estágio IV (Turma Guarani)           | ha: 144
+MEN8812 | Estágio IV (Turma Kaingang)          | ha: 144
+MEN8813 | Estágio IV (Turma Laklãnõ-Xokleng)   | ha: 144
+
+[Fase 9]
+HST8403 | Atividades Acadêmico-Científico-Culturais de Extensão II (EXT 126h-a) | ha: 126
+HST8901 | Atividades Acadêmico-Científico-Culturais de EX I (EXT 126h-a)        | ha: 126
+
+[Equivalências]
+PSI5137 = PSI5161

@@ -1,0 +1,164 @@
+# Biblioteconomia (Noturno) (curso 324), currículo 20161
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=324
+#   (texto em files/ufsc/fontes/324_20161.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 324
+# curriculo: 20161
+# habilitacao: Bacharelado em Biblioteconomia
+# situacao: automatico
+# ch_obrigatoria_pdf: 2988
+# ch_obrigatoria_grade: 2808
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - CIN7704: pré-requisito CAD7213 não está na grade desta habilitação; ficou de fora
+#   - CIN7704: pré-requisito CIN7408 não está na grade desta habilitação; ficou de fora
+
+[Fase 1]
+CIN5001 | Fundamentos de Biblioteconomia                        | ha: 72
+CIN7139 | Introdução às Tecnologias da Informação e Comunicação | ha: 36
+CIN7140 | Pesquisa Bibliográfica                                | ha: 72
+CIN7141 | Lógica Instrumental I                                 | ha: 36
+CIN7142 | Evolução do Pensamento Filosófico e Científico        | ha: 36
+CIN7143 | Empreendedorismo I                                    | ha: 36
+CIN7144 | Tutoria Acadêmica I                                   | ha: 18
+LLV7802 | Leitura e Produção do Texto                           | ha: 72
+
+[Fase 2]
+CAD5103 | Administração I                         | ha: 72
+CIN7201 | Sistemas de Organização do Conhecimento | ha: 72
+CIN7202 | Sociedade da Informação                 | ha: 36
+CIN7203 | Ética Profissional                      | ha: 36
+CIN7204 | Tutoria Acadêmica II                    | ha: 18
+CIN7205 | Recuperação da Informação               | ha: 72
+CIN7206 | Fontes Gerais de Informação             | ha: 72
+
+[Fase 3]
+CIN7301 | Introdução à Representação Temática   | ha: 36
+CIN7302 | Introdução à Representação Descritiva | ha: 36
+CIN7303 | Metodologia da Pesquisa               | ha: 36
+CIN7304 | Introdução à Bancos de Dados          | ha: 36
+CIN7306 | Competência Informacional             | ha: 36
+CIN7309 | Gestão de Processos Organizacionais   | ha: 72
+CIN7936 | Proteção de Dados Pessoais            | ha: 36
+HST7921 | História do Brasil Contemporâneo      | ha: 72
+
+[Fase 4]
+CIN7401 | Estudos Métricos da Informação         | ha: 72
+CIN7402 | Editoração Científica                  | ha: 36
+CIN7403 | Acessibilidade e Inclusão Digital      | ha: 36
+CIN7404 | Planejamento Estratégico               | ha: 36
+CIN7405 | Projeto de Informatização              | ha: 36
+CIN7406 | Preservação Digital                    | ha: 36
+CIN7410 | Laboratório de Empreendimentos Sociais | ha: 36
+CIN7412 | Marketing da Informação                | ha: 36
+INE5111 | Estatística Aplicada I                 | ha: 72
+
+[Fase 5]
+CIN7506 | Representação Descritiva I          | ha: 72 | pre: CIN7302
+CIN7507 | Sisitemas de Classificação          | ha: 108 | pre: CIN7201, CIN7301
+CIN7508 | Fontes Especializadas de Informação | ha: 36
+CIN7509 | Estudos de Usuários                 | ha: 72
+PSI5112 | Relações Humanas                    | ha: 36
+
+[Fase 6]
+CIN7605 | Representação Descritiva II            | ha: 72 | pre: CIN7506
+CIN7606 | Organização de Bibliotecas             | ha: 72
+CIN7607 | Indexação                              | ha: 72 | pre: CIN7201
+CIN7608 | Formação e Desenvolvimento de Coleções | ha: 72
+JOR5300 | Comunicação                            | ha: 36
+
+[Fase 7]
+CIN7702 | Práticas de Tratamento de Informação                                   | ha: 72 | pre: CIN7507, CIN7605, CIN7606, CIN7607
+CIN7703 | Referência e Serviços de Informação Elaboração do projeto de pesquisa. | ha: 72
+# pre (CAGR): CAD7213 e CIN7139 e CIN7140 e CIN7141 e CIN7142 e CIN7143 e CIN7144 e CIN7201 e CIN7202 e CIN7203 e CIN7204 e CIN7205 e CIN7206 e CIN7301 e CIN7302 e CIN7303 e CIN7304 e CIN7306 e CIN7401 e CIN7402 e CIN7403 e CIN7404 e CIN7405 e CIN7406 e CIN7408 e CIN7506 e CIN7507 e CIN7605 e CIN7606
+CIN7704 | Projeto de Pesquisa                                                    | ha: 36 | pre: CIN7139, CIN7140, CIN7141, CIN7142, CIN7143, CIN7144, CIN7201, CIN7202, CIN7203, CIN7204, CIN7205, CIN7206, CIN7301, CIN7302, CIN7303, CIN7304, CIN7306, CIN7401, CIN7402, CIN7403, CIN7404, CIN7405, CIN7406, CIN7506, CIN7507, CIN7605, CIN7606
+CIN7705 | Publicação Bibliográfica                                               | ha: 36
+CIN7706 | Tratamentos de Multimeios                                              | ha: 72 | pre: CIN7302, CIN7605
+
+[Fase 8]
+CIN7801 | Trabalho de Conclusão de Curso | ha: 72 | pre: CIN7704
+CIN7802 | Estágio Supervisionado         | ha: 288 | pre: CIN7702
+
+[Optativas Profissionalizantes]
+CIN7138 | Introdução à Ciência da Informação                                                                                                  | ha: 72
+CIN7919 | Informação, Direito e Cidadania                                                                                                     | ha: 36
+CIN7920 | Informação Tecnológica e Inovação                                                                                                   | ha: 36
+CIN7921 | Marketing em Arquivo                                                                                                                | ha: 72
+CIN7922 | Direito na Gestão da Inovação                                                                                                       | ha: 36
+CIN7924 | Tipologia de Bibliotecas                                                                                                            | ha: 36
+CIN7925 | Introdução a Algoritmos                                                                                                             | ha: 36
+CIN7926 | Informação e Cultura Popular                                                                                                        | ha: 72
+CIN7927 | Gestão da Informação Pública                                                                                                        | ha: 36
+CIN7928 | Tópicos Especiais em Informação e Tecnologia                                                                                        | ha: 36
+CIN7948 | Profissional da Informação nas Humanidades Digitais                                                                                 | ha: 36
+CIN7951 | O Marco Legal das Startups e o Marco Legal da Ciência, Tecnologia e Inovação: interfaces entre direi                                | ha: 72
+EGC5028 | Habitats de Inovação                                                                                                                | ha: 72
+LSB7244 | Língua Brasileira de Sinais - Libras I (PCC 18h-a)                                                                                  | ha: 72
+CIN5055 | Atividades Extra-classe - Eventos I                                                                                                 | ha: 18
+CIN5056 | Atividades Extra-classe - Eventos II                                                                                                | ha: 36
+CIN5057 | Atividades Extra-classe - Pesquisa I                                                                                                | ha: 18
+CIN5058 | Atividades Extra-classe - Pesquisa II                                                                                               | ha: 18
+CIN5059 | Atividades Extra-classe - Pesquisa III                                                                                              | ha: 18
+CIN5060 | Atividades Extra-classe - Extensão I                                                                                                | ha: 18
+CIN5061 | Atividades Extra-classe - Extensão II                                                                                               | ha: 18
+CIN5062 | Atividades Extra-classe - Monitoria                                                                                                 | ha: 18
+CIN5063 | Atividades Extra-classe - Estágio I                                                                                                 | ha: 18
+CIN5064 | Atividades Extra-classe - Estágio II                                                                                                | ha: 36
+CIN5065 | Atividades Extra-classe - Cursos                                                                                                    | ha: 18
+CIN5066 | Atividades Extra-classe - Cursos                                                                                                    | ha: 36
+CIN5067 | Atividades Extra-classe - Organizações                                                                                              | ha: 18
+CIN5068 | Atividades Extra-classe - Empresa Júnior                                                                                            | ha: 18
+CIN5069 | Atividades Extraclasse: Comissões, Colegiados na UFSC                                                                               | ha: 18
+CIN5030 | Biblioteca Digital                                                                                                                  | ha: 72
+CIN5031 | Biblioteca Virtual                                                                                                                  | ha: 72
+CIN5032 | Biblioterapia                                                                                                                       | ha: 36
+CIN5035 | Informação e Cidadania                                                                                                              | ha: 36
+CIN5036 | Informação Literária                                                                                                                | ha: 36
+CIN5037 | Informação para a Empresa                                                                                                           | ha: 36
+CIN5038 | Leitura e Informação                                                                                                                | ha: 36
+CIN5039 | Tópicos Especiais/Biblioteconomia/Ciência da Informação: Fundamentos                                                                | ha: 36
+CIN5041 | Tópicos Especiais/Biblioteconomia/Ciência/Informa ção: Recursos e Serviços Aborda temas emergentes na área de Gestão da Informação. | ha: 36
+CIN5042 | Tópicos Especiais/Biblioteconomia/Ciência da Informação: Gestão da informação Aborda temas emergentes em Tecnologias da Informação. | ha: 36
+CIN5043 | Tópicos Especiais/Biblioteconomia/Ciência da Informação: Tecnologias-Informação                                                     | ha: 36
+CIN5044 | Unidades de Informação Gerais                                                                                                       | ha: 72
+CIN5045 | Unidades de Informação Especializadas                                                                                               | ha: 72
+SPO5113 | Sociologia e Cultura                                                                                                                | ha: 36
+
+[Equivalências]
+CAD5213 = CIN7309
+CAD7001 = CAD5103
+CIN5002 = CIN7140
+CIN5004 = CIN7206
+CIN5006 = CIN7506
+CIN5008 = CIN7508
+CIN5012 = CIN7205
+CIN5013 = CIN7507
+CIN5014 = CIN7607
+CIN5016 = CIN7404
+CIN5019 = CIN7606
+CIN5020 = CIN7509
+CIN5022 = CIN7703
+CIN5023 = CIN7703
+CIN5024 = CIN7608
+CIN5026 = CIN7203
+CIN5027 = CIN7704
+CIN5034 = CIN7402
+CIN5049 = CIN7401
+CIN5050 = CIN7802
+CIN5052 = CIN7801
+CIN5054 = CIN7306
+CIN5100 = CIN7140
+CIN7106 = CIN7142
+CIN7107 = CIN7203
+CIN7108 = CIN7404
+CIN7111 = CIN7405
+CIN7114 = CIN7303
+CIN7130 = CIN7406
+CIN7135 = CIN7401
+CIN7137 = CIN7143
+CIN7407 = CIN7412
+LSB7904 = LSB7244

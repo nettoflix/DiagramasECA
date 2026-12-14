@@ -1,0 +1,188 @@
+# Letras Alemão (curso 421), currículo 20071 — Licenciatura em Letras - Alemão
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=421
+#   (texto em files/ufsc/fontes/421_20071.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 421
+# curriculo: 20071
+# habilitacao: Licenciatura em Letras - Alemão
+# situacao: automatico
+# ch_obrigatoria_pdf: 3390
+# ch_obrigatoria_grade: 3114
+# blocos do PDF usados: Licenciatura e Bacharelado em Letras - Alemão; Licenciatura em Letras - Alemão
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - 3 obrigatória(s) fora das fases (títulos: ainda mais 180 h/a de livre escolha dentre as oferecidas pela UFSC.); ficaram na fase 9
+
+[Fase 1]
+LLE7020 | Introdução aos Estudos da Narrativa              | ha: 72
+LLE7030 | Introdução aos Estudos da Tradução               | ha: 36
+LLE7040 | Introdução aos Estudos da Linguagem              | ha: 72
+LLE7050 | Introdução à Lingüística Aplicada                | ha: 36
+LLE7111 | Compreensão e Produção Oral em Língua Alemã I    | ha: 72
+LLE7191 | Compreensão e Produção Escrita em Língua Alemã I | ha: 72
+
+[Fase 2]
+LLE7023 | Introdução ao Estudo do Texto Poético e Dramático | ha: 72
+LLE7041 | Estudos Lingüísticos I                            | ha: 72 | pre: LLE7040
+LLE7051 | Lingüística Aplicada I (PCC 36 h/a)               | ha: 72 | pre: LLE7050
+LLE7112 | Compreensão e Produção Oral em Língua Alemã II    | ha: 72 | pre: LLE7111
+LLE7192 | Compreensão e produção Escrita em Língua Alemã II | ha: 72 | pre: LLE7191
+
+[Fase 3]
+LLE7021 | Literatura Ocidental I                             | ha: 72 | pre: LLE7020, LLE7023
+LLE7031 | Estudos da Tradução I                              | ha: 72 | pre: LLE7030
+LLE7042 | Estudos Lingüísticos II                            | ha: 72 | pre: LLE7040
+LLE7113 | Compreensão e Produção Oral em Língua Alemã III    | ha: 72 | pre: LLE7112
+LLE7193 | Compreensão e Produção Escrita em Língua Alemã III | ha: 72 | pre: LLE7192
+
+[Fase 4]
+LLE7022 | Literatura Ocidental II                                        | ha: 36 | pre: LLE7020, LLE7023
+LLE7032 | Estudos da Tradução II                                         | ha: 36 | pre: LLE7030
+LLE7052 | Lingüística Aplicada II                                        | ha: 36 | pre: LLE7050
+LLE7060 | Pesquisa em Letras Estrangeiras (PCC 18 h/a)                   | ha: 72
+LLE7114 | Compreensão e Produção Oral em Língua Alemã IV (PCC 18 h/a)    | ha: 72 | pre: LLE7113
+LLE7194 | Compreensão e Produção Escrita em Língua Alemã IV (PCC 18 h/a) | ha: 72 | pre: LLE7193
+
+[Fase 5]
+LLE7115 | Compreensão e Produção Oral em Língua Alemã V (PCC 36 h/a)         | ha: 72 | pre: LLE7114
+LLE7121 | Literatura Alemã I (PCC 36)                                        | ha: 72 | pre: LLE7020, LLE7023, LLE7194
+LLE7195 | Compreensão e Produção Escrita em Língua Alemã V (PCC 36 h/a)      | ha: 72 | pre: LLE7194
+MEN5604 | Didática D - (PCC 12 h-a)                                          | ha: 72
+PSI5137 | Psicologia Educacional: Desenvolvimento e Aprendizagem (PCC 12h-a) | ha: 72
+
+[Fase 6]
+EED5187 | Organização Escolar (PCC 18h-a)                                | ha: 72
+LLE7116 | Compreensão e produção Oral em Língua Alemã VI (PCC 18 h/a)    | ha: 72 | pre: LLE7115
+LLE7122 | Literatura Alemã II (PCC 18)                                   | ha: 72 | pre: LLE7020, LLE7023, LLE7194
+LLE7196 | Compreensão e produção Escrita em Língua Alemã VI (PCC 36 h/a) | ha: 72 | pre: LLE7195
+MEN7040 | Metodologia do Ensino de Alemão (PCC 36 h/a)                   | ha: 108 | pre: LLE7115, LLE7195, MEN5604
+
+[Fase 7]
+LLE7117 | Compreensão e Produção Oral em Língua Alemã VII (PCC 18 h/a)   | ha: 36 | pre: LLE7116
+LLE7123 | Literatura Alemã III (PCC 36)                                  | ha: 72 | pre: LLE7020, LLE7023, LLE7194
+LLE7197 | Compreensão e Produção Escrita em Língua Alemã VII (PCC36 h/a) | ha: 72 | pre: LLE7196
+MEN7048 | Estágio Supervisionado I - Alemão                              | ha: 234 | pre: LLE7116, LLE7196, MEN7040
+
+[Fase 8]
+LLE7124 | Literatura Alemã IV (PCC 36h/a)                   | ha: 72 | pre: LLE7020, LLE7023, LLE7194
+LSB7904 | Língua Brasileira de Sinais I (PCC 18horas- aula) | ha: 72
+MEN7049 | Estágio Supervisionado II - Alemão                | ha: 252 | pre: LLE7116, LLE7197, MEN7048
+
+[Fase 9]
+LLE7188 | Tradução Jornalística A             | ha: 36
+LLE7189 | Conversação em Alemão I-A           | ha: 36
+LLE7190 | Tópico Especial em Língua Alemã III | ha: 72
+OPT        | Optativas | ha: 570 | optativa
+
+[Optativas Profissionalizantes]
+LLE7071 | Tradução Literária Comentada                                  | ha: 72
+LLE7073 | Tópico Especial em Língua I                                   | ha: 36
+LLE7074 | Tópico Especial em Língua II                                  | ha: 72
+LLE7075 | Tópico Espeial em Ensino e Aprendizagem I                     | ha: 36
+LLE7076 | Tópico Especial em Ensino e Aprendizagem II                   | ha: 72
+LLE7077 | Leitura e Produção Textual Acadêmica I                        | ha: 72
+LLE7078 | Literatura Infanto-juvenil                                    | ha: 72
+LLE7079 | Teoria e Crítica Literária                                    | ha: 72
+LLE7080 | Tópico Especial em Literatura I                               | ha: 36
+LLE7081 | Tópico Especial em Tradução I                                 | ha: 36
+LLE7082 | Letras Estrangeiras - A tradução e suas interfaces            | ha: 36
+LLE7199 | Tópico Especial em Tradução do/para o Alemão I                | ha: 72
+LLE7384 | História da Língua Francesa                                   | ha: 72
+LLE7000 | Introdução à teoria e prática da legendagem                   | ha: 36
+LLE7001 | Linguagem e Filosofia                                         | ha: 36
+LLE7002 | Literatura e Filosofia                                        | ha: 36
+LLE7003 | Introdução ao Sânscrito                                       | ha: 36
+LLE7004 | Educação a Distância e Língua Estrangeira                     | ha: 72
+LLE7005 | Ensino/Aprendizagem de Português- Língua Estrangeira I        | ha: 72
+LLE7014 | Literatura e Cinema-A                                         | ha: 36
+LLE7015 | Literatura e Cinema-B                                         | ha: 72
+LLE7016 | Ensino de Leitura                                             | ha: 36
+LLE7018 | Tópicos Especiais em EaD e Língua Estrangeira - B             | ha: 72
+LLE7072 | Tradução Técnica e Oficial                                    | ha: 72
+LLE7170 | Estudos Culturais Contemporâneos                              | ha: 36
+LLE7171 | Tradução Jornalística                                         | ha: 72
+LLE7173 | Gramática do Alemão                                           | ha: 72
+LLE7174 | Fonética do Alemão                                            | ha: 36
+LLE7175 | Teatro em Língua Alemã                                        | ha: 72
+LLE7176 | Categorias Verbais do Alemão                                  | ha: 72
+LLE7177 | Bilinguismo e Identidade - O caso do Alemão em Santa Catarina | ha: 36
+LLE7178 | Conversação em Alemão II                                      | ha: 72
+LLE7179 | Literatura Alemã em Tradução                                  | ha: 72
+LLE7180 | Tópico Especial em Língua Alemã I                             | ha: 36
+LLE7181 | Tópico Especial em Língua Alemã II                            | ha: 72
+LLE7182 | Tópico Especial em Literatura Alemã I                         | ha: 36
+LLE7183 | Tópico Especial em Literatura Alemã II                        | ha: 72
+LLE7184 | Estudos de Tradução em Alemão I                               | ha: 36
+LLE7185 | Estudos de Tradução em Alemão II                              | ha: 72
+LLE7186 | Conversação em Alemão I                                       | ha: 72
+LLE7187 | Cinema em Língua Alemã                                        | ha: 72
+MEN5109 | Educação e Mídias                                             | ha: 72
+LLE7006 | Ensino/Aprendizagem de Português- Língua Estrangeira II       | ha: 72
+LLE7901 | Ensino de letras Estrangeiras I                               | ha: 60
+LLE7902 | Ensino de letras Estrangeiras II                              | ha: 60
+LLE7903 | Pesquisa em letras Estrangeiras I                             | ha: 60
+LLE7904 | Pesquisa em letras Estrangeiras II                            | ha: 60
+LLE7905 | Extensão em letras Estrangeiras I                             | ha: 60
+LLE7906 | Extensão em letras Estrangeiras II                            | ha: 60
+
+[Equivalências]
+EED5129 = EED5187
+EED5185 = EED5187
+EED8007 = EED5187
+LLE5160 = LLE7030
+LLE5381 = LLE7020
+LLE5424 = LLE7173
+LLE5440 = LLE7170
+LLE5445 = LLE7020
+LLE5447 = LLE7123
+LLE5448 = LLE7124
+LLE5605 = LLE7022
+LLE5606 = LLE7021
+LLE5710 = LLE7030
+LLE5719 = LLE7170
+LLE8010 = LLE7060
+LLE8020 = LLE7020
+LLE8021 = LLE7023
+LLE8022 = LLE7021
+LLE8023 = LLE7022
+LLE8030 = LLE7030
+LLE8031 = LLE7032
+LLE8040 = LLE7040
+LLE8041 = LLE7041
+LLE8042 = LLE7042
+LLE8111 = LLE7111
+LLE8112 = LLE7112
+LLE8113 = LLE7113
+LLE8114 = LLE7114
+LLE8115 = LLE7115
+LLE8117 = LLE7117
+LLE8121 = LLE7121
+LLE8123 = LLE7123
+LLE8124 = LLE7124
+LLE8191 = LLE7191
+LLE8192 = LLE7192
+LLE8193 = LLE7193
+LLE8194 = LLE7194
+LLE8195 = LLE7195
+LLE8196 = LLE7196
+LLE8197 = LLE7197
+LLV5601 = LLE7041
+LLV5931 = LLE7021
+LLV5932 = LLE7023
+LLV5933 = LLE7020
+LLV7007 = LLE7041
+LLV7017 = LLE7042
+LLV7401 = LLE7021
+LLV7402 = LLE7020
+LLV7403 = LLE7023
+MEN5131 = MEN5604
+MEN5132 = MEN5604
+MEN5134 = MEN5604
+MEN5135 = MEN5604
+MEN5504 = MEN7040
+MEN5601 = MEN5604
+PSI5107 = PSI5137

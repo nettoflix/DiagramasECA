@@ -1,0 +1,128 @@
+# Relações Internacionais (curso 340), currículo 20091
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=340
+#   (texto em files/ufsc/fontes/340_20091.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 340
+# curriculo: 20091
+# habilitacao: Bacharelado em Relações Internacionais
+# situacao: automatico
+# ch_obrigatoria_pdf: 3000
+# ch_obrigatoria_grade: 1926
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+
+[Fase 1]
+CIN7003 | Pesquisa Bibliográfica                 | ha: 36
+CNM7210 | Introdução às Relações Internacionais  | ha: 60
+CNM7211 | Introdução à Economia                  | ha: 60
+DIR7100 | Instituições de Direito Público        | ha: 30
+HST7111 | História das Relações Internacionais I | ha: 60
+SPO7002 | Ciência Política                       | ha: 60
+
+[Fase 2]
+CNM7220 | Comércio Exterior                       | ha: 60
+CNM7221 | Teoria das Relações Internacionais I    | ha: 60 | pre: CNM7210
+DIR7101 | Direito Internacional I                 | ha: 60
+HST7112 | História das Relações Internacionais II | ha: 60 | pre: HST7111
+INE7004 | Introdução á Estatística                | ha: 60
+
+[Fase 3]
+CNM7230 | Macro (Macro Aberta)        | ha: 60 | pre: CNM7211
+CNM7244 | Organizações Internacionais | ha: 60
+CNM7500 | Microeconomia               | ha: 60
+DIR7102 | Direito Internacional II    | ha: 60 | pre: DIR7101
+SPO7004 | Teoria Politica I           | ha: 60 | pre: SPO7002
+
+[Fase 4]
+CNM7236 | Segurança Internacional           | ha: 60 | pre: CNM7210
+CNM7240 | Formação Econômica do Brasil I    | ha: 60
+CNM7242 | Geografia Econômica Internacional | ha: 60
+CNM7245 | Economia Internacional I          | ha: 60
+CNM7253 | Negociação Internacional          | ha: 60
+
+[Fase 5]
+CNM7232 | Teoria das Relações Internacionais II | ha: 60 | pre: CNM7221
+CNM7251 | Formação Econômica do Brasil II       | ha: 60 | pre: CNM7240
+CNM7252 | Economia Internacional II (Finanças)  | ha: 60 | pre: CNM7245
+SPO7006 | Teoria Política II                    | ha: 60 | pre: SPO7004
+
+[Fase 6]
+CNM7261 | Política Externa Brasileira I                                                | ha: 60
+CNM7263 | Economia Brasileira Contemporânea                                            | ha: 60 | pre: CNM7251
+CNM7264 | Métodos e Técnicas de Pesquisa na Ciências Sociais e Relações Internacionais | ha: 60 | pre: CNM7221, CNM7232
+
+[Fase 7]
+CNM5360 | Economia Política Internacional | ha: 60 | pre: CNM7210, CNM7211
+CNM7272 | Política Externa Brasileira II  | ha: 60 | pre: CNM7261
+
+[Fase 8]
+CNM7280 | Monografia | ha: 180
+OPT        | Optativas | ha: 480 | optativa
+
+[Optativas Profissionalizantes]
+CNM5231 | Ecodesenvolvimento e Economia Ambiental                                                                      | ha: 60
+CNM5238 | Economia Ecológica                                                                                           | ha: 60
+CNM5318 | Planejamento do Setor Público                                                                                | ha: 60
+CNM5338 | Desenvolvimento Socio-econômico                                                                              | ha: 60
+CNM5537 | Tópicos Especiais em Economia Política dos Sistemas-Mundo                                                    | ha: 60
+CNM5550 | Tópicos Especiais em Estudos Regionais                                                                       | ha: 60
+CNM5551 | Tópicos Especiais em Relações Internacionais                                                                 | ha: 60
+CNM7233 | Regimes Internacionais                                                                                       | ha: 60
+CNM7234 | Mercosul e União Europeia                                                                                    | ha: 60
+CNM7235 | Análise de Política Externa                                                                                  | ha: 60
+CNM7243 | Tópicos Especiais em Teoria das Relações Internacionais                                                      | ha: 60
+CNM7246 | Geopolítica                                                                                                  | ha: 60
+CNM7247 | Organizações Internacionais II: Interação Regional                                                           | ha: 60
+CNM7248 | Perspectivas Econômicas da América Latina                                                                    | ha: 60
+CNM7250 | Relações Internacionais e Cinema                                                                             | ha: 60
+CNM7262 | Marketing Internacional                                                                                      | ha: 60
+CNM7271 | América Latina                                                                                               | ha: 60
+CNM7274 | Refugiados no Sistema Internacional                                                                          | ha: 30
+CNM7275 | Análise de Conjuntura das Relações Internacionais                                                            | ha: 60
+CNM7276 | Iniciação à pesquisa em Ciências Sociais/Relações Internacionais                                             | ha: 60
+CNM7277 | Economia Política do Desenvolvimento: Experiências do Leste Asiático                                         | ha: 60
+CNM7278 | Democracia e Relações Internacionais: teoria e prática                                                       | ha: 60
+CNM7279 | Desenvolvimento Sócio-Econômico                                                                              | ha: 72
+CNM7281 | Programa de Intercâmbio em Relações Internacionais I (*) Res. 007/CUn/97.
+CNM7282 | Programa de Intercâmbio em Relações Internacionais II Programa de Intercâmbio em Relações Internacionais III
+CNM7293 | Programa de Intercâmbio em Relações Internacionais III Programa de Intercâmbio em Relações Internacionais IV
+CNM7294 | Programa de Intercâmbio em Relações Internacionais IV
+CNM7336 | Teoria dos Jogos Aplicada às Relações Internacionais                                                         | ha: 60
+CNM7420 | África e as Relações Internacionais                                                                          | ha: 60
+CNM7501 | Política Internacional do Dinheiro e das Finanças                                                            | ha: 72
+CNM7502 | Economia Política Internacional do Dinheiro e das Finanças                                                   | ha: 72
+CNM7503 | Relações Internacionais e Ciências, Tecnologia e Inovação                                                    | ha: 72
+CNM7504 | Política Externa dos Estados Unidos para a América Latina                                                    | ha: 72
+CNM7505 | Raça e Relações Internacionais                                                                               | ha: 72
+CNM8001 | Ecologia Política Internacional                                                                              | ha: 72
+CNM8002 | Mudanças Climáticas e Relações Internacionais                                                                | ha: 72
+CNM8008 | Tópicos Especiais em Relações Internacionais 2                                                               | ha: 72
+CNM8009 | Tópicos Especiais em Relações Internacionais 3                                                               | ha: 72
+HST5936 | Tópico Especial : História da Diplomacia Cultural                                                            | ha: 72
+HST7003 | Laboratório de Ensino de História da África - PCC 36 h/a                                                     | ha: 36
+HST7202 | História da África ( PCC 12h-a)                                                                              | ha: 72
+LSB7904 | Língua Brasileira de Sinais I (PCC 18horas- aula)                                                            | ha: 72
+SPO7071 | Estado e Políticas Públicas                                                                                  | ha: 72
+CNM7283 | Atividades Complementares: Estágio não obrigatório
+CNM7284 | Atividades Complementares: Monitoria
+CNM7285 | Atividades Complementares: Iniciação Científica
+CNM7286 | Atividades Complementares: Palestras
+CNM7287 | Atividades Complementares: Extensão
+CNM7288 | Atividades Complementares: Seminários
+CNM7289 | Atividades Complementares: Idiomas
+CNM7290 | Atividades Complementares: Intercâmbios e Estágios no Exterior
+
+[Equivalências]
+CNM5224 = CNM7220
+CNM7103 = CNM7211
+CNM7105 = CNM7264
+CNM7119 = CNM7240
+CNM7120 = CNM7251
+CNM7136 = CNM7252
+CNM7223 = CNM7245
+CNM7231 = CNM7500
+CNM7353 = CNM7263
+DIR5901 = CNM7276
+INE7001 = INE7004

@@ -1,0 +1,59 @@
+# Engenharia Química (curso 216), currículo 20271
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=216
+#   (texto em files/ufsc/fontes/216_20271.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 216
+# curriculo: 20271
+# habilitacao: Engenharia Química
+# situacao: automatico
+# ch_obrigatoria_pdf: 4320
+# ch_obrigatoria_grade: 1872
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+
+[Fase 1]
+EGR5617 | Desenho Técnico para Engenharia Química e de Alimentos | ha: 72
+EQA5103 | Introdução à Engenharia Química                        | ha: 36
+INE5201 | Introdução à Ciência da Computação                     | ha: 54
+MTM3110 | Cálculo 1                                              | ha: 72
+QMC5152 | Química Geral e Inorgânica I                           | ha: 72
+
+[Fase 2]
+FSC5101 | Física I                                         | ha: 72 | pre: MTM3110
+INE5108 | Estatística e Probabilidade para Ciências Exatas | ha: 54 | pre: MTM3110
+MTM3120 | Cálculo 2                                        | ha: 72 | pre: MTM3110
+MTM3121 | Álgebra Linear                                   | ha: 72
+QMC5125 | Química Geral Experimental A                     | ha: 36 | pre: QMC5152
+QMC5222 | Química Orgânica Teórica A                       | ha: 72 | pre: QMC5152
+
+[Fase 3]
+FSC5002 | Física II                        | ha: 72 | pre: FSC5101
+FSC5122 | Física Experimental I            | ha: 54 | pre: FSC5101
+MTM3103 | Cálculo 3                        | ha: 72 | pre: MTM3120
+MTM3131 | Equações Diferenciais Ordinárias | ha: 72 | pre: MTM3120, MTM3121
+QMC5229 | Química Orgânica                 | ha: 72 | pre: QMC5222
+QMC5350 | Fundamentos da Química Analítica | ha: 36 | pre: QMC5152
+
+[Fase 4]
+FSC5113 | Física III                      | ha: 72 | pre: FSC5002
+MTM3104 | Cálculo 4                       | ha: 72 | pre: MTM3131
+QMC5230 | Química Orgânica Experimental I | ha: 72 | pre: QMC5229
+QMC5351 | Química Analítica Instrumental  | ha: 72 | pre: QMC5350
+
+[Fase 5]
+DIR5996 | Noções Gerais de Direito                     | ha: 54
+EMC5131 | Estática e Introdução à Mecânica dos Sólidos | ha: 72 | pre: FSC5002
+EPS7076 | Gestão Econômica e de Investimentos          | ha: 54 | pre: MTM3110
+EQA5341 | Termodinâmica para Engenharia Química I      | ha: 72 | pre: MTM3131
+
+[Fase 6]
+BQA5126 | Introdução à Engenharia Bioquímica       | ha: 72 | pre: QMC5229
+EQA5342 | Termodinâmica para Engenharia Química II | ha: 72 | pre: EQA5341, MTM3104
+
+[Fase 7]
+EQA5312 | Análise e Simulação de Processos | ha: 72
+
+[Fase 9]
+EPS7023 | Gestão e Avaliação da Qualidade | ha: 54 | pre: INE5108

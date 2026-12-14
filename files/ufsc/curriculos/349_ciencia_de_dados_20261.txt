@@ -1,0 +1,80 @@
+# Ciência de Dados (curso 349), currículo 20261
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=349
+#   (texto em files/ufsc/fontes/349_20261.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 349
+# curriculo: 20261
+# habilitacao: Técnologo em Ciência de Dados
+# situacao: automatico
+# ch_obrigatoria_pdf: 2520
+# ch_obrigatoria_grade: 1980
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+
+[Fase 1]
+CIN8000 | Introdução a Engenharia e Ciência de Dados | ha: 36
+CIN8001 | Programação I                              | ha: 108
+CIN8002 | LES I (EXT 36h-a)                          | ha: 36
+EGC5300 | Matemática Discreta                        | ha: 72
+INE5111 | Estatística Aplicada I                     | ha: 72
+MTM3110 | Cálculo 1                                  | ha: 72
+
+[Fase 2]
+CIN8003 | Bancos de Dados e Aplicações         | ha: 72
+CIN8004 | Análise Exploratória de Dados        | ha: 72 | pre: CIN8001, INE5111
+CIN8005 | LES II (EXT 72h-a)                   | ha: 72 | pre: CIN8002
+EGC5301 | Programação II                       | ha: 108 | pre: CIN8001
+EGC5302 | Álgebra Linear para Ciência de Dados | ha: 72 | pre: MTM3110
+
+[Fase 3]
+CIN8006 | Aprendizado de Máquina I             | ha: 72 | pre: CIN8004, EGC5302
+CIN8007 | Arquitetura de Sistemas Distribuídos | ha: 72 | pre: CIN8003
+CIN8008 | LGPD e Marco Civil da Internet       | ha: 72
+CIN8009 | LES III (EXT 72h-a)                  | ha: 72 | pre: CIN8002
+EGC5303 | Inteligência Artificial Aplicada     | ha: 72 | pre: EGC5301
+EGC5304 | Banco de Dados e Aplicações II       | ha: 72 | pre: CIN8003
+
+[Fase 4]
+CIN8010 | Engenharia de Dados        | ha: 72 | pre: CIN8007
+CIN8011 | Mineração Textual          | ha: 72 | pre: CIN8006, EGC5301
+CIN8012 | LES IV (EXT 72h-a)         | ha: 72 | pre: CIN8002
+EGC5305 | Visualização de Dados      | ha: 72 | pre: EGC5301
+EGC5306 | Desenvolvimento Full-Stack | ha: 72 | pre: CIN8003, EGC5301
+
+[Fase 5]
+CIN8013 | Dados, Inovação e Ordenamento Jurídico Nacional | ha: 72
+CIN8014 | Segurança de Dados                              | ha: 72
+CIN8015 | Estágio Obrigatório Supervisionado              | ha: 108
+# conjunto (CAGR): CIN8015
+CIN8016 | Trabalho de Conclusão de Curso (TCC)            | ha: 72
+EGC5307 | Aprendizado de Máquinas II                      | ha: 72 | pre: CIN8006
+OPT        | Optativas | ha: 540 | optativa
+
+[Optativas Profissionalizantes]
+CIN8017 | Soft Skills                                                   | ha: 72
+CIN8018 | Engenharia de Dados II                                        | ha: 72
+CIN8019 | Mineração Textual II                                          | ha: 72
+CIN8020 | Linguística Computacional                                     | ha: 72
+CIN8021 | Automação de Infraestruturas                                  | ha: 72
+CIN8022 | Sistemas de Recomendação                                      | ha: 72
+CIN8023 | Tecnologias para Big Data                                     | ha: 72
+CIN8024 | Tópicos Especiais em Ciência de Dados I                       | ha: 72
+CIN8025 | Tópicos Especiais em Ciência de Dados II                      | ha: 72
+CIN8026 | Tópicos Especiais em Ciência de Dados III                     | ha: 72
+CIN8027 | Tópicos Especiais em Ciência de Dados IV                      | ha: 72
+CIN8028 | Tópicos Especiais em Ciência de Dados V                       | ha: 72
+EGC5013 | Gestão do Conhecimento nas Organizações                       | ha: 72
+EGC5027 | Criatividade e Inovação                                       | ha: 72
+EGC5036 | Marketing Pessoal e Empreendedorismo                          | ha: 36
+EGC5310 | Tópicos Especiais em Ciência de Dados VI                      | ha: 72
+EGC5311 | Tópicos Especiais em Ciência de Dados VII                     | ha: 72
+EGC5312 | Business Intelligence                                         | ha: 72
+EGC5313 | Técnicas de Engenharia do Conhecimento                        | ha: 72
+EGC5314 | Equidade,Diversidade,Inclusãoe AcessibilidadeemCiênciadeDados | ha: 72
+LSB7244 | Língua Brasileira de Sinais - Libras I (PCC 18h-a)            | ha: 72
+CIN8029 | Ações de Extensão: Cursos, Projetos e Eventos (EXT 72h-a)     | ha: 72
+CIN8030 | Acções de Extensão: Cursos, Projetos e Eventos (EXT 54h-a)    | ha: 54
+CIN8031 | Ações de Extensâo: Cursos, Projetos e Eventos (EXT 36h-a)     | ha: 36
+CIN8032 | Ações de Extensão: Cursos, Projetos e Eventos (EXT 18h-a)     | ha: 18

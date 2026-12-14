@@ -1,0 +1,108 @@
+# Geografia (curso 331), currículo 20071 — Licenciatura em Geografia
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=331
+#   (texto em files/ufsc/fontes/331_20071.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 331
+# curriculo: 20071
+# habilitacao: Licenciatura em Geografia
+# situacao: automatico
+# ch_obrigatoria_pdf: 4448
+# ch_obrigatoria_grade: 3980
+# blocos do PDF usados: Bacharelado e Licenciatura em Geografia; Licenciatura em Geografia
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - 1 obrigatória(s) fora das fases (títulos: ATIVIDADES COMPLEMENTARES); ficaram na fase 10
+
+[Fase 1]
+GCN7100 | Astronomia                                                   | ha: 90
+GCN7101 | Fundamentos de Economia Política para Geografia - PCC 18 h/a | ha: 108
+GCN7102 | Geografia da População - PCC 18 h/a                          | ha: 108
+GCN7103 | Geologia I - PCC 18 h/a                                      | ha: 144
+GCN7104 | História do Pensamento Geográfico                            | ha: 108
+
+[Fase 2]
+GCN7200 | Cartografia I                                   | ha: 108 | pre: GCN7100
+GCN7201 | Climatologia Dinâmica e Geográfica - PCC 18 h/a | ha: 108
+GCN7202 | Geografia Rural - PCC 18 h/a                    | ha: 108
+GCN7203 | Geologia II                                     | ha: 108 | pre: GCN7103
+GCN7204 | Teoria e Métodos da Geografia                   | ha: 108
+
+[Fase 3]
+EED5331 | Teorias da Educação                   | ha: 72
+GCN7300 | Cartografia II                        | ha: 108 | pre: GCN7200
+GCN7301 | Geografia Industrial                  | ha: 108 | pre: GCN7101
+GCN7302 | Geomorfologia Estrutural - PCC 18 h/a | ha: 108 | pre: GCN7203
+GCN7304 | Oceanografia                          | ha: 108
+
+[Fase 4]
+GCN7401 | Biogeografia Básica - PCC 18 h/a                                   | ha: 108 | pre: GCN7201
+GCN7402 | Geografia do Comércio e Serviços - PCC 18 h/a                      | ha: 108
+GCN7403 | Processos Geomorfológicos                                          | ha: 108 | pre: GCN7201
+GCN7404 | Teoria Regional                                                    | ha: 108 | pre: GCN7204
+PSI5137 | Psicologia Educacional: Desenvolvimento e Aprendizagem (PCC 12h-a) | ha: 72
+
+[Fase 5]
+GCN7501 | Geografia Urbana - PCC 18 h/a                                                                                                                                                                               | ha: 108 | pre: GCN7404
+GCN7502 | Organização do Espaço Mundial - PCC 18 horas/aula                                                                                                                                                           | ha: 108
+GCN7503 | Recursos Hídricos em Geografia - PCC 18 horas/aula                                                                                                                                                          | ha: 144 | pre: GCN7201
+GCN7504 | Cartografia Escolar - PCC 36 horas/aula (*) Da carga horária de cada disciplina obrigatória com código GCN, 36h/a são de atividades práticas fora do horário normal de aulas, definidas no plano de ensino. | ha: 108 | pre: GCN7200
+
+[Fase 6]
+EED5185 | Organização Escolar I                              | ha: 72 | pre: EED5331
+GCN7600 | Análise Ambiental - PCC 36 horas/aula              | ha: 108 | pre: GCN7403
+GCN7601 | Geografia Regional do Brasil - PCC 18 horas/aula   | ha: 108
+GCN7602 | Planejamento Regional e Urbano                     | ha: 108 | pre: GCN7404, GCN7501
+LSB7244 | Língua Brasileira de Sinais - Libras I (PCC 18h-a) | ha: 72
+
+[Fase 7]
+EED5186 | Organização Escolar II (PCC - 18 horas)                | ha: 72 | pre: EED5185
+GCN7701 | Geografia de Santa Catarina - PCC 18 horas/aula        | ha: 108
+MEN5602 | Didática B (PCC 12h-a)                                 | ha: 72
+MEN7025 | Metodologia do Ensino da Geografia - PCC 18 horas/aula | ha: 72
+
+[Fase 8]
+MEN7026 | Estágio Curricular: Supervisionado de Licenciatura em Geografia I (*) DISCIPLINAS OPTATIVAS | ha: 234 | pre: EED5186, GCN7600, GCN7701, MEN5602, MEN7025, PSI5137
+
+[Fase 9]
+MEN7027 | Estágio Curricular Supervisionado de Licenciatura em Geografia II (*) DISCIPLINAS OPTATIVAS | ha: 180 | pre: MEN7026
+
+[Fase 10]
+GCN7999 | Atividades Acadêmico-Científico-Culturais | ha: 200
+OPT        | Optativas | ha: 360 | optativa
+
+[Optativas Profissionalizantes]
+GCN7166 | Mapeamento Geológico de Áreas de Risco | ha: 180
+GCN7500 | Análise de Imagens II                  | ha: 108
+GCN7941 | Tópicos Especiais em Oceanografia II   | ha: 72
+GCN7946 | Topografia I                           | ha: 72
+GCN7947 | Topografia II                          | ha: 72
+
+[Equivalências]
+GCN5100 = GCN7104
+GCN5101 = GCN7100
+GCN5102 = GCN7103
+GCN5202 = GCN7203
+GCN5203 = GCN7200
+GCN5204 = GCN7102
+GCN5303 = GCN7300
+GCN5304 = GCN7202
+GCN5309 = GCN7304
+GCN5402 = GCN7302
+GCN5404 = GCN7301
+GCN5406 = GCN7404
+GCN5502 = GCN7403
+GCN5504 = GCN7501
+GCN5506 = GCN7502
+GCN5511 = GCN7503
+GCN5607 = GCN7602
+GCN5608 = GCN7601
+GCN5710 = GCN7600
+HST5221 = GCN7101
+LLE7881 = LSB7244
+LSB7904 = LSB7244
+MEN5134 = MEN5602
+MEN5135 = MEN5602

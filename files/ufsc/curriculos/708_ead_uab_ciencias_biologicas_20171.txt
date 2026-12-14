@@ -1,0 +1,100 @@
+# Ead_uab Ciências Biológicas (curso 708), currículo 20171
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=708
+#   (texto em files/ufsc/fontes/708_20171.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 708
+# curriculo: 20171
+# habilitacao: Licenciatura em Ciências Biológicas
+# situacao: automatico
+# ch_obrigatoria_pdf: 3137
+# ch_obrigatoria_grade: 3137
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+
+[Fase 1]
+CFS9101 | Efeitos Biológicos das Radiações - PCC 15 horas | ha: 30
+ECZ9101 | Introdução à Ecologia - Teórica                 | ha: 45
+ECZ9102 | Introdução à Ecologia - Prática - PCC 20 horas  | ha: 45
+MEN9101 | Introdução à Educação a Distância               | ha: 60
+MIP9107 | Tópicos em Biossegurança (PCC 05 horas)         | ha: 15
+QMC9101 | Química para Ciências Biológicas                | ha: 60
+
+[Fase 2]
+BEG9101 | Biologia Celular - Teórica - PCC 20 horas                           | ha: 45
+BEG9102 | Biologia Celular - Prática                                          | ha: 30
+BQA9101 | Bioquímica - Teórica - PCC 20 horas                                 | ha: 45
+BQA9102 | Bioquímica - Prática                                                | ha: 30
+CFS9102 | Biofísica Aplicada às Ciências Biológicas                           | ha: 30
+EED9504 | Organização Escolar                                                 | ha: 45
+MOR9101 | Histologia Aplicada às Ciências Biológicas - Teórica - PCC 20 horas | ha: 30
+MOR9102 | Histologia Aplicada às Ciências Biológicas - Prática                | ha: 30
+MTM9105 | Matemática Elementar para Biocientistas                             | ha: 60
+
+[Fase 3]
+BEG9103 | Genética Molecular - Teórica (PCC 15 horas)                            | ha: 40
+BEG9104 | Genética Molecular - Prática                                           | ha: 40
+CFS9103 | Fisiologia Humana - Teórica (PCC 20 horas)                             | ha: 45
+CFS9104 | Fisiologia Humana - Prática                                            | ha: 45
+FMC9101 | Farmacologia Teórica                                                   | ha: 30
+FMC9102 | Farmacologia Prática                                                   | ha: 15
+MEN9110 | Tópicos Especiais de Educação em Biologia - PCC 20 horas/aula          | ha: 45
+MOR9103 | Anatomia Teórica                                                       | ha: 30
+MOR9104 | Anatomia Prática                                                       | ha: 20
+PSI9404 | Psicologia Educacional - Desenvolvimento e Aprendizagem (PCC 10 horas) | ha: 60
+
+[Fase 4]
+BEG9112 | Citogenética - Teórica                               | ha: 30
+BEG9113 | Citogenética - Prática                               | ha: 30
+BEG9115 | Embriologia Animal - Teória                          | ha: 30
+BEG9116 | Embriologia Animal - Prática                         | ha: 30
+BOT9101 | Sistemática Vegetal I - Prática (PCC 10 horas)       | ha: 60
+BOT9102 | Sistemática Vegetal I - Teórica (PCC 10 horas)       | ha: 30
+ECZ9103 | Zoologia de Invertebrados I - Teórica (PCC 10 horas) | ha: 60
+ECZ9104 | Zoologia de Invertebrados I - Prática (PCC 10 horas) | ha: 60
+MEN9408 | Didática - PCC 20 horas/aula                         | ha: 60
+
+[Fase 5]
+BIO9101 | Trabalho de Conclusão de Curso Projeto I                       | ha: 15
+BOT9103 | Sistemática Vegetal II - Prática (PCC 10 horas)                | ha: 60
+BOT9104 | Sistemática Vegetal II - Teórica (PCC 10 horas)                | ha: 30
+BOT9105 | Anatomia Vegetal Teórica (PCC 20 horas)                        | ha: 30
+BOT9106 | Anatomia Vegetal Prática                                       | ha: 30
+ECZ9105 | Zoologia de Invertebrados II - Teórica (PCC 10 horas)          | ha: 60
+ECZ9106 | Zoologia de Invertebrados II - Prática (PCC 10 horas)          | ha: 60
+MEN9409 | Educação, Meio Ambiente e Sustentabilidade - PCC 10 horas/aula | ha: 30
+MIP9101 | Microbiologia Teórica (PCC 04 horas)                           | ha: 30
+MIP9102 | Microbiologia Prática                                          | ha: 15
+
+[Fase 6]
+BEG9107 | Genética Clássica - Teórica (PCC 20 horas)                       | ha: 40
+BEG9108 | Genética Clássica - Prática                                      | ha: 40
+BIO9102 | Trabalho de Conclusão de Curso Projeto II                        | ha: 15
+BOT9107 | Fisiologia Vegetal Teórica                                       | ha: 40
+BOT9108 | Fisiologia Vegetal Prática                                       | ha: 20
+ECZ9107 | Zoologia de Cordados - Teórica (PCC 20 horas)                    | ha: 60
+ECZ9108 | Zoologia de Cordados - Prática                                   | ha: 60
+MEN9410 | Metodologia de Ensino de Ciências e Biologia - PCC 30 horas/aula | ha: 75
+MIP9103 | Imunologia Teórica (PCC 10 horas)                                | ha: 30
+MIP9104 | Imunologia Prática                                               | ha: 15
+
+[Fase 7]
+BEG9109 | Genética Evolutiva - Teórica                                  | ha: 40
+BEG9110 | Genética Evolutiva - Prática                                  | ha: 25
+BEG9111 | Embriologia Humana (PCC 10 horas)                             | ha: 30
+BIO9103 | Trabalho de Conclusão de Curso Monografia I                   | ha: 15
+BIO9105 | Atividades Científico-Culturais                               | ha: 200
+ECZ9109 | Ecologia de Populações e Comunidades - Teórica (PCC 20 horas) | ha: 45
+ECZ9110 | Ecologia de Populações e Comunidades - Prática                | ha: 45
+ECZ9121 | Fisiologia Animal Comparada                                   | ha: 75
+
+[Fase 8]
+BIO9104 | Trabalho de Conclusão de Curso Monografia II | ha: 30
+MEN9411 | Estágio Supervisionado I                     | ha: 200
+MIP9105 | Parasitologia Teórica (PCC 10 horas)         | ha: 30
+MIP9106 | Parasitologia Prática                        | ha: 15
+
+[Fase 9]
+LSB9904 | Língua Brasileira de Sinais I (PCC 18 horas-aula) | ha: 72
+MEN9412 | Estágio Supervisionado II                         | ha: 200

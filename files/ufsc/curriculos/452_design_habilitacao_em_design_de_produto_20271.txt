@@ -1,0 +1,178 @@
+# Design - Habilitação em Design de Produto (curso 452), currículo 20271
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=452
+#   (texto em files/ufsc/fontes/452_20271.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 452
+# curriculo: 20271
+# habilitacao: Bacharelado em Design, habilitação em Design de Produto
+# situacao: automatico
+# ch_obrigatoria_pdf: 2880
+# ch_obrigatoria_grade: 2826
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - 1 obrigatória(s) fora das fases (títulos: O aluno deverá cumprir 288h-a em ações de extensão (cursos, projetos, eventos) ao longo do curso .); ficaram na fase 9
+
+[Fase 1]
+EGR0001 | Criatividade             | ha: 36
+EGR0045 | REPRESENTAÇÃO GRÁFICA    | ha: 54
+EGR7107 | História da Arte         | ha: 54
+EGR7511 | Introdução ao Design     | ha: 36
+EGR7702 | Forma                    | ha: 36
+EGR7703 | Fundamentos da Cor       | ha: 36
+EGR7704 | Desenho de Observação    | ha: 54
+EGR7706 | Laboratório de Modelagem | ha: 72
+
+[Fase 2]
+EGR0046 | METODOLOGIA DE PROJETO    | ha: 54
+EGR0047 | DESIGN SOCIAL             | ha: 36
+EGR0048 | SKETCH E RENDERING        | ha: 72
+EGR0049 | COMPUTAÇÃO GRÁFICA        | ha: 36
+EGR0071 | História do Design        | ha: 54
+EGR7709 | Design e Sustentabilidade | ha: 36
+EGR7803 | Modelagem 3D              | ha: 72
+
+[Fase 3]
+EGR0011 | História do Design II           | ha: 36 | pre: EGR0071
+# conjunto (CAGR): EGR7257 EGR7258
+EGR0050 | PROJETO DE PRODUTO 1            | ha: 54 | pre: EGR0046
+EGR0051 | MATERIAIS E PROCESSOS I         | ha: 54
+EGR0052 | ILUSTRAÇÃO DIGITAL              | ha: 54 | pre: EGR0049, EGR7702
+EGR7257 | Ergonomia do Produto I          | ha: 72
+EGR7258 | Oficina de Modelos e Protótipos | ha: 72
+EGR7513 | Semiótica Aplicada              | ha: 54 | pre: EGR7702
+
+[Fase 4]
+EGR0018 | Comunicação Integrada de Marketing      | ha: 54
+# conjunto (CAGR): EGR0054 EGR7261
+EGR0053 | PROJETO DE PRODUTO 2                    | ha: 54 | pre: EGR0050
+EGR0054 | MATERIAIS E PROCESSOS II                | ha: 54
+EGR0055 | INTRODUÇÃO À MODELAGEM 3D (SUPERFÍCIES) | ha: 72
+EGR7118 | Design e Cultura                        | ha: 36
+EGR7261 | Ergonomia do Produto II                 | ha: 72 | pre: EGR7257
+EGR7262 | Oficina de Modelos e Protótipos II      | ha: 72 | pre: EGR7258
+
+[Fase 5]
+# conjunto (CAGR): EGR7265 EGR7266
+EGR0056 | PROJETO DE PRODUTO 3     | ha: 54 | pre: EGR0053
+EGR0057 | INOVAÇÃO E TENDÊNCIA     | ha: 36
+EGR0058 | INTRODUÇÃO À PROGRAMAÇÃO | ha: 54
+EGR7265 | Prototipagem             | ha: 72
+EGR7266 | Modelagem 3D Avançada    | ha: 72
+EGR7280 | Gestão de Projetos       | ha: 72
+
+[Fase 6]
+# conjunto (CAGR): EGR7269 EGR7270 EGR7271
+EGR0059 | PROJETO DE PROODUTO 4                | ha: 54 | pre: EGR0056
+EGR7193 | Pesquisa em Design                   | ha: 36
+EGR7269 | Materialização                       | ha: 72
+EGR7270 | Design de Interação                  | ha: 72
+EGR7271 | Design e Inteligência (Smart Design) | ha: 72
+
+[Fase 7]
+EGR0060 | PCC1             | ha: 36 | pre: EGR0059
+EGR0061 | ESTÁGIO          | ha: 162 | pre: EGR0053
+EGR7734 | Empreendedorismo | ha: 36
+
+[Fase 8]
+EGR0062 | PCC2 | ha: 90 | pre: EGR0060
+
+[Fase 9]
+EGR0063 | Extensão Design de Produto (EXT 288h-a) | ha: 288
+OPT        | Optativas | ha: 90 | optativa
+
+[Optativas Profissionalizantes]
+EGR0070 | Biônica e Biomimética                                                                                   | ha: 36
+EGR5701 | Tópicos Especiais em Comunicação e Expressão I                                                          | ha: 36
+EGR5702 | Tópicos Especiais em Comunicação e Expressão II Introdução aos diversos campos de aplicação do direito. | ha: 72
+EGR5703 | Tópicos Especiais em Ciências Jurídicas I                                                               | ha: 36
+EGR5705 | Tópicos Especiais em Administração e Economia I                                                         | ha: 36
+EGR5707 | Tópicos Especiais em Filosofia e Ciências Humanas I                                                     | ha: 36
+EGR5709 | Tópicos Especiais em Educação I                                                                         | ha: 36
+EGR5711 | Tópicos Especiais em Ciência e Tecnologia I                                                             | ha: 36
+EGR5731 | Tópicos Especiais em Design Gráfico I                                                                   | ha: 36
+EGR5741 | Tópicos Especiais em Design de Produto I                                                                | ha: 36
+EGR5742 | Tópicos Especiais em Design de Produto II                                                               | ha: 72
+EGR5801 | Programa de Intercâmbio I                                                                               | ha: 32
+EGR5802 | Programa de Intercâmbio II                                                                              | ha: 32
+EGR5803 | Programa de Intercâmbio III                                                                             | ha: 32
+EGR7758 | Modelagem 3D Digital                                                                                    | ha: 72
+EGR7759 | Orientação e Planejamento de Carreira                                                                   | ha: 36
+EGR7808 | Prototipagem Digital com Corte Laser                                                                    | ha: 72
+EGR7809 | Introdução à Programação para Designer                                                                  | ha: 54
+LSB7244 | Língua Brasileira de Sinais - Libras I (PCC 18h-a)                                                      | ha: 72
+EGR0064 | ATIVIDADES COMPLEMENTARES                                                                               | ha: 90
+EGR0067 | Atividade Complementar registro INPI                                                                    | ha: 72
+EGR0068 | Atividade Complementar - Diretoria ALADA                                                                | ha: 36
+EGR0069 | Atividade Complementar - ALADA                                                                          | ha: 36
+EGR5686 | Atividade Complementar - Eventos e Cursos Extracurriculares Exposição / prêmios.                        | ha: 72
+EGR5687 | Atividades Complementar - Exposição/Prêmios                                                             | ha: 72
+EGR5688 | Atividades Complementar - Voluntariado Projeto de Iniciação Científica / PIBIC-PIBIT                    | ha: 72
+EGR7600 | Atividade Complementar de Pesquisa                                                                      | ha: 72
+EGR7601 | Atividade Complementar de Monitoria                                                                     | ha: 72
+EGR7602 | Atividade Complementar de Estágio                                                                       | ha: 72
+EGR7603 | Atividade Complementar de Produção Científica e Acadêmica                                               | ha: 72
+EGR7604 | Atividade Complementar - UIPI                                                                           | ha: 72
+EGR7605 | Atividade Complementar-Representação Discente                                                           | ha: 72
+EGR7606 | Atividade Complementar-Representação Discente                                                           | ha: 36
+
+[Equivalências]
+CAD5235 = EGR7734
+CAD7004 = EGR7734
+EGR5001 = EGR0045
+EGR5031 = EGR7511
+EGR5032 = EGR7511
+EGR5033 = EGR0045
+EGR5034 = EGR7704
+EGR5035 = EGR7107
+EGR5037 = EGR0071
+EGR5040 = EGR7709
+EGR5041 = EGR7706
+EGR5100 = EGR7107
+EGR5101 = EGR7513
+EGR5119 = EGR7511
+EGR5120 = EGR7704
+EGR5141 = EGR0001
+EGR5159 = EGR0071
+EGR5167 = EGR7709
+EGR5170 = EGR7706
+EGR7104 = EGR0001
+EGR7105 = EGR7704
+EGR7106 = EGR0045
+EGR7109 = EGR7703
+EGR7110 = EGR7706
+EGR7111 = EGR7511
+EGR7112 = EGR0046
+EGR7113 = EGR7513
+EGR7115 = EGR0071
+EGR7116 = EGR7702
+EGR7151 = EGR0051
+EGR7153 = EGR0054
+EGR7186 = EGR7709
+EGR7190 = EGR0052
+EGR7195 = EGR7734
+EGR7196 = EGR0060
+EGR7198 = EGR0061
+EGR7236 = EGR0047
+EGR7291 = EGR0049
+EGR7510 = EGR7706
+EGR7516 = EGR7702
+EGR7701 = EGR0001
+EGR7708 = EGR0071
+EGR7710 = EGR0049
+EGR7716 = EGR0058
+EGR7717 = EGR0052
+EGR7723 = EGR0057
+EGR7724 = EGR0018
+EGR7800 = EGR0046
+EGR7801 = EGR0047
+EGR7802 = EGR0048
+EGR7804 = EGR0050
+EGR7805 = EGR0053
+EGR7806 = EGR0056
+EGR7807 = EGR0059
+GMT7195 = EGR7734
+PSI5910 = EGR7759

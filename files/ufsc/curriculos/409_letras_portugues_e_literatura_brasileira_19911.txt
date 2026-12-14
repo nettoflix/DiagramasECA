@@ -1,0 +1,322 @@
+# Letras - Português e Literatura Brasileira (curso 409), currículo 19911
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=409
+#   (texto em files/ufsc/fontes/409_19911.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 409
+# curriculo: 19911
+# habilitacao: Licenciatura em Letras, habilitação em Língua Portuguesa e Literaturas de Língua Portuguesa
+# situacao: automatico
+# ch_obrigatoria_pdf: 2916
+# ch_obrigatoria_grade: 3051
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+
+[Fase 1]
+LLE5105 | Inglês Instrumental I-B           | ha: 72
+LLE5205 | Francês Instrumental I-B          | ha: 72
+LLE5305 | Espanhol Instrumental I-B         | ha: 72
+LLE5405 | Alemão Instrumental I-B           | ha: 72
+LLE5505 | Italiano Instrumental I-B         | ha: 72
+LLV5251 | Língua Portuguesa I               | ha: 72
+LLV5651 | Lingüística I                     | ha: 72
+LLV5851 | Língua Latina I Ementa em aberto. | ha: 54
+LLV5941 | Teoria da Literatura I            | ha: 36
+
+[Fase 2]
+LLE5106 | Inglês Instrumental II-B                                                       | ha: 72 | pre: LLE5105
+LLE5206 | Francês Instrumental II-B                                                      | ha: 72 | pre: LLE5205
+LLE5306 | Espanhol Instrumental II-B                                                     | ha: 72 | pre: LLE5305
+LLE5406 | Alemão Instrumental II-B                                                       | ha: 72 | pre: LLE5405
+LLE5506 | Italiano Instrumental II-B Estudo e produção de textos técnicos e científicos. | ha: 72 | pre: LLE5505
+LLV5252 | Língua Portuguesa II                                                           | ha: 72 | pre: LLV5251
+LLV5652 | Lingüística II                                                                 | ha: 54 | pre: LLV5651
+LLV5852 | Língua Latina II                                                               | ha: 54 | pre: LLV5851
+LLV5942 | Teoria da Literatura II                                                        | ha: 54 | pre: LLV5941
+
+[Fase 3]
+LLV5241 | Literatura Brasileira (LLV5241) | ha: 36 | pre: LLV5942
+LLV5253 | Língua Portuguesa III           | ha: 72 | pre: LLV5252
+LLV5261 | Literatura Portuguesa I         | ha: 54 | pre: LLV5942
+LLV5653 | Lingüística III                 | ha: 54 | pre: LLV5652
+LLV5853 | Língua Latina III               | ha: 54 | pre: LLV5852
+LLV5943 | Teoria da Literatura III        | ha: 54 | pre: LLV5942
+
+[Fase 4]
+EED5129 | Estrutura e Funcionamento do Ensino de 1º e 2º Graus I | ha: 72
+LLV5242 | Literatura Brasileira (LLV5242)                        | ha: 54 | pre: LLV5241, LLV5943
+LLV5247 | Literatura Catarinense                                 | ha: 45 | pre: LLV5943
+LLV5254 | Língua Portuguesa IV                                   | ha: 72 | pre: LLV5253
+LLV5262 | Literatura Portuguesa II                               | ha: 54 | pre: LLV5943
+PSI5107 | Psicologia da Educação                                 | ha: 72
+
+[Fase 5]
+LLV5243 | Literatura Brasileira Relações sintagmáticas e macrossintáticas. | ha: 54 | pre: LLV5241, LLV5943
+LLV5255 | Língua Portuguesa V Vanguarda e modernidade: poesia e prosa.     | ha: 72 | pre: LLV5254
+LLV5263 | Literatura Portuguesa III                                        | ha: 54 | pre: LLV5943
+LLV5654 | Lingüística Aplicada a Língua Materna                            | ha: 54 | pre: LLV5653
+MEN5131 | Didática Geral                                                   | ha: 72
+
+[Fase 6]
+EED5101 | Fundamentos da Educação                                                   | ha: 54
+LLV5244 | Literatura Brasileira (LLV5244)                                           | ha: 54 | pre: LLV5241, LLV5943
+LLV5256 | Língua Portuguesa VI Tendências literárias atuais: no conto e no romance. | ha: 72 | pre: LLV5254
+LLV5264 | Literatura Portuguesa IV                                                  | ha: 54 | pre: LLV5943
+MEN5171 | Metodologia do Ensino de Português                                        | ha: 108 | pre: LLV5255, LLV5654, MEN5131
+
+[Fase 7]
+LLV5231 | História da Língua               | ha: 72 | pre: LLV5852
+LLV5245 | Literatura Brasileira (LLV5245)  | ha: 54 | pre: LLV5241, LLV5943
+LLV5257 | Língua Portuguesa VII            | ha: 72 | pre: LLV5256
+MEN5233 | Prática de Ensino de Português I | ha: 108 | pre: EED5101, EED5129, LLV5242, LLV5243, LLV5244, LLV5256, MEN5171, PSI5107
+
+[Fase 8]
+LLV5232 | Filologia Portuguesa              | ha: 54 | pre: LLV5231
+LLV5246 | Literatura Brasileira (LLV5246)   | ha: 54 | pre: LLV5241, LLV5943
+LLV5258 | Língua Portuguesa VIII            | ha: 36 | pre: LLV5257
+MEN5234 | Prática de Ensino de Português II | ha: 72 | pre: LLV5231, LLV5245, LLV5257, MEN5171, MEN5233
+OPT        | Optativas | ha: 432 | optativa
+
+[Optativas Profissionalizantes]
+ANT5203 | Cultura Brasileira                                                                      | ha: 72
+ANT5309 | Antropologia Cultural B                                                                 | ha: 72
+ANT5312 | Introdução a Antropologia                                                               | ha: 108
+ANT5320 | Relações de Gênero                                                                      | ha: 108
+ARQ5216 | Teoria do Objeto e Ambiente                                                             | ha: 36
+BDC5332 | Editoração                                                                              | ha: 36
+CAD5103 | Administração I                                                                         | ha: 72
+CAD5149 | Administração da Qualidade                                                              | ha: 36
+CCN5115 | Contabilidade I                                                                         | ha: 72
+CFS5140 | Morf. dos Orgaos da Audicao e da Fala                                                   | ha: 36
+CIN5105 | Metodologia Científica                                                                  | ha: 36
+CIN5120 | Orientação Bibliográfica                                                                | ha: 36
+CIN5121 | Periódicos e Seriados                                                                   | ha: 36
+CIN5335 | Informação Aplicada a Biblioteconomia                                                   | ha: 72
+CIN5423 | Normalização da Documentação                                                            | ha: 54
+CIN5424 | Arquivistica                                                                            | ha: 72
+CNM5106 | Introdução a Economia                                                                   | ha: 72
+DEF5120 | Vivências Corporais                                                                     | ha: 72
+DEF5143 | Expressão Corporal                                                                      | ha: 54
+DIR5971 | Legislação Social                                                                       | ha: 72
+DIR5996 | Noções Gerais de Direito                                                                | ha: 54
+DPC5450 | Ling. e Teor. da Argum. Juridica                                                        | ha: 36
+EED5121 | Planejamento Educacional I                                                              | ha: 54
+EED5122 | Planejamento Educacional II                                                             | ha: 72
+EED5220 | Educação Popular                                                                        | ha: 72
+EED5603 | Patologia da Linguagem                                                                  | ha: 54
+EGR5631 | Fundamentos da Linguagem Visual I                                                       | ha: 54
+EGR5632 | Fundamentos da Linguagem Visual II                                                      | ha: 54
+EGR5660 | Arte e Educação                                                                         | ha: 72
+FIL5101 | Filosofia I                                                                             | ha: 54
+FIL5105 | Estética da Literatura                                                                  | ha: 72
+FIL5138 | Comunicação e Filosofia                                                                 | ha: 36
+FIL5164 | Introdução a Lógica                                                                     | ha: 72
+FIL5165 | Lógica I                                                                                | ha: 72
+FIL5166 | Lógica II                                                                               | ha: 72
+FIL5170 | Estética Éticas clássicas.                                                              | ha: 72
+FIL5175 | Ética I Éticas Contemporâneas.                                                          | ha: 72
+FIL5176 | Ética II                                                                                | ha: 72
+FIL5210 | História da Cultura Pré-socráticos e Sócrates.                                          | ha: 72
+FIL5211 | História da Filosofia I Platão, Aristóteles e filosofia helênico-romana.                | ha: 72
+FIL5212 | História da Filosofia II Tópicos da Filosofia Antiga.                                   | ha: 72
+FIL5213 | Filosofia Antiga                                                                        | ha: 72
+FIL5306 | Filosofia da Linguagem                                                                  | ha: 72
+FIL5307 | Filosofia da Educação                                                                   | ha: 72
+FIL5401 | Problemas Metafísicos I - Ontologia                                                     | ha: 72
+HST5112 | História Geral da Arte                                                                  | ha: 72
+HST5130 | História do Pensamento Brasil                                                           | ha: 72
+HST5145 | História da Arte II                                                                     | ha: 72
+HST5180 | História da Educação I                                                                  | ha: 72
+HST5181 | História da Educação II                                                                 | ha: 72
+HST5221 | História Econômica Geral e do Brasil                                                    | ha: 72
+HST5518 | História da Cultura Ibérica                                                             | ha: 54
+HST5848 | Tópico Especial - Literatura e História                                                 | ha: 72
+JOR5009 | Introdução a Informática                                                                | ha: 72
+JOR5085 | Roteiro de Cinema e Vídeo                                                               | ha: 54
+JOR5101 | Redação para Rádio                                                                      | ha: 36
+JOR5102 | Redação para TV                                                                         | ha: 36
+JOR5106 | Técnica de Reportagem, Entrevista e Pesquisa                                            | ha: 72
+JOR5204 | Teoria da Comunicação I                                                                 | ha: 72
+JOR5205 | Cinema I                                                                                | ha: 72
+JOR5300 | Comunicação                                                                             | ha: 36
+JOR5405 | Estética e Cultura de Massa I                                                           | ha: 72
+LLE5605 | Literatura Ocidental I                                                                  | ha: 72
+LLE5606 | Literatura Ocidental II                                                                 | ha: 72
+LLV5131 | Revisão de Textos I                                                                     | ha: 60
+LLV5132 | Revisão de Textos II                                                                    | ha: 60
+LLV5233 | Filologia Portuguesa II                                                                 | ha: 36
+LLV5270 | Escritura - Criação                                                                     | ha: 72
+LLV5320 | Literatura Latina                                                                       | ha: 54
+LLV5321 | Mito, Parábola, Fabula na Literatura Greco- Latina                                      | ha: 36
+LLV5322 | Latim Vulgar                                                                            | ha: 54
+LLV5323 | Língua Grega                                                                            | ha: 72
+LLV5340 | Narrativa Cinematográfica                                                               | ha: 54
+LLV5341 | Análise de Texto Literário                                                              | ha: 54
+LLV5342 | Teoria da Literatura IV                                                                 | ha: 54
+LLV5343 | Experiências de Criação Literária                                                       | ha: 45
+LLV5345 | Literatura Infanto Juvenil                                                              | ha: 54
+LLV5346 | Literatura Comparada - A Literatura Brasileira no Contexto da Latino- Americana         | ha: 54
+LLV5347 | Literatura Brasileira nos Séculos XVI e XVII                                            | ha: 54
+LLV5348 | Literatura Brasileira no Século XVIII Ementa em aberto. Curso monográfico.              | ha: 54
+LLV5349 | Literatura Brasileira (ficção)                                                          | ha: 54
+LLV5350 | Literatura Brasileira (poema) Ementa em aberto. Curso monográfico.                      | ha: 54
+LLV5351 | Literatura Brasileira (teatro) Ementa em aberto. Curso Monográfico.                     | ha: 54
+LLV5352 | Literatura Brasileira de Expressão Regional Ementa em aberto. Curso monográfico.        | ha: 54
+LLV5353 | Literatura Brasileira (modernismo) Ementa em aberto. Curso monográfico.                 | ha: 54
+LLV5354 | Literatura Brasileira (Tendências Contemporâneas) Ementa em aberto. Curso monográfico.  | ha: 54
+LLV5355 | Literatura Brasileira: A Mulher e a Literatura                                          | ha: 54
+LLV5356 | Iniciação para o Teatro Criação e desenvolvimento de narrativas curtas: O Conto.        | ha: 54
+LLV5357 | Experiências de Criação Literárias II - O Conto                                         | ha: 45
+LLV5360 | Literatura Portuguesa (Fernando Pessoa)                                                 | ha: 54
+LLV5361 | Literatura Portuguesa (Simbolismo)                                                      | ha: 54
+LLV5362 | Literatura Portuguesa (est. Comp.com Afric.)                                            | ha: 54
+LLV5363 | Literatura Portuguesa (Lirismo)                                                         | ha: 54
+LLV5364 | Literatura Portuguesa (Curso Monográfico) A mulher e a poesia portuguesa do século XX.  | ha: 54
+LLV5365 | Literatura Portuguesa (A Mulher e a Poesia do Século XX)                                | ha: 54
+LLV5366 | Literatura Portuguesa (Camões)                                                          | ha: 54
+LLV5367 | Literatura Portuguesa (Teatro)                                                          | ha: 54
+LLV5368 | Autor Africano de Língua Portuguesa                                                     | ha: 54
+LLV5369 | Comédia Portuguesa e o .judeu. Estudo das variantes da Língua Portuguesa contemporânea. | ha: 54
+LLV5370 | Variantes da Língua Portuguesa                                                          | ha: 36
+LLV5371 | Dialetologia Prática de Análise Sintática.                                              | ha: 54
+LLV5372 | Pratica de Analise Sintática                                                            | ha: 36
+LLV5373 | Estudo de Problemas ortográficos (pratica)                                              | ha: 36
+LLV5374 | Redação Oficial                                                                         | ha: 36
+LLV5375 | Sintaxe de Colocação                                                                    | ha: 36
+LLV5376 | Sintaxe de Regência                                                                     | ha: 36
+LLV5377 | Sintaxe de Concordância                                                                 | ha: 36
+LLV5380 | Autor Romantismo Português                                                              | ha: 54
+LLV5381 | Autor Português do Século XX                                                            | ha: 54
+LLV5382 | Lit.do Cabo Verde: Poet.-narrat.                                                        | ha: 54
+LLV5555 | Sociolingüística I: A micro-sociolingüística                                            | ha: 36
+LLV5556 | Sociolingüística II: A micro-sociolingüística                                           | ha: 36
+LLV5557 | Sociolingüística III: A micro- sociolingüística                                         | ha: 36
+LLV5558 | Introdução a Analise do Discurso                                                        | ha: 36
+LLV5559 | Língua Oral e Língua Escrita                                                            | ha: 54
+LLV5561 | Introdução a Psicolingüística                                                           | ha: 54
+LLV5562 | Leitura - Curso Pratico                                                                 | ha: 54
+LLV5622 | Aquisição e Desenvolvimento da Língua Infantil                                          | ha: 72
+LLV5701 | Grego I                                                                                 | ha: 72
+LLV5702 | Grego II                                                                                | ha: 72
+LLV5703 | Grego III                                                                               | ha: 72
+LLV5704 | Grego IV                                                                                | ha: 72
+LLV5705 | Grego V                                                                                 | ha: 72
+LLV5710 | Fonética e Fonologia do Português                                                       | ha: 72
+LLV5730 | Filologia Românica                                                                      | ha: 54
+LLV5901 | Iniciação a Pesquisa                                                                    | ha: 54
+LLV5946 | Analise Cultural                                                                        | ha: 54
+LLV5950 | Letras e Informática                                                                    | ha: 72
+LTR5001 | Monitoria em Letras I                                                                   | ha: 54
+LTR5002 | Monitoria em Letras II                                                                  | ha: 54
+LTR5003 | Pesquisa em Letras I                                                                    | ha: 54
+LTR5004 | Pesquisa em Letras II                                                                   | ha: 54
+LTR5005 | Extensão em Letras I                                                                    | ha: 54
+LTR5006 | Extensão em Letras II                                                                   | ha: 54
+LTR5101 | Tópico Especial de Literatura Comparada                                                 | ha: 72
+MEN5197 | Métodos Pedagógicos Aplicados para os Impedimentos de Aprendizagem                      | ha: 54
+MOR5225 | Morfofisiologia do Sistema Nervoso                                                      | ha: 54
+PSI5108 | Psicologia Aplicada a Administração                                                     | ha: 54
+PSI5109 | Aspectos Psicológicos e Sociais na Infância e Adolescência                              | ha: 36
+PSI5111 | Dinâmica de Grupo                                                                       | ha: 36
+PSI5112 | Relações Humanas                                                                        | ha: 36
+PSI5220 | Psicologia da Comunicação                                                               | ha: 54
+PSI5615 | Jacques Lacan                                                                           | ha: 36
+SPO5112 | Sociologia Geral e da Comunicação                                                       | ha: 36
+SPO5128 | Sociologia Geral A                                                                      | ha: 54
+SPO5134 | Sociologia da Educação I                                                                | ha: 54
+SPO5135 | Sociologia da Educação II                                                               | ha: 54
+
+[Equivalências]
+BDC5105 = CIN5105
+BDC5120 = CIN5120
+BDC5335 = CIN5335
+BDC5424 = CIN5424
+CAD1103 = CAD5103
+COM5009 = JOR5009
+COM5085 = JOR5085
+COM5101 = JOR5101
+COM5102 = JOR5102
+COM5106 = JOR5106
+COM5204 = JOR5204
+COM5205 = JOR5205
+COM5300 = JOR5300
+COM5405 = JOR5405
+CSO5128 = SPO5128
+CSO5134 = SPO5134
+CSO5135 = SPO5135
+CSO5203 = ANT5203
+CSO5309 = ANT5309
+CSO5312 = ANT5312
+CSO5320 = ANT5320
+DPS1203 = DIR5971
+DPS5140 = DIR5996
+DPS5203 = DIR5971
+EED1101 = EED5101
+FIL5171 = FIL5170
+FIL5172 = FIL5170
+LLE1103 = LLE5105
+LLE1104 = LLE5106
+LLE1111 = LLE5105
+LLE1112 = LLE5105
+LLE1204 = LLE5206
+LLE1211 = LLE5205
+LLE1304 = LLE5306
+LLE1311 = LLE5305
+LLE1404 = LLE5406
+LLE1411 = LLE5405
+LLE1426 = LLE5406
+LLE1504 = LLE5506
+LLE1511 = LLE5505
+LLE5001 = LLE5105
+LLE5002 = LLE5106
+LLE5201 = LLE5205
+LLE5202 = LLE5206
+LLV1111 = LLV5253
+LLV1112 = LLV5254
+LLV1143 = LLV5243
+LLV1144 = LLV5244
+LLV1145 = LLV5245
+LLV1146 = LLV5246
+LLV1151 = LLV5253
+LLV1152 = LLV5254
+LLV1153 = LLV5652
+LLV1154 = LLV5231
+LLV1155 = LLV5231
+LLV1156 = LLV5256
+LLV1161 = LLV5262
+LLV1168 = LLV5247
+LLV1201 = LLV5851
+LLV1202 = LLV5852
+LLV1221 = LLV5851
+LLV1222 = LLV5852
+LLV1223 = LLV5853
+LLV1318 = LLV5941
+LLV1331 = LLV5942
+LLV1336 = LLV5651
+LLV1337 = LLV5652
+LLV1338 = LLV5653
+LLV1339 = LLV5654
+LLV1341 = LLV5941
+LLV1343 = LLV5943
+LLV1345 = LLV5232
+LLV1346 = LLV5232
+LLV1347 = LLV5232
+LLV5101 = LLV5651
+LLV5201 = LLV5251
+LLV5271 = LLV5242
+LLV5281 = LLV5261
+LLV5282 = LLV5261
+LLV5802 = LLV5852
+LLV5821 = LLV5851
+LLV5933 = LLV5942
+MEN1129 = MEN5131
+MEN1131 = MEN5131
+MEN1171 = MEN5171
+MEN5237 = MEN5233
+MEN5238 = MEN5234
+PSI1204 = PSI5107
+PSI1207 = PSI5107
+PSI1302 = PSI5108
+RTS5631 = EGR5631
+RTS5632 = EGR5632

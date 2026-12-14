@@ -1,0 +1,165 @@
+# Letras Francês (curso 424), currículo 20071 — Licenciatura em Letras - Francês
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=424
+#   (texto em files/ufsc/fontes/424_20071.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 424
+# curriculo: 20071
+# habilitacao: Licenciatura em Letras - Francês
+# situacao: automatico
+# ch_obrigatoria_pdf: 2880
+# ch_obrigatoria_grade: 2970
+# blocos do PDF usados: Licenciatura e Bacharelado em Letras - Francês; Licenciatura em Letras - Francês
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+
+[Fase 1]
+LLE7020 | Introdução aos Estudos da Narrativa | ha: 72
+LLE7030 | Introdução aos Estudos da Tradução  | ha: 36
+LLE7040 | Introdução aos Estudos da Linguagem | ha: 72
+LLE7050 | Introdução à Lingüística Aplicada   | ha: 36
+LLE7311 | Língua Francesa I                   | ha: 144
+
+[Fase 2]
+LLE7023 | Introdução ao Estudo do Texto Poético e Dramático | ha: 72
+LLE7041 | Estudos Lingüísticos I                            | ha: 72 | pre: LLE7040
+LLE7051 | Lingüística Aplicada I (PCC 36 h/a)               | ha: 72 | pre: LLE7050
+LLE7312 | Língua Francesa II                                | ha: 144 | pre: LLE7311
+
+[Fase 3]
+LLE7021 | Literatura Ocidental I  | ha: 72 | pre: LLE7020, LLE7023
+LLE7031 | Estudos da Tradução I   | ha: 72 | pre: LLE7030
+LLE7042 | Estudos Lingüísticos II | ha: 72 | pre: LLE7040
+LLE7313 | Língua Francesa III     | ha: 144 | pre: LLE7312
+
+[Fase 4]
+LLE7022 | Literatura Ocidental II                      | ha: 36 | pre: LLE7020, LLE7023
+LLE7032 | Estudos da Tradução II                       | ha: 36 | pre: LLE7030
+LLE7052 | Lingüística Aplicada II                      | ha: 36 | pre: LLE7050
+LLE7060 | Pesquisa em Letras Estrangeiras (PCC 18 h/a) | ha: 72
+LLE7314 | Língua Francesa IV (PCC 36 h/a)              | ha: 144 | pre: LLE7313
+
+[Fase 5]
+LLE7315 | Língua Francesa V (PCC 72 h/a)                                     | ha: 144 | pre: LLE7314
+LLE7321 | Literatura Francesa I (PCC 36 h/a)                                 | ha: 72 | pre: LLE7020, LLE7023, LLE7314
+MEN5604 | Didática D - (PCC 12 h-a)                                          | ha: 72
+PSI5137 | Psicologia Educacional: Desenvolvimento e Aprendizagem (PCC 12h-a) | ha: 72
+
+[Fase 6]
+EED5187 | Organização Escolar (PCC 18h-a)               | ha: 72
+LLE7316 | Língua Francesa VI (PCC 54 h/a)               | ha: 144 | pre: LLE7315
+LLE7322 | Literatura Francesa II (PCC 18 h/a)           | ha: 72 | pre: LLE7020, LLE7023, LLE7314
+MEN7060 | Metodologia do Ensino de Francês (PCC 36 h/a) | ha: 108 | pre: LLE7315, MEN5604
+
+[Fase 7]
+LLE7317 | Língua Francesa VII (PCC 54 h/a)     | ha: 108 | pre: LLE7316
+LLE7323 | Literatura Francesa III (PCC 36 h/a) | ha: 72 | pre: LLE7020, LLE7023, LLE7314
+MEN7061 | Estágio Supervisionado I - Francês   | ha: 234 | pre: LLE7316, MEN7060
+
+[Fase 8]
+LLE7324 | Literatura Francesa IV (PCC 36 h/a)               | ha: 72 | pre: LLE7020, LLE7023, LLE7314
+LSB7904 | Língua Brasileira de Sinais I (PCC 18horas- aula) | ha: 72
+MEN7062 | Estágio Supervisionado II - Francês               | ha: 252 | pre: LLE7317, MEN7061
+OPT        | Optativas | ha: 306 | optativa
+
+[Optativas Profissionalizantes]
+LLE7000 | Introdução à teoria e prática da legendagem                            | ha: 36
+LLE7025 | Uso de Tecnologia em L2                                                | ha: 72
+LLE7071 | Tradução Literária Comentada                                           | ha: 72
+LLE7073 | Tópico Especial em Língua I                                            | ha: 36
+LLE7074 | Tópico Especial em Língua II                                           | ha: 72
+LLE7075 | Tópico Espeial em Ensino e Aprendizagem I                              | ha: 36
+LLE7076 | Tópico Especial em Ensino e Aprendizagem II                            | ha: 72
+LLE7077 | Leitura e Produção Textual Acadêmica I                                 | ha: 72
+LLE7078 | Literatura Infanto-juvenil                                             | ha: 72
+LLE7079 | Teoria e Crítica Literária                                             | ha: 72
+LLE7080 | Tópico Especial em Literatura I                                        | ha: 36
+LLE7081 | Tópico Especial em Tradução I                                          | ha: 36
+LLE7082 | Letras Estrangeiras - A tradução e suas interfaces                     | ha: 36
+LLE7384 | História da Língua Francesa                                            | ha: 72
+LLE7001 | Linguagem e Filosofia                                                  | ha: 36
+LLE7002 | Literatura e Filosofia                                                 | ha: 36
+LLE7003 | Introdução ao Sânscrito                                                | ha: 36
+LLE7004 | Educação a Distância e Língua Estrangeira                              | ha: 72
+LLE7005 | Ensino/Aprendizagem de Português- Língua Estrangeira I                 | ha: 72
+LLE7014 | Literatura e Cinema-A                                                  | ha: 36
+LLE7015 | Literatura e Cinema-B                                                  | ha: 72
+LLE7016 | Ensino de Leitura                                                      | ha: 36
+LLE7018 | Tópicos Especiais em EaD e Língua Estrangeira - B                      | ha: 72
+LLE7371 | Estudos da Tradução: Lab. de Trad. Lit.Francês - Português (PCC 18h/a) | ha: 72
+LLE7373 | Tópico Especial em Língua Francesa II                                  | ha: 72
+LLE7374 | Tópico Especial em Literatura Francesa I                               | ha: 36
+LLE7375 | Tópico Especial em Literatura Francesa II                              | ha: 72
+LLE7376 | Estudos de Tradução em Francês I                                       | ha: 36
+LLE7377 | Estudos de Tradução em Francês II                                      | ha: 72
+LLE7378 | Pragmática Aplicada à Língua Francesa                                  | ha: 72
+LLE7379 | Introdução à Lingüística da Enunciação em L. Francesa                  | ha: 72
+LLE7380 | Estudos Canadenses                                                     | ha: 72
+LLE7381 | Fonética Francesa I                                                    | ha: 72
+LLE7382 | Fonética Francesa II                                                   | ha: 72
+LLE7383 | Fonética Francesa III                                                  | ha: 72
+LLE7385 | Tópicos Especiais em Língua Francesa I                                 | ha: 72
+LLE7386 | Produção Textual Acadêmica em Francês                                  | ha: 72
+MEN5109 | Educação e Mídias                                                      | ha: 72
+LLE7006 | Ensino/Aprendizagem de Português- Língua Estrangeira II                | ha: 72
+LLE7901 | Ensino de letras Estrangeiras I                                        | ha: 60
+LLE7902 | Ensino de letras Estrangeiras II                                       | ha: 60
+LLE7903 | Pesquisa em letras Estrangeiras I                                      | ha: 60
+LLE7904 | Pesquisa em letras Estrangeiras II                                     | ha: 60
+LLE7905 | Extensão em letras Estrangeiras I                                      | ha: 60
+LLE7906 | Extensão em letras Estrangeiras II                                     | ha: 60
+LLE7910 | Atividades Acadêmico-Científico                                        | ha: 240
+
+[Equivalências]
+EED5129 = EED5187
+EED5185 = EED5187
+EED8007 = EED5187
+LLE5160 = LLE7030
+LLE5214 = LLE7314
+LLE5229 = LLE7381
+LLE5261 = LLE7311
+LLE5263 = LLE7313
+LLE5264 = LLE7314
+LLE5265 = LLE7315
+LLE5266 = LLE7316
+LLE5267 = LLE7317
+LLE5271 = LLE7311
+LLE5275 = LLE7382
+LLE5276 = LLE7383
+LLE5281 = LLE7321
+LLE5282 = LLE7322
+LLE5283 = LLE7323
+LLE5284 = LLE7324
+LLE5381 = LLE7020
+LLE5605 = LLE7022
+LLE5606 = LLE7021
+LLE5710 = LLE7030
+LLE8010 = LLE7060
+LLE8020 = LLE7020
+LLE8021 = LLE7023
+LLE8022 = LLE7021
+LLE8023 = LLE7022
+LLE8030 = LLE7030
+LLE8040 = LLE7040
+LLE8041 = LLE7041
+LLE8042 = LLE7042
+LLE8322 = LLE7322
+LLE8323 = LLE7323
+LLE8324 = LLE7324
+LLV5601 = LLE7041
+LLV5931 = LLE7021
+LLV5932 = LLE7023
+LLV5933 = LLE7020
+LLV7007 = LLE7041
+LLV7017 = LLE7042
+LLV7401 = LLE7021
+LLV7402 = LLE7020
+LLV7403 = LLE7023
+MEN5131 = MEN5604
+MEN5132 = MEN5604
+MEN5134 = MEN5604
+MEN5135 = MEN5604
+MEN5502 = MEN7060
+MEN5601 = MEN5604
+PSI5107 = PSI5137

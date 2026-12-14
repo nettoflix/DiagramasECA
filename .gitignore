@@ -10,3 +10,6 @@ Diagramas2
 *.pro.user*
 
 __pycache__/
+
+# PDFs baixados do CAGR por ferramentas/baixar_curriculos.py (o texto fica em files/ufsc/fontes/)
+files/ufsc/pdf/

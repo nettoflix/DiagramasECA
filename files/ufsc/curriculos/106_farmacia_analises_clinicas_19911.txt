@@ -1,0 +1,161 @@
+# Farmácia - Analises Clínicas (curso 106), currículo 19911
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=106
+#   (texto em files/ufsc/fontes/106_19911.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 106
+# curriculo: 19911
+# habilitacao: Farmácia - Bioquímica, opção Análises Clínicas
+# situacao: automatico
+# ch_obrigatoria_pdf: 4698
+# ch_obrigatoria_grade: 4662
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+
+[Fase 1]
+BEG5101 | Fundamentos da Biologia Celular  | ha: 54
+CIF5108 | Introdução ao Curso de Farmácia  | ha: 18
+FSC5070 | Física para a Farmácia           | ha: 72
+MOR5209 | Anatomia Aplicada a Farmácia     | ha: 72
+MTM5130 | Elementos de Calculo Diferencial | ha: 72
+QMC5109 | Química Geral                    | ha: 36
+QMC5125 | Química Geral Experimental A     | ha: 36
+SPB5104 | Saúde e Comunidade               | ha: 36
+
+[Fase 2]
+BOT5101 | Botânica Aplicada a Farmácia   | ha: 90 | pre: BEG5101, CIF5108
+MOR5113 | Histologia Aplicada a Farmácia | ha: 90 | pre: BEG5101, CIF5108, MOR5209
+QMC5222 | Química Orgânica Teórica A     | ha: 72 | pre: CIF5108, QMC5109, QMC5125
+QMC5303 | Química Analítica Qualitativa  | ha: 90 | pre: CIF5108, QMC5109, QMC5125
+SPB5106 | Bioestatística II              | ha: 36 | pre: CIF5108, MTM5130
+
+[Fase 3]
+BEG5202 | Embriologia Aplicada a Farmácia       | ha: 36 | pre: BEG5101
+BQA5109 | Bioquímica 09 - Básica                | ha: 126 | pre: QMC5222
+CIF5107 | Deontologia e Legislação Farmacêutica | ha: 36
+QMC5229 | Química Orgânica                      | ha: 72 | pre: QMC5222
+QMC5305 | Química Analítica Quantitativa I      | ha: 108 | pre: QMC5303
+QMC5401 | Físico-Química I                      | ha: 90 | pre: FSC5070, MTM5130
+
+[Fase 4]
+BQA5110 | Bioquímica 10 - Fisiológica     | ha: 108 | pre: BQA5109
+CFS5139 | Fisiologia Humana               | ha: 72 | pre: BQA5109, MOR5113
+MIP5201 | Imunologia I                    | ha: 90 | pre: BQA5109, MOR5113
+MIP5302 | Parasitologia                   | ha: 108 | pre: MOR5113
+QMC5226 | Analise Orgânica A              | ha: 36 | pre: QMC5222
+QMC5232 | Química Orgânica Experimental A | ha: 72 | pre: QMC5229
+
+[Fase 5]
+BEG5401 | Genética Aplicada a Farmácia | ha: 54 | pre: BEG5202, BQA5110
+CIF5101 | Farmacognosia                | ha: 108 | pre: BOT5101, QMC5229, QMC5305
+FMC5221 | Farmacologia VII             | ha: 126 | pre: BQA5110, CFS5139
+MIP5106 | Microbiologia II             | ha: 90 | pre: BEG5101, MIP5201
+SPB5403 | Higiene Social               | ha: 90 | pre: SPB5104, SPB5106
+
+[Fase 6]
+CIF5103 | Química Farmacêutica  | ha: 144 | pre: FMC5221, QMC5305, QMC5401
+CIF5112 | Farmacotécnica        | ha: 144 | pre: FMC5221, QMC5401
+CIF5214 | Controle de Qualidade | ha: 108 | pre: FMC5221, MIP5106, QMC5305, SPB5403
+PTL5103 | Patologia Geral II    | ha: 36 | pre: BQA5110, CFS5139
+PTL5114 | Toxicologia           | ha: 36 | pre: BQA5110, CFS5139
+
+[Fase 7]
+CIF5105 | Administração Farmacêutica         | ha: 54 | pre: CIF5103, CIF5112, CIF5214, PTL5103, PTL5114
+CIF5106 | Estágio Supervisionado em Farmácia | ha: 270 | pre: CIF5103, CIF5107, CIF5112, CIF5214, PTL5103, PTL5114
+
+[Fase 8]
+ACL5101 | Bioquímica Clínica I  | ha: 162 | pre: CIF5105, CIF5106, CIF5107
+ACL5104 | Micologia Clínica     | ha: 72 | pre: CIF5105, CIF5106, CIF5107
+ACL5105 | Citologia Clínica     | ha: 108
+ACL5106 | Parasitologia Clínica | ha: 90
+PTL5113 | Toxicologia I         | ha: 90 | pre: CIF5105, CIF5106, CIF5107
+
+[Fase 9]
+ACL5107 | Microbiologia Clínica | ha: 126 | pre: ACL5101
+ACL5108 | Imunologia Clínica    | ha: 126 | pre: ACL5101
+ACL5109 | Bioquímica Clínica II | ha: 72 | pre: ACL5101
+ACL5110 | Hematologia Clínica   | ha: 108 | pre: ACL5105
+
+[Fase 10]
+ACL5113 | Estágio Supervisionado em Análises Clínicas | ha: 720 | pre: ACL5107, ACL5108, ACL5109, ACL5110
+OPT        | Optativas | ha: 108 | optativa
+
+[Optativas Profissionalizantes]
+BQA5112 | Tópicos de Bioquímica para Analises Clínicas                      | ha: 54
+BQA5113 | Tópicos de Bioquímica para Tecnologia de Alimentos                | ha: 54
+BQA5122 | Introdução à Biologia Molecular                                   | ha: 72
+CAL5410 | Análise de Substâncias Tóxicas e Outros Contaminantes Alimentares | ha: 72
+CFS5104 | Biofísica das Radiações                                           | ha: 54
+CIF5110 | Introdução ao Estudo do Medicamento                               | ha: 36
+CIF5202 | Farmacotécnica Homeopática                                        | ha: 54
+CIF5203 | Cosmetologia                                                      | ha: 54
+CIF5205 | Farmácia Hospitalar                                               | ha: 108
+CIF5210 | Biofarmácia                                                       | ha: 54
+MIP5310 | Entomologia Medica                                                | ha: 54
+MIP5317 | Métodos de Exames em Parasitologia                                | ha: 36
+NFR5119 | Praticas de Enfermagem II                                         | ha: 36
+PTL5130 | Patologia Ambiental                                               | ha: 54
+SPB5113 | Educação em Saúde                                                 | ha: 40
+ACL5100 | Introdução a Analises Clínicas                                    | ha: 36
+ACL5121 | Atividades Praticas em Laboratório Clinico I                      | ha: 108
+ACL5122 | Atividades Praticas em Laboratório Clinico II                     | ha: 108
+ACL5123 | Atividades Praticas em Laboratório Clinico III                    | ha: 108
+CAL5123 | Tecnologia de Óleos e Gorduras                                    | ha: 36
+CIF5215 | Farmácia Clínica                                                  | ha: 108
+CIF5301 | Programa de Intercâmbio I
+CIF5302 | Programa de Intercâmbio II
+FMC5225 | Farmacocinética Básica                                            | ha: 54
+
+[Equivalências]
+ACL1101 = ACL5110
+ACL1104 = ACL5104
+ACL1105 = ACL5107
+ACL1106 = ACL5108
+ACL1111 = ACL5101
+ACL1112 = ACL5109
+ACL1150 = ACL5113
+ACL5102 = ACL5105
+ACL5103 = ACL5106
+BLG1103 = BEG5401
+BLG5101 = BEG5101
+BLG5202 = BEG5202
+BLG5401 = BEG5401
+BOT1108 = BOT5101
+BQA1414 = BQA5109
+BQA1416 = BQA5110
+CAD1104 = CIF5105
+CFS1412 = CFS5104
+CFS1418 = FSC5070
+CFS1511 = CFS5139
+CIF1101 = CIF5101
+CIF1112 = CIF5112
+CIF1118 = CIF5103
+CIF1168 = CIF5106
+CIF5102 = CIF5112
+CIF5204 = CIF5214
+FMC5216 = FMC5221
+MIP1505 = MIP5201
+MIP1507 = MIP5106
+MOR1210 = MOR5209
+MOR1315 = MOR5113
+MOR5104 = MOR5113
+MOR5111 = MOR5113
+MOR5116 = MOR5113
+MOR5118 = MOR5113
+MOR5316 = MOR5113
+MOR5317 = MOR5113
+MOR7003 = MOR5113
+MOR7101 = MOR5113
+MTM1149 = MTM5130
+NFR1119 = NFR5119
+PTL1310 = PTL5113
+QMC1401 = QMC5401
+QMC5230 = QMC5232
+SPB1101 = SPB5104
+SPB1103 = SPB5106
+SPB1113 = SPB5113
+SPB1126 = CIF5107
+SPB1403 = SPB5403
+SPB5101 = SPB5104
+SPB5126 = CIF5107

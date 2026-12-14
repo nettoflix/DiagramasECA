@@ -1,0 +1,161 @@
+# Engenharia Ferroviária e Metroviária [campus Joinville] (curso 604), currículo 20251
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=604
+#   (texto em files/ufsc/fontes/604_20251.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 604
+# curriculo: 20251
+# habilitacao: Engenharia Ferroviária e Metroviária
+# situacao: automatico
+# ch_obrigatoria_pdf: 4392
+# ch_obrigatoria_grade: 4266
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - 2 obrigatória(s) fora das fases (títulos: (projetos, cursos e eventos - atividades de livre escolha do aluno).; O aluno deverá cumprir 126h-a em atividades complementares ao longo do desenvolvimento do curso.); ficaram na fase 11
+
+[Fase 1]
+EMB5001 | Cálculo Diferencial e Integral I                              | ha: 72
+EMB5005 | Geometria Analítica                                           | ha: 72
+EMB5036 | Química para engenharia                                       | ha: 72
+EMB5055 | Representação Gráfica                                         | ha: 54
+EMB5062 | Comunicação e Expressão                                       | ha: 36
+EMB5540 | Introdução à Engenharia Ferroviária e Metroviária (EXT 36h-a) | ha: 72
+EMB5648 | Programação I                                                 | ha: 72
+
+[Fase 2]
+EMB5007 | Álgebra Linear                      | ha: 72 | pre: EMB5005
+EMB5012 | Desenho e Modelagem Geométrica      | ha: 54 | pre: EMB5055
+EMB5022 | Ciência dos Materiais               | ha: 72 | pre: EMB5001, EMB5036
+EMB5029 | Cálculo Diferencial e Integral II   | ha: 72 | pre: EMB5001
+EMB5048 | Física I                            | ha: 72
+EMB5063 | Ciência, Tecnologia e Sociedade     | ha: 36
+EMB5972 | Impactos Ambientais dos Transportes | ha: 36
+
+[Fase 3]
+EMB5011 | Estática                           | ha: 72 | pre: EMB5048
+EMB5016 | Cálculo Numérico                   | ha: 72 | pre: EMB5001, EMB5005, EMB5648
+EMB5030 | Cálculo Vetorial                   | ha: 72 | pre: EMB5005, EMB5029
+EMB5039 | Física II                          | ha: 72 | pre: EMB5001, EMB5048
+EMB5057 | Estatística I                      | ha: 72 | pre: EMB5001
+EMB5059 | Metodologia de Projeto (EXT 18h-a) | ha: 72 | preCH: 720
+
+[Fase 4]
+EMB5009 | Termodinâmica                  | ha: 72 | pre: EMB5029, EMB5039
+EMB5014 | Séries e Equações Diferenciais | ha: 72 | pre: EMB5007, EMB5029
+EMB5021 | Mecânica dos Sólidos I         | ha: 72 | pre: EMB5011
+EMB5041 | Dinâmica                       | ha: 54 | pre: EMB5011
+EMB5043 | Física III                     | ha: 72 | pre: EMB5030, EMB5039
+EMB5102 | Processo de Fabricação         | ha: 72 | pre: EMB5022
+EMB5535 | Via Permanente                 | ha: 72 | pre: EMB5011, EMB5012
+
+[Fase 5]
+EMB5017 | Mecânica dos Fluidos               | ha: 72 | pre: EMB5009, EMB5030
+EMB5061 | Metrologia                         | ha: 54 | pre: EMB5057
+EMB5101 | Mecanismos                         | ha: 36 | pre: EMB5041
+EMB5104 | Mecânica dos Sólidos II            | ha: 72 | pre: EMB5021
+EMB5108 | Circuitos Elétricos                | ha: 72 | pre: EMB5005, EMB5029
+EMB5115 | Vibrações                          | ha: 72 | pre: EMB5014, EMB5041
+EMB5524 | Dinâmica Ferroviária e Metroviária | ha: 54 | pre: EMB5535
+
+[Fase 6]
+EMB5116 | Eletrônica Analógica                                            | ha: 72 | pre: EMB5108
+EMB5119 | Elementos de Máquinas                                           | ha: 72 | pre: EMB5101, EMB5104
+EMB5120 | Gestão e Organização                                            | ha: 72 | preCH: 1400
+EMB5123 | Transferência de Calor                                          | ha: 72 | pre: EMB5017
+EMB5542 | Locomotivas                                                     | ha: 72 | pre: EMB5535
+EMB5553 | Processos de Soldagem para Engenharia Ferroviária e Metroviária | ha: 72 | pre: EMB5022, EMB5108
+
+[Fase 7]
+EMB5065 | Sistemas Hidráulicos e Pneumáticos          | ha: 72 | pre: EMB5017
+EMB5107 | Manutenção e Confiabilidade                 | ha: 36 | pre: EMB5057
+EMB5352 | Mecânica da Fratura                         | ha: 36 | pre: EMB5104
+EMB5543 | Vagões Ferroviários e Carros de Passageiros | ha: 72 | pre: EMB5102
+EMB5545 | Roda e Suspensão Ferroviária                | ha: 72 | pre: EMB5115
+EMB5549 | Operação Ferroviária e Metroviária          | ha: 36 | pre: EMB5120
+EMB5653 | Conversão Eletromecânica de Energia         | ha: 72 | pre: EMB5043, EMB5108
+EMB5961 | Engenharia Econômica                        | ha: 54 | pre: EMB5057 | preCH: 1800
+
+[Fase 8]
+EMB5320 | Empreendedorismo e Inovação                      | ha: 36 | pre: EMB5059, EMB5120, EMB5961
+EMB5546 | Comunicação e Sinalização Metroferroviária       | ha: 72 | pre: EMB5108
+EMB5550 | Projeto Interdisciplinar Material Rodante        | ha: 36 | pre: EMB5545
+EMB5551 | Tração Elétrica Metroferroviária                 | ha: 72 | pre: EMB5549
+EMB5554 | Projeto Integrador de Extensão EFM I (EXT 72h-a) | ha: 72 | pre: EMB5102, EMB5535
+EMB5557 | Planejamento do Projeto de Fim de Curso - PFC    | ha: 36 | preCH: 2592
+
+[Fase 9]
+EMB5100 | Projeto Empreender e Inovar (EXT 72h-a)            | ha: 72 | pre: EMB5320
+EMB5552 | Investigação e prevenção de acidentes ferroviários | ha: 72 | pre: EMB5550
+EMB5555 | Projeto Integrador de Extensão EFM II (EXT 72h-a)  | ha: 72 | pre: EMB5554
+EMB5559 | Manutenção Ferroviária e Metroviária               | ha: 72 | pre: EMB5022, EMB5542, EMB5543
+
+[Fase 10]
+EMB5556 | Projeto Integrador de Extensão EFM III (EXT 72h-a)           | ha: 72 | pre: EMB5555
+EMB5558 | Projeto de Fim de Curso - PFC Estágio Curricular Obrigatório | ha: 36 | pre: EMB5557
+EMB5599 | Estágio Curricular Obrigatório                               | ha: 216 | preCH: 3942
+
+[Fase 11]
+EMB5598 | Atividades Complementares | ha: 126
+EMB5997 | Atividades de Extensão    | ha: 108
+
+[Optativas Profissionalizantes]
+EMB5049 | Física Experimental                                                                                  | ha: 36
+EMB5054 | Relações Interpessoais nas Organizações                                                              | ha: 36
+EMB5056 | Ergonomia e Segurança                                                                                | ha: 36
+EMB5096 | Intercâmbio III
+EMB5097 | Intercâmbio I
+EMB5098 | Intercâmbio II Estágio Não Obrigatório
+EMB5099 | Estágio Não Obrigatório                                                                              | ha: 72
+EMB5113 | Modelagem de Sistemas                                                                                | ha: 72
+EMB5117 | Introdução ao Método de Elementos Finitos                                                            | ha: 72
+EMB5341 | Materiais e Processos de Construção Veicular I                                                       | ha: 36
+EMB5350 | Controle Estatístico da Qualidade                                                                    | ha: 72
+EMB5356 | Materiais e Processos de Construção Veicular II                                                      | ha: 36
+EMB5377 | Desgaste e Lubrificação Disciplina de PósGraduação PG4                                               | ha: 54
+EMB5500 | Disciplina de PósGraduação PG4                                                                       | ha: 72
+EMB5534 | Técnicas de Projeto Aplicado à Engenharia Ferroviária e Metroviária                                  | ha: 36
+EMB5560 | Tópicos Especiais em Engenharia Ferrometroviária I Ementa dependente da disciplina de pós graduação. | ha: 36
+EMB5562 | Disciplina de Pós-Graduação PG1 Ementa dependente da disciplina de pá-graduação.                     | ha: 54
+EMB5563 | Disciplina de Pós-Graduação PG2 Ementa dependente da disciplina de pá-graduação.                     | ha: 54
+EMB5564 | Disciplina de Pós-Graduação PG3                                                                      | ha: 54
+EMB5565 | Acústica Ferroviária                                                                                 | ha: 36
+EMB5570 | Tópicos Especiais em Engenharia Ferrometroviária II                                                  | ha: 36
+EMB5580 | Tópicos Especiais em Engenharia Ferrometroviária III                                                 | ha: 36
+EMB5635 | Informática Industrial                                                                               | ha: 54
+EMB5652 | Instrumentação                                                                                       | ha: 54
+EMB5655 | Eletrônica de Potência                                                                               | ha: 72
+EMB5923 | Projeto e Operação de Terminais                                                                      | ha: 72
+EMB5977 | Logística I                                                                                          | ha: 36
+EMB5992 | Planejamento Estratégico                                                                             | ha: 36
+LSB7244 | Língua Brasileira de Sinais - Libras I (PCC 18h-a)                                                   | ha: 72
+
+[Equivalências]
+EMB5006 = EMB5036
+EMB5010 = EMB5057
+EMB5033 = EMB5061
+EMB5034 = EMB5048
+EMB5035 = EMB5055
+EMB5037 = EMB5062
+EMB5038 = EMB5063
+EMB5044 = EMB5557
+EMB5045 = EMB5558
+EMB5047 = EMB5065
+EMB5103 = EMB5123
+EMB5105 = EMB5101
+EMB5110 = EMB5119
+EMB5510 = EMB5543
+EMB5517 = EMB5559
+EMB5527 = EMB5653
+EMB5528 = EMB5551
+EMB5529 = EMB5542
+EMB5530 = EMB5545
+EMB5531 = EMB5552
+EMB5532 = EMB5546
+EMB5536 = EMB5524
+EMB5537 = EMB5549
+EMB5538 = EMB5553
+EMB5600 = EMB5648
+EMB5937 = EMB5972

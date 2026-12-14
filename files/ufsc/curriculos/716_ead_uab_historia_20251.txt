@@ -1,0 +1,83 @@
+# Ead_uab História (curso 716), currículo 20251
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=716
+#   (texto em files/ufsc/fontes/716_20251.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 716
+# curriculo: 20251
+# habilitacao: Licenciatura
+# situacao: automatico
+# ch_obrigatoria_pdf: 3945
+# ch_obrigatoria_grade: 3645
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+
+[Fase 1]
+HST9011 | Introdução aos Estudos Históricos Estudo das sociedades do Oriente Antigo, suas relações com o Ocidente, suas abordagens historiográficas e suas perspectivas teóricas e de prática de ensino.                                                                                                                                                                            | ha: 75
+HST9012 | História do Oriente Antigo (PCC 15h-a) Estudo das populações indígenas no Brasil e das políticas indigenistas, bem como sobre as diferentes abordagens historiográficas relativas à representação dessas                                                                                                                                                                  | ha: 75
+HST9013 | História Indígena (PCC 15h-a) Conceitos históricos na educação; elaborações                                                                                                                                                                                                                                                                                               | ha: 75
+HST9014 | Teorias da Educação e Ensino de História (PCC 15h-a) A produção do discurso histórico nas narrativas visuais. Reflexão histórica através de narrativas visuais. Construção de práticas escolares. Ensino, pesquisa e extensão. Ações de extensão, relacionadas à História Pública. A carga horária de extensão será desenvolvida no Projeto de Extensão História Pública. | ha: 75
+HST9015 | Laboratório de Ensino de História I (Ext. 40h-a e PCC 10h-a)                                                                                                                                                                                                                                                                                                              | ha: 90
+
+[Fase 2]
+HST9021 | História da Antiguidade Ocidental (PCC 15h-a)                 | ha: 75
+HST9022 | História da África (PCC 15h-a)                                | ha: 75
+HST9023 | Laboratório de Ensino de História II (Ext. 40h-a e PPC 10h-a) | ha: 90
+HST9024 | Tecnologias Educacionais e Ensino de História                 | ha: 75
+
+[Fase 3]
+HST9031 | História Medieval (PCC 15h-a)               | ha: 75
+HST9032 | História da América Colonial (PCC 15h-a)    | ha: 75
+HST9033 | História da América Portuguesa (PCC 15h- a) | ha: 75
+HST9034 | História da Ásia (PCC 15h-a)                | ha: 75
+HST9035 | Didática da História (PCC 15h-a)            | ha: 75
+
+[Fase 4]
+HST9041 | Organização Escolar e Ensino de História (PCC 15h-a)                                    | ha: 75
+HST9042 | História Moderna (PCC 15h-a)                                                            | ha: 75
+HST9043 | Seminário de Pesquisa em Ensino de História (PCC 15h-a) Estudodosfundamentosteóricosdas | ha: 90
+HST9044 | Teoria da História I                                                                    | ha: 75
+
+[Fase 5]
+HST9051 | História Contemporânea I (PCC 15h-a)                                                       | ha: 75
+HST9052 | História do Brasil Monárquico (PCC 15h-a)                                                  | ha: 75
+HST9053 | Metodologia do Ensino de História (PCC 15h-a) Estudo da trajetória histórica dos países da | ha: 90
+HST9054 | História da América Independente (PCC 15h-a)                                               | ha: 75
+HST9055 | Educação das Relações Étnico-raciais (PCC 30h-a)                                           | ha: 75
+
+[Fase 6]
+HST9061 | História Contemporânea II (PCC 15h-a)                         | ha: 75
+HST9062 | Laboratório de Ensino de História III (EXT 40h-a e PCC 10h-a) | ha: 90
+HST9063 | História do Brasil Contemporâneo (PCC 15h-a)                  | ha: 75
+HST9064 | Teoria da História II                                         | ha: 75
+
+[Fase 7]
+HST9071 | História de Santa Catarina (PCC 15h-a)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         | ha: 75
+HST9072 | Laboratório de Ensino de História IV (EXT 40h-a e PCC 10h-a) Prática de conversação em Libras habilitando o aluno a se comunicar nível básico. Mitos e Crenças relacionadas à Língua Brasileira de Sinais (Libras) e aos Surdos. Noções sobre os estudos linguísticos das línguas de sinais em diferentes níveis da descrição linguística. Conceitos básicos da Língua Brasileira de Sinais como iconicidade e arbitrariedade e aspectos culturais e históricos específicos da comunidade surda brasileira. Educação de surdos, papéis dos professores e de intérpretes de libras- português em uma perspectiva inclusiva. Atividades de prática como componente curricular aplicadas à comunicação em Libras. | ha: 90
+LSB9970 | Língua Brasileira de Sinais I - Libras I (PCC 15h-a) Introdução à Psicologia como ciência: histórico, objetivo e métodos. Interações                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           | ha: 75
+PSI9070 | Psicologia da Educação                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         | ha: 75
+
+[Fase 8]
+HST9081 | Trabalho de Conclusão de Curso I Estágio Supervisionado de História I                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     | ha: 150 | pre: HST9044, HST9064
+HST9082 | Estágio Supervisionado de História I                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      | ha: 240 | pre: HST9035, HST9053
+HST9083 | Educação Especial (PCC 15h-a) A disciplina propõe o estudo de experiências de difusão do conhecimento histórico para públicos não acadêmicos. Na mesma medida, busca também reconhecer e refletir sobre a importância das demandas sociais de memória na orientação das práticas de pesquisa historiográficas. O curso sugere, como pano de fundo, a problematização da função social da história, levando em consideração a inserção acadêmica no espaço público, a diversidade das formas de relacionamento com o passado e os preceitos éticos e epistemológicos que garantem a caracterização do discurso científico. | ha: 75
+HST9084 | História Pública I (Ext. 150h-a)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          | ha: 150
+
+[Fase 9]
+HST9091 | Trabalho de Conclusão de Curso II                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          | ha: 150 | pre: HST9081
+HST9092 | Estágio Supervisionado de História II                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      | ha: 240 | pre: HST9082
+HST9093 | Educação Ambiental (PCC 35h-a) A disciplina propõe o estudo de experiências de difusão do conhecimento histórico para públicos não acadêmicos. Na mesma medida, busca também reconhecer e refletir sobre a importância das demandas sociais de memória na orientação das práticas de pesquisa historiográficas. O curso sugere, como pano de fundo, a problematização da função social da história, levando em consideração a inserção acadêmica no espaço público, a diversidade das formas de relacionamento com o passado e os preceitos éticos e epistemológicos que garantem a caracterização do discurso científico. | ha: 75
+HST9094 | História Pública II (Ext.150h-a)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           | ha: 150
+OPT        | Optativas | ha: 225 | optativa
+
+[Optativas Profissionalizantes]
+HST9101 | História da Arte (PCC 15h-a)                                                                                    | ha: 75
+HST9102 | Tópico Especial: Introdução à Micro- Análise Histórica (PCC 15h-a)                                              | ha: 75
+HST9103 | Tópico Especial: Historiografia Antiga (PCC 15h-a)                                                              | ha: 75
+HST9104 | Tópico Especial: Historiografia Medieval (PCC 15h-a) Estudos avançados em História e historiografia da América. | ha: 75
+HST9105 | Tópico Especial: História da América (PCC 15h-a) Estudos avançados em História e Historiografia do Brasil.      | ha: 75
+HST9106 | Tópico Especial: Historiografia do Brasil (PCC 15h-a)                                                           | ha: 75
+HST9107 | Tópico Especial: História Moderna (PCC 15h-a)                                                                   | ha: 75
+HST9108 | Tópico Especial: História contemporânea (PCC 15h-a)                                                             | ha: 75
+HST9100 | Atividade Complementar                                                                                          | ha: 75

@@ -1,0 +1,223 @@
+# História - Bacharelado - Noturno (curso 347), currículo 20231
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=347
+#   (texto em files/ufsc/fontes/347_20231.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 347
+# curriculo: 20231
+# habilitacao: Bacharel em História
+# situacao: automatico
+# ch_obrigatoria_pdf: 2934
+# ch_obrigatoria_grade: 2286
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - 2 obrigatória(s) fora das fases (títulos: 54h-a (45h) em Unidade Curricular de Extensão, conforme a política estabelecida pelo Colegiado do Curso.; estabelecida pelo Colegiado do Curso.); ficaram na fase 9
+
+[Fase 1]
+HST7101 | Introdução aos Estudos Históricos             | ha: 72
+HST7102 | História do Oriente Antigo (PCC 12h-a)        | ha: 72
+HST7103 | História da Antiguidade Ocidental (PCC 12h-a) | ha: 72
+HST7104 | História da Arte (PCC 12h-a)                  | ha: 72
+HST8425 | Arqueologia e Povoamento Global (PCC 12h-a)   | ha: 72
+
+[Fase 2]
+EED5331 | Teorias da Educação                          | ha: 72
+HST7201 | História Medieval ( PCC 12h-a)               | ha: 72
+HST7303 | História da América Portuguesa ( PCC 12h- a) | ha: 72
+HST7304 | História Indígena (PCC 12h-a)                | ha: 72
+
+[Fase 3]
+HST7202 | História da África ( PCC 12h-a)           | ha: 72
+HST7301 | História Moderna ( PCC 12h-a)             | ha: 72
+HST7302 | História da América Colonial ( PCC 12h-a) | ha: 72
+MEN5602 | Didática B (PCC 12h-a)                    | ha: 72
+
+[Fase 4]
+HST7401 | Teoria da História I                         | ha: 72
+HST7402 | História Contemporânea I (PCC 12h-a)         | ha: 72
+HST7403 | História da América Independente (PCC 12h-a) | ha: 72
+HST7404 | História do Brasil Monárquico (PCC 12h-a)    | ha: 72
+
+[Fase 5]
+HST7501 | Teoria da História II                         | ha: 72 | pre: HST7401
+HST7502 | História do Brasil Republicano I (PCC 12h- a) | ha: 72
+HST7601 | História Contemporânea II (PCC 12h-a)         | ha: 72
+HST7603 | História de Santa Catarina (PCC 12h-a)        | ha: 72
+
+[Fase 6]
+HST7602 | História do Brasil Republicano II - PCC 12 horas-aula | ha: 72
+
+[Fase 7]
+HST8426 | TCC I      | ha: 144 | pre: HST7501
+HST8456 | Extensão I | ha: 72
+
+[Fase 8]
+HST8427 | TCC II      | ha: 180 | pre: HST8426
+HST8457 | Extensão II | ha: 180
+
+[Fase 9]
+HST8428 | Atividades Complementares      | ha: 72
+HST8455 | Unidade Curricular de Extensão | ha: 54
+OPT        | Optativas | ha: 540 | optativa
+
+[Optativas Profissionalizantes]
+HST1000 | Laboratório de Ensino e Pesquisa: Memória e Transmissão Cultural                                     | ha: 72
+HST1002 | Tópico de pesquisa sobre arquivos e coleções                                                         | ha: 72
+HST8430 | Laboratório de Ensino e Pesquisa de História Indígena (PCC 36h-a)                                    | ha: 72
+HST8431 | Laboratório de Ensino e Pesquisa de História - Oficina de Vídeo-História I (PCC 36-a)                | ha: 72
+HST8432 | Laboratório de Ensino e Pesquisa de História - Oficina de Vídeo - História II (PCC 36h-a)            | ha: 72
+HST8433 | Laboratório de Ensino e Pesquisa em História: Imagem e Narrativa Histórica (PCC 36h-a)               | ha: 72
+HST8434 | Laboratório de Ensino e Pesquisa em História da Historiografia (PCC 36-a)                            | ha: 72
+HST8435 | Lab.de Ensino e Pesq. de História: Histórica da Cartografia e a Didática da História (PCC 36h-a)     | ha: 72
+HST8436 | Laboratório de Ensino e Pesquisa de História Oral (PCC 36h-a)                                        | ha: 72
+HST8437 | Laboratório de Ensino e Pesquisa de História das Religiões (PCC 36h-a)                               | ha: 72
+HST8438 | Laboratório de Ensino e Pesquisa de Gênero e História (PCC 36h-a)                                    | ha: 72
+HST8439 | Laboratório de Ensino e Pesquisa de História: História: História Contemporânea ( PCC 36h-a)          | ha: 72
+HST8440 | Laboratório de Ensino e Pesquisa de História: Meio Ambiente e História (PCC 36h-a)                   | ha: 72
+HST8441 | Laboratório de Ensino e Pesquisa em História Social do Campesinato (PCC 36h- a)                      | ha: 72
+HST8442 | Laboratório de Ensino e Pesquisa de História: Historiografia Inglesa (PCC 36h-a)                     | ha: 72
+HST8443 | Laboratório de Ensino e Pesquisa de História Social do Trabalho e da Cultura (PCC 36h-a)             | ha: 72
+HST8444 | Laboratório de Ensino e Pesquisa em História da Saúde (PCC - 36h-a)                                  | ha: 72
+HST8445 | Laboratório de Ensino e Pesquisa em História da África (PCC 36h-a)                                   | ha: 72
+HST8446 | Laboratório de Ensino e Pesquisa em História e Mito (PCC 36h-a)                                      | ha: 72
+HST8447 | Laboratório de Ensino e Pesquisa - Arqueologia: Métodos e Técnicas (PCC 36h-a)                       | ha: 72
+HST8448 | Laboratório de Ensino e Pesquisa de História Migrações e Meio Ambiente (PCC 36h-a)                   | ha: 72
+HST8449 | Laboratório de Ensino e Pesquisa de História: Memória, Acervo e Patrimônio (PCC 36h-a)               | ha: 72
+HST8450 | Laboratório de Ensino e Pesquisa: Arqueologia e Educação (PCC 36h-a)                                 | ha: 72
+HST8451 | Laboratório de Ensino e Pesquisa de História Pré-Modernas (PCC36h-a)                                 | ha: 72
+HST8452 | Laboratório de Ensino e Pesquisa em História Visual da África (PCC 36h-a)                            | ha: 72
+HST8453 | Laboratório de Ensino e Pesquisa: Práticas de Escrita, Técnicas Narrativas e Historiográfias (PCC36h | ha: 72
+HST8454 | Laboratório de Ensino e Pesquisa de História e Plantas Medicinais (PCC 36h-a)                        | ha: 72
+ANT7101 | Introdução à Antropologia (PCC 36 horas- aula)                                                       | ha: 108
+ANT7102 | Introdução à Teoria Museológica - PCC 36 horas-aula                                                  | ha: 108
+CNM7242 | Geografia Econômica Internacional                                                                    | ha: 60
+CNM7261 | Política Externa Brasileira I                                                                        | ha: 60
+CNM7272 | Política Externa Brasileira II                                                                       | ha: 60
+EED7149 | Educação Especial na Educação Básica                                                                 | ha: 72
+FIL5601 | História da Filosofia I (PCC 36h-a)                                                                  | ha: 90
+FIL5602 | História da Filosofia II (PCC 36h-a)                                                                 | ha: 90
+FIL5603 | História da Filosofia III (PCC 36h-a)                                                                | ha: 90
+GCN7301 | Geografia Industrial                                                                                 | ha: 108
+HST5945 | Tópico Especial: Acervos museológicos, coleções e exposições africanas no Brasil                     | ha: 72
+HST5946 | Tópico Especial: História Contemporânea e Cinema Africano                                            | ha: 72
+HST7111 | História das Relações Internacionais I                                                               | ha: 60
+HST7112 | História das Relações Internacionais II                                                              | ha: 60
+HST7922 | História Oral, Documentos e Arquivos                                                                 | ha: 72
+SPO5111 | Sociologia                                                                                           | ha: 72
+SPO5234 | Ciência Política                                                                                     | ha: 72
+HST1001 | Introdução à História da Questão Negra no Brasil                                                     | ha: 72
+HST5901 | Programa de Intercâmbio I
+HST5902 | Programa de Intercâmbio II
+HST5937 | Programa de Intercâmbio III
+HST5943 | Tópico Especial: História do Consumo                                                                 | ha: 72
+HST5944 | Tópico Especial: Leituras Clássicas do Feminismo                                                     | ha: 72
+HST1003 | Tópico Especial: História do Brasil Republicano 1975- Presente                                       | ha: 72
+HST5111 | Pré-história Geral e do Brasil                                                                       | ha: 72
+HST5114 | História da Cultura                                                                                  | ha: 72
+HST5147 | Historia Econômica Geral                                                                             | ha: 72
+HST5202 | Teoria e Metodologia da História II                                                                  | ha: 72
+HST5213 | História Econômica, Social, Política Geral do Brasil                                                 | ha: 72
+HST5303 | Teoria e Metodologia da História III                                                                 | ha: 72
+HST5518 | História da Cultura Ibérica                                                                          | ha: 54
+HST5733 | Tópico Especial II - Cotidiano e Relações de Gênero                                                  | ha: 72
+HST5810 | Tópico Especial - História das emoções, afetos e gênero                                              | ha: 72
+HST5834 | Tópico Especial - Relação USA com América Latina:História, Política e Estratégia                     | ha: 72
+HST5837 | Tópico Especial - História e Imagem                                                                  | ha: 72
+HST5838 | Tópico Especial - Introdução á Arqueologia                                                           | ha: 72
+HST5840 | Tópico Especial - Teoria e Metodologia da História Oral                                              | ha: 72
+HST5848 | Tópico Especial - Literatura e História                                                              | ha: 72
+HST5852 | Tópico Especial - Teoria Geral do Estado                                                             | ha: 72
+HST5853 | Tópico Especial - História, Medicina e Sociedade                                                     | ha: 72
+HST5869 | Tópico Especial - História dos Estados Unidos                                                        | ha: 72
+HST5870 | Tópico Especial - Índios: Cotidiano e Representação                                                  | ha: 72
+HST5871 | Tópico Especial - Movimentos Sociais e História                                                      | ha: 72
+HST5872 | Tópico Especial - Cinema e História                                                                  | ha: 72
+HST5876 | Tópico Especial - Relações de Gênero e História                                                      | ha: 72
+HST5877 | Tópico Especial - Revolução Sexual e Guerra Fria: Os Anos 60 e 70 do Século XX                       | ha: 72
+HST5878 | Tópico Especial - A Guerra Sertaneja do Contestado                                                   | ha: 72
+HST5880 | Tópico Especial - História da Escravidão no Brasil                                                   | ha: 72
+HST5881 | Tópico Especial - História da Diáspora Africana nas Américas                                         | ha: 72
+HST5882 | Tópico Especial - História das Atividades Agropecuária e Meio Ambiente no Brasil                     | ha: 72
+HST5883 | Tópico Especial-Cultura Politica, Cidade e Trabalho:Temas História Republicana Brasileira,1930-1964  | ha: 72
+HST5884 | Tópico Especial - Cinema e Política na América Latina                                                | ha: 72
+HST5885 | Tópico Especial - Escravidão e Liberdade no Brasil Meridional                                        | ha: 72
+HST5886 | Tópico Especial - História Contemporânea I: A Grande Transformação                                   | ha: 36
+HST5891 | Tópico Especial - História da África I                                                               | ha: 72
+HST5892 | Tópico Especial - História da África II                                                              | ha: 72
+HST5894 | Tópico Especial - Thompson Essencial: Introdução ao Pensamento E. P. Thompson                        | ha: 72
+HST5895 | Tópico Especial - Cultura Política, Nação e Modernidade na República:O Brasil Novo                   | ha: 72
+HST5906 | Tópico Especial - História, Gênero, Religião e Teologia Feminina                                     | ha: 72
+HST5907 | Tópico Especial - Historiografia Antiga                                                              | ha: 72
+HST5908 | Tópico Especial - Introdução à Micro- Análise Histórica                                              | ha: 72
+HST5909 | Introdução à Pesquisa em Arqueologia                                                                 | ha: 72
+HST5910 | Tópico Especial - História e Contracultura                                                           | ha: 72
+HST5914 | Tópico Especial - Ditadura Militar, Repressão e Gênero                                               | ha: 72
+HST5915 | Tópico Especial - Novas Abordagens para a História da Escravidão e Pós- Emancipação                  | ha: 72
+HST5916 | Tópico Especial - Escravidão no Sul do Brasil                                                        | ha: 72
+HST5917 | Tópico Especial - As Relações entre Brasil e EUA no Contexto da 'Política da Boa Vizinhança'         | ha: 72
+HST5918 | Tópico Especial - História dos Desenhos Animados                                                     | ha: 72
+HST5919 | Tópico Especial Política e Sociedade no Brasil República                                             | ha: 72
+HST5920 | Tópico Especial África Colonial                                                                      | ha: 72
+HST5921 | Tópicos Especiais: História, Patrimônio, Cultura e Memória                                           | ha: 72
+HST5922 | Tópico Especial - História Contemporânea do México: da Revolução Contemporânea ao ano 2000           | ha: 72
+HST5923 | Tópico Especial - Aspectos de Educação no Brasil Colonial                                            | ha: 72
+HST5924 | Tópico Especial - Construções Socioculturais na Península Ibérica Medieval                           | ha: 72
+HST5925 | Tópico Especial -Cultura Escrita: da circulação de livros à apropriação de texto                     | ha: 72
+HST5926 | Tópico Especial - História, Biopolítica e Poder                                                      | ha: 72
+HST5928 | Tópico Especial -Interfaces entre a História e a Geografia nas abordagens sobre desastres ambientais | ha: 72
+HST5929 | Tópicos Especiais - História das Relações Internacionais                                             | ha: 72
+HST5930 | Tópico Especial - Romantismo e História                                                              | ha: 72
+HST5931 | Tópico Especial - História e Literatura                                                              | ha: 72
+HST5932 | Tópico Especial - Arqueologia Brasileira                                                             | ha: 72
+HST5933 | Tópico Especial - Idade Média Oriental: A Rota da Seda                                               | ha: 72
+HST5934 | Tópico Especial - Usos da Memória em Etnohistória                                                    | ha: 72
+HST5935 | Tópico Especial - Leitura de Textos Historiográficos em Inglês                                       | ha: 72
+HST5940 | Tópico Especial: Reflexões femininas entre história e a literatura, séculos XVIII-XIX                | ha: 72
+HST5941 | Tópico Especial: Escravidão Indígena na América Colonial                                             | ha: 72
+HST5942 | Tópico Especial: História Ameríndia Pré- Colonial, Colonial e Pós-Colonial                           | ha: 72
+HST7035 | Tópico Especial: Mitologia e Lendas Ameríndias                                                       | ha: 72
+HST7038 | Tópico Especial: História e Rock                                                                     | ha: 72
+HST7039 | Tópico Especial: Capitalismo Histórico e o Escravismo Atlântico                                      | ha: 72
+HST7040 | Tópico Especial: História da Índia                                                                   | ha: 72
+HST7041 | Tópico Especial: História das Religiões e Religiosidades                                             | ha: 72
+HST7042 | Tópico Especial: O percurso da diáspora, entre a História e a Literatura:Conexões                    | ha: 72
+HST7043 | Tópico Especial - História da Ásia                                                                   | ha: 72
+HST7044 | Tópico Especial em Arqueologia do Mediterrâneo Antigo                                                | ha: 72
+HST7405 | História da Arte II                                                                                  | ha: 72
+HST8308 | Tópicos Especial: Etnoarqueologia e História Indígena nas Américas                                   | ha: 72
+HST8317 | Tópico Especial: Historiografia Medieval                                                             | ha: 72
+HST8319 | Tópico Especial: Movimentos Sociais Rurais na História Brasileira                                    | ha: 72
+HST8320 | Tópico Especial: História Pública                                                                    | ha: 72
+
+[Equivalências]
+HST1121 = HST8425
+HST7001 = HST8431
+HST7002 = HST8432
+HST7004 = HST8430
+HST7006 = HST8436
+HST7007 = HST8437
+HST7008 = HST8438
+HST7010 = HST8439
+HST7011 = HST8440
+HST7014 = HST8441
+HST7015 = HST8442
+HST7018 = HST8443
+HST7019 = HST8444
+HST7021 = HST8445
+HST7023 = HST8446
+HST7024 = HST8447
+HST7025 = HST8448
+HST7027 = HST8449
+HST7028 = HST8450
+HST7029 = HST8451
+HST7033 = HST8433
+HST7034 = HST8452
+HST7036 = HST8434
+HST7037 = HST8435
+HST7045 = HST8453
+HST7801 = HST8427
+HST8307 = HST8454
+HST8321 = HST8456

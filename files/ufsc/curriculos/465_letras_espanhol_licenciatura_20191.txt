@@ -1,0 +1,224 @@
+# Letras Espanhol - Licenciatura (curso 465), currículo 20191
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=465
+#   (texto em files/ufsc/fontes/465_20191.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 465
+# curriculo: 20191
+# habilitacao: Licenciatura em Letras - Espanhol
+# situacao: automatico
+# ch_obrigatoria_pdf: 3840
+# ch_obrigatoria_grade: 3060
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - LLE8294: pré-requisito ilegível: (LLE7213 ou
+
+[Fase 1]
+LLE8020 | Estudos Literários I                                 | ha: 72
+LLE8030 | História da Tradução                                 | ha: 72
+LLE8040 | Introdução aos Estudos da Linguagem                  | ha: 72
+LLE8211 | Compreensão e Produção Oral em Língua Espanhola I    | ha: 72
+LLE8291 | Compreensão e Produção Escrita em Língua Espanhola I | ha: 72
+
+[Fase 2]
+LLE8021 | Estudos Literários II                                 | ha: 72 | pre: LLE8020
+LLE8041 | Estudos Linguísticos I                                | ha: 72 | pre: LLE8040
+LLE8050 | Linguística Aplicada                                  | ha: 72 | pre: LLE8040
+# pre (CAGR): LLE7211 ou LLE7601 ou LLE8311
+LLE8212 | Compreensão e Produção Oral em Língua Espanhola II    | ha: 72
+LLE8292 | Compreensão e Produção Escrita em Língua Espanhola II | ha: 72 | pre: LLE8291
+
+[Fase 3]
+LLE8022 | Estudos Literários III                                 | ha: 72 | pre: LLE8021
+LLE8031 | Teorias da Tradução                                    | ha: 72 | pre: LLE8030
+LLE8042 | Estudos Linguísticos II                                | ha: 72 | pre: LLE8040
+LLE8213 | Compreensão e Produção Oral em Língua Espanhola III    | ha: 72 | pre: LLE8212
+LLE8293 | Compreensão e Produção Escrita em Língua Espanhola III | ha: 72 | pre: LLE8292
+
+[Fase 4]
+# pre (CAGR): LLE8041 ou (LLE8193 ou LLE8293 ou LLE8393 ou LLE8493 ou LLE8593)
+LLE8010 | Pesquisa em Letras Estrangeiras                    | ha: 72
+LLE8023 | Estudos Literários IV                              | ha: 72 | pre: LLE8021
+LLE8032 | Prática de Tradução                                | ha: 72 | pre: LLE8031, LLE8293
+LLE8214 | Compreensão e Produção Oral em Língua Espanhola IV | ha: 72 | pre: LLE8213
+# pre (CAGR): (LLE7213 ou
+LLE8294 | Compreensão e Produção Escrita em                  | ha: 72
+
+[Fase 5]
+LLE8215 | Compreensão e Produção Oral em Língua Espanhola V                  | ha: 72 | pre: LLE8214
+LLE8221 | Literatura Hispânica I                                             | ha: 72 | pre: LLE8214, LLE8293
+LLE8295 | Compreensão e Produção Escrita em Língua Espanhola V               | ha: 72 | pre: LLE8294
+MEN5604 | Didática D - (PCC 12 h-a)                                          | ha: 72
+PSI5137 | Psicologia Educacional: Desenvolvimento e Aprendizagem (PCC 12h-a) | ha: 72
+
+[Fase 6]
+EED8007 | Organização Escolar (PCC 18h-a)                       | ha: 90
+LLE8216 | Compreensão e Produção Oral em Língua Espanhola VI    | ha: 72 | pre: LLE8215
+LLE8222 | Literatura Hispânica II                               | ha: 72 | pre: LLE8214, LLE8294
+LLE8296 | Compreensão e Produção Escrita em Língua Espanhola VI | ha: 72 | pre: LLE8295
+MEN7050 | Metodologia do Ensino de Espanhol (PCC 36h-a)         | ha: 108 | pre: LLE8215, LLE8295
+
+[Fase 7]
+LLE8217 | Compreensão e Produção Oral em Língua Espanhola VII    | ha: 72 | pre: LLE8216
+LLE8223 | Literatura Hispânica III                               | ha: 72 | pre: LLE8214, LLE8294
+LLE8297 | Compreensão e Produção Escrita em Língua Espanhola VII | ha: 72 | pre: LLE8296
+MEN7051 | Estágio Supervisionado I - Espanhol                    | ha: 234 | pre: EED8007, LLE8216, LLE8296, MEN5604, MEN7050, PSI5137
+
+[Fase 8]
+LLE8224 | Literatura Hispânica IV                            | ha: 72 | pre: LLE8214, LLE8294
+LSB7244 | Língua Brasileira de Sinais - Libras I (PCC 18h-a) | ha: 72
+MEN7052 | Estágio Supervisionado II - Espanhol               | ha: 252
+OPT        | Optativas | ha: 144 | optativa
+
+[Optativas Profissionalizantes]
+LLE8061 | Avaliação no Contexto de Ensino- Aprendizagem de Língua Estrangeira (PCC 72h-a)     | ha: 72
+LLE8062 | Ensino e Aprendizagem de Literatura em Língua Estrangeira I (PCC 72h-a)             | ha: 72
+LLE8063 | Ensino e Aprendizagem de Literatura em Língua Estrangeira II (PCC 72h-a)            | ha: 72
+LLE8064 | Ensino e Aprendizagem de Literatura em Língua Estrangeira III (PCC 72h-a)           | ha: 72
+LLE8065 | Ensino da Leitura (PCC 72h-a)                                                       | ha: 72
+LLE8066 | Ensino de Língua em Diferentes Contextos de Aprendizagem (PCC 72h-a)                | ha: 72
+LLE8067 | Jogos e Dinâmicas no Ensino e Língua Estrangeira (PCC 72h-a)                        | ha: 72
+LLE8068 | Língua, Ensino e Interculturalidade na Educação Básica (PCC 72h-a)                  | ha: 72
+LLE8069 | Língua, Norma(s) e Ideologias (PCC 72h-a)                                           | ha: 72
+LLE8070 | Literatura e Ensino no Contexto de Outras Mídias e Tecnologias (PCC 72h-a)          | ha: 72
+LLE8071 | Vygotsky e Educação (PCC 72h-a)                                                     | ha: 72
+LLE8072 | O Uso de Mídias Digitais em Educação Linguística (PCC 72h-a)                        | ha: 72
+LLE8073 | Plurilinguismo em Educação (PCC 72h-a)                                              | ha: 72
+LLE8074 | Debates no Contexto da Iniciação à Docência (PCC 72h-a)                             | ha: 72
+LLE8076 | Debates Glotopolíticos e Escola (PCC 72h- a)                                        | ha: 72
+LLE8077 | Multiletramentos e Multimodalidade no Ensino de Línguas (PCC 72h-a)                 | ha: 72
+LLE8078 | Planejamento de Materiais e Recursos Didáticos para o Ensino de Línguas (PCC 72h-a) | ha: 72
+LLE8079 | Perspectivas Críticas de Ensino e Aprendizagem de Línguas Adicionais (PCC 72h-a)    | ha: 72
+LLE8080 | Ensino e Aprendizagem de Literatura em Língua Estrangeira IV (PCC 72h-a)            | ha: 72
+LLE8081 | Concepções de Língua e suas Implicações para o Ensino (PCC 72h-a)                   | ha: 72
+LLE8082 | Introdução aos Estudos da Linguagem e Gênero (PCC 72h-a)                            | ha: 72
+LLE8084 | Políticas Culturais na Educação (PCC 72h- a)                                        | ha: 72
+LLE8261 | Língua, Cultura e Ensino (PCC 72h-a)                                                | ha: 72
+LLE8262 | Ensino e Aprendizagem de Pronúncia dos Sons na Língua Espanhola (PCC 72h-a)         | ha: 72
+LLE8271 | Literatura e Ensino I (PCC 72h-a)                                                   | ha: 72
+LLE8272 | Literatura e Ensino II (PCC 72h-a)                                                  | ha: 72
+LLE8281 | Tradução e Ensino I (PCC 36h-a)                                                     | ha: 36
+LLE8282 | Tradução e Ensino II (PCC 72h-a)                                                    | ha: 72
+LLE8910 | Atividades Acadêmico-científico-culturais                                           | ha: 240
+LLE8000 | Introdução à Teoria e Prática da Legendagem                                         | ha: 36
+LLE8002 | Literatura e Filosofia                                                              | ha: 36
+LLE8003 | Introdução ao Ensino/Aprendizagem de Português como Segunda Língua                  | ha: 72
+LLE8004 | Literatura e Cinema A                                                               | ha: 36
+LLE8005 | Literatura e Cinema B                                                               | ha: 72
+LLE8006 | Variação Linguística e Ensino de Português como Segunda Língua                      | ha: 72
+LLE8007 | Leitura e Produção Textual Acadêmica                                                | ha: 72
+LLE8008 | Literatura Infanto-Juvenil                                                          | ha: 72
+LLE8009 | Teoria e Crítica Literária                                                          | ha: 72
+LLE8012 | Conexões entre a Literatura Italiana e a Literatura Brasileira                      | ha: 72
+LLE8013 | Produção Editorial                                                                  | ha: 72
+LLE8045 | Linguagem e Filosofia                                                               | ha: 36
+LLE8075 | Tradução Literária Comentada                                                        | ha: 72
+LLE8202 | Aspectos Linguísticos em Língua Espanhola                                           | ha: 72
+LLE8203 | Produção Oral em Espanhol III                                                       | ha: 72
+LLE8204 | Tópico Especial em Ensino e Aprendizagem I                                          | ha: 36
+LLE8205 | Tópico Especial em Ensino e Aprendizagem II                                         | ha: 72
+LLE8206 | Tópico Especial em Língua I                                                         | ha: 36
+LLE8207 | Tópico Especial em Língua II                                                        | ha: 72
+LLE8208 | Tópico Especial em Língua Espanhola III                                             | ha: 72
+LLE8209 | Uso de Tecnologia em L2                                                             | ha: 72
+LLE8225 | Don Quijote de la Mancha                                                            | ha: 72
+LLE8226 | O Teatro Espanhol                                                                   | ha: 72
+LLE8231 | Letras Estrangeiras: a Tradução e suas Interfaces                                   | ha: 36
+LLE8232 | Tópico Especial em Tradução I                                                       | ha: 36
+LLE8233 | Tradução e Ensino em LE                                                             | ha: 72
+LLE8273 | Tópico Especial em Literatura I                                                     | ha: 36
+LLE8274 | Tópico Especial em Literatura Hispânica I                                           | ha: 72
+LLE8275 | Tópico Especial em Literatura Hispânica II                                          | ha: 72
+LLE8276 | Tópico Especial em Poesia Hispânica III                                             | ha: 72
+LLE8277 | Tópico Especial em Poesia Hispânica IV                                              | ha: 72
+LLE8278 | Tópico Especial em Poesia Hispânica V                                               | ha: 72
+
+[Equivalências]
+EED5129 = EED8007
+EED5185 = EED8007
+EED5187 = EED8007
+LLE5045 = LLE8050
+LLE5060 = LLE8031
+LLE5383 = LLE8223
+LLE5385 = LLE8224
+LLE5605 = LLE8023
+LLE5606 = LLE8022
+LLE7000 = LLE8000
+LLE7001 = LLE8045
+LLE7002 = LLE8002
+LLE7005 = LLE8003
+LLE7006 = LLE8003
+LLE7014 = LLE8004
+LLE7015 = LLE8005
+LLE7017 = LLE8225
+LLE7020 = LLE8020
+LLE7021 = LLE8022
+LLE7022 = LLE8023
+LLE7023 = LLE8021
+LLE7024 = LLE8226
+LLE7025 = LLE8209
+LLE7032 = LLE8031
+LLE7040 = LLE8040
+LLE7041 = LLE8041
+LLE7042 = LLE8042
+LLE7060 = LLE8010
+LLE7071 = LLE8075
+LLE7073 = LLE8206
+LLE7074 = LLE8207
+LLE7076 = LLE8205
+LLE7077 = LLE8007
+LLE7078 = LLE8008
+LLE7079 = LLE8009
+LLE7080 = LLE8273
+LLE7081 = LLE8232
+LLE7082 = LLE8231
+LLE7221 = LLE8221
+LLE7222 = LLE8222
+LLE7223 = LLE8223
+LLE7224 = LLE8224
+LLE7277 = LLE8274
+LLE7282 = LLE8275
+LLE7284 = LLE8276
+LLE7285 = LLE8277
+LLE7286 = LLE8208
+LLE7287 = LLE8203
+LLE7288 = LLE8278
+LLE7289 = LLE8202
+LLE7290 = LLE8233
+LLE7460 = LLE8010
+LLE7600 = LLE8291
+LLE7601 = LLE8211
+LLE7602 = LLE8292
+LLE7603 = LLE8212
+LLE7604 = LLE8293
+LLE7605 = LLE8213
+LLE7607 = LLE8214
+LLE7608 = LLE8295
+LLE7609 = LLE8215
+LLE7610 = LLE8296
+LLE7611 = LLE8216
+LLE7612 = LLE8297
+LLE7613 = LLE8217
+LLE7881 = LSB7244
+LLV5601 = LLE8041
+LLV5931 = LLE8022
+LLV5932 = LLE8021
+LLV7007 = LLE8041
+LLV7017 = LLE8042
+LLV7401 = LLE8022
+LLV7403 = LLE8021
+LSB7904 = LSB7244
+LSB8201 = LSB7244
+LSB8202 = LSB7244
+LSB8203 = LSB7244
+LSB9904 = LSB7244
+MEN5131 = MEN5604
+MEN5132 = MEN5604
+MEN5134 = MEN5604
+MEN5135 = MEN5604
+MEN5503 = MEN7050
+MEN5601 = MEN5604
+PSI5107 = PSI5137

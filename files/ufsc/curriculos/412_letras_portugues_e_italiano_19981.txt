@@ -1,0 +1,74 @@
+# Letras - Português e Italiano (curso 412), currículo 19981
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=412
+#   (texto em files/ufsc/fontes/412_19981.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 412
+# curriculo: 19981
+# habilitacao: Licenciatura em Letras, habilitação em Língua Portuguesa e Literaturas de Língua Portuguesa e em Língua
+# situacao: automatico
+# ch_obrigatoria_pdf: 3654
+# ch_obrigatoria_grade: 1080
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+
+[Fase 1]
+LLE5561 | Língua Italiana I                                                                   | ha: 150
+LLV5101 | Introdução aos Estudos Gramaticais História de Roma. Panorama da literatura latina. | ha: 60
+LLV5801 | Língua e Cultura Latina I                                                           | ha: 30
+LLV5931 | Teoria da Literatura I                                                              | ha: 60
+
+[Fase 2]
+LLE5562 | Lingua Italiana II                            | ha: 150 | pre: LLE5561
+LLV5102 | Semântica                                     | ha: 60 | pre: LLV5101
+LLV5240 | Introdução ao Estudo da Literatura Brasileira | ha: 60
+LLV5802 | Língua e Cultura Latina II                    | ha: 30 | pre: LLV5801
+
+[Fase 3]
+LLE5363 | Língua Espanhola III                          | ha: 120 | pre: LLE5562
+LLE5563 | Lingua Italiana III                           | ha: 150 | pre: LLE5562
+LLV5260 | Introdução ao Estudo da Literatura Portuguesa | ha: 60
+
+[Fase 4]
+LLE5564 | Lingua Italiana IV    | ha: 90 | pre: LLE5563
+LLE5571 | Literatura Italiana I | ha: 60 | pre: LLE5563, LLV5931
+OPT        | Optativas | ha: 306 | optativa
+
+[Optativas Profissionalizantes]
+LLE5525 | Panorama da Literatura Italiana                                                   | ha: 72
+LLE5526 | Panorama da Cultura e da Civilização Italiana I Desenvolvimento lexical.          | ha: 45
+LLE5591 | Tópico Especial de Língua Italiana I                                              | ha: 60
+LLE5601 | Teoria e Técnica da Tradução I                                                    | ha: 72
+LLV5104 | Sintaxe do Português                                                              | ha: 60
+LLV5105 | Análise do Discurso                                                               | ha: 60
+LLV5271 | Literatura Brasileira I                                                           | ha: 60
+LLV5272 | Literatura Brasileira II                                                          | ha: 60
+LLV5281 | Literatura Portuguesa I                                                           | ha: 60
+LLV5282 | Literatura Portuguesa II Criação e desenvolvimento de narrativas curtas: O Conto. | ha: 60
+LLV5357 | Experiências de Criação Literárias II - O Conto                                   | ha: 45
+LLV5601 | Fonética e Fonologia do Português                                                 | ha: 60
+LLV5602 | Morfologia do Português                                                           | ha: 60
+LLV5932 | Teoria da Literatura II                                                           | ha: 60
+LLV5933 | Teoria da Literatura III                                                          | ha: 60
+
+[Equivalências]
+LLE5511 = LLE5561
+LLE5512 = LLE5562
+LLE5514 = LLE5564
+LLE5540 = LLE5526
+LLE5551 = LLE5525
+LLE5552 = LLE5571
+LLV5241 = LLV5240
+LLV5242 = LLV5271
+LLV5243 = LLV5272
+LLV5244 = LLV5272
+LLV5255 = LLV5104
+LLV5256 = LLV5102
+LLV5651 = LLV5101
+LLV5652 = LLE5601
+LLV5851 = LLV5802
+LLV5852 = LLV5802
+LLV5853 = LLV5802
+LLV5942 = LLV5933
+LLV5943 = LLV5932

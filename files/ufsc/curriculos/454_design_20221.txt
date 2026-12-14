@@ -1,0 +1,205 @@
+# Design (curso 454), currículo 20221
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=454
+#   (texto em files/ufsc/fontes/454_20221.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 454
+# curriculo: 20221
+# habilitacao: Design
+# situacao: automatico
+# ch_obrigatoria_pdf: 2880
+# ch_obrigatoria_grade: 3042
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - 3 obrigatória(s) fora das fases (títulos: Portaria nº 114/2025/PROGRAD.); ficaram na fase 9
+
+[Fase 1]
+EGR0001 | Criatividade               | ha: 36
+EGR0002 | Fotografia                 | ha: 36
+EGR7107 | História da Arte Modelagem | ha: 54
+EGR7510 | Modelagem                  | ha: 72
+EGR7511 | Introdução ao Design       | ha: 36
+EGR7703 | Fundamentos da Cor         | ha: 36
+EGR7704 | Desenho de Observação      | ha: 54
+EGR7713 | Desenho Técnico            | ha: 36
+
+[Fase 2]
+EGR0003 | Ergonomia I                      | ha: 36
+EGR0004 | História do Design I             | ha: 36
+EGR0005 | Materiais e Processos Gráficos I | ha: 54
+EGR0071 | História do Design               | ha: 54 | pre: EGR7107
+EGR7513 | Semiótica Aplicada               | ha: 54
+EGR7702 | Forma                            | ha: 36
+EGR7705 | Metodologia de Projeto           | ha: 36
+EGR7710 | Computação Gráfica               | ha: 54
+EGR7714 | Microtipografia                  | ha: 54
+
+[Fase 3]
+EGR0006 | Design da Informação              | ha: 54 | pre: EGR7710
+EGR0007 | Ergonomia II                      | ha: 36 | pre: EGR0003
+EGR0008 | Materiais e Processos Gráficos II | ha: 54 | pre: EGR0005
+EGR0009 | Macrotipografia                   | ha: 36 | pre: EGR7714
+EGR0010 | Planejamento Gráfico Editorial    | ha: 36 | pre: EGR0005, EGR7705, EGR7710
+EGR0011 | História do Design II             | ha: 36 | pre: EGR0004
+EGR0012 | Projeto Editorial                 | ha: 72 | pre: EGR0005, EGR7705, EGR7710
+EGR0072 | História do Design Brasileiro     | ha: 54 | pre: EGR0071
+EGR7717 | Ilustração Digital                | ha: 54 | pre: EGR7710
+
+[Fase 4]
+EGR0013 | Design Emocional e de Experiência | ha: 36 | pre: EGR0007
+EGR0014 | Projeto Branding                  | ha: 72 | pre: EGR0012
+EGR0015 | Design Inclusivo                  | ha: 36 | pre: EGR0007
+EGR0016 | Tecnologia Aplicada ao Design I   | ha: 54
+EGR7118 | Design e Cultura                  | ha: 36
+EGR7205 | Design de Superfície              | ha: 54 | pre: EGR0008, EGR7710
+EGR7709 | Design e Sustentabilidade         | ha: 36
+
+[Fase 5]
+DIR5999 | Ética Profissional e Legislação    | ha: 36
+EGR0017 | Projeto Digital                    | ha: 72 | pre: EGR0009, EGR0013, EGR0016, EGR7705
+EGR0018 | Comunicação Integrada de Marketing | ha: 54
+EGR0019 | Inteligências Aplicadas ao Design  | ha: 36 | pre: EGR0013
+EGR0020 | Tecnologia Aplicada ao Design II   | ha: 54 | pre: EGR0008
+EGR0021 | Design de Embalagem                | ha: 54 | pre: EGR0008, EGR0014, EGR7717
+EGR0022 | Tendência                          | ha: 36
+
+[Fase 6]
+EGR0023 | Design Orientado por Dados     | ha: 36 | pre: EGR0017, EGR0018
+EGR0024 | Projeto de Inovação Digital    | ha: 72 | pre: EGR0017, EGR0018
+EGR0025 | Produção de Publicação Digital | ha: 54 | pre: EGR0010, EGR0017
+EGR0026 | Motion Design                  | ha: 72 | pre: EGR7717
+EGR7189 | Gestão do Design               | ha: 36 | pre: EGR0018
+EGR7193 | Pesquisa em Design             | ha: 36
+
+[Fase 7]
+EGR0027 | Sistemas de Sinalização                 | ha: 54 | pre: EGR0006, EGR0008, EGR0009, EGR0015
+EGR0028 | Projeto de Audiovisual                  | ha: 72 | pre: EGR0026
+EGR0029 | Pré-PCC (Projeto de Conclusão de Curso) | ha: 36 | pre: EGR0014, EGR0017, EGR0024, EGR7193
+EGR7734 | Empreendedorismo                        | ha: 36
+
+[Fase 8]
+EGR0036 | PCC (Projeto de Conclusão de Curso) Desenvolvimento de Projeto de conclusão de curso. | ha: 72 | pre: EGR0028, EGR0029
+EGR0073 | PCC - Projeto de Conclusão de Curso                                                   | ha: 54 | pre: EGR0028, EGR0029
+
+[Fase 9]
+EGR0030 | Estágio obrigatório                                          | ha: 162 | pre: EGR0012
+EGR0031 | Atividades de Extensão em ações (projetos, cursos e eventos) | ha: 288
+EGR0032 | Atividades Complementares                                    | ha: 90
+
+[Optativas Profissionalizantes]
+EGR0074 | Atividades Complementares A                                                                                  | ha: 72
+EGR0075 | Atividade Complementar - Propriedade Industrial (Depósito)                                                   | ha: 36
+EGR0076 | Atividade Complementar - Propriedade Industrial (Registro) Participação no NDE do Curso de Design.           | ha: 72
+EGR0079 | Atividade Complementar - NDE                                                                                 | ha: 54
+EGR7605 | Atividade Complementar-Representação Discente                                                                | ha: 72
+EGR7606 | Atividade Complementar-Representação Discente                                                                | ha: 36
+EGR7759 | Orientação e Planejamento de Carreira                                                                        | ha: 36
+EGR7782 | Atividade Complementar - ALADA                                                                               | ha: 54
+LSB7244 | Língua Brasileira de Sinais - Libras I (PCC                                                                  | ha: 72
+EGC5000 | Inteligência Artificial Generativa: uso, aplicações e implicações                                            | ha: 72
+EGR0033 | Serigrafia Estudo Complementar para Projeto Branding                                                         | ha: 72
+EGR0034 | Estudo Complementar para Projeto Branding Estudo Complementar para Projeto Digital                           | ha: 90
+EGR0035 | Estudo Complementar para Projeto Digital Estudo Complementar para Projeto Sinalização                        | ha: 90
+EGR0037 | Estudo Complementar para Projeto Sinalização Estudo Complementar para Projeto de Inovação Digital            | ha: 108
+EGR0038 | Estudo Complementar para Projeto de Inovação Digital Estudo Complementar para Projeto de Publicação Digital  | ha: 90
+EGR0039 | Estudo Complementar para Projeto de Publicação Digital Estudo Complementar para Projeto de Embalagem         | ha: 108
+EGR0040 | Estudo Complementar para Projeto de Embalagem Estudo Complementar para Projeto Audiovisual                   | ha: 108
+EGR0041 | Estudo Complementar para Projeto Audiovisual                                                                 | ha: 90
+EGR0042 | Estudo Complementar para Projeto de Design de Superfície                                                     | ha: 108
+EGR0043 | Tecnologia Aplicada ao Design III Estudo Complementar para Design da Informação                              | ha: 54
+EGR0044 | Estudo Complementar para Design da Informação                                                                | ha: 18
+EGR0077 | Design para Realidade Estendida (D4XR)                                                                       | ha: 36
+EGR0078 | Estudo Complementar de Materiais e Processos Gráficos II                                                     | ha: 18
+EGR7758 | Modelagem 3D Digital                                                                                         | ha: 72
+EGR7761 | Estudo Complementares em Criativdade Estudo Complementar em Desenho de Observação                            | ha: 18
+EGR7762 | Estudo Complementar em Desenho de Observação Estudo Complementar em Fundamentos da Cor                       | ha: 18
+EGR7763 | Estudo Complementar em Fundamentos da Cor Estudo Complementar em Desenho Técnico                             | ha: 18
+EGR7764 | Estudo Complementar em Desenho Técnico Estudo Complementar em Design e Sustentabilidade                      | ha: 18
+EGR7765 | Estudo Complementar em Design e Sustentabilidade Estudo Complementar em Ilustração Digital                   | ha: 18
+EGR7766 | Estudo Complementar em Ilustração Digital                                                                    | ha: 18
+EGR7767 | Estudo Complementar em Forma Estudo Complementar em Metodologia de Projeto                                   | ha: 18
+EGR7768 | Estudo Complementar em Metodologia de Projeto Estudo Complementar em Micro Tipografia                        | ha: 18
+EGR7769 | Estudo Complementar em Micro Tipografia Estudo Complementar em Fundamentos de Ergonomia                      | ha: 18
+EGR7770 | Estudo Complementar em Fundamentos de Ergonomia Estudo Complementar em Projeto Branding                      | ha: 18
+EGR7771 | Estudo Complementar em Projeto Branding Estudo Complementar em Projeto Editorial Impresso                    | ha: 54
+EGR7772 | Estudo Complementar em Projeto Editorial Impresso                                                            | ha: 54
+EGR7773 | Estudo Complementar em Projeto de Design para Inovação Digital Estudo Complementar em Projeto de Sinalização | ha: 54
+EGR7774 | Estudo Complementar em Projeto de Sinalização Estudo Complementar em Empreendedorismo                        | ha: 54
+EGR7775 | Estudo Complementar em Empreendedorismo                                                                      | ha: 18
+EGR7781 | História do Design no Brasil                                                                                 | ha: 54
+
+[Equivalências]
+CAD5235 = EGR7734
+CAD7004 = EGR7734
+EGR0045 = EGR7193
+EGR5015 = EGR7205
+EGR5031 = EGR7511
+EGR5034 = EGR7704
+EGR5035 = EGR7107
+EGR5040 = EGR7709
+EGR5041 = EGR7510
+EGR5043 = EGR7189
+EGR5052 = EGR7511
+EGR5101 = EGR7513
+EGR5119 = EGR7511
+EGR5120 = EGR7704
+EGR5141 = EGR0001
+EGR5158 = EGR7189
+EGR5167 = EGR7709
+EGR5170 = EGR7510
+EGR5180 = EGR7193
+EGR7104 = EGR0001
+EGR7105 = EGR7704
+EGR7106 = EGR7713
+EGR7109 = EGR7703
+EGR7110 = EGR7510
+EGR7111 = EGR7511
+EGR7112 = EGR7705
+EGR7113 = EGR7513
+EGR7115 = EGR0071
+EGR7116 = EGR7702
+EGR7132 = EGR0014
+EGR7136 = EGR0012
+EGR7138 = EGR0010
+EGR7139 = EGR0009
+EGR7186 = EGR7709
+EGR7190 = EGR7717
+EGR7191 = EGR0018
+EGR7192 = EGR7710
+EGR7195 = EGR7734
+EGR7234 = EGR7714
+EGR7506 = EGR7713
+EGR7516 = EGR7702
+EGR7701 = EGR0001
+EGR7706 = EGR7510
+EGR7708 = EGR0071
+EGR7712 = EGR0005
+EGR7716 = EGR0016
+EGR7719 = EGR0012
+EGR7720 = EGR0010
+EGR7721 = EGR0009
+EGR7722 = EGR0026
+EGR7723 = EGR0022
+EGR7724 = EGR0018
+EGR7725 = EGR0014
+EGR7726 = EGR0020
+EGR7727 = EGR0023
+EGR7729 = EGR7189
+EGR7731 = EGR0017
+EGR7737 = EGR0024
+EGR7744 = EGR0025
+EGR7745 = EGR0021
+EGR7746 = EGR0028
+EGR7747 = EGR7205
+EGR7776 = EGR0017
+EGR7777 = EGR0027
+EGR7778 = EGR0024
+EGR7779 = EGR0025
+EGR7780 = EGR0021
+GMT7189 = EGR7189
+GMT7191 = EGR0018
+GMT7195 = EGR7734
+PSI5910 = EGR7759

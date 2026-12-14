@@ -1,0 +1,113 @@
+# Arquivologia (curso 335), currículo 20261
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=335
+#   (texto em files/ufsc/fontes/335_20261.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 335
+# curriculo: 20261
+# habilitacao: Bacharelado em Arquivologia
+# situacao: automatico
+# ch_obrigatoria_pdf: 2880
+# ch_obrigatoria_grade: 2556
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+
+[Fase 1]
+CIN7139 | Introdução às Tecnologias da Informação e Comunicação | ha: 36
+CIN7140 | Pesquisa Bibliográfica                                | ha: 72
+CIN7144 | Tutoria Acadêmica I                                   | ha: 18
+CIN7154 | Fundamentos em Arquivologia                           | ha: 72
+CIN7201 | Sistemas de Organização do Conhecimento               | ha: 72
+CIN7514 | Memória, Patrimônio e Arquivo                         | ha: 36
+LLV7802 | Leitura e Produção do Texto                           | ha: 72
+
+[Fase 2]
+CAD5103 | Administração I                          | ha: 72
+CIN7143 | Empreendedorismo I                       | ha: 36
+CIN7155 | Normalização da Documentação de Arquivos | ha: 36
+CIN7204 | Tutoria Acadêmica II                     | ha: 18
+CIN7205 | Recuperação da Informação                | ha: 72
+CIN7994 | Políticas e Legislação Arquivística      | ha: 36
+
+[Fase 3]
+CIN7000 | Laboratório de Empreendimentos Sociais (EXT 36h-a)                                               | ha: 36
+CIN7203 | Ética Profissional                                                                               | ha: 36
+CIN7309 | Gestão de Processos Organizacionais                                                              | ha: 72
+CIN7936 | Proteção de Dados Pessoais                                                                       | ha: 36
+CIN7947 | Introdução à Diplomática Contemporânea Gerenciamento Arquivístico Integrado: arquivos correntes, | ha: 36
+CIN7995 | Gerenciamento Arquivístico de Documentos                                                         | ha: 72
+HST7921 | História do Brasil Contemporâneo                                                                 | ha: 72
+
+[Fase 4]
+CIN7202 | Sociedade da Informação                                                                       | ha: 36
+CIN7403 | Acessibilidade e Inclusão Digital                                                             | ha: 36
+CIN7404 | Planejamento Estratégico                                                                      | ha: 36
+CIN7405 | Projeto de Informatização                                                                     | ha: 36
+CIN7406 | Preservação Digital                                                                           | ha: 36
+CIN7515 | Classificação Arquivística Políticas de preservação de documentos. Conservação de documentos. | ha: 72
+CIN7900 | Preservação e Conservação de Documentos (EXT 72h-a)                                           | ha: 72 | pre: CIN7000
+
+[Fase 5]
+CIN7141 | Lógica Instrumental I                | ha: 36
+CIN7304 | Introdução à Bancos de Dados         | ha: 36
+CIN7614 | Avaliação de Documentos              | ha: 72 | pre: CIN7515
+CIN9230 | Estratégias para Gestão de Arquivos  | ha: 72
+HST7922 | História Oral, Documentos e Arquivos | ha: 72
+INE5111 | Estatística Aplicada I               | ha: 72
+
+[Fase 6]
+CIN7152 | Gestão Arquivística de Documentos Eletrônicos | ha: 72
+CIN7153 | Descrição Arquivística                        | ha: 72 | pre: CIN7515
+CIN7412 | Marketing da Informação                       | ha: 36
+CIN7990 | Paleografia                                   | ha: 72
+CIN9231 | Difusão Arquivística                          | ha: 36
+
+[Fase 7]
+CIN7142 | Evolução do Pensamento Filosófico e Científico                    | ha: 36
+CIN7306 | Competência Informacional Elaboração do projeto de pesquisa.      | ha: 36
+CIN7701 | Projeto de Pesquisa                                               | ha: 36 | preCH: 2052
+CIN7991 | Repositórios Arquivísticos Digitais                               | ha: 36
+CIN7992 | Tratamento Documental (EXT 72h-a) Atividades em Ações de Extensão | ha: 72 | pre: CIN7000, CIN7153, CIN7515, CIN7614
+
+[Fase 8]
+CIN7800 | Estágio Supervisionado                                         | ha: 288 | preCH: 2124
+CIN7801 | Trabalho de Conclusão de Curso Atividades em Ações de Extensão | ha: 72 | pre: CIN7701
+
+[Optativas Profissionalizantes]
+CIN5047 | Programa de Intercâmbio I
+CIN7103 | História do Pensamento Arquivístico                                                                                                                            | ha: 72
+CIN7138 | Introdução à Ciência da Informação                                                                                                                             | ha: 72
+CIN7156 | Informação em Imagem Fotográfica                                                                                                                               | ha: 72
+CIN7206 | Fontes Gerais de Informação                                                                                                                                    | ha: 72
+CIN7301 | Introdução à Representação Temática                                                                                                                            | ha: 36
+CIN7302 | Introdução à Representação Descritiva                                                                                                                          | ha: 36
+CIN7303 | Metodologia da Pesquisa                                                                                                                                        | ha: 36
+CIN7401 | Estudos Métricos da Informação                                                                                                                                 | ha: 72
+CIN7402 | Editoração Científica                                                                                                                                          | ha: 36
+CIN7501 | Arquitetura da Informação e Usabilidade                                                                                                                        | ha: 36
+CIN7502 | Mineração de Texto                                                                                                                                             | ha: 36
+CIN7504 | Gerenciamento de Projetos                                                                                                                                      | ha: 36
+CIN7509 | Estudos de Usuários                                                                                                                                            | ha: 72
+CIN7601 | Linked Data                                                                                                                                                    | ha: 36
+CIN7602 | Mídias Sociais                                                                                                                                                 | ha: 36
+CIN7603 | Empreendedorismo II                                                                                                                                            | ha: 72
+CIN7607 | Indexação                                                                                                                                                      | ha: 72
+CIN7901 | Análise de Risco e Negociação                                                                                                                                  | ha: 36
+CIN7915 | Data Science                                                                                                                                                   | ha: 72
+CIN7918 | Sistemas de Suporte à Informação Digital                                                                                                                       | ha: 36
+CIN7919 | Informação, Direito e Cidadania                                                                                                                                | ha: 36
+CIN7931 | Informação em Arte                                                                                                                                             | ha: 72
+CIN7935 | Liderança e Gerência                                                                                                                                           | ha: 36
+CIN7996 | Documentação em Unidades de Saúde                                                                                                                              | ha: 72
+CIN7997 | Documentação Empresarial A presente disciplina aborda questões sobre as Humanidades                                                                            | ha: 72
+CIN7998 | Profissional da Informação na Humanidades Digitais Introdução a sustentabilidade informacional e as dimensões                                                  | ha: 36
+CIN7999 | Gestão da Informação para Sustentabilidade                                                                                                                     | ha: 36
+CIN9000 | Arquivos Pessoais Introdução à Gestão da Qualidade. Ferramentas e sistemas de gestão da qualidade. Qualidade em serviços. Documentação na gestão da qualidade. | ha: 72
+CIN9910 | Gestão da Qualidade em Arquivos                                                                                                                                | ha: 36
+LSB7244 | Língua Brasileira de Sinais - Libras I (PCC 18h-a)                                                                                                             | ha: 72
+CIN7993 | Atividades Complementares                                                                                                                                      | ha: 216
+CIN9911 | Atividades de Extensão em Ações (projetos, cursos e eventos)                                                                                                   | ha: 108
+
+[Equivalências]
+LSB7904 = LSB7244

@@ -1,0 +1,78 @@
+# Ead_uab Administração Pública (curso 713), currículo 20171
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=713
+#   (texto em files/ufsc/fontes/713_20171.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 713
+# curriculo: 20171
+# habilitacao: Bacharelado em Administração Pública
+# situacao: automatico
+# ch_obrigatoria_pdf: 3000
+# ch_obrigatoria_grade: 2940
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - 53 obrigatória(s) fora das fases (títulos: 1ª Módulo; 2º Módulo; 3º Módulo; 4º Módulo; 5º Módulo; 6º Módulo; 7º Módulo; 8º Módulo; Atividades Complementares); ficaram na fase 1
+
+[Fase 1]
+CAD9108 | Teorias da Administração I                                   | ha: 60
+CAD9120 | Seminário Integrador                                         | ha: 30
+CAD9124 | Metodologia de Estudo e de Pesquisa em Administração         | ha: 60
+CNM9105 | Introdução à Economia                                        | ha: 60
+FIL9102 | Filosofia e Ética                                            | ha: 60
+PSI9104 | Psicologia Organizacional                                    | ha: 60
+CAD9139 | Teorias da Administração II                                  | ha: 60
+CAD9161 | Seminário Temático I - GESTÃO PÚBLICA                        | ha: 30
+CCN9100 | Contabilidade Geral                                          | ha: 60
+CNM9106 | Macroeconomia                                                | ha: 60
+MTM9104 | Matemática para Administradores                              | ha: 60
+SPO9101 | Ciência Política                                             | ha: 60
+CAD9140 | Teorias da Administração Pública                             | ha: 60
+CAD9162 | Seminário Temático II - GESTÃO PÚBLICA MUNICIPAL             | ha: 30
+CCN9143 | Contabilidade Pública                                        | ha: 60
+CNM9108 | Economia Brasileira                                          | ha: 60
+DIR9954 | Instituições de Direito Público e Privado                    | ha: 60
+SPO9103 | Sociologia Organizacional                                    | ha: 60
+CAD9146 | Sistemas de Informação e Comunicação no Setor Público        | ha: 60
+CAD9163 | Seminário Temático III - GESTÃO EM SAÚDE                     | ha: 30
+CAD9214 | Organização, Processo e Tomada de Decisão                    | ha: 60
+CNM9144 | Teoria das Finanças Públicas                                 | ha: 60
+DIR9955 | Direito Administrativo                                       | ha: 60
+INE9127 | Estatística Aplicada à Administração                         | ha: 60
+CAD9001 | Seminário Temático I na Linha de Formação Específica (LFE)   | ha: 30
+CAD9147 | Planejamento e Programação na Administração Pública          | ha: 60
+CAD9148 | Gestão de Pessoas no Setor Público                           | ha: 60
+CAD9149 | Gestão de Operações e Logística I                            | ha: 60
+CAD9150 | Matemática Financeira e Análise de Investimentos             | ha: 60
+CAD9186 | Trabalho de Conclusão I                                      | ha: 75
+DIR9104 | Direito Empresarial                                          | ha: 30
+DIR9105 | Direito e Legislação Tributária                              | ha: 30
+CAD9002 | Seminário Temático II na Linha de Formação Específica (LFE)  | ha: 30
+CAD9153 | Orçamento Público                                            | ha: 60
+CAD9154 | Administração Estratégica                                    | ha: 60
+CAD9155 | Gestão de Operações e Logística II                           | ha: 60
+CAD9156 | Elaboração e Gestão de Projetos                              | ha: 60
+CAD9187 | Trabalho de Conclusão II                                     | ha: 75
+DIR9157 | Licitação, Contratos e Convênios                             | ha: 30
+CAD9003 | Seminário Temático III na Linha de Formação Específica (LFE) | ha: 30
+CAD9158 | Negociação e Arbitragem                                      | ha: 60
+CAD9159 | Tecnologia e Inovação                                        | ha: 60
+CAD9160 | Gestão de Redes de Cooperação na Esfera Pública              | ha: 60
+CAD9167 | Gestão de Regulação                                          | ha: 30
+CAD9188 | Trabalho de Conclusão III                                    | ha: 75
+CCN9145 | Auditoria e Controladoria                                    | ha: 60
+CAD9004 | Seminário Temático IV na Linha de Formação Específica (LFE)  | ha: 30
+CAD9164 | Gestão Ambiental e Sustentabilidade                          | ha: 60
+CAD9165 | Relações Internacionais                                      | ha: 60
+CAD9166 | Gestão da Qualidade no Setor Público                         | ha: 60
+CAD9168 | Políticas Públicas e Sociedade                               | ha: 60
+CAD9189 | Trabalho de Conclusão IV                                     | ha: 75
+CAD9185 | Atividades Complementares II                                 | ha: 120
+
+[Optativas Profissionalizantes]
+CAD9100 | Informática para Administradores*                 | ha: 60
+MTM9108 | Matemática Básica - Nivelamento                   | ha: 60
+CAD9194 | Redação Oficial na Administração Pública          | ha: 60
+LSB9904 | Língua Brasileira de Sinais I (PCC 18 horas-aula) | ha: 72

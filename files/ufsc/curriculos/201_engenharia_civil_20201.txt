@@ -1,0 +1,192 @@
+# Engenharia Civil (curso 201), currículo 20201
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=201
+#   (texto em files/ufsc/fontes/201_20201.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 201
+# curriculo: 20201
+# habilitacao: Engenharia Civil
+# situacao: automatico
+# ch_obrigatoria_pdf: 4518
+# ch_obrigatoria_grade: 4086
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+
+[Fase 1]
+ECV2101 | Introdução à Engenharia Civil  | ha: 54
+EGR5213 | Representação Gráfica Espacial | ha: 54
+EGR5604 | Desenho Técnico I              | ha: 54
+FSC5101 | Física I                       | ha: 72
+MTM3110 | Cálculo 1                      | ha: 72
+QMC5125 | Química Geral Experimental A   | ha: 36
+QMC5138 | Química Geral                  | ha: 36
+
+[Fase 2]
+ECV2201 | Introdução à Mecânica das Estruturas  | ha: 36
+ECV2202 | Topografia I                          | ha: 54 | pre: EGR5213, EGR5604
+ECV2203 | Desenho Técnico para Engenharia Civil | ha: 54 | pre: EGR5213
+FSC5002 | Física II                             | ha: 72 | pre: FSC5101
+FSC5122 | Física Experimental I                 | ha: 54 | pre: FSC5101
+INE5201 | Introdução à Ciência da Computação    | ha: 54
+MTM3120 | Cálculo 2                             | ha: 72 | pre: MTM3110
+MTM3121 | Álgebra Linear                        | ha: 72
+
+[Fase 3]
+ARQ5115 | Arquitetura I                                              | ha: 72 | pre: ECV2203
+ECV2301 | Ciências e Engenharia de Materiais para a Engenharia Civil | ha: 54 | pre: QMC5125, QMC5138
+ECV2302 | Estática para Engenharia Civil                             | ha: 72 | pre: ECV2201, FSC5101, MTM3120
+ECV2303 | Geologia de Engenharia                                     | ha: 54
+ECV2304 | Topografia II                                              | ha: 36 | pre: ECV2202
+EMC5425 | Fenômenos de Transportes                                   | ha: 72 | pre: FSC5002
+INE5108 | Estatística e Probabilidade para Ciências Exatas           | ha: 54 | pre: MTM3110
+MTM3131 | Equações Diferenciais Ordinárias                           | ha: 72 | pre: MTM3120, MTM3121
+
+[Fase 4]
+ECV2401 | Análise Estrutural I      | ha: 54 | pre: ECV2302
+ECV2402 | Geoprocessamento          | ha: 72 | pre: ECV2304
+ECV2403 | Materiais de Construção I | ha: 54 | pre: ECV2301, ECV2303
+ECV2404 | Mecânica dos Sólidos I    | ha: 72 | pre: ECV2302
+ECV2405 | Sistemas de Transporte    | ha: 54 | pre: ECV2304
+ENS5101 | Hidráulica                | ha: 90 | pre: EMC5425
+MTM3103 | Cálculo 3                 | ha: 72 | pre: MTM3120
+
+[Fase 5]
+ARQ5515 | Urbanismo                        | ha: 54 | pre: ECV2402
+ECV2501 | Ações e Segurança nas Estruturas | ha: 36 | pre: ECV2302, INE5108
+ECV2502 | Estradas I                       | ha: 54 | pre: ECV2402
+ECV2503 | Física das Construções           | ha: 54 | pre: EMC5425, FSC5122
+ECV2504 | Materiais de Construção II       | ha: 54 | pre: ECV2403
+ECV2505 | Mecânica dos Sólidos II          | ha: 72 | pre: ECV2401, ECV2404, MTM3131
+ECV2506 | Mecânica dos Solos I             | ha: 54 | pre: ECV2303, EMC5425
+INE5202 | Cálculo Numérico em Computadores | ha: 72 | pre: INE5201, MTM3103
+
+[Fase 6]
+ECV2601 | Análise Estrutural II     | ha: 36 | pre: ECV2401, ECV2505, MTM3121
+ECV2602 | Concreto Armado I         | ha: 54 | pre: ECV2401, ECV2404, ECV2501
+ECV2603 | Engenharia de Tráfego     | ha: 54 | pre: ECV2405
+ECV2604 | Instalações Prediais I    | ha: 54 | pre: ARQ5115, ENS5101
+ECV2605 | Mecânica dos Solos II     | ha: 72 | pre: ECV2404, ECV2506
+ECV2606 | Técnicas de Construção I  | ha: 54 | pre: ARQ5115, ECV2403, ECV2504
+ECV2607 | Técnicas de Construção II | ha: 54 | pre: ARQ5115, ECV2403, ECV2504
+ENS5102 | Hidrologia                | ha: 72 | pre: ENS5101
+
+[Fase 7]
+ECV2701 | Concreto Armado II                  | ha: 54 | pre: ECV2602, MTM3103
+ECV2702 | Estradas II                         | ha: 36 | pre: ECV2502, ECV2605, ENS5102
+ECV2703 | Estruturas Metálicas e de Madeira   | ha: 72 | pre: ECV2501, ECV2504, ECV2601
+ECV2704 | Expressão Oral e Escrita            | ha: 54 | pre: ECV2401, ECV2402, ECV2403, ECV2404, ECV2405, ENS5101, MTM3103
+ECV2705 | Fundações                           | ha: 54 | pre: ECV2605, ECV2606
+ECV2706 | Instalações Prediais II             | ha: 36 | pre: ARQ5115, ENS5101
+ECV2707 | Planejamento Econômico e Financeiro | ha: 54 | pre: ECV2502, ECV2606
+ENS5106 | Saneamento                          | ha: 72 | pre: ENS5101
+
+[Fase 8]
+ECV2801 | Orçamento de Obras    | ha: 54 | pre: ECV2606, ECV2607
+ECV2802 | Pavimentação          | ha: 72 | pre: ECV2702
+ECV2803 | Planejamento de Obras | ha: 54 | pre: ECV2606, ECV2607
+
+[Fase 9]
+ECV2901 | Legislação e Segurança do Trabalho      | ha: 54 | pre: ECV2606, ECV2607
+ECV2902 | Obras de Engenharia e Impacto Ambiental | ha: 36 | pre: ECV2402
+ECV2903 | TCC: Projeto Integrador I               | ha: 72 | pre: ARQ5515, ECV2101, ECV2503, ECV2603, ECV2604, ECV2701, ECV2703, ECV2704, ECV2705, ECV2706, ECV2707, ECV2801, ECV2802, ECV2803, ENS5106, INE5202, MTM3131
+
+[Fase 10]
+ECV2000 | Estágio Profissionalizante Supervisionado | ha: 540 | pre: ECV2404, ECV2901, ECV2902, ECV2903
+ECV2002 | TCC: Projeto Integrador II                | ha: 72 | pre: ECV2903
+OPT        | Optativas | ha: 432 | optativa
+
+[Optativas Profissionalizantes]
+ECV2905 | Atividades Complementares                               | ha: 54
+ECV2811 | Construção Pré-Fabricada                                | ha: 54
+ECV2812 | Ferramentas Computacionais Aplicadas à Engenharia Civil | ha: 54
+ECV2814 | Instalações Prediais Especiais                          | ha: 54
+ECV2821 | Métodos de elementos Finitos                            | ha: 54
+ECV2822 | Projeto de Estruturas em Concreto Armado                | ha: 54
+ECV2823 | Projeto de Estruturas em Concreto Protendido            | ha: 54
+ECV2824 | Projeto de Estruturas de Pontes                         | ha: 54
+ECV2831 | Aeroportos, Portos e Vias Navegáveis                    | ha: 54
+ECV2832 | Ensaios Geotécnicos Especiais de Campo e Laboratório    | ha: 54
+ECV2833 | Estabilidade de Taludes                                 | ha: 54
+ECV2834 | Obras de terra                                          | ha: 54
+ECV2841 | Geotecnologias para Engenharia                          | ha: 54
+ECV2842 | Ordenamento e Planejamento Territorial                  | ha: 54
+ECV2843 | Sistemas Globais de Navegação por Satélite              | ha: 54
+ECV2844 | Tópicos Especiais de Topografia                         | ha: 54
+ECV2906 | Atividades Extensionistas                               | ha: 108
+ECV2911 | Materiais não Convencionais Sustentáveis                | ha: 54
+ECV2912 | Patologia das Construções                               | ha: 54
+ECV2913 | Sustentabilidade em Edificações                         | ha: 54
+ECV2914 | Tecnologia de Concretos                                 | ha: 54
+ECV2921 | Projeto de Estruturas em Madeira                        | ha: 54
+ECV2922 | Projeto de Estruturas em Aço                            | ha: 54
+ECV2923 | Projeto de Fundações                                    | ha: 54
+ECV2924 | Tópicos Especiais em Mecânica dos Sólidos               | ha: 54
+ECV2931 | Gestão de Pavimentos                                    | ha: 54
+ECV2932 | Planejamento de Transportes                             | ha: 54
+ECV2933 | Tópicos Avançados em Fundações                          | ha: 54
+ECV2934 | Tópicos Complementares em Projetos de Vias              | ha: 54
+ECV2941 | Elaboração de Planta de Valores Genéricos               | ha: 54
+ECV2942 | Engenharia de Avaliações                                | ha: 54
+ECV2943 | Fotointerpretação Aplicada à Engenharia                 | ha: 54
+ECV2944 | Sistema de Informações Geográficas                      | ha: 54
+ECV2945 | Gerenciamento da Construção                             | ha: 54
+ECV2971 | Intercâmbio Internacional I                             | ha: 54
+ECV2972 | Intercâmbio Internacional II                            | ha: 54
+ECV2973 | Intercâmbio Internacional III                           | ha: 54
+ECV2974 | Intercâmbio Internacional IV                            | ha: 54
+
+[Equivalências]
+ARQ1115 = ARQ5115
+ARQ1515 = ARQ5515
+ECV1401 = ENS5101
+ECV1402 = ENS5102
+ECV5051 = ECV2302
+ECV5104 = ECV2506
+ECV5114 = ECV2605
+ECV5115 = ECV2502
+ECV5119 = ECV2405
+ECV5129 = ECV2603
+ECV5134 = ECV2702
+ECV5135 = ECV2705
+ECV5136 = ECV2202
+ECV5137 = ECV2304
+ECV5143 = ECV2402
+ECV5149 = ECV2303
+ECV5154 = ECV2802
+ECV5213 = ECV2404
+ECV5214 = ECV2505
+ECV5219 = ECV2401
+ECV5220 = ECV2601
+ECV5260 = ECV2824
+ECV5261 = ECV2602
+ECV5262 = ECV2701
+ECV5266 = ECV2823
+ECV5302 = ECV2403
+ECV5307 = ECV2801
+ECV5311 = ECV2504
+ECV5317 = ECV2604
+ECV5318 = ECV2803
+ECV5319 = ECV2706
+ECV5356 = ECV2606
+ECV5357 = ECV2607
+ECV5360 = ECV2812
+ECV5365 = ECV2821
+ECV5500 = ECV2707
+EGR5212 = EGR5213
+EMC1425 = EMC5425
+ENS1101 = ENS5101
+ENS1102 = ENS5102
+ENS1106 = ENS5106
+ENS5105 = ENS5102
+EQA5118 = ECV2301
+FSC5112 = FSC5002
+FSC5132 = FSC5002
+MTM3101 = MTM3110
+MTM3102 = MTM3131
+MTM3112 = MTM3121
+MTM5115 = MTM3110
+MTM5161 = MTM3110
+MTM5183 = MTM3110
+MTM5245 = MTM3121
+MTM5247 = MTM3121

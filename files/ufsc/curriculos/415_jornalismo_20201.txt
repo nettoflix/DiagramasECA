@@ -1,0 +1,134 @@
+# Jornalismo (curso 415), currículo 20201
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=415
+#   (texto em files/ufsc/fontes/415_20201.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 415
+# curriculo: 20201
+# habilitacao: Bacharelado em Jornalismo
+# situacao: automatico
+# ch_obrigatoria_pdf: 3600
+# ch_obrigatoria_grade: 3168
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - 1 obrigatória(s) fora das fases (títulos: Atividades Acadêmico-Científico-Culturais); ficaram na fase 9
+
+[Fase 1]
+JOR6101 | Áudio e Radiojornalismo                      | ha: 72
+JOR6103 | Fotografia e Fotojornalismo                  | ha: 72
+JOR6120 | Linguagem e Texto Jornalístico I             | ha: 72
+JOR6121 | Iniciação ao Trabalho Acadêmico              | ha: 36
+JOR6127 | Fundamentos e História do Jornalismo         | ha: 72
+JOR6128 | Jornalismo, Identidade, Diversidade e Gênero | ha: 72
+
+[Fase 2]
+JOR6202 | Vídeo e Telejornalismo                 | ha: 72
+JOR6203 | Laboratório de Fotojornalismo          | ha: 72 | pre: JOR6103
+JOR6211 | Laboratório de Áudio e Radiojornalismo | ha: 72 | pre: JOR6101
+JOR6220 | Linguagem e Texto Jornalístico II      | ha: 108 | pre: JOR6120
+JOR6226 | Produção Gráfica em Jornalismo         | ha: 72
+JOR6227 | Teoria da Comunicação                  | ha: 72
+
+[Fase 3]
+JOR6302 | Laboratório de Vídeo e Telejornalismo | ha: 72 | pre: JOR6202
+JOR6306 | Ética e Deontologia                   | ha: 72 | pre: JOR6127
+JOR6320 | Linguagem e Texto Jornalístico III    | ha: 108 | pre: JOR6220
+JOR6326 | Laboratório de Produção Gráfica       | ha: 72 | pre: JOR6226
+JOR6328 | Jornalismo e Cultura Brasileira       | ha: 72
+JOR6331 | Jornalismo e Cibercultura             | ha: 36
+
+[Fase 4]
+JOR6420 | Linguagem e Texto Jornalístico IV           | ha: 108 | pre: JOR6320
+JOR6427 | Teoria do Jornalismo                        | ha: 72 | pre: JOR6227
+JOR6428 | Estética e Cultura da Mídia                 | ha: 72
+JOR6430 | Jornalismo e Comunicação Organizacional     | ha: 108
+JOR6431 | WebDesign em Jornalismo                     | ha: 72 | pre: JOR6326
+JOR6433 | Estado, Políticas Públicas e de Comunicação | ha: 72
+
+[Fase 5]
+JOR6520 | Linguagem e Texto Jornalístico V                | ha: 108 | pre: JOR6420
+JOR6521 | Metodologia e Técnica de Pesquisa em Jornalismo | ha: 36 | pre: JOR6427
+JOR6526 | Edição                                          | ha: 72 | pre: JOR6226, JOR6420
+JOR6527 | Problemas Sociais Brasileiros                   | ha: 72
+JOR6531 | Jornalismo Onlíne e Narrativas Digitais         | ha: 108 | pre: JOR6431
+
+[Fase 6]
+JOR6626 | Jornal Laboratório                             | ha: 108 | pre: JOR6203, JOR6302, JOR6520, JOR6526, JOR6531
+JOR6627 | Formação Histórica da Atualidade               | ha: 72
+JOR6628 | Jornalismo Comunitário                         | ha: 108 | pre: JOR6430
+JOR6629 | Planejamento de Estágio Curricular Obrigatório | ha: 36 | pre: JOR6121
+JOR6632 | Inovação e Gestão de Projetos em Jornalismo    | ha: 72 | pre: JOR6430
+
+[Fase 7]
+JOR6708 | Planejamento de TCC | ha: 36 | pre: JOR6520, JOR6521
+JOR6729 | Estágio Curricular  | ha: 252 | pre: JOR6629
+
+[Fase 8]
+JOR6803 | Trabalho de Conclusão de Curso | ha: 180
+
+[Fase 9]
+JOR7030 | Atividades Acadêmico-Científico-Culturais | ha: 108
+OPT        | Optativas | ha: 324 | optativa
+
+[Optativas Profissionalizantes]
+JOR6001 | Comunicação Pública                                                                   | ha: 72
+JOR6003 | Jornalismo Cidadão                                                                    | ha: 72
+JOR6004 | Comunicação Organizacional Avançada                                                   | ha: 72
+JOR6005 | Design e Produção Gráfica Avançada                                                    | ha: 72
+JOR6006 | WebDesing e Jornalismo Digital Avançado Teoriaetécnicasdepesquisaemjornalismodedados. | ha: 72
+JOR6007 | Jornalismo de Dados                                                                   | ha: 72
+JOR6008 | Estudos Avançados em Fotojornalismo I                                                 | ha: 72
+JOR6009 | Estudos Avançados em Fotojornalismo II                                                | ha: 72
+JOR6010 | Fotojornalismo Multimídia                                                             | ha: 72
+JOR6011 | Áudio e Radiojornalismo Avançado I                                                    | ha: 72
+JOR6012 | Áudio e Radiojornalismo Avançado II (Radioteatro)                                     | ha: 72
+JOR6017 | Jornalismo Científico                                                                 | ha: 72
+JOR6018 | Infografia                                                                            | ha: 72
+JOR6019 | Documentários e Jornalismo                                                            | ha: 72
+JOR6020 | Vídeo e Telejornalismo Avançado I                                                     | ha: 72
+JOR6022 | Telejornalismo Público: Modelo de Produção                                            | ha: 72
+JOR6023 | Semiótica do Jornalismo                                                               | ha: 72
+JOR6024 | Jornalismo Internacional                                                              | ha: 72
+JOR6025 | Locução e Apresentação em Rádio e TV                                                  | ha: 72
+JOR6026 | Programa de Intercâmbio I
+JOR6027 | Programa de Intercâmbio II
+JOR6028 | Programa de Intercambio III
+JOR6030 | Escrita Criativa                                                                      | ha: 72
+JOR6031 | Laboratório de Narrativas Digitais                                                    | ha: 72
+JOR6032 | Jornalismo Investigativo                                                              | ha: 72
+JOR6040 | Jornalismo Especializado em Economia                                                  | ha: 72
+JOR6041 | Jornalismo Especializado em Política                                                  | ha: 72
+JOR6042 | Jornalismo Especializado em Esportes                                                  | ha: 72
+JOR6043 | Jornalismo Especializado em Meio Ambiente                                             | ha: 72
+JOR6044 | Jornalismo Especializado em Cultura                                                   | ha: 72
+JOR6045 | Jornalismo Especializado em Modas                                                     | ha: 72
+JOR6052 | Grande Reportagem em Vídeo                                                            | ha: 72
+LSB7904 | Língua Brasileira de Sinais I (PCC 18horas- aula)                                     | ha: 72
+
+[Equivalências]
+JOR6029 = JOR6128
+JOR6105 = JOR6121
+JOR6106 = JOR6120
+JOR6201 = JOR6220
+JOR6208 = JOR6226
+JOR6301 = JOR6320
+JOR6303 = JOR6326
+JOR6305 = JOR6328
+JOR6401 = JOR6420
+JOR6402 = JOR6427
+JOR6405 = JOR6428
+JOR6406 = JOR6431
+JOR6501 = JOR6520
+JOR6502 = JOR6227
+JOR6503 = JOR6526
+JOR6505 = JOR6531
+JOR6602 = JOR6626
+JOR6605 = JOR6521
+JOR6606 = JOR6632
+JOR6705 = JOR6629
+JOR6801 = JOR6729
+JOR7032 = JOR6627
+JOR7033 = JOR6628

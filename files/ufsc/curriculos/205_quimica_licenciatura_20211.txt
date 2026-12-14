@@ -1,0 +1,139 @@
+# Química - Licenciatura (curso 205), currículo 20211
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=205
+#   (texto em files/ufsc/fontes/205_20211.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 205
+# curriculo: 20211
+# habilitacao: Licenciatura em Química
+# situacao: automatico
+# ch_obrigatoria_pdf: 3960
+# ch_obrigatoria_grade: 3672
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+
+[Fase 1]
+EED8007 | Organização Escolar (PCC 18h-a)                    | ha: 90
+LSB7244 | Língua Brasileira de Sinais - Libras I (PCC 18h-a) | ha: 72
+MTM3110 | Cálculo 1                                          | ha: 72
+QMC5129 | Tópicos Especiais                                  | ha: 36
+QMC5517 | Química Geral I                                    | ha: 72
+QMC5518 | Química Geral Experimental I                       | ha: 36
+QMC5521 | Introdução ao Ensino de Química                    | ha: 36
+
+[Fase 2]
+FSC5101 | Física I                                                           | ha: 72
+MTM3120 | Cálculo 2                                                          | ha: 72 | pre: MTM3110
+MTM3121 | Álgebra Linear                                                     | ha: 72
+PSI5137 | Psicologia Educacional: Desenvolvimento e Aprendizagem (PCC 12h-a) | ha: 72
+QMC5309 | Estatística Aplicada à Química                                     | ha: 36
+QMC5519 | Química Geral II                                                   | ha: 72 | pre: QMC5517
+QMC5520 | Química Geral Experimental II                                      | ha: 36 | pre: QMC5517, QMC5518
+QMC5522 | Ensino, História e Filosofia da Química                            | ha: 36 | pre: QMC5517, QMC5518, QMC5521
+QMC5529 | Prática de Ensino em espaços Escolares (Ext 18h-a)                 | ha: 72
+
+[Fase 3]
+FSC5122 | Física Experimental I                                         | ha: 54
+MEN5601 | Didática A - PCC 12 horas-aula                                | ha: 72 | pre: EED8007
+QMC5146 | Fundamentos de Química Inorgânica                             | ha: 72 | pre: QMC5519
+QMC5329 | Química Analítica Qualitativa                                 | ha: 72 | pre: QMC5519, QMC5520
+QMC5413 | Princípios de Termodinâmica                                   | ha: 72 | pre: MTM3110, QMC5519
+QMC5523 | Ensino de Química e Cultura                                   | ha: 36 | pre: QMC5519, QMC5521
+QMC5901 | Segurança no Laboratório e Tratamento de Resíduos (Ext 72h-a) | ha: 72
+
+[Fase 4]
+MEN7007 | Metodologia para o Ensino de Química (PCC 36 horas-aula)                          | ha: 90 | pre: MEN5601
+QMC5222 | Química Orgânica Teórica A                                                        | ha: 72 | pre: QMC5519
+QMC5330 | Química Analítica Quantitativa                                                    | ha: 36 | pre: QMC5329
+QMC5424 | Equilíbrio de Fases e Soluções                                                    | ha: 72 | pre: QMC5413
+QMC5506 | Ambientes para Aulas Experimentais de Química no Ensino Médio (PCC54 horas- aula) | ha: 72 | pre: QMC5519, QMC5520
+QMC5524 | Ensino de Química e Sociedade                                                     | ha: 36 | pre: QMC5521
+QMC5530 | Prática de Ensino em Espaços de Divulgação Científica (Ext 18h-a)                 | ha: 72
+
+[Fase 5]
+MEN7045 | Estágio Supervisionado I - Química                     | ha: 54 | pre: MEN7007, QMC5519
+QMC5136 | Química Inorgânica Experimental I                      | ha: 72 | pre: QMC5146, QMC5520
+QMC5223 | Química Orgânica Teórica B                             | ha: 72 | pre: QMC5222
+QMC5331 | Química Analítica Experimental                         | ha: 54 | pre: QMC5309, QMC5330
+QMC5425 | Físico-Química dos Processos Eletroquímicos e Corrosão | ha: 72 | pre: QMC5424
+QMC5431 | Químca Quântica para Licenciatura                      | ha: 72 | pre: MTM3110, MTM3121, QMC5519
+QMC5525 | Estratégias para o Ensino de Química                   | ha: 72 | pre: QMC5519, QMC5521
+
+[Fase 6]
+MEN7046 | Estágio Supervisionado II - Química            | ha: 108 | pre: MEN7045, QMC5146, QMC5413, QMC5522
+QMC5139 | Química de Compostos de Coordenação            | ha: 72 | pre: QMC5136, QMC5431
+QMC5213 | Análise Orgânica                               | ha: 36 | pre: QMC5223
+QMC5337 | Química Analítica Instrumental                 | ha: 72 | pre: QMC5331
+QMC5420 | Fundamentos de Cinética Química e Catálise     | ha: 36 | pre: MTM3110, QMC5413
+QMC5526 | Pesquisa em Ensino de Química                  | ha: 36 | pre: QMC5522, QMC5523, QMC5524
+QMC5531 | Educação Química e Inclusão Social (Ext 18h-a) | ha: 36 | pre: QMC5506, QMC5523, QMC5525
+
+[Fase 7]
+MEN7047 | Estágio Supervisionado III - Química   | ha: 180 | pre: MEN7046
+QMC5141 | Química do Estado Sólido e Mineralogia | ha: 72 | pre: QMC5139
+QMC5230 | Química Orgânica Experimental I        | ha: 72 | pre: QMC5213, QMC5520
+QMC5419 | Físico-Química Experimental I          | ha: 72 | pre: QMC5420, QMC5424
+QMC5513 | Trabalho de Conclusão de Curso I (TCC) | ha: 36 | pre: QMC5136, QMC5331, QMC5424, QMC5526
+QMC5527 | Projeto em Ensino de Química I         | ha: 36 | pre: MEN7045, QMC5506, QMC5522, QMC5523, QMC5524
+
+[Fase 8]
+QMC5153 | Química Inorgânica Biológica            | ha: 54 | pre: QMC5139
+QMC5245 | Química de Biomoléculas                 | ha: 72 | pre: QMC5223
+QMC5342 | Química Ambiental para a Licenciatura   | ha: 72 | pre: QMC5222, QMC5330
+QMC5415 | Química de Superfície e Coloides        | ha: 36 | pre: QMC5424
+QMC5514 | Trabalho de Conclusão de Curso II (TCC) | ha: 72 | pre: QMC5513
+QMC5528 | Projeto em ensino de Química II         | ha: 108 | pre: QMC5527
+QMC5902 | Química e Sustentabilidade (EXT 72h-a)  | ha: 72
+OPT        | Optativas | ha: 72 | optativa
+
+[Optativas Profissionalizantes]
+QMC5128 | Análise Inorgânica                           | ha: 72
+QMC5135 | Química Computacional                        | ha: 72
+QMC5142 | Cristalografia                               | ha: 72
+QMC5143 | Introdução à Fotoquímica Molecular           | ha: 72
+QMC5144 | Introdução à Espectroscopia Molecular        | ha: 72
+QMC5149 | A Química na Indústria                       | ha: 72
+QMC5202 | Introdução a Síntese Orgânica                | ha: 72
+QMC5336 | Introução à Métodos Quimiométricos           | ha: 72
+QMC5341 | Química Analítica Forense                    | ha: 72
+QMC5353 | Preparo de Amostras                          | ha: 72
+QMC5421 | Química dos Nanomateriais e Nanotecnologia   | ha: 36
+QMC5422 | Físico-Química da Corrosão                   | ha: 36
+QMC5426 | Ferramentas Matemáticas para Químicos        | ha: 72
+QMC5428 | Princípios Teóricos da Espectroscopia        | ha: 72
+QMC5516 | História da Química                          | ha: 36
+QMC5534 | Química de Fragrâncias                       | ha: 72
+QMC5535 | Obtenção de Matérias Primas para Fragrâncias | ha: 72
+QMC5711 | Introdução à Química Verde                   | ha: 36
+QMC5826 | Atividades de Extensão (EXT 216 h-a)         | ha: 216
+
+[Equivalências]
+EED5187 = EED8007
+LSB7904 = LSB7244
+MTM3101 = MTM3110
+MTM3102 = MTM3120
+MTM3111 = MTM3121
+MTM5512 = MTM3121
+MTM7136 = MTM3110
+MTM7137 = MTM3120
+QMC5103 = QMC5129
+QMC5115 = QMC5517
+QMC5119 = QMC5518
+QMC5120 = QMC5520
+QMC5123 = QMC5139
+QMC5127 = QMC5146
+QMC5216 = QMC5213
+QMC5232 = QMC5230
+QMC5351 = QMC5337
+QMC5402 = QMC5413
+QMC5404 = QMC5424
+QMC5411 = QMC5419
+QMC5416 = QMC5419
+QMC5450 = QMC5420
+QMC5501 = QMC5521
+QMC5502 = QMC5524
+QMC5504 = QMC5523
+QMC5507 = QMC5525
+QMC5508 = QMC5527
+QMC5509 = QMC5528

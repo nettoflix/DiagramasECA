@@ -1,0 +1,156 @@
+# Serviço Social (curso 309), currículo 20132
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=309
+#   (texto em files/ufsc/fontes/309_20132.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 309
+# curriculo: 20132
+# habilitacao: Serviço Social
+# situacao: automatico
+# ch_obrigatoria_pdf: 3600
+# ch_obrigatoria_grade: 3312
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - 1 obrigatória(s) fora das fases (títulos: Atividades Complementares); ficaram na fase 10
+
+[Fase 1]
+DSS7101 | Serviço Social e Realidade Social I                    | ha: 72
+DSS7103 | Oficina Introdução à Vida Acadêmica                    | ha: 72
+DSS7107 | Introdução ao Conhecimento Científico e Serviço Social | ha: 72
+HST7105 | Formação Sócio-histórico do Brasil                     | ha: 72
+SPO7104 | Introdução à Teoria Sociológica                        | ha: 72
+
+[Fase 2]
+DSS7102 | Serviço social e Realidade Social II      | ha: 72 | pre: DSS7101
+DSS7104 | Oficina Serviço Social e Produção Textual | ha: 72
+PSI7150 | Psicologia Social                         | ha: 72
+SPO5236 | Ciência Política                          | ha: 72
+
+[Fase 3]
+ANT7100 | Antropologia Social                  | ha: 72
+DSS7110 | FHTM SSI                             | ha: 72 | pre: DSS7101
+DSS7113 | Serviço Social e Economia Política   | ha: 72
+DSS7114 | Classes Sociais e Movimentos Sociais | ha: 72
+DSS7120 | Serviço Social, Direito e Cidadania  | ha: 72
+
+[Fase 4]
+DSS7105 | Oficina Preparação ao Estágio | ha: 72 | pre: DSS7110
+DSS7111 | FHTM SSII                     | ha: 72 | pre: DSS7110
+DSS7115 | Método Crítico Dialético      | ha: 72 | pre: DSS7113
+DSS7121 | Política Social               | ha: 72 | pre: DSS7120
+FIL7100 | Introdução a Ética            | ha: 72
+
+[Fase 5]
+DSS7112 | FHTM SS III                                                      | ha: 72 | pre: DSS7111
+DSS7117 | Ética Profissional do Serviço Social                             | ha: 72 | pre: FIL7100
+DSS7118 | Instrumentalidade e Competências Profissionais em Serviço Social | ha: 72 | pre: DSS7111
+DSS7122 | Serviço Social e Previdência Social                              | ha: 72 | pre: DSS7121
+
+[Fase 6]
+DSS7106 | Oficina Análise Institucional e Serviço Social         | ha: 72 | pre: ANT7100, DSS7105, DSS7111, DSS7114, DSS7115, DSS7121, FIL7100, HST7105, PSI7150, SPO5236, SPO7104
+DSS7123 | Serviço social e Assistência Social                    | ha: 72 | pre: DSS7121
+DSS7125 | Pesquisa em Serviço social I                           | ha: 72
+# conjunto (CAGR): DSS7141
+DSS7131 | Supervisão Acadêmica de Estágio Obrigatório I          | ha: 72 | pre: ANT7100, DSS7112, DSS7114, DSS7115, DSS7117, DSS7118, DSS7122, FIL7100, HST7105, PSI7150, SPO5236, SPO7104
+# conjunto (CAGR): DSS7131
+DSS7141 | Estágio Supervisionado em Serviço Social Obrigatório I | ha: 216 | pre: ANT7100, DSS7112, DSS7114, DSS7115, DSS7117, DSS7118, DSS7122, FIL7100, HST7105, PSI7150, SPO5236, SPO7104
+
+[Fase 7]
+DSS7124 | Serviço Social e Saúde                         | ha: 72 | pre: DSS7121
+DSS7126 | Pesquisa em Serviço Social II                  | ha: 72 | pre: DSS7125
+DSS7127 | Gestão e Planejamento em serviço Social I      | ha: 72 | pre: DSS7121
+# conjunto (CAGR): DSS7142
+DSS7132 | Supervisão Acadêmica de Estágio Obrigatório II | ha: 72 | pre: DSS7131, DSS7141
+# conjunto (CAGR): DSS7132
+DSS7142 | Estágio Superv.em Serv. Social Obrigatório II  | ha: 216 | pre: DSS7131, DSS7141
+
+[Fase 8]
+DSS7128 | Gestão e Planejamento em serviço Social II               | ha: 72 | pre: DSS7127
+# conjunto (CAGR): DSS7143
+DSS7133 | Supervisão Acadêmica de Estágio Obrigatório III          | ha: 72 | pre: DSS7132, DSS7142
+# conjunto (CAGR): DSS7133
+DSS7143 | Estágio Supervisionado em serviço Social Obrigatório III | ha: 180 | pre: DSS7132, DSS7142
+DSS7151 | Trabalho de conclusão de Curso I                         | ha: 36 | pre: DSS7132, DSS7142
+
+[Fase 9]
+DSS7152 | Trabalho de Conclusão de Curso II                      | ha: 108 | pre: DSS7151
+DSS7153 | Serviço Social e Desafios Profissionais Contemporâneos | ha: 72 | pre: DSS7151 | preCH: 72
+
+[Fase 10]
+DSS7190 | Atividade Complementares | ha: 108
+
+[Optativas Profissionalizantes]
+ANT7003 | Relações Inter-étnicas Resolução. No. 19/ CEPE/ 93, de 22 de Abril de 1993 | ha: 72
+DSS5710 | Atividade Extraclasse: Monitoria                                           | ha: 72
+DSS5801 | Programa de Intercâmbio em Serviço Social I
+DSS7134 | Supervisão Acadêmica de Estágio não Obrigatório I                          | ha: 36
+DSS7135 | Supervisão Acadêmica de Estágio não Obrigatório II                         | ha: 36
+DSS7162 | Metodologia da Supervisão de Estágio em Serviço Social                     | ha: 72
+LSB7244 | Língua Brasileira de Sinais - Libras I (PCC 18h-a)                         | ha: 72
+DSS7144 | Estágio Curricular Não Obrigatório I                                       | ha: 225
+DSS7145 | Estágio Curricular Não Obrigatório II                                      | ha: 225
+DSS5802 | Programa de Intercâmbio em Serviço Social II
+DSS7160 | Assessoria em Serviço Social                                               | ha: 72
+DSS7161 | Lutas Sociais na América Latina                                            | ha: 72
+DSS7163 | Política Social e Família                                                  | ha: 72
+DSS7164 | Serviço Social e Educação                                                  | ha: 72
+DSS7165 | Serviço Social e Envelhecimento                                            | ha: 72
+DSS7166 | Serviço Social e Gênero                                                    | ha: 72
+DSS7167 | Serviço Social e os Direitos da Criança e do Adolescente                   | ha: 72
+DSS7168 | Serviço Social e Questão Agrária                                           | ha: 72
+DSS7169 | Serviço Social e Questão Urbana                                            | ha: 72
+DSS7170 | Serviço Social e Saúde Mental                                              | ha: 72
+DSS7171 | Serviço Social e Instituições Público- Privadas                            | ha: 72
+DSS7172 | Serviço Social em Meio Ambiente                                            | ha: 72
+DSS7173 | Serviço Social na Área Sócio Jurídica                                      | ha: 72
+DSS7174 | Violência, Criminalização da Probreza e Serviço Social                     | ha: 72
+DSS7180 | Tópicos Especiais em Movimentos Sociais                                    | ha: 72
+DSS7181 | Tópicos Especiais em Pesquisa Temas emergentes em política social          | ha: 72
+DSS7182 | Tópicos Especiais em Políticas Sociais                                     | ha: 72
+DSS7183 | Tópicos Especiais em Serviço Social                                        | ha: 72
+DSS7201 | Tópicos Especiais em Políticas Sociais I                                   | ha: 72
+DSS7202 | Tópicos Especiais em Políticas Sociais II                                  | ha: 72
+DSS7203 | Tópicos Especiais em Políticas Sociais III                                 | ha: 72
+DSS7301 | Tópicos Especiais em Serviço Social I                                      | ha: 72
+DSS7302 | Tópicos Especiais em Serviço II                                            | ha: 72
+DSS7303 | Tópicos Especiais em Serviço Social III                                    | ha: 72
+INE5116 | Introdução à Estatística                                                   | ha: 60
+LLV5603 | Produção Textual Acadêmica I                                               | ha: 60
+LSB7904 | Língua Brasileira de Sinais I (PCC 18horas- aula)                          | ha: 72
+SPO7105 | Teoria Sociológica Contemporânea                                           | ha: 72
+
+[Equivalências]
+ANT5315 = ANT7100
+CNM5124 = DSS7113
+CSO5236 = SPO5236
+DIR5973 = DSS7120
+DSS5101 = DSS7102
+DSS5110 = DSS7101
+DSS5123 = DSS7121
+DSS5125 = DSS7110
+DSS5126 = DSS7131
+DSS5127 = DSS7132
+DSS5130 = DSS7111
+DSS5135 = DSS7114
+DSS5144 = DSS7124
+DSS5145 = DSS7122
+DSS5146 = DSS7125
+DSS5148 = DSS7123
+DSS5165 = DSS7105
+DSS5167 = DSS7106
+DSS5168 = DSS7118
+DSS5169 = DSS7153
+DSS5321 = DSS7117
+DSS5332 = DSS7127
+DSS5333 = DSS7128
+DSS5605 = DSS7107
+DSS5632 = DSS7142
+DSS5800 = DSS7112
+FIL5195 = FIL7100
+FIL5600 = FIL7100
+HST5222 = HST7105
+PSI5122 = PSI7150
+SPO5150 = SPO7104

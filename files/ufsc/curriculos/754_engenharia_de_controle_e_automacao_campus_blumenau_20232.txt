@@ -1,0 +1,222 @@
+# Engenharia de Controle e Automação [campus Blumenau] (curso 754), currículo 20232
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=754
+#   (texto em files/ufsc/fontes/754_20232.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 754
+# curriculo: 20232
+# habilitacao: Engenharia de Controle e Automação
+# situacao: automatico
+# ch_obrigatoria_pdf: 4680
+# ch_obrigatoria_grade: 3708
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - CAC3505 e CAC3506 são equivalentes na mesma fase; ficou CAC3505 (CAC3506 vira equivalência)
+#   - CAC3501 e CAC8003 são equivalentes na mesma fase; ficou CAC3501 (CAC8003 vira equivalência)
+
+[Fase 1]
+CAC3100 | Introdução à Engenharia de Controle e Automação (EXT 36h-a) | ha: 72
+CAC3101 | Introdução à Informática para Automação                     | ha: 72
+CAC6002 | Desenho Técnico para Engenharia                             | ha: 72
+# conjunto (CAGR): MAT2201
+CEE6106 | Física I                                                    | ha: 72
+# conjunto (CAGR): MAT2201
+CEE6206 | Física Experimental I                                       | ha: 36
+MAT2101 | Pré-Cálculo                                                 | ha: 72
+MAT2111 | Geometria Analítica                                         | ha: 72
+# conjunto (CAGR): MAT2101
+MAT2201 | Cálculo 1                                                   | ha: 72
+
+[Fase 2]
+CAC3201 | Sistemas Digitais                                          | ha: 72
+CAC3202 | Algoritmos e Estruturas de Dados                           | ha: 72 | pre: CAC3101
+CEE6109 | Física II Fluídos. Oscilações. Ondas e Som. Termodinâmica. | ha: 72 | pre: CEE6106, MAT2201
+CEE6209 | Física Experimental II                                     | ha: 36 | pre: CEE6106, CEE6206
+MAT2211 | Álgebra Linear                                             | ha: 72 | pre: MAT2111
+MAT2301 | Cálculo 2                                                  | ha: 72 | pre: MAT2201
+
+[Fase 3]
+CAC3302 | Microprocessadores                           | ha: 72 | pre: CAC3201
+CAC6011 | Mecânica dos Sólidos                         | ha: 72 | pre: CEE6106, CEE6206, MAT2301
+CAC7008 | Ciência, Tecnologia e Sociedade (EXT 36h- a) | ha: 72
+CEE6110 | Física III                                   | ha: 72 | pre: CEE6109, MAT2301
+CEE6210 | Física Experimental III                      | ha: 36 | pre: CEE6109, CEE6209
+DET3301 | Química Tecnológica                          | ha: 72
+MAT2401 | Cálculo 3                                    | ha: 72 | pre: MAT2301
+
+[Fase 4]
+CAC3401 | Sinais e Sistemas Lineares | ha: 108 | pre: MAT2211, MAT2401
+CAC3402 | Circuitos Elétricos        | ha: 108 | pre: CEE6110, CEE6210, MAT2401
+CAC3403 | Sistemas de Automação      | ha: 90 | pre: CAC3302
+CAC6013 | Estatística                | ha: 72 | pre: MAT2111, MAT2401
+DET6014 | Fenômenos de Transporte    | ha: 72 | pre: CEE6109, CEE6209, MAT2301
+
+[Fase 5]
+CAC3501 | Modelagem e Simulação de Sistemas Dinâmicos | ha: 108 | pre: CAC3101, CAC3401, CAC3402
+CAC3502 | Eletricidade Industrial                     | ha: 72 | pre: CAC3402
+CAC3503 | Eletrônica Aplicada                         | ha: 108 | pre: CAC3402
+CAC3504 | Sistemas a Eventos Discretos                | ha: 90 | pre: CAC6013
+CAC3505 | Redes Industriais                           | ha: 72 | pre: CAC3403
+
+[Fase 6]
+CAC2505 | Metodologia Científica                                        | ha: 36
+# pre (CAGR): CAC3501 ou CAC8003
+CAC3602 | Sistemas de Controle                                          | ha: 108 | pre: CAC3501
+CAC3603 | Acionamentos Hidráulicos e Pneumáticos                        | ha: 72 | pre: CAC3403, DET6014
+CAC3604 | Acionamentos Elétricos                                        | ha: 72 | pre: CAC3502, CAC3503
+CAC7009 | Tecnologia, Inovação, Desenvolvimento e Sociedade (EXT 36h-a) | ha: 72
+DET1812 | Administração                                                 | ha: 36
+DET1814 | Economia                                                      | ha: 36
+
+[Fase 7]
+CAC3700 | Metrologia e Instrumentação         | ha: 90 | pre: CAC3503
+CAC3702 | Projeto Integrador (EXT 72h-a)      | ha: 72 | preCH: 2340
+CAC3704 | Introdução à Robótica Industrial    | ha: 72 | pre: CAC3202, CAC3401, CAC3403, CEE6106, CEE6206
+CAC3705 | Automação da Manufatura (EXT 18h-a) | ha: 72 | pre: CAC3603
+DET3706 | Gestão de Projetos                  | ha: 72
+
+[Fase 8]
+DET3800 | Gestão Ambiental | ha: 54
+
+[Fase 9]
+CAC3900 | Projeto Especializado (EXT 108h-a) | ha: 108 | pre: CAC3702 | preCH: 144
+DET1525 | Segurança do Trabalho              | ha: 36 | preCH: 720
+
+[Fase 10]
+CAC7210 | Projeto Fim de Curso - TCC Estágio curricular obrigatório. | ha: 72 | pre: CAC3900
+CAC7215 | Projeto Fim de Curso - Estágio Curricular Obrigatório      | ha: 324 | preCH: 3276
+
+[Optativas Profissionalizantes]
+CAC3013 | Mecanismos                                                                                                        | ha: 72
+CAC3014 | Eletrônica de Potência                                                                                            | ha: 108
+CAC3015 | Processamento Digital de Sinais                                                                                   | ha: 72
+CAC3040 | Visão Computacional em Robótica                                                                                   | ha: 72
+CAC3041 | Robótica Móvel                                                                                                    | ha: 72
+CAC3042 | Eletrônica Avançada                                                                                               | ha: 72
+CAC3048 | Tópicos Especiais em Mecatrônica I                                                                                | ha: 72
+CAC3051 | Filtros Analógicos                                                                                                | ha: 36
+CAC3052 | Eletrônica Avançada Ementa variável abordando conteúdo avançado na área de mecatrônica.                           | ha: 54
+CAC3055 | CAC3055 - Tópicos Especiais em Mecatrônica II Ementa variável abordando conteúdo avançado na área de mecatrônica. | ha: 36
+CAC3056 | Tópicos Especiais em Mecatrônica III                                                                              | ha: 54
+CAC3059 | Sistemas de comunicação móvel de nova geração                                                                     | ha: 72
+CAC3060 | Robótica Móvel: Planejamento e Navegação                                                                          | ha: 72
+CAC3061 | Robótica Móvel: Percepção, Localização e Mapeamento                                                               | ha: 72
+CAC3063 | Robótica Inteligente: Aplicações avançadas em Robótica                                                            | ha: 72
+CAC3064 | Instrumentação Biomédica                                                                                          | ha: 72
+CAC3023 | Programação Orientada a Objetos                                                                                   | ha: 72
+CAC3024 | Integração de Sistemas para Automação                                                                             | ha: 108
+CAC3033 | Introdução à Otimização                                                                                           | ha: 72
+CAC3044 | Tópicos Avançados em Redes de Telecomunicações                                                                    | ha: 72
+CAC3045 | Engenharia de Software                                                                                            | ha: 72
+CAC3046 | Sistemas Embarcados                                                                                               | ha: 72
+CAC3047 | Tópicos Especiais em Sistemas Computacionais I                                                                    | ha: 72
+CAC3050 | Sistemas Digitais II                                                                                              | ha: 72
+CAC3053 | Tópicos Especiais em Sistemas Computacionais II                                                                   | ha: 36
+CAC3054 | Tópicos Especiais em Sistemas Computacionais III                                                                  | ha: 54
+CAC8002 | Inteligência Artificial                                                                                           | ha: 72
+CAC8005 | Sistemas Computacionais para Controle e Automação                                                                 | ha: 72
+CAC3002 | Identificação e Controle Adaptativo de Sistemas                                                                   | ha: 72
+CAC3003 | Controle no Espaço de Estados                                                                                     | ha: 72
+CAC3004 | Introdução ao Controle Preditivo                                                                                  | ha: 36
+CAC3008 | Processos Industriais                                                                                             | ha: 72
+CAC3043 | Sistemas Não-Lineares                                                                                             | ha: 72
+CAC3049 | Tópicos Especiais em Controle de Processos I                                                                      | ha: 72
+CAC3057 | Tópicos Especiais em Controle de Processos II                                                                     | ha: 36
+CAC3058 | Tópicos Especiais em Controle de Processos III                                                                    | ha: 54
+CAC3062 | Modelagem e Controle de Sistemas Robóticos                                                                        | ha: 72
+CAC8004 | Controle de Conversores CC CC                                                                                     | ha: 72
+DET1803 | Planejamento e Controle da Produção                                                                               | ha: 54
+DET7000 | Engenharia da Qualidade                                                                                           | ha: 72
+CAC7010 | Teoria do Conhecimento para Engenharia                                                                            | ha: 72
+CAC7011 | Tecnologias para o Desenvolvimento Inclusivo (EXT 36h-a)                                                          | ha: 72
+CAC7012 | Sociedade, Tecnologia e História (EXT 36h- a)                                                                     | ha: 72
+CAC7995 | Introdução aos Sistemas de Controle                                                                               | ha: 36
+CEE6310 | Ótica                                                                                                             | ha: 36
+CEE7923 | Língua Brasileira de Sinais                                                                                       | ha: 72
+DET1813 | Microeconomia                                                                                                     | ha: 36
+MAT4741 | Métodos Numéricos                                                                                                 | ha: 72
+CAC3001 | Atividades Acadêmico-Científico-Culturais                                                                         | ha: 72
+CAC3005 | Atividades de Extensão (EXT 162h-a)                                                                               | ha: 162
+
+[Equivalências]
+BLU1812 = DET1812
+BLU1813 = DET1813
+BLU2505 = CAC2505
+BLU3002 = CAC3002
+BLU3003 = CAC3003
+BLU3004 = CAC3004
+BLU3008 = CAC3008
+BLU3013 = CAC3013
+BLU3014 = CAC3014
+BLU3015 = CAC3015
+BLU3023 = CAC3023
+BLU3024 = CAC3024
+BLU3033 = CAC3033
+BLU3040 = CAC3040
+BLU3041 = CAC3041
+BLU3043 = CAC3043
+BLU3044 = CAC3044
+BLU3045 = CAC3045
+BLU3046 = CAC3046
+BLU3047 = CAC3047
+BLU3048 = CAC3048
+BLU3049 = CAC3049
+BLU3100 = CAC3100
+BLU3101 = CAC3101
+BLU3201 = CAC3201
+BLU3202 = CAC3202
+BLU3301 = DET3301
+BLU3302 = CAC3302
+BLU3401 = CAC3401
+BLU3402 = CAC3402
+BLU3403 = CAC3403
+BLU3501 = CAC3501
+BLU3502 = CAC3502
+BLU3503 = CAC3503
+BLU3504 = CAC3504
+BLU3505 = CAC3505
+BLU3602 = CAC3602
+BLU3603 = CAC3603
+BLU3604 = CAC3604
+BLU3700 = CAC3700
+BLU3702 = CAC3702
+BLU3704 = CAC3704
+BLU3705 = CAC3705
+BLU3706 = DET3706
+BLU3800 = DET3800
+BLU3900 = CAC3900
+BLU6000 = CAC3101
+BLU6002 = CAC6002
+BLU6004 = MAT2301
+BLU6008 = MAT2401
+BLU6011 = CAC6011
+BLU6013 = CAC6013
+BLU6014 = DET6014
+BLU6106 = CEE6106
+BLU6109 = CEE6109
+BLU6110 = CEE6110
+BLU6206 = CEE6206
+BLU6209 = CEE6209
+BLU6210 = CEE6210
+BLU6905 = MAT2111
+BLU7000 = CAC7008
+BLU7001 = CAC7009
+BLU7003 = CAC7010
+BLU7004 = CAC7011
+BLU7005 = CAC7012
+BLU7006 = CAC2505
+BLU7025 = DET1525
+BLU7210 = CAC7210
+BLU7215 = CAC7215
+BLU7995 = CAC7995
+BLU8000 = DET1812
+BLU8001 = DET1813
+BLU8002 = CAC8002
+CAC3020 = CAC8005
+CAC3506 = CAC3505
+CAC6000 = CAC3101
+CAC8003 = CAC3501
+DET7025 = DET1525

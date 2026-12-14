@@ -1,0 +1,90 @@
+# Letras - Língua Portuguesa e Literaturas (curso 428), currículo 20071 — Bacharelado em Letras, habilitação em Língua Portuguesa e Literaturas de Língua Portuguesa
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=428
+#   (texto em files/ufsc/fontes/428_20071.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 428
+# curriculo: 20071
+# habilitacao: Bacharelado em Letras, habilitação em Língua Portuguesa e Literaturas de Língua Portuguesa
+# situacao: automatico
+# ch_obrigatoria_pdf: 3852
+# ch_obrigatoria_grade: 1602
+# blocos do PDF usados: Bacharelado em Letras, habilitação em Língua Portuguesa e Literaturas de Língua Portuguesa
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - LLV8036: pré-requisito LLV7401 não está na grade desta habilitação; ficou de fora
+
+[Fase 5]
+LLV8025 | Aquisição da Linguagem (PCC 8h-a)                                                        | ha: 72 | preCH: 1000
+LLV8026 | Psicolinguística (PCC 8h-a)                                                              | ha: 72 | preCH: 1000
+LLV8027 | Sociolinguística (PCC 8h-a)                                                              | ha: 72 | preCH: 1000
+LLV8028 | Dialetologia (PCC 8h-a)                                                                  | ha: 72 | preCH: 1000
+# pre (CAGR): LLV7401 ou LLV8005
+LLV8029 | Teoria Literária V                                                                       | ha: 54
+# pre (CAGR): (LLV7201 e LLV7301 e LLV7401) ou (LLV8003 e LLV8004 e LLV8005) ou (LLV7201 e LLV7301 e LLV8005) ou (LLV7301 e LLV7401 e LLV8003) ou (LLV7301 e LLV8003 e LLV8005) ou (LLV7401 e LLV8003 e LLV8004)
+LLV8030 | Estudos Literários II: Literatura, Política- Ideologia (PCC 5h-a)                        | ha: 54
+# pre (CAGR): (LLV7201 e LLV7301 e LLV7401) ou (LLV8003 e LLV8004 e LLV8005) ou (LLV7201 e LLV7301 e LLV8005) ou (LLV7301 e LLV7401 e LLV8003) ou (LLV7301 e LLV8003 e LLV8005) ou (LLV7401 e LLV8003 e LLV8004)
+LLV8031 | Estudos Literários II: Gênero/Identidade/EtniasRepresentação (PCC5h-a)                   | ha: 54
+LLV8032 | Estudos Literários II: Literatura, Imaginário e Construções de Nacionalidade (PCC 5h- a) | ha: 54
+
+[Fase 6]
+LLV8034 | História da Língua (PCC 8h-a)                                                            | ha: 72 | preCH: 1000
+LLV8035 | Política Linguística (PCC 8h-a)                                                          | ha: 72 | preCH: 1000
+# pre (CAGR): LLV7401
+LLV8036 | Estudos de Teoria Literária I: Vertentes Críticas no Século XX                           | ha: 54
+LLV8037 | Estudos Literários III - Literatura Latina: Gêneros Diversos                             | ha: 54
+# pre (CAGR): (LLV7201 e LLV7301 e LLV7401) ou (LLV8003 e LLV8004 e LLV8005) ou (LLV7201 e LLV7301 e LLV8005) ou (LLV7301 e LLV7401 e LLV8003) ou (LLV7301 e LLV8003 e LLV8005) ou (LLV7201 e LLV8003 e LLV8004)
+LLV8038 | Estudos Literários III: A Metalinguagem na Literatura de Expressão Portuguesa (PCC 6h-a) | ha: 54
+# pre (CAGR): (LLV7201 e LLV7301 e LLV7401) ou (LLV8003 e LLV8004 e LLV8005) ou (LLV7201 e LLV7301 e LLV8005) ou (LLV7301 e LLV7401 e LLV8003) ou (LLV7301 e LLV8003 e LLV8005)
+LLV8039 | Estudos Literários III: Memória- Subjetividade (PCC 5h-a)                                | ha: 54
+
+[Fase 7]
+LLV8040 | Análise do Discurso (PCC 8h-a)                                    | ha: 72 | preCH: 1000
+LLV8041 | Pragmática (PCC 8h-a)                                             | ha: 72 | preCH: 1000
+LLV8042 | Modelos de Análise Linguística                                    | ha: 72 | preCH: 1000
+LLV8043 | Filosofia da Linguística                                          | ha: 72 | preCH: 1000
+# pre (CAGR): LLV7401 ou LLV8005
+LLV8044 | Estudos de Teoria Literária II: Vertentes Críticas Contemporâneas | ha: 54
+LLV8045 | Estudos Literários IV - Literatura Latina: Textos Fundacionais    | ha: 54
+LLV8046 | Estudos Literários IV: Literaturas de                             | ha: 54
+LLV8047 | Orientação do Trabalho de Conclusão de Curso I (PCC 144h-a)       | ha: 144 | preCH: 1700
+
+[Fase 8]
+LLV8048 | Orientação do Trabalho de Conclusão de Curso II (PCC 144h-a) | ha: 144 | pre: LLV8047
+OPT        | Optativas | ha: 198 | optativa
+
+[Optativas Profissionalizantes]
+LSB7244 | Língua Brasileira de Sinais - Libras I (PCC 18h-a) | ha: 72
+
+[Equivalências]
+LLE7881 = LSB7244
+LLV5105 = LLV8040
+LLV5106 = LLV8027
+LLV5650 = LLV8035
+LLV5935 = LLV8029
+LLV5951 = LLV8047
+LLV5952 = LLV8048
+LLV7010 = LLV8025
+LLV7011 = LLV8026
+LLV7012 = LLV8027
+LLV7016 = LLV8035
+LLV7017 = LLV8040
+LLV7018 = LLV8041
+LLV7019 = LLV8042
+LLV7020 = LLV8043
+LLV7405 = LLV8029
+LLV7406 = LLV8036
+LLV7407 = LLV8044
+LLV7504 = LLV8030
+LLV7505 = LLV8031
+LLV7507 = LLV8037
+LLV7508 = LLV8038
+LLV7509 = LLV8039
+LLV7510 = LLV8045
+LLV7511 = LLV8046
+LLV7901 = LLV8047
+LLV7902 = LLV8048
+LSB7904 = LSB7244

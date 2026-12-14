@@ -1,0 +1,75 @@
+# Letras - Português e Espanhol (curso 410), currículo 19981
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=410
+#   (texto em files/ufsc/fontes/410_19981.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 410
+# curriculo: 19981
+# habilitacao: Licenciatura em Letras, habilitação em Língua Portuguesa e Literaturas de Língua Portuguesa e em Língua
+# situacao: automatico
+# ch_obrigatoria_pdf: 3654
+# ch_obrigatoria_grade: 1086
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+
+[Fase 1]
+LLE5361 | Língua Espanhola I                                                                  | ha: 120
+LLE5371 | Pratica de Tradução I                                                               | ha: 36
+LLV5101 | Introdução aos Estudos Gramaticais História de Roma. Panorama da literatura latina. | ha: 60
+LLV5801 | Língua e Cultura Latina I                                                           | ha: 30
+LLV5931 | Teoria da Literatura I                                                              | ha: 60
+
+[Fase 2]
+LLE5362 | Língua Espanhola II                           | ha: 120 | pre: LLE5361
+LLE5372 | Pratica de Tradução II                        | ha: 30 | pre: LLE5371
+LLV5102 | Semântica                                     | ha: 60 | pre: LLV5101
+LLV5240 | Introdução ao Estudo da Literatura Brasileira | ha: 60
+LLV5802 | Língua e Cultura Latina II                    | ha: 30 | pre: LLV5801
+
+[Fase 3]
+LLE5363 | Língua Espanhola III                          | ha: 120 | pre: LLE5362
+LLE5381 | Literatura Hispânica I                        | ha: 60
+LLV5260 | Introdução ao Estudo da Literatura Portuguesa | ha: 60
+
+[Fase 4]
+LLE5331 | Explicação e Análise de Textos Literários I                       | ha: 30
+LLE5341 | Pratica de Versão I Estudo sistemático da morfologia do Espanhol. | ha: 30
+LLE5364 | Língua Espanhola IV                                               | ha: 60 | pre: LLE5363
+LLE5382 | Literatura Hispânica II                                           | ha: 60
+LLE5392 | Pratica de Composição Oral I                                      | ha: 30
+LLE5393 | Pratica de Composição Escrita I                                   | ha: 30
+OPT        | Optativas | ha: 306 | optativa
+
+[Optativas Profissionalizantes]
+LLE5300 | Literatura Gauchesca                                                                 | ha: 60
+LLE5301 | Literatura do Rio da Prata                                                           | ha: 60
+LLE5302 | Teoria do Texto Poético                                                              | ha: 60
+LLE5303 | Teoria da Narrativa                                                                  | ha: 60
+LLE5304 | Teoria e Prat. de Elab.de Mat.                                                       | ha: 30
+LLE5307 | História da Língua Espanhola                                                         | ha: 30
+LLE5308 | Analise de Traduções Literárias                                                      | ha: 30
+LLE5332 | Explicação e Análise de Textos Literários II                                         | ha: 30
+LLE5333 | Explicação e Análise de Textos Literários III                                        | ha: 30
+LLE5368 | Língua Espanhola VIII                                                                | ha: 60
+LLE5373 | Pratica de Tradução Avançada Curso monográfico sobre um tópico de Cultura Espanhola. | ha: 30
+LLE5378 | Tópico Especial em Cultura Espanhola                                                 | ha: 30
+LLE5379 | Tópico Especial em Cultura Hispano- americana                                        | ha: 30
+LLE5388 | Tópico Especial em Literatura Hispânica I                                            | ha: 30
+LLE5389 | Tópico Especial em Literatura Hispano- americana                                     | ha: 60
+LLE5396 | Conversação I                                                                        | ha: 30
+LLE5397 | Conversação II                                                                       | ha: 30
+LLE5398 | Conversação III Criação e desenvolvimento de narrativas curtas: O Conto.             | ha: 30
+LLV5357 | Experiências de Criação Literárias II - O Conto                                      | ha: 45
+
+[Equivalências]
+LLE5311 = LLE5361
+LLE5312 = LLE5362
+LLE5313 = LLE5363
+LLE5314 = LLE5364
+LLE5352 = LLE5382
+LLV5241 = LLV5240
+LLV5256 = LLV5102
+LLV5851 = LLV5802
+LLV5852 = LLV5802
+LLV5853 = LLV5802

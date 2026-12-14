@@ -1,0 +1,138 @@
+# Tecnologias da Informação e Comunicação [campus Araranguá] (curso 651), currículo 20111
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=651
+#   (texto em files/ufsc/fontes/651_20111.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 651
+# curriculo: 20111
+# habilitacao: Tecnologias da Informação e Comunicação
+# situacao: automatico
+# ch_obrigatoria_pdf: 2880
+# ch_obrigatoria_grade: 2520
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - 1 obrigatória(s) fora das fases (títulos: estabelecidas pelo Colegiado); ficaram na fase 7
+
+[Fase 1]
+ARA7120 | Introdução à Computação                        | ha: 72
+ARA7121 | Fundamentos Matemáticos para Computação        | ha: 72
+ARA7122 | Elaboração de Trabalhos Acadêmicos             | ha: 36
+ARA7140 | Programação em Computadores I                  | ha: 72
+ARA7201 | Inovação e Criatividade na Era do Conhecimento | ha: 72
+ARA7202 | Introdução a Economia                          | ha: 72
+
+[Fase 2]
+ARA7123 | Organização e Arquitetura de Computadores I | ha: 72 | pre: ARA7120
+ARA7141 | Programação em Computadores II              | ha: 72 | pre: ARA7140
+ARA7203 | Informática na Educação I                   | ha: 72
+ARA7204 | Introdução à Administração                  | ha: 72
+ARA7205 | Princípios de Marketing                     | ha: 36
+ARA7206 | Sistemas Multimídia I                       | ha: 72
+
+[Fase 3]
+ARA7124 | Engenharia de Software I              | ha: 72 | pre: ARA7141
+ARA7125 | Estruturas de Dados I                 | ha: 72 | pre: ARA7141
+ARA7126 | Redes de Computadores I               | ha: 72 | pre: ARA7121
+ARA7127 | Programação Orientada a Objetos       | ha: 72 | pre: ARA7141
+ARA7207 | Educação a Distância I                | ha: 72 | pre: ARA7203
+ARA7208 | Princípios e Ferramentas da Qualidade | ha: 72
+
+[Fase 4]
+ARA7128 | Redes de Computadores II  | ha: 72 | pre: ARA7126
+ARA7129 | Banco de Dados I          | ha: 72 | pre: ARA7125
+ARA7130 | Engenharia de Software II | ha: 72 | pre: ARA7124
+ARA7131 | Sistemas Operacionais     | ha: 72 | pre: ARA7123, ARA7125
+ARA7209 | Sistemas Multimídia II    | ha: 72 | pre: ARA7206
+ARA7210 | Gestão de Projetos        | ha: 72
+
+[Fase 5]
+ARA7132 | Computação Distribuída             | ha: 72 | pre: ARA7128, ARA7131
+ARA7133 | Inteligência Artificial            | ha: 72 | pre: ARA7121, ARA7125
+ARA7134 | Banco de Dados II                  | ha: 72 | pre: ARA7129
+ARA7211 | Ambientes Virtuais de Aprendizagem | ha: 72 | pre: ARA7207
+ARA7212 | Empreendedorismo                   | ha: 72
+ARA7213 | Interface Humano - Computador      | ha: 72 | pre: ARA7124
+ARA7214 | Estágio Obrigatório I              | ha: 108
+
+[Fase 6]
+ARA7215 | Estágio Obrigatório II         | ha: 108
+ARA7230 | Trabalho de Conclusão de Curso | ha: 72 | pre: ARA7122, ARA7210 | preCH: 1692
+
+[Fase 7]
+ARA7006 | Atividades Complementares: TIC | ha: 144
+
+[Optativas Profissionalizantes]
+ARA7034 | Relações Interétnicas                                        | ha: 54
+LSB7904 | Língua Brasileira de Sinais I (PCC 18horas- aula)            | ha: 72
+ARA7216 | Desenvolvimento de Sistemas para WEB                         | ha: 72
+ARA7217 | Segurança da Informação e de Sistemas                        | ha: 72
+ARA7218 | Web Semântica                                                | ha: 72
+ARA7219 | Tópicos Especiais em Tecnologias Digitais                    | ha: 72
+ARA7231 | Tópicos Especiais em Tecnologias Digitais II                 | ha: 72
+ARA7232 | Tecnologias de Informação e Comunicação e suas Evoluções     | ha: 72
+ARA7233 | Tópicos Especiais em Tecnologias Digitais IV                 | ha: 72
+ARA7234 | Tópicos Especiais em Tecnologias Digitais V                  | ha: 72
+ARA7224 | Gestão do Conhecimento                                       | ha: 72
+ARA7225 | Introdução ao Direito Digital                                | ha: 72
+ARA7226 | Plano de Negócios                                            | ha: 72
+ARA7227 | Gestão de Pessoas em Negócios Digitais                       | ha: 72
+ARA7235 | Sistema de Financiamento para Ciência, Tecnologia e Inovação | ha: 72
+ARA7236 | Gestão de Tecnologia                                         | ha: 72
+ARA7237 | Tópicos Especiais em Negócios Digitais IV                    | ha: 72
+ARA7238 | Tópicos Especiais em Negócios Digitais V                     | ha: 72
+ARA7220 | Educação à Distância II                                      | ha: 72
+ARA7221 | Informática na Educação II                                   | ha: 72
+ARA7222 | Redes Sociais e Virtuais                                     | ha: 72
+ARA7223 | Tópicos Especiais em Educação e Cultura Digital              | ha: 72
+ARA7239 | Tópicos Especiais em Educação e Cultura Digital II           | ha: 72
+ARA7240 | Tópicos Especiais em Educação e Cultura Digital III          | ha: 72
+ARA7241 | Tópicos Especiais em Educação e Cultura Digital IV           | ha: 72
+ARA7242 | Tópicos Especiais em Educação e Cultura Digital V            | ha: 72
+ARA7001 | Programa de Intercâmbio I
+ARA7002 | Programa de Intercâmbio II
+ARA7007 | Programa de Intercâmbio III
+
+[Equivalências]
+ARA7532 = ARA7127
+TIC7101 = ARA7123
+TIC7102 = ARA7206
+TIC7113 = ARA7140
+TIC7124 = ARA7201
+TIC7201 = ARA7126
+TIC7202 = ARA7125
+TIC7203 = ARA7129
+TIC7214 = ARA7141
+TIC7225 = ARA7204
+TIC7226 = ARA7202
+TIC7237 = ARA7122
+TIC7301 = ARA7131
+TIC7302 = ARA7209
+TIC7313 = ARA7124
+TIC7314 = ARA7127
+TIC7325 = ARA7205
+TIC7326 = ARA7212
+TIC7337 = ARA7207
+TIC7401 = ARA7132
+TIC7412 = ARA7130
+TIC7413 = ARA7134
+TIC7424 = ARA7208
+TIC7435 = ARA7211
+TIC7436 = ARA7222
+TIC7501 = ARA7213
+TIC7512 = ARA7216
+TIC7513 = ARA7128
+TIC7524 = ARA7224
+TIC7525 = ARA7225
+TIC7537 = ARA7203
+TIC7558 = ARA7214
+TIC7612 = ARA7217
+TIC7613 = ARA7219
+TIC7624 = ARA7210
+TIC7625 = ARA7227
+TIC7636 = ARA7222
+TIC7637 = ARA7221
+TIC7638 = ARA7223
+TIC7659 = ARA7215

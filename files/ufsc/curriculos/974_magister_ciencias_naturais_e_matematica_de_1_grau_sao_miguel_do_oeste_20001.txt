@@ -1,0 +1,76 @@
+# Magister - Ciências Naturais e Matemática de 1º Grau [são Miguel do Oeste] (curso 974), currículo 20001
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=974
+#   (texto em files/ufsc/fontes/974_20001.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 974
+# curriculo: 20001
+# habilitacao: Licenciatura Plena em Ciências Naturais e Matemática de Primeiro Grau
+# situacao: automatico
+# ch_obrigatoria_pdf: 2880
+# ch_obrigatoria_grade: 2880
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+
+[Fase 1]
+CEM5101 | Portugues Redacao I              | ha: 45
+CEM5200 | Fisica para Ensino de Ciencias I | ha: 60
+CEM5301 | Matematica Elementar I           | ha: 90
+CEM5305 | Fundamentos da Matematica        | ha: 60
+CEM5401 | Quimica Geral                    | ha: 75
+CEM5601 | Introducao a Filosofia Educacao  | ha: 45
+CEM5700 | Elementos de Geologia            | ha: 45
+CEM5805 | Ecologia                         | ha: 45
+
+[Fase 2]
+CEM5102 | Portugues- Redacao II               | ha: 45
+CEM5202 | Fisica p/o Ensino de Ciencias II    | ha: 60
+CEM5302 | Matematica Elementar II             | ha: 90
+CEM5311 | Topicos de Algebra                  | ha: 60
+CEM5405 | Quimica Geral e Inorganica          | ha: 60
+CEM5605 | Psicologia Geral                    | ha: 45
+CEM5801 | Zoologia para o Ensino de Ciencia I | ha: 60
+CEM5811 | Botanica I                          | ha: 60
+
+[Fase 3]
+CEM5303 | Matematica Elementar III           | ha: 90
+CEM5315 | Geometria Analitica                | ha: 60
+CEM5410 | Quimica Organica Basica            | ha: 60
+CEM5506 | Didática                           | ha: 60
+CEM5607 | Psicologia da Educacao             | ha: 75
+CEM5802 | Zoologia para o Ensino Ciencias II | ha: 75
+CEM5812 | Botanica II                        | ha: 75
+
+[Fase 4]
+CEM5203 | Fisica p/ O Ensino Ciencias III  | ha: 75
+CEM5312 | Algebra Linear                   | ha: 60
+CEM5501 | Instr I p/ Ensino de Cienc e Mat | ha: 60
+CEM5510 | Teoria da Educacao               | ha: 45
+CEM5515 | Metod Ensino de Cienc e Mat 1.gr | ha: 60
+CEM5806 | Ecologia II                      | ha: 45
+CEM5821 | Genetica e Evolucao I            | ha: 45
+CEM5901 | Projetos e Seminarios I          | ha: 60
+
+[Fase 5]
+CEM5320 | Matematica Estatistica           | ha: 60
+CEM5325 | Calculos Diferencial e Integral  | ha: 90
+CEM5502 | Instr II p/ensino Ciencias e Mat | ha: 60
+CEM5521 | Prat. Ensino-ciencias e Mat.1.gr | ha: 90
+CEM5602 | Filosofia da Ciencia             | ha: 45
+CEM5621 | Topicos Modernos Ciencias e Tecn | ha: 45
+CEM5822 | Genetica e Evolucao II           | ha: 45
+CEM5902 | Projetos e Seminarios II         | ha: 60
+
+[Fase 6]
+CEM5304 | Matematica Elementar IV          | ha: 90
+CEM5321 | Informatica na Educacao          | ha: 60
+CEM5503 | Instr III p/ Ensino Cienc. e Mat | ha: 60
+CEM5520 | Estrutura e Func. Ensino de 1.gr | ha: 45
+CEM5522 | Pratica de Ensino II-cienc e Mat | ha: 90
+CEM5610 | Sociologia da Educacao           | ha: 45
+CEM5905 | Laboratorios Integrado e Eventos | ha: 30
+CEM5910 | Monografia                       | ha: 30
+
+[Fase 8]
+CEM5620 | Evolucao e Hist.da Ciencia e Tec | ha: 45

@@ -1,0 +1,175 @@
+# Zootecnia (curso 502), currículo 20241
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=502
+#   (texto em files/ufsc/fontes/502_20241.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 502
+# curriculo: 20241
+# habilitacao: Bacharelado em Zootecnia
+# situacao: automatico
+# ch_obrigatoria_pdf: 4338
+# ch_obrigatoria_grade: 3942
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - 3 obrigatória(s) fora das fases (títulos: em disciplinas obrig. ministradas ao curso de Zootecnia e 180h-a em ações de extensão.); ficaram na fase 11
+
+[Fase 1]
+ENR7501 | Fundamentos em Ciência do Solo                | ha: 72
+MTM3180 | Pré-Cálculo                                   | ha: 72
+QMC5301 | Química Geral e Analítica                     | ha: 72
+ZOT7803 | Introdução à Zootecnia e Práticas Zootécnicas | ha: 72
+ZOT7910 | Anatomia Animal                               | ha: 36
+
+[Fase 2]
+ENR7306 | Topografia Básica                               | ha: 54
+EXR7601 | Introdução ao Desenvolvimento Rural Sustentável | ha: 36
+FSC7118 | Física para Ciências Agrárias                   | ha: 72
+ZOT7100 | Morfofisiologia na Zootecnia                    | ha: 54 | pre: ZOT7803
+ZOT7501 | Forragicultura I (EXT 18h-a)                    | ha: 72
+
+[Fase 3]
+ENR7506 | Fertilidade do Solo                              | ha: 36 | pre: ENR7501
+ZOT7101 | Etologia Aplicada à Zootecnia                    | ha: 36
+ZOT7502 | Análise e Avaliação dos Alimentos (EXT 36h-a)    | ha: 54 | pre: QMC5301
+ZOT7700 | Bioquímica para a Produção Animal                | ha: 72 | pre: QMC5301
+ZOT7701 | Princípios de Ciências Exatas na Produção Animal | ha: 36 | pre: MTM3180
+ZOT7904 | Genética Aplicada a Zootecnia                    | ha: 54 | pre: ZOT7100
+ZOT7911 | Fisiologia Animal                                | ha: 36 | pre: ZOT7100
+
+[Fase 4]
+EXR7605 | Sócioeconomia Rural                        | ha: 36
+ZOT7200 | Microbiologia e Imunologia Aplicada        | ha: 72 | pre: ZOT7700
+ZOT7300 | Estatística Básica                         | ha: 54 | pre: ZOT7701
+ZOT7400 | Nutrição de Monogástricos                  | ha: 54 | pre: ZOT7502, ZOT7700, ZOT7911
+ZOT7500 | Nutrição de Poligástricos                  | ha: 54 | pre: ZOT7502, ZOT7700, ZOT7911
+ZOT7921 | Anatomia e Fisiologia da Reprodução Animal | ha: 72 | pre: ZOT7911
+
+[Fase 5]
+ENR7404 | Bioclimatologia                                  | ha: 36 | pre: FSC7118
+FIT7505 | Tecnologia e Produção de Sementes                | ha: 54 | pre: ZOT7501
+ZOT7105 | Exterior e Julgamento de Animais Zootécnicos     | ha: 54 | pre: ZOT7904
+ZOT7106 | Ciência da Carne                                 | ha: 36 | pre: ZOT7100, ZOT7200
+ZOT7202 | Parasitologia Aplicada a Zootecnia Não se aplica | ha: 54 | pre: ZOT7200
+ZOT7600 | Estágio Intermediário                            | ha: 108 | preCH: 900
+ZOT7706 | Rações para Monogástricos                        | ha: 36 | pre: MTM3180, ZOT7400
+ZOT7707 | Rações para Poligástricos                        | ha: 36 | pre: MTM3180, ZOT7500
+ZOT7905 | Bioestatística                                   | ha: 36 | pre: MTM3180, ZOT7300
+
+[Fase 6]
+ENR7312 | Mecanização para a Zootecnia                 | ha: 72 | pre: FSC7118
+ENR7315 | Princípios de Edificações Rurais             | ha: 54 | pre: ENR7306, ENR7404, ZOT7202
+ENR7507 | Manejo do Solo                               | ha: 36 | pre: ENR7506
+FIT7400 | Ecologia Agrícola                            | ha: 54
+ZOT7203 | Higiene e Profilaxia na Zootecnia            | ha: 54 | pre: ZOT7202
+ZOT7405 | Ambiência em Zootecnia                       | ha: 54 | pre: ENR7404, ZOT7105
+ZOT7505 | Biotécnicas de Reprodução Animal (EXT 18h-a) | ha: 54 | pre: ZOT7921
+ZOT7708 | Forragicultura II                            | ha: 54 | pre: ENR7506, ZOT7501
+ZOT7912 | Princípios de Melhoramento Animal            | ha: 54 | pre: ZOT7105, ZOT7905
+
+[Fase 7]
+AQI7803 | Introdução à Aquicultura                            | ha: 36
+CAL5134 | Tecnologia de Produtos de Origem Animal (EXT 18h-a) | ha: 54 | pre: ZOT7203, ZOT7700
+# pre (CAGR): (ENR7315 e ZOT7405) ou ZOT7405
+ENR7310 | Instalações para Animais                            | ha: 54 | pre: ZOT7405
+ZOT7109 | Ética e Bem Estar Animal                            | ha: 36 | pre: ZOT7101
+ZOT7504 | Manejo Sustentável de Pastagens                     | ha: 54 | pre: ENR7507, ZOT7708
+ZOT7506 | Cunicultura e Cunichilicultura (EXT 18h-a)          | ha: 36 | pre: ZOT7100, ZOT7405, ZOT7706
+ZOT7507 | Melhoramento de Espécie Zootécnicas (EXT 18h-a)     | ha: 54 | pre: ZOT7912
+ZOT7804 | Apicultura                                          | ha: 54 | pre: ZOT7405, ZOT7708
+
+[Fase 8]
+AQI7811 | Piscicultura                       | ha: 36 | pre: AQI7803
+EXR5501 | Extensão Rural (EXT 36h-a)         | ha: 54 | pre: EXR7605
+ZOT7001 | Projeto de Conclusão de Curso      | ha: 36 | preCH: 2520
+ZOT7107 | Avaliação e Tipificação de Carcaça | ha: 36 | pre: ZOT7105, ZOT7106
+ZOT7508 | Avicultura (EXT 18h-a)             | ha: 72 | pre: ZOT7507, ZOT7706
+ZOT7509 | Suinocultura (EXT 18h-a)           | ha: 72 | pre: ZOT7507, ZOT7706
+ZOT7510 | Equinocultura (EXT 18h-a)          | ha: 54 | pre: ZOT7507, ZOT7706
+
+[Fase 9]
+EXR5502 | Administração Rural (EXT 18h-a)                         | ha: 54 | pre: EXR5501
+EXR7606 | Extensão Rural                                          | ha: 54 | pre: ZOT7001 | preCH: 2520
+EXR7609 | Desenvolvimento Territorial e Planejamento Agropecuário | ha: 72 | pre: EXR7601
+ZOT7006 | Trabalho de Conclusão de Curso (72 horas- aula)         | ha: 72
+ZOT7511 | Bovinocultura de Leite (EXT 18h-a)                      | ha: 54 | pre: ZOT7101, ZOT7405, ZOT7504, ZOT7505, ZOT7507, ZOT7707
+ZOT7512 | Ovinocultura e Caprinocultura (EXT 18h-a)               | ha: 54 | pre: ZOT7101, ZOT7405, ZOT7504, ZOT7505, ZOT7507, ZOT7707 | preCH: 2520
+ZOT7815 | Bufalinocultura                                         | ha: 36 | pre: ZOT7101, ZOT7405, ZOT7504, ZOT7505, ZOT7507, ZOT7707
+ZOT7816 | Bovinocultura de Corte                                  | ha: 54 | pre: ZOT7101, ZOT7405, ZOT7504, ZOT7505, ZOT7507, ZOT7707
+
+[Fase 10]
+ZOT7002 | Estágio Supervisionado | ha: 360
+
+[Fase 11]
+ZOT7516 | Ações de Extensão I - Projetos Ações de Extensão II - Eventos | ha: 36
+ZOT7517 | Ações de Extensão II - Eventos Ações de Extensão III - Cursos | ha: 72
+ZOT7518 | Ações de Extensão III - Cursos                                | ha: 72
+
+[Optativas Profissionalizantes]
+ZOT7003 | Atividades Complementares - Ensino                                                              | ha: 30
+ZOT7004 | Atividades Complementares - Pesquisa                                                            | ha: 30
+ZOT7005 | Atividades Complementares - Extensão                                                            | ha: 30
+AQI7807 | Ranicultura                                                                                     | ha: 36
+AQI7812 | Carcinocultura                                                                                  | ha: 36
+EXR5152 | Agronegócios: Mercado Internacional Global                                                      | ha: 54
+EXR7402 | Legislação Agrária, Gestão e Planejamento Ambiental                                             | ha: 36
+EXR7403 | Turismo Agropecuário                                                                            | ha: 36
+EXR7602 | Introdução as Ciências Humanas e Sociais                                                        | ha: 36
+EXR7607 | Cadeia Produtiva e Associativismo                                                               | ha: 36
+EXR7610 | Gestão e Empreendedorismo Agropecuário                                                          | ha: 36
+EXR7611 | Sistemas Alimentares Sustentáveis e Associativismo                                              | ha: 54
+INE7302 | Introdução à Computação                                                                         | ha: 36
+LSB7244 | Língua Brasileira de Sinais - Libras I (PCC 18h-a)                                              | ha: 72
+ZOT0001 | Meliponicultura                                                                                 | ha: 54
+ZOT5002 | Sistemas de Criação Animal Agroecológicos                                                       | ha: 54
+ZOT5145 | Pastoreio Racional Voisin (PRV)                                                                 | ha: 54
+ZOT7007 | Programa de Intercâmbio I
+ZOT7008 | Programa de Intercâmbio II
+ZOT7009 | Programa de Intercâmbio III
+ZOT7119 | Forragens Conservadas                                                                           | ha: 54
+ZOT7204 | Plantas Tóxicas para Animais                                                                    | ha: 36
+ZOT7205 | Fitoterapias na Produção Animal Sustentável                                                     | ha: 36
+ZOT7307 | Informática na Zootecnia                                                                        | ha: 36
+ZOT7311 | Computação na Produção Animal                                                                   | ha: 36
+ZOT7603 | Introdução a Metodologia Científica                                                             | ha: 36
+ZOT7709 | Alimentos Alternativos e Aditivos na Alimentação Animal                                         | ha: 36
+ZOT7710 | Nutrição e Alimentação de Cães e Gatos                                                          | ha: 36
+ZOT7807 | Animais Silvestres e Exóticos                                                                   | ha: 36
+ZOT7814 | Outras Aves de Importância Zootécnica                                                           | ha: 54
+ZOT7819 | Tópicos Especiais em Bovinocultura de Corte                                                     | ha: 36
+ZOT7820 | Tópicos Especiais em Bovinocultura de Leite Estudo de um tema atual de interesse na avicultura. | ha: 36
+ZOT7821 | Tópicos Especiais em Avicultura Estudo de um tema atual de interesse na suinocultura.           | ha: 36
+ZOT7822 | Tópicos Especiais em Suinocultura                                                               | ha: 36
+ZOT7907 | Biotecnologias em Produção Animal                                                               | ha: 36
+ZOT7909 | Simulação de dados em Melhoramento Animal                                                       | ha: 36
+INE5201 | Introdução à Ciência da Computação                                                              | ha: 54
+
+[Equivalências]
+AQI5600 = AQI7803
+AQI5700 = AQI7811
+AQI5801 = AQI7812
+BQA5121 = ZOT7700
+CAL7710 = CAL5134
+EXR5905 = EXR5501
+EXR7608 = EXR5502
+FIT7401 = FIT7400
+FSC5061 = FSC7118
+FSC5064 = FSC7118
+FSC5071 = FSC7118
+FSC7303 = FSC7118
+MTM3100 = MTM3180
+MTM7301 = MTM3180
+ZOT7201 = ZOT7200
+ZOT7503 = ZOT7501
+ZOT7702 = ZOT7700
+ZOT7703 = ZOT7502
+ZOT7805 = ZOT7506
+ZOT7808 = ZOT7508
+ZOT7809 = ZOT7509
+ZOT7810 = ZOT7510
+ZOT7817 = ZOT7511
+ZOT7823 = ZOT7506
+ZOT7908 = ZOT7507
+ZOT7923 = ZOT7505

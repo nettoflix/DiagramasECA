@@ -1,0 +1,128 @@
+# Museologia (curso 338), currículo 20161
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=338
+#   (texto em files/ufsc/fontes/338_20161.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 338
+# curriculo: 20161
+# habilitacao: Bacharelado em Museologia
+# situacao: automatico
+# ch_obrigatoria_pdf: 3060
+# ch_obrigatoria_grade: 2628
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - MUS7801: pré-requisito MUS7404 não está na grade desta habilitação; ficou de fora
+#   - MUS7801: pré-requisito MUS7405 não está na grade desta habilitação; ficou de fora
+#   - MUS7801: pré-requisito MUS7608 não está na grade desta habilitação; ficou de fora
+
+[Fase 1]
+ANT7101 | Introdução à Antropologia (PCC 36 horas- aula) | ha: 108
+MUS7105 | Metodologia Científica                         | ha: 72
+MUS7912 | Introdução a Museologia                        | ha: 72
+SPO7106 | Sociologia                                     | ha: 72
+
+[Fase 2]
+ANT7104 | Patrimônio Histórico e Cultural    | ha: 72
+CIN7138 | Introdução à Ciência da Informação | ha: 72
+FIL7201 | Filosofia                          | ha: 72
+HST7900 | Memória e Museu                    | ha: 72
+MUS7203 | Teoria Museológica                 | ha: 72 | pre: MUS7912
+
+[Fase 3]
+GCN7950 | Biogeografia e Patrimônio Natural                 | ha: 72
+HST7305 | História da Arte I                                | ha: 72
+HST7928 | Acervos como fonte e objeto da pesquisa histórica | ha: 72
+MUS7305 | Pensamento Contemporâneo em Museologia            | ha: 72 | pre: MUS7912
+MUS7306 | Comunicação Museológica                           | ha: 72 | pre: CIN7138
+
+[Fase 4]
+HST7405 | História da Arte II                           | ha: 72 | pre: HST7305
+MUS7403 | Preservação e Conservação de Bens Culturais I | ha: 72
+MUS7922 | Educação Museal                               | ha: 72
+
+[Fase 5]
+ANT7014 | Antropologia da Arte                           | ha: 72
+HST5838 | Tópico Especial - Introdução á Arqueologia     | ha: 72
+HST7403 | História da América Independente (PCC 12h-a)   | ha: 72
+MUS7505 | Preservação e Conservação de Bens Culturais II | ha: 72 | pre: MUS7403
+MUS7506 | Expografia I                                   | ha: 72
+
+[Fase 6]
+HST7604 | História do Brasil Contemporâneo                  | ha: 72
+MUS7913 | Ação Cultural e Educativa em Espaços Museológicos | ha: 72 | pre: MUS7922
+MUS7921 | Expografia II                                     | ha: 72 | pre: MUS7506
+MUS7923 | Gestão de Museus                                  | ha: 72
+
+[Fase 7]
+MUS7702 | Metodologia da Pesquisa | ha: 72 | pre: MUS7105
+MUS7911 | Prática de Exposição    | ha: 144 | pre: MUS7913, MUS7921
+
+[Fase 8]
+# pre (CAGR): MUS7203 e MUS7305 e MUS7404 e MUS7405 e MUS7505 e MUS7506 e MUS7608
+MUS7801 | Estágio Curricular Obrigatório | ha: 180 | pre: MUS7203, MUS7305, MUS7505, MUS7506
+MUS7802 | Trabalho de Conclusão de Curso | ha: 144 | pre: MUS7702
+MUS7900 | Atividades Complementares      | ha: 180
+
+[Optativas Profissionalizantes]
+MUS7910 | Documentação Museológica | ha: 72
+
+[Optativas Livres]
+ANT7001 | Cultura Brasileira                                         | ha: 72
+ANT7003 | Relações Inter-étnicas                                     | ha: 72
+ANT7021 | Antropologia Brasileira                                    | ha: 72
+ANT7062 | Antropologia dos Objetos                                   | ha: 72
+ANT7068 | Identidades e Diversidade                                  | ha: 72
+ANT7701 | Estudos Afro-Brasileiros - PCC 18 horas/aula               | ha: 72
+HST5114 | História da Cultura                                        | ha: 72
+HST5921 | Tópicos Especiais: História, Patrimônio, Cultura e Memória | ha: 72
+HST7006 | Laboratório de Ensino de História Oral (PCC 72horas aula)  | ha: 72
+HST7101 | Introdução aos Estudos Históricos                          | ha: 72
+HST7304 | História Indígena (PCC 12h-a)                              | ha: 72
+HST7603 | História de Santa Catarina (PCC 12h-a)                     | ha: 72
+LSB7904 | Língua Brasileira de Sinais I (PCC 18horas- aula)          | ha: 72
+MUS7901 | Museologia e Colecionismo                                  | ha: 72
+MUS7902 | Patrimônio Imaterial e Museologia                          | ha: 72
+MUS7903 | Museu, Estado e Ideologia                                  | ha: 72
+MUS7908 | Museologia Social e Processos Museais                      | ha: 72
+MUS7909 | Museus e Biodiversidade                                    | ha: 72
+MUS7914 | Segurança e acessibilidade em Museus                       | ha: 72
+MUS7915 | Fomento de Projetos Culturais                              | ha: 72
+MUS7916 | Pesquisa Aplicada a Acervos Museológicos I                 | ha: 72
+MUS7917 | Pesquisa Aplicada a Acervos Museológicos II                | ha: 72
+MUS7918 | Museologia E Gênero                                        | ha: 72
+MUS7919 | Museus e as Tecnologias da Informação                      | ha: 72
+MUS7920 | Organização e Representação em Museus                      | ha: 72
+MUS7950 | Intercâmbio
+
+[Equivalências]
+GCN7401 = GCN7950
+HST7104 = HST7305
+HST7502 = HST7604
+HST7921 = HST7604
+MUS7101 = MUS7912
+MUS7102 = MUS7305
+MUS7104 = MUS7912
+MUS7201 = MUS7306
+MUS7302 = MUS7923
+MUS7303 = MUS7911
+MUS7304 = MUS7910
+MUS7401 = MUS7403
+MUS7402 = MUS7505
+MUS7404 = MUS7910
+MUS7405 = MUS7922
+MUS7501 = MUS7801
+MUS7502 = MUS7802
+MUS7503 = MUS7702
+MUS7606 = MUS7921
+MUS7607 = MUS7913
+MUS7608 = MUS7923
+MUS7701 = MUS7911
+MUS7904 = MUS7914
+MUS7905 = MUS7915
+MUS7906 = MUS7916
+MUS7907 = MUS7917
+SPO5129 = SPO7106
+SPO7890 = SPO7106

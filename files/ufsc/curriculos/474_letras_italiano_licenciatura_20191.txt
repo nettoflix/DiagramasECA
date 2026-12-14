@@ -1,0 +1,211 @@
+# Letras Italiano - Licenciatura (curso 474), currículo 20191
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=474
+#   (texto em files/ufsc/fontes/474_20191.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 474
+# curriculo: 20191
+# habilitacao: Licenciatura em Letras Italiano
+# situacao: automatico
+# ch_obrigatoria_pdf: 3876
+# ch_obrigatoria_grade: 5352
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - LLE8581 e LLE8591 são equivalentes na mesma fase; ficou LLE8581 (LLE8591 vira equivalência)
+#   - LLE8582 e LLE8592 são equivalentes na mesma fase; ficou LLE8582 (LLE8592 vira equivalência)
+#   - LLE8583 e LLE8593 são equivalentes na mesma fase; ficou LLE8583 (LLE8593 vira equivalência)
+#   - LLE8584 e LLE8594 são equivalentes na mesma fase; ficou LLE8584 (LLE8594 vira equivalência)
+#   - LLE8505 e LLE8595 são equivalentes na mesma fase; ficou LLE8505 (LLE8595 vira equivalência)
+#   - LLE8521 e LLE8531 são equivalentes na mesma fase; ficou LLE8521 (LLE8531 vira equivalência)
+#   - LLE8506 e LLE8596 são equivalentes na mesma fase; ficou LLE8506 (LLE8596 vira equivalência)
+#   - LLE8522 e LLE8532 são equivalentes na mesma fase; ficou LLE8522 (LLE8532 vira equivalência)
+#   - LLE8507 e LLE8517 são equivalentes na mesma fase; ficou LLE8507 (LLE8517 vira equivalência)
+#   - LLE8523 e LLE8533 são equivalentes na mesma fase; ficou LLE8523 (LLE8533 vira equivalência)
+#   - LLE8524 e LLE8534 são equivalentes na mesma fase; ficou LLE8524 (LLE8534 vira equivalência)
+#   - 2 obrigatória(s) fora das fases (títulos: Outras; de 120h-a de cada uma das 3 instâncias universitárias divididas entre pesquisa, ensino e extensão.); ficaram na fase 9
+#   - LLE8523: pré-requisito LLE8523 está na mesma fase ou depois; ficou de fora
+
+[Fase 1]
+LLE8020 | Estudos Literários I                | ha: 72
+LLE8030 | História da Tradução                | ha: 72
+LLE8040 | Introdução aos Estudos da Linguagem | ha: 72
+LLE8511 | Língua Italiana I                   | ha: 72
+LLE8581 | Introdução à Língua Italiana Oral   | ha: 72
+
+[Fase 2]
+LLE8021 | Estudos Literários II                | ha: 72 | pre: LLE8020
+LLE8041 | Estudos Linguísticos I               | ha: 72 | pre: LLE8040
+LLE8050 | Linguística Aplicada                 | ha: 72 | pre: LLE8040
+LLE8512 | Língua Italiana II                   | ha: 72 | pre: LLE8581
+LLE8582 | Introdução à Língua Italiana Escrita | ha: 72 | pre: LLE8511, LLE8581
+
+[Fase 3]
+LLE8022 | Estudos Literários III  | ha: 72 | pre: LLE8021
+LLE8031 | Teorias da Tradução     | ha: 72 | pre: LLE8030
+LLE8042 | Estudos Linguísticos II | ha: 72 | pre: LLE8040
+LLE8513 | Língua Italiana III     | ha: 72 | pre: LLE8512, LLE8582
+LLE8583 | Língua Italiana Oral    | ha: 72 | pre: LLE8512, LLE8582
+
+[Fase 4]
+LLE8010 | Pesquisa em Letras Estrangeiras | ha: 72 | pre: LLE8041, LLE8583
+LLE8023 | Estudos Literários IV           | ha: 72 | pre: LLE8021
+LLE8032 | Prática de Tradução             | ha: 72 | pre: LLE8031, LLE8583
+LLE8514 | Língua Italiana IV              | ha: 72 | pre: LLE8513, LLE8583
+LLE8584 | Língua Italiana Escrita         | ha: 72
+
+[Fase 5]
+LLE8505 | Sociolinguística da Língua Italiana                                | ha: 72 | pre: LLE8042, LLE8514, LLE8584
+LLE8515 | Língua Italiana V                                                  | ha: 72 | pre: LLE8050, LLE8514, LLE8584
+LLE8521 | Literatura Italiana I                                              | ha: 72 | pre: LLE8023, LLE8514, LLE8584
+MEN5604 | Didática D - (PCC 12 h-a)                                          | ha: 72
+PSI5137 | Psicologia Educacional: Desenvolvimento e Aprendizagem (PCC 12h-a) | ha: 72
+
+[Fase 6]
+EED8007 | Organização Escolar (PCC 18h-a)                              | ha: 90
+LLE8506 | Italiano Avançado A Estudo da história linguística italiana. | ha: 72
+LLE8516 | História da Língua Italiana                                  | ha: 72 | pre: LLE8505, LLE8515
+LLE8522 | Literatura Italiana II                                       | ha: 72 | pre: LLE8023, LLE8505, LLE8515
+MEN7080 | Metodologia do Ensino de Italiano - PCC 36 horas-aula        | ha: 108 | pre: LLE8505, LLE8515
+
+[Fase 7]
+LLE8507 | Estudos da Linguística Italiana       | ha: 72 | pre: LLE8042, LLE8514, LLE8584
+# pre (CAGR): (LLE8516 e LLE8523 e LLE8596) ou ((LLE7516 e LLE8523) e (LLE5566 e LLE8523))
+LLE8523 | Literatura Italiana III               | ha: 72 | pre: LLE8506, LLE8516
+MEN7081 | Estágio Supervisionado I - Italiano _ | ha: 234 | pre: EED8007, LLE8506, LLE8516, MEN5604, MEN7080, PSI5137
+
+[Fase 8]
+LLE8508 | Italiano Avançado B                                                                    | ha: 72 | pre: LLE8515
+LLE8524 | Literatura Italiana IV                                                                 | ha: 72 | pre: LLE8507, LLE8523
+LSB7244 | Língua Brasileira de Sinais - Libras I (PCC 18h-a)                                     | ha: 72
+MEN7082 | Estágio Supervisionado II - Italiano                                                   | ha: 252 | pre: MEN7081
+LLE8061 | Avaliação no Contexto de Ensino- Aprendizagem de Língua Estrangeira (PCC 72h-a)        | ha: 72
+LLE8063 | Ensino e Aprendizagem de Literatura em Língua Estrangeira II (PCC 72h-a)               | ha: 72 | pre: LLE8021, LLE8582
+LLE8064 | Ensino e Aprendizagem de Literatura em Língua Estrangeira III (PCC 72h-a)              | ha: 72 | pre: LLE8021, LLE8512, LLE8582
+LLE8065 | Ensino da Leitura (PCC 72h-a)                                                          | ha: 72
+LLE8066 | Ensino de Língua em Diferentes Contextos de Aprendizagem (PCC 72h-a)                   | ha: 72 | pre: LLE8511, LLE8581
+LLE8067 | Jogos e Dinâmicas no Ensino e Língua Estrangeira (PCC 72h-a)                           | ha: 72
+LLE8068 | Língua, Ensino e Interculturalidade na Educação Básica (PCC 72h-a)                     | ha: 72
+LLE8069 | Língua, Norma(s) e Ideologias (PCC 72h-a)                                              | ha: 72
+LLE8070 | Literatura e Ensino no Contexto de Outras Mídias e Tecnologias (PCC 72h-a)             | ha: 72 | pre: LLE8021, LLE8582
+LLE8071 | Vygotsky e Educação (PCC 72h-a)                                                        | ha: 72 | pre: LLE8040
+LLE8072 | O Uso de Mídias Digitais em Educação Linguística (PCC 72h-a)                           | ha: 72
+LLE8073 | Plurilinguismo em Educação (PCC 72h-a)                                                 | ha: 72
+LLE8074 | Debates no Contexto da Iniciação à Docência (PCC 72h-a)                                | ha: 72
+LLE8076 | Debates Glotopolíticos e Escola (PCC 72h- a)                                           | ha: 72
+LLE8077 | Multiletramentos e Multimodalidade no Ensino de Línguas (PCC 72h-a)                    | ha: 72 | pre: LLE8050
+LLE8078 | Planejamento de Materiais e Recursos Didáticos para o Ensino de Línguas (PCC 72h-a)    | ha: 72 | pre: LLE8513, LLE8583
+LLE8079 | Perspectivas Críticas de Ensino e Aprendizagem de Línguas Adicionais (PCC 72h-a)       | ha: 72 | pre: LLE8040
+LLE8080 | Ensino e Aprendizagem de Literatura em Língua Estrangeira IV (PCC 72h-a)               | ha: 72 | pre: LLE8020
+LLE8081 | Concepções de Língua e suas Implicações para o Ensino (PCC 72h-a)                      | ha: 72
+LLE8082 | Introdução aos Estudos da Linguagem e Gênero (PCC 72h-a)                               | ha: 72
+LLE8083 | Linguagem e Decolonialidade (PCC 72h-a)                                                | ha: 72
+LLE8084 | Políticas Culturais na Educação (PCC 72h- a)                                           | ha: 72
+LLE8563 | Cultura Italiana de Ensino (PPC 36h-a)                                                 | ha: 36
+# conjunto (CAGR): LLE8040
+LLE8564 | Elaboração de Material Didático para Ensino do Italiano na Educação Básica (PCC 72h-a) | ha: 72
+# conjunto (CAGR): LLE8030
+LLE8565 | Ensino de Aprendizagem de Língua Italiana e Tradução (PCC 72h-a)                       | ha: 72
+LLE8566 | Literatura Infantil e Juvenil no Ensino de Italiano (PCC 72h-a)                        | ha: 72
+LLE8567 | Língua-Cultura e Ensino de Língua Italiana                                             | ha: 72
+LLE8568 | Língua Italiana na Educação Básica de Santa Catarina                                   | ha: 72
+
+[Fase 9]
+LLE8062 | Ensino e Aprendizagem de Literatura em Língua Estrangeira I (PCC 72h-a) | ha: 72 | pre: LLE8021, LLE8582
+LLE8910 | Atividades Acadêmico-científico-culturais                               | ha: 240
+OPT        | Optativas | ha: 144 | optativa
+
+[Optativas Profissionalizantes]
+LLE8000 | Introdução à Teoria e Prática da Legendagem                                                | ha: 36
+LLE8002 | Literatura e Filosofia                                                                     | ha: 36
+LLE8003 | Introdução ao Ensino/Aprendizagem de Português como Segunda Língua                         | ha: 72
+LLE8004 | Literatura e Cinema A                                                                      | ha: 36
+LLE8005 | Literatura e Cinema B                                                                      | ha: 72
+LLE8006 | Variação Linguística e Ensino de Português como Segunda Língua                             | ha: 72
+LLE8007 | Leitura e Produção Textual Acadêmica                                                       | ha: 72
+LLE8008 | Literatura Infanto-Juvenil                                                                 | ha: 72
+LLE8009 | Teoria e Crítica Literária                                                                 | ha: 72
+LLE8012 | Conexões entre a Literatura Italiana e a Literatura Brasileira                             | ha: 72
+LLE8013 | Produção Editorial                                                                         | ha: 72
+LLE8045 | Linguagem e Filosofia                                                                      | ha: 36
+LLE8075 | Tradução Literária Comentada                                                               | ha: 72
+LLE8570 | Tópico Especial em Língua Italiana I                                                       | ha: 36
+LLE8571 | Tópico Especial em Língua Italiana II                                                      | ha: 72
+LLE8572 | Tópico Especial em Literatura Italiana I                                                   | ha: 36
+LLE8573 | Tópico Especial em Literatura Italiana II                                                  | ha: 72
+LLE8574 | Literatura Italiana Traduzida no Brasil                                                    | ha: 36
+LLE8575 | Arquivos Poéticos da Literatura Italiana Introdução à literatura italiana para a infância. | ha: 72
+LLE8577 | Literatura Italiana para a Infância                                                        | ha: 72
+LLE8578 | Elaboração de Materiais Didáticos de Italiano                                              | ha: 72
+LLE8579 | Italiano Instrumental I: Compreensão e tradução de textos em língua italiana               | ha: 72
+LLE8580 | Italiano Instrumental II: Compreensão e tradução de textos em língua italiana              | ha: 72
+
+[Equivalências]
+EED5129 = EED8007
+EED5185 = EED8007
+EED5187 = EED8007
+LLE5045 = LLE8050
+LLE5060 = LLE8031
+LLE5605 = LLE8023
+LLE5606 = LLE8022
+LLE7000 = LLE8000
+LLE7001 = LLE8045
+LLE7002 = LLE8002
+LLE7005 = LLE8003
+LLE7006 = LLE8003
+LLE7014 = LLE8004
+LLE7015 = LLE8005
+LLE7020 = LLE8020
+LLE7021 = LLE8022
+LLE7023 = LLE8021
+LLE7040 = LLE8040
+LLE7041 = LLE8041
+LLE7042 = LLE8042
+LLE7060 = LLE8010
+LLE7075 = LLE8071
+LLE7077 = LLE8007
+LLE7078 = LLE8008
+LLE7079 = LLE8009
+LLE7460 = LLE8010
+LLE7521 = LLE8521
+LLE7522 = LLE8522
+LLE7523 = LLE8523
+LLE7524 = LLE8524
+LLE7570 = LLE8570
+LLE7571 = LLE8571
+LLE7572 = LLE8572
+LLE7573 = LLE8573
+LLE7881 = LSB7244
+LLE7910 = LLE8910
+LLE8517 = LLE8507
+LLE8531 = LLE8521
+LLE8532 = LLE8522
+LLE8533 = LLE8523
+LLE8534 = LLE8524
+LLE8591 = LLE8581
+LLE8592 = LLE8582
+LLE8593 = LLE8583
+LLE8594 = LLE8584
+LLE8595 = LLE8505
+LLE8596 = LLE8506
+LLV5601 = LLE8041
+LLV5931 = LLE8022
+LLV5932 = LLE8021
+LLV7007 = LLE8041
+LLV7017 = LLE8042
+LLV7401 = LLE8022
+LLV7403 = LLE8021
+LSB7904 = LSB7244
+LSB8201 = LSB7244
+LSB8202 = LSB7244
+LSB8203 = LSB7244
+LSB9904 = LSB7244
+MEN5131 = MEN5604
+MEN5132 = MEN5604
+MEN5134 = MEN5604
+MEN5135 = MEN5604
+MEN5505 = MEN7080
+MEN5601 = MEN5604
+PSI5107 = PSI5137

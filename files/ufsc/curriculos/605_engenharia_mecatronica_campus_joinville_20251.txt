@@ -1,0 +1,142 @@
+# Engenharia Mecatrônica [campus Joinville] (curso 605), currículo 20251
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=605
+#   (texto em files/ufsc/fontes/605_20251.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 605
+# curriculo: 20251
+# habilitacao: Engenharia Mecatrônica
+# situacao: automatico
+# ch_obrigatoria_pdf: 4392
+# ch_obrigatoria_grade: 3978
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - 1 obrigatória(s) fora das fases (títulos: O aluno deverá cumprir 108h-a em atividades complementares ao longo do desenvolvimento do curso.); ficaram na fase 11
+
+[Fase 1]
+EMB5001 | Cálculo Diferencial e Integral I    | ha: 72
+EMB5005 | Geometria Analítica                 | ha: 72
+EMB5036 | Química para engenharia             | ha: 72
+EMB5055 | Representação Gráfica               | ha: 54
+EMB5062 | Comunicação e Expressão             | ha: 36
+EMB5648 | Programação I                       | ha: 72
+EMB5683 | Introdução à Engenharia Mecatrônica | ha: 36
+
+[Fase 2]
+EMB5007 | Álgebra Linear                    | ha: 72 | pre: EMB5005
+EMB5012 | Desenho e Modelagem Geométrica    | ha: 54 | pre: EMB5055
+EMB5029 | Cálculo Diferencial e Integral II | ha: 72 | pre: EMB5001
+EMB5048 | Física I                          | ha: 72
+EMB5063 | Ciência, Tecnologia e Sociedade   | ha: 36
+EMB5626 | Circuitos Digitais                | ha: 72
+EMB5649 | Programação II                    | ha: 54 | pre: EMB5648
+
+[Fase 3]
+EMB5011 | Estática         | ha: 72 | pre: EMB5048
+EMB5016 | Cálculo Numérico | ha: 72 | pre: EMB5001, EMB5005, EMB5648
+EMB5030 | Cálculo Vetorial | ha: 72 | pre: EMB5005, EMB5029
+EMB5039 | Física II        | ha: 72 | pre: EMB5001
+EMB5057 | Estatística I    | ha: 72 | pre: EMB5001
+EMB5631 | Programação III  | ha: 54 | pre: EMB5649
+
+[Fase 4]
+EMB5014 | Séries e Equações Diferenciais | ha: 72 | pre: EMB5007, EMB5029
+EMB5022 | Ciência dos Materiais          | ha: 72 | pre: EMB5001, EMB5036
+EMB5041 | Dinâmica                       | ha: 54 | pre: EMB5011
+EMB5043 | Física III                     | ha: 72 | pre: EMB5030
+EMB5108 | Circuitos Elétricos            | ha: 72 | pre: EMB5005, EMB5029
+EMB5642 | Microcontroladores             | ha: 54 | pre: EMB5626, EMB5649
+EMB5651 | Sistemas Inteligentes          | ha: 54 | pre: EMB5631
+
+[Fase 5]
+EMB5040 | Fenômenos de Transporte            | ha: 72 | pre: EMB5030, EMB5039
+EMB5059 | Metodologia de Projeto (EXT 18h-a) | ha: 72 | preCH: 800
+EMB5101 | Mecanismos                         | ha: 36 | pre: EMB5041
+EMB5113 | Modelagem de Sistemas              | ha: 72 | preCH: 1000
+EMB5116 | Eletrônica Analógica               | ha: 72 | pre: EMB5108
+EMB5632 | Sistemas Operacionais              | ha: 54 | pre: EMB5631, EMB5642
+EMB5640 | Sinais e Sistemas                  | ha: 72 | pre: EMB5014
+
+[Fase 6]
+EMB5021 | Mecânica dos Sólidos I              | ha: 72 | pre: EMB5011
+EMB5061 | Metrologia                          | ha: 54 | pre: EMB5057
+EMB5624 | Sistemas de Comunicação             | ha: 72 | pre: EMB5640, EMB5642
+EMB5633 | Sistemas de Tempo Real              | ha: 54 | pre: EMB5632
+EMB5645 | Processamento Digital de Sinais     | ha: 54 | pre: EMB5640
+EMB5653 | Conversão Eletromecânica de Energia | ha: 72 | pre: EMB5043, EMB5108
+EMB5657 | Sistemas de Controle                | ha: 72 | pre: EMB5640
+
+[Fase 7]
+EMB5120 | Gestão e Organização         | ha: 72 | preCH: 1200
+EMB5652 | Instrumentação               | ha: 54 | pre: EMB5116
+EMB5654 | Máquinas Elétricas Rotativas | ha: 54 | pre: EMB5653
+EMB5655 | Eletrônica de Potência       | ha: 72 | pre: EMB5116
+EMB5658 | Controle Digital             | ha: 54 | pre: EMB5657
+EMB5662 | Projeto Integrador           | ha: 36 | preCH: 1638
+EMB5961 | Engenharia Econômica         | ha: 54 | pre: EMB5057 | preCH: 1200
+
+[Fase 8]
+EMB5044 | Planejamento do Trabalho de Conclusão de Curso | ha: 36 | preCH: 2592
+EMB5065 | Sistemas Hidráulicos e Pneumáticos             | ha: 72 | pre: EMB5040
+EMB5320 | Empreendedorismo e Inovação                    | ha: 36 | pre: EMB5059, EMB5120, EMB5961
+EMB5634 | Redes de Comunicação de Dados                  | ha: 72 | pre: EMB5624
+EMB5635 | Informática Industrial                         | ha: 54 | pre: EMB5113
+EMB5656 | Acionamentos Elétricos                         | ha: 72 | pre: EMB5654
+EMB5695 | Dispositivos Lógicos Programáveis              | ha: 54 | pre: EMB5624, EMB5633
+
+[Fase 9]
+EMB5045 | Trabalho de Conclusão de Curso          | ha: 72 | pre: EMB5044
+EMB5064 | Avaliação de Impactos Ambientais        | ha: 36
+EMB5100 | Projeto Empreender e Inovar (EXT 72h-a) | ha: 72 | pre: EMB5320
+EMB5615 | Robótica e Sistemas Mecatrônicos        | ha: 72 | pre: EMB5101, EMB5649, EMB5657
+
+[Fase 10]
+EMB5660 | Estágio Curricular Obrigatório | ha: 216 | preCH: 2970
+
+[Fase 11]
+EMB5659 | Atividades Complementares | ha: 108
+
+[Optativas Profissionalizantes]
+EMB5900 | Atividades de Extensão                             | ha: 360
+EMB5621 | Disciplina de Pós-Graduação PG1                    | ha: 36
+EMB5622 | Disciplina de Pós-Graduação PG2                    | ha: 36
+EMB5623 | Disciplina de Pós-Graduação PG3                    | ha: 36
+EMB5663 | Aprendizado de máquina                             | ha: 54
+EMB5671 | Tópicos em Sistemas Embarcados I                   | ha: 54
+EMB5672 | Tópicos em Sistemas Embarcados II                  | ha: 54
+EMB5673 | Tópicos em Eletrônica de Potência I                | ha: 36
+EMB5674 | Tópicos em Eletrônica de Potência II               | ha: 36
+EMB5675 | Tópicos em Controle I                              | ha: 36
+EMB5676 | Tópicos em Controle II                             | ha: 36
+EMB5677 | Tópicos em Robótica I                              | ha: 36
+EMB5678 | Tópicos em Robótica II                             | ha: 36
+EMB5679 | Tópicos em Comunicação I                           | ha: 36
+EMB5680 | Tópicos em Comunicação II                          | ha: 36
+EMB5681 | Tópicos em Comunicação III                         | ha: 36
+EMB5682 | Teste e Verificação de Sistemas                    | ha: 54
+LSB7244 | Língua Brasileira de Sinais - Libras I (PCC 18h-a) | ha: 72
+
+[Equivalências]
+EMB5006 = EMB5036
+EMB5010 = EMB5057
+EMB5032 = EMB5064
+EMB5033 = EMB5061
+EMB5034 = EMB5048
+EMB5035 = EMB5055
+EMB5037 = EMB5062
+EMB5038 = EMB5063
+EMB5047 = EMB5065
+EMB5105 = EMB5101
+EMB5600 = EMB5648
+EMB5602 = EMB5658
+EMB5604 = EMB5652
+EMB5609 = EMB5624
+EMB5617 = EMB5651
+EMB5627 = EMB5653
+EMB5628 = EMB5654
+EMB5630 = EMB5649
+EMB5636 = EMB5662
+EMB5641 = EMB5657

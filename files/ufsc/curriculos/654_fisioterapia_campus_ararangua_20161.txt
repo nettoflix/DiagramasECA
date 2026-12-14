@@ -1,0 +1,312 @@
+# Fisioterapia [campus Araranguá] (curso 654), currículo 20161
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=654
+#   (texto em files/ufsc/fontes/654_20161.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 654
+# curriculo: 20161
+# habilitacao: Fisioterapia
+# situacao: automatico
+# ch_obrigatoria_pdf: 4824
+# ch_obrigatoria_grade: 4428
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - DFT1000: pré-requisito DFT2100 não está na grade desta habilitação; ficou de fora
+#   - DFT1001: pré-requisito DFT2100 não está na grade desta habilitação; ficou de fora
+#   - DFT1002: pré-requisito DFT2100 não está na grade desta habilitação; ficou de fora
+#   - DFT1003: pré-requisito DFT2100 não está na grade desta habilitação; ficou de fora
+
+[Fase 1]
+DFT1100 | Anatomia I                   | ha: 108
+DFT1101 | Biologia Celular e Molecular | ha: 72
+DFT1102 | Biossegurança                | ha: 36
+DFT1103 | Introdução à Fisioterapia    | ha: 36
+DFT1104 | Genética                     | ha: 72
+DFT1105 | Saúde Coletiva I             | ha: 54
+FQM7414 | Biofísica                    | ha: 72
+
+[Fase 2]
+DFT1200 | Anatomia II              | ha: 72 | pre: DFT1100
+DFT1201 | Saúde Coletiva II        | ha: 36 | pre: DFT1105
+DFT1202 | Fisioterapia Preventiva  | ha: 54 | pre: DFT1105
+DFT1203 | Histologia e Embriologia | ha: 54 | pre: DFT1101
+DFT1204 | Neurofisiologia          | ha: 108
+FQM7420 | Bioquímica Básica        | ha: 72
+
+[Fase 3]
+DFT1300 | Bioética          | ha: 36
+DFT1301 | Cinesiologia I    | ha: 90 | pre: DFT1200
+DFT1302 | Fisiologia Humana | ha: 90 | pre: DFT1200, DFT1204
+DFT1303 | Imunologia        | ha: 72 | pre: DFT1203, FQM7420
+DFT1304 | Patologia         | ha: 72 | pre: DFT1101
+DFT1305 | Psicologia        | ha: 36
+
+[Fase 4]
+DFT1400 | Bases, Métodos e Técnicas de Avaliação  | ha: 90 | pre: DFT1200
+DFT1401 | Cinesiologia II                         | ha: 90 | pre: DFT1301
+DFT1402 | Desenvolvimento Humano                  | ha: 54 | pre: DFT1203, DFT1302
+DFT1403 | Farmacologia                            | ha: 72 | pre: DFT1303
+DFT1404 | Legislação Profissional e Administração | ha: 54 | pre: DFT1103
+DFT1405 | Metodologia de Pesquisa                 | ha: 54 | pre: DFT1201
+
+[Fase 5]
+DFT1500 | Cinesioterapia                                       | ha: 108 | pre: DFT1400, DFT1401
+DFT1501 | Biologia Integrativa do Exercício                    | ha: 54 | pre: DFT1302
+DFT1502 | Agentes Eletrofísicos                                | ha: 72 | pre: DFT1302, DFT1304
+DFT1503 | Imagenologia Aplicada à Fisioterapia                 | ha: 36 | pre: DFT1302, FQM7414
+DFT1504 | Prótese e Órtese                                     | ha: 54 | pre: DFT1401
+DFT1505 | Recursos Terapêuticos Manuais e Fisiterapia Aquática | ha: 72 | pre: DFT1401
+
+[Fase 6]
+DFT1600 | Fisioterapia em Ginecologia, Obstetrícia e Urologia | ha: 72 | pre: DFT1502
+DFT1601 | Fisioterapia Dermatofuncional                       | ha: 72 | pre: DFT1302, DFT1502
+DFT1602 | Fisioterapia em Neurologia I                        | ha: 108 | pre: DFT1302
+DFT1603 | Fisioterapia em Pediatria I                         | ha: 108 | pre: DFT1402
+DFT1604 | Fisioterapia em Reumatologia                        | ha: 72 | pre: DFT1303
+
+[Fase 7]
+DFT1700 | Fisioterapia em Cardiologia I                    | ha: 72 | pre: DFT1302, DFT1403
+DFT1701 | Fisioterapia em Neurologia II                    | ha: 108 | pre: DFT1602
+DFT1702 | Fisioterapia em Pedriatria II                    | ha: 108 | pre: DFT1603
+DFT1703 | Fisioterapia Aplicada às Disfunções Respeitórias | ha: 72 | pre: DFT1302, DFT1403
+DFT1704 | Fisioterapia em Traumato-Ortopedia I             | ha: 72 | pre: DFT1500, DFT1502, DFT1505
+
+[Fase 8]
+DFT1800 | Fisioterapia na Pessoa Idosa                         | ha: 72 | pre: DFT1500, DFT1502
+DFT1801 | Fisioterapia Aplicada às Disfunções Cardiovasculares | ha: 72 | pre: DFT1501, DFT1700
+DFT1802 | Fisioterapia Hospitalar na Saúde do Adulto           | ha: 72 | pre: DFT1703
+DFT1803 | Fisioterapia em Traumo-Ortopedia II                  | ha: 72 | pre: DFT1704
+DFT1804 | Estágio de Observação Clínica                        | ha: 90 | pre: DFT1102, DFT1104, DFT1201, DFT1202, DFT1300, DFT1305, DFT1404, DFT1405, DFT1501, DFT1504, DFT1600, DFT1601, DFT1604, DFT1700, DFT1701, DFT1702, DFT1703, DFT1704
+
+[Fase 9]
+DFT1900 | Trabalho de Conclusão de Curso I                                                  | ha: 90 | pre: DFT1201, DFT1300, DFT1405
+DFT1901 | Estágio Supervisionado em Fisioterapia em Traumatologia, Ortopedia e Reumatologia | ha: 100 | pre: DFT1800, DFT1801, DFT1802, DFT1803, DFT1804
+DFT1902 | Estágio Supervisionado em Fisioterapia em Pessoas com Deficiência (PCD)           | ha: 100 | pre: DFT1800, DFT1801, DFT1802, DFT1803, DFT1804
+DFT1903 | Estágio Supervisionado em Fisioterapia em Saúde Coletiva e Saúde da Mulher        | ha: 100 | pre: DFT1800, DFT1801, DFT1802, DFT1803, DFT1804
+DFT1904 | Estágio Supervisionado em Fisioterapia na Pessoa Idosa                            | ha: 100 | pre: DFT1800, DFT1801, DFT1802, DFT1803, DFT1804
+DFT1905 | Introdução ao Estágio I                                                           | ha: 14 | pre: DFT1800, DFT1801, DFT1802, DFT1803, DFT1804
+
+[Fase 10]
+# pre (CAGR): DFT1901 e DFT1902 e DFT1903 e DFT1904 e DFT1905 e DFT2100
+DFT1000 | Estágio Supervisionado em Fisioterapia em Neurologia       | ha: 120 | pre: DFT1901, DFT1902, DFT1903, DFT1904, DFT1905
+# pre (CAGR): DFT1901 e DFT1902 e DFT1903 e DFT1904 e DFT1905 e DFT2100
+DFT1001 | Estágio Supervisionado em Fisioterapia Hospitalar          | ha: 120 | pre: DFT1901, DFT1902, DFT1903, DFT1904, DFT1905
+# pre (CAGR): DFT1901 e DFT1902 e DFT1903 e DFT1904 e DFT1905 e DFT2100
+DFT1002 | Estágio Supervisionado em Fisioterapia Pediátrica          | ha: 120 | pre: DFT1901, DFT1902, DFT1903, DFT1904, DFT1905
+# pre (CAGR): DFT1901 e DFT1902 e DFT1903 e DFT1904 e DFT1905 e DFT2100
+DFT1003 | Estágio Supervisionado em Fisioterapia Traumato-Ortopédica | ha: 120 | pre: DFT1901, DFT1902, DFT1903, DFT1904, DFT1905
+DFT1004 | Introdução ao Estágio II                                   | ha: 60 | pre: DFT1900, DFT1901, DFT1902, DFT1903, DFT1904
+DFT1005 | Trabalho de Conclusão de Curso II                          | ha: 90 | pre: DFT1900
+OPT        | Optativas | ha: 234 | optativa
+
+[Optativas Profissionalizantes]
+DFT2100 | Atividades Complementares                                                              | ha: 162
+DFT2220 | Programa de Intercâmbio I
+CIT7137 | Ciência, Tecnologia e Sociedade                                                        | ha: 54
+CIT7201 | Inovação e Criatividade na Era do Conhecimento                                         | ha: 72
+CIT7203 | Informática na Educação I                                                              | ha: 72
+CIT7204 | Introdução à Administração                                                             | ha: 72
+CIT7212 | Empreendedorismo                                                                       | ha: 72
+CIT7224 | Gestão do Conhecimento                                                                 | ha: 72
+CIT7581 | Gestão Estratégica Orientada ao Mercado                                                | ha: 72
+CIT7583 | Gestão do Capital Intelectual                                                          | ha: 72
+CIT7590 | Ciências, Tecnologia e Sociedade                                                       | ha: 72
+DCM1005 | Estudos Interétnicos e diversidade                                                     | ha: 36
+DCM1006 | Antropologia e Sociologia da Saúde                                                     | ha: 54
+DFT2201 | Aplicações Clínicas dos Agentes Eletrofísicos                                          | ha: 36
+DFT2202 | Atenção à Pessoa com Deficiência                                                       | ha: 36
+DFT2203 | Atualidades em Fisioterapia: Prática Baseada em Evidências                             | ha: 72
+DFT2204 | Avaliação do Desenvolvimento Infantil                                                  | ha: 36
+DFT2205 | Ergonomia e Fisioterapia do Trabalho                                                   | ha: 36
+DFT2208 | Filosofia                                                                              | ha: 18
+DFT2209 | Fisiologia Integrada à Clínica em Fisioterapia                                         | ha: 36
+DFT2210 | Fisioterapia Desportiva                                                                | ha: 36
+DFT2211 | Fisioterapia em Procedimentos Pré e Pós Operatórios de Cirurgia Torácicas e Abdominais | ha: 36
+DFT2212 | Fundamentos de Ortopedia                                                               | ha: 36
+DFT2214 | Microscopia Óptica                                                                     | ha: 36
+DFT2215 | Monitoria I                                                                            | ha: 54
+DFT2216 | Monitoria II                                                                           | ha: 54
+DFT2217 | Psicomotricidade Intercâmbio institucional I.                                          | ha: 36
+DFT2221 | Programa de Intercâmbio II
+EES7361 | Fundamentos de Ecologia                                                                | ha: 72
+FQM7020 | Bioestatística                                                                         | ha: 36
+LSB7244 | Língua Brasileira de Sinais - Libras I (PCC 18h-a)                                     | ha: 72
+
+[Equivalências]
+ARA7013 = DFT2208
+ARA7015 = DFT2210
+ARA7017 = DFT2217
+ARA7018 = DFT2205
+ARA7019 = DFT2202
+ARA7024 = DFT2212
+ARA7028 = DFT2214
+ARA7035 = DFT2204
+ARA7203 = CIT7203
+ARA7212 = CIT7212
+ARA7224 = CIT7224
+ARA7403 = DFT1404
+ARA7404 = DFT1400
+ARA7405 = DFT1105
+ARA7406 = DFT1102
+ARA7407 = DFT1304
+ARA7408 = DFT1204
+ARA7409 = DFT1301
+ARA7412 = DFT1101
+ARA7414 = FQM7414
+ARA7415 = DFT1300
+ARA7416 = DFT1104
+ARA7417 = DFT1100
+ARA7418 = DFT1103
+ARA7419 = DFT1401
+ARA7420 = FQM7420
+ARA7426 = DFT1203
+ARA7427 = DFT1200
+ARA7428 = DFT1302
+ARA7429 = DFT1201
+ARA7433 = DFT1303
+ARA7437 = DFT1405
+ARA7438 = DFT1502
+ARA7439 = DFT1202
+ARA7448 = DFT1505
+ARA7449 = DFT1402
+ARA7457 = DFT1800
+ARA7458 = DFT1500
+ARA7459 = DFT1604
+ARA7461 = DFT1700
+ARA7464 = DFT1704
+ARA7466 = DFT1504
+ARA7468 = DFT1503
+ARA7469 = DFT1603
+ARA7478 = DFT1403
+ARA7479 = DFT1702
+ARA7480 = DFT1603
+ARA7481 = DFT1900
+ARA7485 = DFT1602
+ARA7486 = DFT1703
+ARA7487 = DFT1701
+ARA7489 = DFT1801
+ARA7491 = DFT1005
+ARA7494 = DFT1600
+ARA7496 = DFT1501
+ARA7811 = DFT1905
+ARA7821 = DFT1900
+ARA7822 = DFT1005
+ARA7901 = DFT1004
+ARA7902 = DFT1003
+ARA7903 = DFT1002
+ARA7904 = DFT1001
+ARA7905 = DFT1000
+ARA8000 = DFT1302
+ARA8001 = DFT1502
+ARA8002 = DFT1505
+ARA8003 = DFT1504
+ARA8004 = DFT1600
+ARA8005 = DFT1601
+ARA8006 = DFT1703
+ARA8008 = DFT1801
+ARA8010 = DFT1804
+ARA8011 = DFT1905
+ARA8012 = DFT1901
+ARA8013 = DFT1902
+ARA8014 = DFT1903
+ARA8015 = DFT1904
+ARA8016 = DFT1004
+ARA8017 = DFT1001
+ARA8018 = DFT1002
+ARA8019 = DFT1000
+ARA8020 = DFT1003
+ARA8021 = DFT2201
+ARA8022 = DFT2203
+ARA8023 = DFT2209
+ARA8024 = DFT2211
+ARA8025 = DFT2100
+DCS7001 = DFT2220
+DCS7013 = DFT2208
+DCS7015 = DFT2210
+DCS7018 = DFT2205
+DCS7019 = DFT2202
+DCS7024 = DFT2212
+DCS7028 = DFT2214
+DCS7035 = DFT2204
+DCS7403 = DFT1404
+DCS7404 = DFT1400
+DCS7405 = DFT1105
+DCS7406 = DFT1102
+DCS7407 = DFT1304
+DCS7408 = DFT1204
+DCS7409 = DFT1301
+DCS7412 = DFT1101
+DCS7415 = DFT1300
+DCS7416 = DFT1104
+DCS7417 = DFT1100
+DCS7418 = DFT1103
+DCS7419 = DFT1401
+DCS7426 = DFT1203
+DCS7427 = DFT1200
+DCS7428 = DFT1302
+DCS7429 = DFT1201
+DCS7433 = DFT1303
+DCS7437 = DFT1405
+DCS7438 = DFT1502
+DCS7439 = DFT1202
+DCS7443 = DFT1305
+DCS7448 = DFT1505
+DCS7449 = DFT1402
+DCS7457 = DFT1800
+DCS7458 = DFT1500
+DCS7459 = DFT1604
+DCS7461 = DFT1700
+DCS7464 = DFT1704
+DCS7466 = DFT1504
+DCS7468 = DFT1503
+DCS7469 = DFT1603
+DCS7478 = DFT1403
+DCS7479 = DFT1702
+DCS7480 = DFT1603
+DCS7481 = DFT1900
+DCS7485 = DFT1602
+DCS7486 = DFT1703
+DCS7487 = DFT1701
+DCS7489 = DFT1801
+DCS7490 = DFT1305
+DCS7491 = DFT1005
+DCS7494 = DFT1600
+DCS7496 = DFT1501
+DCS7811 = DFT1905
+DCS7821 = DFT1900
+DCS7822 = DFT1005
+DCS7834 = DFT2215
+DCS7835 = DFT2216
+DCS7901 = DFT1004
+DCS7902 = DFT1003
+DCS7903 = DFT1002
+DCS7904 = DFT1001
+DCS7905 = DFT1000
+DCS8000 = DFT1302
+DCS8001 = DFT1502
+DCS8002 = DFT1505
+DCS8003 = DFT1504
+DCS8004 = DFT1600
+DCS8005 = DFT1601
+DCS8006 = DFT1703
+DCS8008 = DFT1801
+DCS8010 = DFT1804
+DCS8011 = DFT1905
+DCS8012 = DFT1901
+DCS8013 = DFT1902
+DCS8014 = DFT1903
+DCS8015 = DFT1904
+DCS8016 = DFT1004
+DCS8017 = DFT1001
+DCS8018 = DFT1002
+DCS8019 = DFT1000
+DCS8020 = DFT1003
+DCS8021 = DFT2201
+DCS8022 = DFT2203
+DCS8023 = DFT2209
+DCS8024 = DFT2211
+DCS8025 = DFT2100
+LSB7904 = LSB7244

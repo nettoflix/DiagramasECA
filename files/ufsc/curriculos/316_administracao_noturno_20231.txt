@@ -1,0 +1,157 @@
+# Administração (Noturno) (curso 316), currículo 20231
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=316
+#   (texto em files/ufsc/fontes/316_20231.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 316
+# curriculo: 20231
+# habilitacao: Bacharelado em Administração
+# situacao: automatico
+# ch_obrigatoria_pdf: 3600
+# ch_obrigatoria_grade: 2808
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+
+[Fase 1]
+CAD8000 | Formação em Administração e Ética Profissional | ha: 72
+CAD8001 | Organizações e Sociedade                       | ha: 72
+CAD8002 | Empreendedorismo                               | ha: 36
+CAD8003 | Laboratório de Habilidades Relacionais         | ha: 36
+CNM5225 | Fundamentos Econômicos                         | ha: 72
+DIR6981 | Direito para Administradores                   | ha: 72
+
+[Fase 2]
+CAD8004 | Teorias da Administração                                          | ha: 72
+CAD8005 | Métodos de Pesquisa e Análise Organizacional                      | ha: 72
+CAD8006 | Negociação                                                        | ha: 36
+CAD8007 | Gestão da Inovação                                                | ha: 72
+CAD8008 | Gestão Ambiental                                                  | ha: 72
+EGC6715 | Introdução ao Raciocínio Quantitativo na Formação do Conhecimento | ha: 36
+
+[Fase 3]
+CAD8009 | Estado, Mercado e Sociedade Civil                 | ha: 72
+CAD8011 | Sustentabilidade e Inovação                       | ha: 72
+CAD8014 | Pessoas e Organizações                            | ha: 72
+CCN7003 | Fundamentos de Contabilidade para Administradores | ha: 72
+INE7013 | Análise de Dados                                  | ha: 72
+
+[Fase 4]
+CAD8013 | Gestão de Processos                        | ha: 36
+CAD8015 | Administração de Marketing                 | ha: 72
+CAD8016 | Laboratório de Desenvolvimento de Carreira | ha: 36
+CAD8022 | Inovação Social                            | ha: 72
+CAD8023 | Gestão de Serviços                         | ha: 72
+CCN7004 | Custos e Precificação                      | ha: 72
+
+[Fase 5]
+CAD8010 | Gestão de Projetos (EXT 54h-a)  | ha: 72
+CAD8018 | Gestão da Produção e Operações  | ha: 72
+CAD8019 | Gestão Estratégica de Pessoas I | ha: 72
+CAD8020 | Finanças Corporativas I         | ha: 72
+CAD8021 | Comportamento do Consumidor     | ha: 72
+
+[Fase 6]
+CAD8012 | Gestão Estratégica               | ha: 72
+CAD8024 | Gestão Estratégica de Pessoas II | ha: 72
+CAD8025 | Finanças Corporativas II         | ha: 72
+CAD8026 | Gestão Estratégica de Marketing  | ha: 72
+
+[Fase 7]
+CAD8027 | Prototipação de Ideias de Negócios (EXT 54h-a) | ha: 72
+CAD8028 | Logística e Gestão da Cadeia de Suprimentos    | ha: 72
+CAD8029 | Planejamento Financeiro e Orçamentário         | ha: 72
+INE7014 | Sistemas e Inteligência de Dados               | ha: 72
+
+[Fase 8]
+CAD8030 | Imersão Profissional (EXT 252h-a) | ha: 432
+
+[Optativas Profissionalizantes]
+ANT7003 | Relações Inter-étnicas                                                       | ha: 72
+CAD7824 | Módulo Internacional: Cross-Cultural Communication and Leadership            | ha: 36
+CAD8031 | Análise de Políticas Públicas                                                | ha: 36
+CAD8032 | Círculo de leitura                                                           | ha: 36
+CAD8033 | Comunicação Empresarial                                                      | ha: 36
+CAD8034 | Estratégia e Tendências em Governos                                          | ha: 72
+CAD8035 | Finanças Pessoais e Comportamentais                                          | ha: 72
+CAD8036 | Negócios Digitais                                                            | ha: 72
+CAD8037 | Formação e Gestão de Equipes de Alta Performance                             | ha: 36
+CAD8038 | Gestão da Qualidade                                                          | ha: 36
+CAD8039 | Gestão e Políticas Públicas                                                  | ha: 72
+CAD8040 | Gestão Estratégica de Marcas                                                 | ha: 36
+CAD8041 | Inteligência Emocional e Social                                              | ha: 36
+CAD8042 | International Business                                                       | ha: 72
+CAD8043 | Liderança e Desenvolvimento de Carreira para Mulheres                        | ha: 36
+CAD8044 | Logística Internacional                                                      | ha: 36
+CAD8045 | Logística Reversa e Logística Verde                                          | ha: 36
+CAD8046 | Parcerias Público-Privadas                                                   | ha: 36
+CAD8047 | Reading Club                                                                 | ha: 36
+CAD8048 | Tópicos de Marketing Temas emergentes voltados à teoria em gestão.           | ha: 36
+CAD8049 | Tópicos Especiais em Gestão I Temas emergentes voltados à prática da gestão. | ha: 36
+CAD8050 | Tópicos Especiais em Gestão II                                               | ha: 36
+CAD8051 | Direitos Humanos nas Organizações                                            | ha: 36
+CAD8052 | Gestão de Pessoas: Temas Transversais e Tendências                           | ha: 36
+CAD8054 | Ergonomia do Trabalho                                                        | ha: 72
+CAD8055 | Empreendedorismo                                                             | ha: 36
+CAD8056 | Tomada de Decisão em Organizações                                            | ha: 36
+CAD8057 | Estrutura Política e Administrativa do Estado Brasileiro                     | ha: 36
+CAD8058 | Marketing e Sociedade                                                        | ha: 36
+CAD8059 | Administração da Tecnologia da Informação e Comunicação                      | ha: 72
+CAD8060 | Administração de Materiais                                                   | ha: 72
+CAD8061 | Inteligência Artificial Aplicada à Gestão Estratégica                        | ha: 72
+CAD8062 | O Futuro das Relações de Trabalho                                            | ha: 36
+CAD8063 | Saúde e Bem-Estar no Trabalho                                                | ha: 36
+CAD8064 | Oficina de Projeto de Pesquisa Acadêmica                                     | ha: 72
+DIR7003 | Direito Tributário                                                           | ha: 36
+EGC5013 | Gestão do Conhecimento nas Organizações                                      | ha: 72
+EGC5018 | Introdução a Gestão da Inovação                                              | ha: 72
+EGC5019 | Ambientes Virtuais de Aprendizagem                                           | ha: 72
+EGC5020 | Redes Sociais e Virtuais                                                     | ha: 72
+EGC5022 | Engenharia e gestão da Inovação                                              | ha: 56
+EGC5027 | Criatividade e Inovação                                                      | ha: 72
+EGC5028 | Habitats de Inovação                                                         | ha: 72
+EGC5029 | Gestão da Sustentabilidade                                                   | ha: 36
+EGC5030 | Raciocínio Lógico na Formação do Conhecimento                                | ha: 72
+EGC5031 | Raciocínio Quantitativo na Formação do Conhecimento                          | ha: 72
+EGC6716 | Propriedade Intelectual                                                      | ha: 36
+EGC6717 | Destino Turístico Inteligente e Inovador                                     | ha: 72
+EGC6718 | Cidades mais Humanas, Inteligentes e Sustentáveis                            | ha: 72
+EXR7608 | Administração Rural                                                          | ha: 54
+GMT7303 | Laboratório de Gestão: Prática Profissional                                  | ha: 72
+LSB7904 | Língua Brasileira de Sinais I (PCC 18horas- aula)                            | ha: 72
+
+[Equivalências]
+CAD7001 = CAD8000
+CAD7002 = CAD8004
+CAD7105 = CAD8008
+CAD7114 = CAD8018
+CAD7122 = CAD8023
+CAD7131 = CAD8020
+CAD7132 = CAD8025
+CAD7138 = CAD8014
+CAD7139 = CAD8024
+CAD7218 = CAD8015
+CAD7220 = CAD8028
+CAD7222 = CAD8007
+CAD7225 = CAD8021
+CAD7226 = CAD8019
+CAD7228 = CAD8029
+CAD7231 = CAD8010
+CAD7232 = CAD8026
+CAD7233 = CAD8003
+CAD7234 = CAD8012
+CAD7235 = CAD8001
+CAD7304 = CAD8005
+CAD7305 = CAD8030
+CAD7715 = CAD8009
+CAD7826 = CAD8022
+CCN7001 = CCN7003
+CCN7002 = CCN7004
+CIN7002 = CAD8005
+CNM5145 = CNM5225
+DIR7001 = CAD8049
+DIR7002 = DIR6981
+FIL7102 = CAD8050
+INE7001 = INE7013
+INE7002 = INE7014
+MTM3700 = EGC6715

@@ -1,0 +1,180 @@
+# Ciências da Computação (curso 208), currículo 20271
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=208
+#   (texto em files/ufsc/fontes/208_20271.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 208
+# curriculo: 20271
+# habilitacao: Bacharelado em Ciências da Computação
+# situacao: automatico
+# ch_obrigatoria_pdf: ?
+# ch_obrigatoria_grade: 3132
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+
+[Fase 1]
+INE5801 | Introdução à Ciência da Computação                 | ha: 108
+INE5802 | Introdução a Algoritmos e Programação Estruturada  | ha: 108
+INE5803 | Fundamentos da Matemática Discreta para Computação | ha: 108
+INE5804 | Preparação para a Carreira em Computação           | ha: 54
+INE5805 | Iniciação à Extensão e a Pesquisa Acadêmica        | ha: 54
+
+[Fase 2]
+INE5806 | Algoritmos e Estruturas de Dados Lineares | ha: 108 | pre: INE5802
+INE5807 | Circuitos Digitais                        | ha: 72 | pre: INE5801
+INE5808 | Programação Orientada a Objetos           | ha: 108 | pre: INE5801, INE5802
+INE5809 | Ciência, Tecnologia e Sociedade           | ha: 54
+MTM3110 | Cálculo 1                                 | ha: 72
+
+[Fase 3]
+INE5810 | Algoritmos e Estruturas de Dados Não- Lineares | ha: 90 | pre: INE5806
+INE5811 | Laboratório de Programação                     | ha: 72 | pre: INE5806, INE5808
+INE5812 | Probabilidade e Estatística                    | ha: 90 | pre: MTM3110
+INE5813 | Sistemas Digitais                              | ha: 36 | pre: INE5807
+INE5814 | Laboratório de Sistemas Digitais               | ha: 36 | pre: INE5807
+MTM3120 | Cálculo 2                                      | ha: 72 | pre: MTM3110
+
+[Fase 4]
+INE5815 | Organização de Computadores    | ha: 90 | pre: INE5813
+INE5816 | Redes e Comunicação de Dados   | ha: 72 | pre: INE5810
+INE5817 | Engenharia de Software         | ha: 72 | pre: INE5808
+INE5818 | Teoria dos Grafos e Aplicações | ha: 72 | pre: INE5803, INE5810
+INE5819 | Banco de Dados                 | ha: 72 | pre: INE5810
+MTM3121 | Álgebra Linear                 | ha: 72
+
+[Fase 5]
+INE5820 | Linguagens Formais e Modelos de Representação | ha: 72 | pre: INE5802, INE5803
+INE5821 | Análise e Projeto de Algoritmos               | ha: 72 | pre: INE5818
+INE5822 | Sistemas Operacionais                         | ha: 108 | pre: INE5810, INE5815
+INE5823 | Segurança em Computação                       | ha: 72 | pre: INE5803, INE5816
+INE5824 | Computação Numérica                           | ha: 90 | pre: INE5802, MTM3120, MTM3121
+
+[Fase 6]
+INE5825 | Paradigmas de Programação            | ha: 72 | pre: INE5810
+INE5826 | Teoria da Computação                 | ha: 72 | pre: INE5820
+INE5827 | Introdução à Inteligência Artificial | ha: 72 | pre: INE5810
+INE5828 | Computação Gráfica                   | ha: 72 | pre: INE5824
+INE5829 | Computação Distribuída               | ha: 72 | pre: INE5816, INE5822
+
+[Fase 7]
+INE5830 | Computação Paralela                                                  | ha: 72 | pre: INE5816, INE5822
+INE5831 | Interdisciplinaridade e Empreendedorismo para Computação (EXT 54h-a) | ha: 72 | pre: INE5805 | preCH: 2000
+INE5832 | Introdução à Pesquisa em Computação                                  | ha: 72 | pre: INE5805 | preCH: 2000
+INE5833 | Compiladores                                                         | ha: 72 | pre: INE5810, INE5820
+
+[Fase 8]
+INE5835 | Computador e Sociedade (EXT 54h-a) | ha: 90 | pre: INE5805, INE5809
+INE5836 | TCC I                              | ha: 144 | pre: INE5832
+
+[Fase 9]
+INE5837 | TCC II | ha: 144 | pre: INE5836
+
+[Optativas Profissionalizantes]
+ANT7003 | Relações Inter-étnicas                                            | ha: 72
+DIR5933 | Direitos Humanos                                                  | ha: 36
+ECZ5102 | Conservação de Recursos Naturais                                  | ha: 36
+HST7202 | História da África ( PCC 12h-a)                                   | ha: 72
+INE5600 | Bancos de Dados III                                               | ha: 36
+INE5619 | Administração e Gerência de Redes de Computadores                 | ha: 72
+INE5628 | Sistemas Multiagentes                                             | ha: 72
+INE5646 | Programação para Web                                              | ha: 72
+INE5649 | Técnicas Estatísticas de Predição                                 | ha: 72
+INE5653 | Introdução à Internacionalização e Localização de Software        | ha: 36
+INE5656 | Introdução à Lógica Simbólica                                     | ha: 36
+INE5658 | Lógica Simbólica II                                               | ha: 36
+INE5659 | Gestão Estratégica de Tecnologias, Informação e Comunicação       | ha: 72
+INE5680 | Segurança da Informação e de Redes                                | ha: 72
+INE5681 | Modelagem e Automação de Processos de Negócios                    | ha: 72
+INE5834 | Atividades de Extensão 1 (EXT 36h-a)                              | ha: 36
+INE5838 | Atividades de Extensão 2 (EXT 252)                                | ha: 252
+INE5839 | Modelagem e Simulação Discreta de Sistemas (EXT - 36h-a)          | ha: 108
+INE5840 | Modelagem e Simulação de Sistemas Cyber-Físicos (EXT 36h-a)       | ha: 108
+INE5841 | Avaliação de Desempenho e Planejamento da Capacidade (EXT 36h-a)  | ha: 108
+INE5842 | Projetos em Ciência de Dados (EXT 18h-a)                          | ha: 72
+INE5843 | Desenvolvimento para Dispositivos Móveis (EXT 36h-a)              | ha: 108
+INE5844 | Programação de Sistemas Embarcados Microcontroladores (EXT 36h-a) | ha: 108
+INE5845 | Introdução à Informática em Educação (EXT 54h-a)                  | ha: 90
+INE5846 | Visão Computacional                                               | ha: 72
+INE5847 | Processo de Desenvolvimento de Sistemas de Deep Learning          | ha: 72
+INE5848 | Tolerância a Falhas em Hardware e Software                        | ha: 36
+INE5849 | Programação Ciente de Hardware                                    | ha: 36
+INE5850 | Arquitetura de Computadores I                                     | ha: 36
+INE5851 | Arquitetura de Computadores II                                    | ha: 36
+INE5852 | Autonomous Embedded Systems I                                     | ha: 36
+INE5853 | Autonomous Embedded Systems II                                    | ha: 36
+INE5854 | Sistemas Embarcados                                               | ha: 54
+INE5855 | Desenvolvimento Ágil de Sistemas                                  | ha: 54
+INE5856 | Programação Competitiva I                                         | ha: 72
+INE5857 | Programação Competitiva II                                        | ha: 72
+INE5858 | Programação Matemática                                            | ha: 72
+INE5859 | Buscas Heurísticas                                                | ha: 72
+INE5860 | Laboratório de Otimização Combinatória                            | ha: 72
+INE5861 | Algoritmos de Aproximação                                         | ha: 72
+INE5862 | Concepções de Circuitos Integrados                                | ha: 72
+INE5863 | Electronic Design Automation (Automação                           | ha: 72
+INE5864 | Projeto e Verificação de Sistemas Digitais                        | ha: 72
+INE5865 | Codificação de Vídeo                                              | ha: 72
+INE5866 | Planejamento e Gerência de Projetos                               | ha: 72
+INE5867 | Banco de Dados II                                                 | ha: 72
+INE5868 | Aprendizado de Máquina                                            | ha: 72
+INE5869 | Engenharia de Usabilidade                                         | ha: 72
+INE5870 | Semântica e Recuperação da Informação                             | ha: 36
+INE5871 | Robótica Móvel e Adaptativa                                       | ha: 72
+INE5872 | Computação Biológica I                                            | ha: 72
+INE5873 | Bioinformática                                                    | ha: 72
+INE5874 | Industrial and Vehicular Networks                                 | ha: 72
+INE5875 | Introdução à Computação Quântica                                  | ha: 72
+INE5876 | Modelos de Máquinas Quânticas                                     | ha: 72
+INE5877 | Tópicos Especiais em Computação Paralela                          | ha: 36
+INE5878 | Desenvolvimento Orientado a Computadores                          | ha: 72
+INE5879 | Testes de Software                                                | ha: 72
+INE5880 | Tópicos Especiais e Computação I                                  | ha: 36
+INE5881 | Tópicos Especiais em Computação 2                                 | ha: 54
+INE5882 | Tópicos Especiais em Computação 3                                 | ha: 72
+INE5883 | Tópicos Especiais em Computação 4 Variável.                       | ha: 72
+INE5884 | Programa de Intercâmbio 1 Variável.
+INE5885 | Programa de Intercâmbio 2
+INE5886 | Criatividade Computacional Variável.                              | ha: 72
+INE5887 | Estágio Supervisionado 1 (Opt. Extracurricular) Variável.         | ha: 72
+INE5888 | Estágio Supervisionado 2 (Opt. Extracurricular) Variável.         | ha: 72
+INE5889 | Atividades Complementares
+INE5890 | Tecnologias Blockchain e Criptomoedas                             | ha: 72
+LSB7244 | Língua Brasileira de Sinais - Libras I (PCC 18h-a)                | ha: 72
+PSI5910 | Temas em psicologia: Orientação e Planejamento de Carreira        | ha: 36
+
+[Equivalências]
+EEL5105 = INE5807
+INE5202 = INE5824
+INE5403 = INE5803
+INE5404 = INE5808
+INE5405 = INE5812
+INE5407 = INE5809
+INE5411 = INE5815
+INE5415 = INE5826
+INE5416 = INE5825
+INE5417 = INE5817
+INE5418 = INE5829
+INE5420 = INE5828
+INE5421 = INE5820
+INE5426 = INE5833
+INE5428 = INE5804
+INE5429 = INE5823
+INE5430 = INE5827
+INE5433 = INE5836
+INE5434 = INE5837
+INE5451 = INE5821
+INE5458 = INE5890
+INE5605 = INE5808
+INE5613 = INE5819
+MTM3101 = MTM3110
+MTM3102 = MTM3120
+MTM3112 = MTM3121
+MTM5115 = MTM3110
+MTM5161 = MTM3110
+MTM5162 = MTM3120
+MTM5192 = MTM3120
+MTM5801 = MTM3110
+MTM5802 = MTM3120
+MTM5812 = MTM3121
+MTM7174 = MTM3120

@@ -1,0 +1,240 @@
+# Engenharia de Produção Civil (curso 212), currículo 20071
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=212
+#   (texto em files/ufsc/fontes/212_20071.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 212
+# curriculo: 20071
+# habilitacao: Engenharia de Produção Civil
+# situacao: automatico
+# ch_obrigatoria_pdf: 4338
+# ch_obrigatoria_grade: 4230
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+
+[Fase 1]
+EGR5213 | Representação Gráfica Espacial      | ha: 54
+EPS5120 | Introdução a Engenharia de Produção | ha: 54
+EQA5118 | Química Tecnológica B               | ha: 72
+FSC5101 | Física I                            | ha: 72
+MTM3110 | Cálculo 1                           | ha: 72
+
+[Fase 2]
+EGR5635 | Desenho Técnico para Engenharia de Produção Civil | ha: 108 | pre: EGR5213
+EPS5234 | Análise de Sistemas de Produção                   | ha: 36 | pre: EPS5120
+EPS7001 | Informática para Engenharia de Produção           | ha: 72
+FSC5002 | Física II                                         | ha: 72 | pre: FSC5101, MTM3110
+FSC5122 | Física Experimental I                             | ha: 54 | pre: FSC5101
+MTM3120 | Cálculo 2                                         | ha: 72 | pre: MTM3110
+MTM3121 | Álgebra Linear                                    | ha: 72
+
+[Fase 3]
+ECV5136 | Topografia I                         | ha: 54 | pre: EGR5635
+EPS7002 | Probabilidade e Modelos Estocásticos | ha: 72 | pre: MTM3120, MTM3121
+FSC5103 | Estática para Engenharia             | ha: 72 | pre: FSC5101, MTM3110
+FSC5113 | Física III                           | ha: 72 | pre: FSC5002, MTM3120
+INE5202 | Cálculo Numérico em Computadores     | ha: 72 | pre: EPS7001
+MTM3103 | Cálculo 3                            | ha: 72 | pre: MTM3120
+MTM3131 | Equações Diferenciais Ordinárias     | ha: 72 | pre: MTM3120
+
+[Fase 4]
+ECV5137 | Topografia II                     | ha: 36 | pre: ECV5136 | preCH: 72
+ECV5234 | Introdução à Mecânica dos Sólidos | ha: 90 | pre: FSC5103, MTM3120
+# pre (CAGR): (FSC5002 e MTM5162) ou (FSC5137 e MTM5162) ou (FSC5102 e MTM3102) ou (FSC5102 e MTM3131)
+EMC5425 | Fenômenos de Transportes          | ha: 72
+EPS7000 | Estatística e Modelos de Previsão | ha: 72 | pre: EPS7002
+EPS7009 | Teoria de Decisão                 | ha: 54 | pre: EPS7002
+EPS7060 | Gestão Ambiental                  | ha: 36 | pre: EPS5120
+FSC5207 | Mecânica II - Dinâmica            | ha: 54 | pre: FSC5101, MTM3120
+
+[Fase 5]
+ARQ5115 | Arquitetura I                     | ha: 72 | pre: EGR5635
+ECV5143 | Fotogrametria e Fotointerpretação | ha: 72 | pre: ECV5137
+ECV5149 | Geologia de Engenharia            | ha: 72 | pre: ECV5137
+ECV5330 | Materiais de Construção           | ha: 72 | pre: EQA5118
+EPS7005 | Pesquisa Operacional              | ha: 72 | pre: EPS7001, EPS7009
+EPS7010 | Gestão Patrimonial                | ha: 54 | pre: EPS5234
+EPS7020 | Ergonomia                         | ha: 54 | pre: EPS7000
+
+[Fase 6]
+ECV5104 | Mecânica dos Solos I           | ha: 72 | pre: ECV5149
+ECV5115 | Projeto Geométrico de Estradas | ha: 72 | pre: ECV5143
+ECV5119 | Sistemas de Transportes        | ha: 54 | pre: ECV5143
+ECV5231 | Estática das Construções       | ha: 90 | pre: ECV5234
+EPS7018 | Análise Gerencial de Custos    | ha: 54 | pre: EPS7010
+EPS7019 | Engenharia Econômica           | ha: 54 | pre: EPS7009
+
+[Fase 7]
+ECV5114 | Mecânica dos Solos II               | ha: 72 | pre: ECV5104
+ECV5223 | Estruturas de Aço                   | ha: 36 | pre: ECV5231
+ECV5224 | Estruturas de Madeira               | ha: 36 | pre: ECV5231
+ECV5319 | Instalações II                      | ha: 54 | pre: ARQ5115
+ENS5101 | Hidráulica                          | ha: 90 | pre: EMC5425
+EPS5222 | Modelos Econômicos Quantitativos    | ha: 54 | pre: EPS7005, EPS7018
+EPS5235 | Planejamento e Controle da Produção | ha: 54 | pre: EPS7000, EPS7005
+EPS7021 | Planejamento e Projeto do Produto   | ha: 72 | pre: EPS7018, EPS7020
+
+[Fase 8]
+ECV5228 | Estruturas de Concreto                         | ha: 90 | pre: ECV5231
+ECV5331 | Construção Civil                               | ha: 90 | pre: ECV5330
+ENS5102 | Hidrologia                                     | ha: 72 | pre: ENS5101
+EPS5227 | Planejamento Industrial                        | ha: 54 | pre: EPS7019
+EPS5240 | Gerenciamento de Projetos                      | ha: 54 | pre: EPS7000, EPS7018
+EPS7008 | Gestão Estratégica da Tecnologia da Informação | ha: 54 | pre: EPS5235
+EPS7022 | Engenharia do Trabalho                         | ha: 72 | pre: EPS7020
+EPS7023 | Gestão e Avaliação da Qualidade                | ha: 54 | pre: EPS5235
+EPS7031 | Monografia I                                   | ha: 18
+
+[Fase 9]
+EPS7080 | Estágio Supervisionado em Engenharia de Produção (*) 3000 horas-aula de disciplinas obrigatórias. | ha: 306 | pre: EPS5235, EPS7021 | preCH: 3000
+
+[Fase 10]
+ENS5106 | Saneamento                      | ha: 72 | pre: ENS5101
+ENS5107 | Instalações Hidraulico-Prediais | ha: 72 | pre: EGR5635, ENS5101
+EPS7025 | Projeto de Instalações          | ha: 72 | pre: EPS5227, EPS7022
+EPS7026 | Logística Empresarial           | ha: 54 | pre: EPS5235, EPS7018
+EPS7029 | Ética e Exercício Profissional  | ha: 36 | preCH: 1200
+EPS7032 | Monografia II                   | ha: 18 | pre: EPS7031
+
+[Optativas Profissionalizantes]
+MTM3104 | Cálculo 4                                                  | ha: 72
+CAD7232 | Estratégia Mercadológica                                   | ha: 72
+ECV5120 | Avaliação de Projetos de Transportes                       | ha: 54
+ECV5123 | Ferrovias                                                  | ha: 54
+ECV5125 | Portos de Mar, Rios e Canais I                             | ha: 54
+ECV5126 | Portos de Mar, Rios e Canais II                            | ha: 54
+ECV5129 | Engenharia de Tráfego                                      | ha: 54
+ECV5133 | Estabilização dos Solos                                    | ha: 54
+ECV5134 | Implantação de Estradas                                    | ha: 54
+ECV5135 | Fundações                                                  | ha: 54
+ECV5144 | Fotointerpretação Aplicada a Engenharia                    | ha: 36
+ECV5145 | Assuntos Especiais de Topografia                           | ha: 36
+ECV5146 | Astronomia de Campo                                        | ha: 36
+ECV5147 | Geodesia                                                   | ha: 36
+ECV5148 | Fotointerpretação Aplicada ao Planejamento Regional        | ha: 36
+ECV5150 | Propriedades Físico-químicos dos Solos                     | ha: 54
+ECV5151 | Ensaios Especiais de Mecânica dos Solos                    | ha: 54
+ECV5152 | Mecânica das Rochas                                        | ha: 54
+ECV5153 | Investigação de Sub-Superficie                             | ha: 36
+ECV5154 | Pavimentação de Estradas                                   | ha: 72
+ECV5155 | Conservação e Restauração dos Pavimentos                   | ha: 54
+ECV5157 | Planejamento de Transportes Urbanos                        | ha: 54
+ECV5158 | Projetos Complementares de Rodovias                        | ha: 36
+ECV5159 | Tecnologia Aplicada ao Aproveitamento Múltiplo da Água     | ha: 54
+ECV5160 | Aeroportos                                                 | ha: 54
+ECV5161 | Desempenho Térmico das Edificações                         | ha: 54
+ECV5222 | Alvenaria Estrutural                                       | ha: 54
+ECV5226 | Argamassa Armada                                           | ha: 36
+ECV5229 | Analise Matricial de Estruturas                            | ha: 54
+ECV5258 | Introdução ao Calculo Elasto-plastico                      | ha: 54
+ECV5260 | Pontes                                                     | ha: 90
+ECV5266 | Concreto Protendido                                        | ha: 54
+ECV5308 | Programação de Obras                                       | ha: 54
+ECV5315 | Instalações Especiais                                      | ha: 36
+ECV5318 | Planejamento e Controle das Construções                    | ha: 72
+ECV5332 | Geologia da Engenharia                                     | ha: 36
+ECV5346 | Construção Civil Pesada                                    | ha: 54
+ECV5347 | Engenharia de Avaliação I                                  | ha: 36
+ECV5348 | Engenharia de Avaliações II                                | ha: 36
+ECV5352 | Industrialização da Construção                             | ha: 36
+ECV5353 | Controle do Desperdício na Construção Civil                | ha: 54
+ECV5355 | Patologia das Construções                                  | ha: 54
+ECV5360 | Ferramentas Computacionais aplicadas a Engenharia Civil    | ha: 72
+EGC5013 | Gestão do Conhecimento nas Organizações                    | ha: 72
+EGC5263 | Finanças Pessoais                                          | ha: 72
+EPS2383 | Manutenção e Confiabilidade                                | ha: 54
+EPS5115 | Pesquisa Operacional III                                   | ha: 54
+EPS5141 | Tópicos Especiais em Pesquisa Operacional                  | ha: 54
+EPS7006 | Métodos Quantitativos na Gestão da Produção Industrial     | ha: 72
+EPS7007 | Avaliação de Desempenho                                    | ha: 72
+EPS7011 | Programa de Intercâmbio I
+EPS7012 | Programa de Intercâmbio II
+EPS7013 | Empreendedorismo                                           | ha: 54
+EPS7014 | Redes de Empresa                                           | ha: 54
+EPS7015 | Engenharia de Serviços                                     | ha: 54
+EPS7024 | Métodos Quantitativos na Gestão da Produção Industrial     | ha: 72
+EPS7028 | Planejamento Estratégico                                   | ha: 54
+EPS7030 | Finanças                                                   | ha: 54
+EPS7033 | Gestão da Inovação                                         | ha: 54
+EPS7035 | Avaliação de Desempenho                                    | ha: 72
+EPS7036 | Atividades Complementares A                                | ha: 54
+EPS7037 | Atividades Complementares B                                | ha: 54
+EPS7038 | Sistemas de Produção Enxutos                               | ha: 54
+EPS7039 | Projeto para Manufatura Enxuta                             | ha: 54
+EPS7041 | Pesquisa Direta em Teoria da decisão                       | ha: 54
+EPS7043 | Usabilidade e Projeto de Produtos                          | ha: 54
+EPS7044 | Sistemas de Gestão e Garantia da Qualidade e Meio Ambiente | ha: 54
+EPS7045 | Princípios do Programa Seis Sigma                          | ha: 36
+EPS7050 | Tópicos Especiais em Gestão da Produção                    | ha: 54
+EPS7051 | Tópicos Especiais em Engenharia Econômica                  | ha: 54
+EPS7052 | Tópicos Especiais em Engenharia Organizacional             | ha: 54
+EPS7053 | Tópicos Especiais em Engenharia da Qualidade               | ha: 54
+EPS7054 | Tópicos Especiais em Transporte e Logística                | ha: 54
+EPS7055 | Tópicos Especiais em Engenharia do Produto                 | ha: 54
+EPS7056 | Jogos de Empresas                                          | ha: 54
+EPS7062 | Desenvolvimento de Ideias e Modelagem Prática do Negócio   | ha: 36
+EPS7065 | Análise de Dados e Introdução ao Aprendizado - Máquina     | ha: 54
+EPS7066 | Introduction to Data Science and Machine Learning          | ha: 54
+EPS7067 | Principles of Six Sigma Program                            | ha: 36
+EPS7068 | Gerenciamento de Projetos II                               | ha: 36
+EPS7070 | Tópicos Especiais em Simulação                             | ha: 54
+EPS7075 | Economia Circular                                          | ha: 36
+FIL5123 | Metodologia Científica e Filosofia da Ciência              | ha: 36
+LLV5178 | Redação Técnica                                            | ha: 36
+LSB7904 | Língua Brasileira de Sinais I (PCC 18horas- aula)          | ha: 72
+PSI5112 | Relações Humanas                                           | ha: 36
+PSI5205 | Psicologia Organizacional                                  | ha: 72
+
+[Equivalências]
+ECV2202 = ECV5136
+ECV2304 = ECV5137
+ECV2402 = ECV5143
+ECV2405 = ECV5119
+ECV2705 = ECV5135
+ECV5051 = FSC5103
+ECV5215 = ECV5234
+ECV5220 = ECV5229
+ECV5307 = ECV5308
+ECV5643 = ECV5319
+ECV5648 = ECV5228
+ECV5649 = ECV5223
+ECV7330 = ECV5330
+ECV7331 = ECV5331
+EGR5212 = EGR5213
+EGR5621 = EGR5635
+EMC5351 = EPS2383
+ENS7013 = ENS5102
+EPS0423 = EPS7075
+EPS2301 = EPS7001
+EPS2302 = EPS5120
+EPS2320 = EPS5234
+EPS2330 = EPS5222
+EPS2340 = EPS7009
+EPS2350 = EPS7010
+EPS2351 = EPS5240
+EPS2361 = EPS7008
+EPS2362 = EPS7020
+EPS2370 = EPS7026
+EPS2372 = EPS7022
+EPS2375 = EPS5227
+EPS2382 = EPS7021
+EPS2384 = EPS7031
+EPS5505 = EPS7080
+EPS7040 = EPS7080
+EPS7046 = EPS7056
+EQA5114 = EQA5118
+FSC5102 = FSC5101
+FSC5124 = FSC5122
+FSC5132 = FSC5002
+FSC5133 = FSC5113
+FSC5137 = FSC5002
+LLE7881 = LSB7904
+LSB7244 = LSB7904
+MTM3101 = MTM3110
+MTM3102 = MTM3131
+MTM3112 = MTM3121
+MTM5161 = MTM3110
+MTM5164 = MTM3104
+MTM5245 = MTM3121
+PSI7002 = PSI5205

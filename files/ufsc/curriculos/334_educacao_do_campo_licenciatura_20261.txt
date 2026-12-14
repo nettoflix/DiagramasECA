@@ -1,0 +1,158 @@
+# Educação do Campo - Licenciatura (curso 334), currículo 20261
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=334
+#   (texto em files/ufsc/fontes/334_20261.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 334
+# curriculo: 20261
+# habilitacao: Licenciatura em Educação do Campo em Ciências da Natureza e Matemática - Hab 2
+# situacao: automatico
+# ch_obrigatoria_pdf: 3906
+# ch_obrigatoria_grade: 3708
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+
+[Fase 1]
+EDC1403 | Estado e Políticas de Educação do Campo I                | ha: 36
+EDC1420 | Infância e Juventude no e do campo I                     | ha: 36
+EDC1429 | Introdução aos Processos de Pesquisa                     | ha: 36
+EDC1442 | Sujeitos do Campo                                        | ha: 36
+EDC1455 | Vivência compartilhada I (PCC 72h-a)                     | ha: 72
+EDC1463 | Instrumentos Pedagogia da Alternância I (PCC 36h-a)      | ha: 36
+EDC1547 | Saberes e Fazeres                                        | ha: 36
+EDC1555 | Apoio pedagógico em Biologia e Matemática (ATPA)         | ha: 36
+EDC1570 | Extensão na Educação do Campo - o Território (EXT 36h-a) | ha: 36
+EDC1580 | Fundamentos de Biologia                                  | ha: 54
+EDC1581 | Fundamentos de Matemática                                | ha: 54
+
+[Fase 2]
+EDC1401 | Campo e processos migratórios                                                         | ha: 36
+EDC1404 | Estado e Políticas de Educação do Campo II                                            | ha: 36
+EDC1421 | Infância e juventude no e do campo II                                                 | ha: 36
+EDC1441 | Questões Ambientais e Desenvolvimento Sustentável                                     | ha: 36
+EDC1456 | Vivência Compartilhada II (PCC 72h-a)                                                 | ha: 72
+EDC1556 | Apoio pedagógico em Física e Química (ATPA)                                           | ha: 36
+EDC1562 | Instrumentos Pedagogia da Alternância II (PCC 54h-a)                                  | ha: 54
+EDC1571 | Extensão na Educação do Campo e Seminários de Socialização - o Território (EXT 54h-a) | ha: 54
+EDC1582 | Fundamentos de Física                                                                 | ha: 54
+EDC1583 | Fundamentos de Química                                                                | ha: 54
+EXR1551 | Introdução à Agroecologia                                                             | ha: 36
+
+[Fase 3]
+EDC1402 | Cultura escolar e organização coletiva                                                                                    | ha: 54
+EDC1430 | Pesquisa I                                                                                                                | ha: 36
+EDC1449 | Teoria da Educação I                                                                                                      | ha: 54
+EDC1457 | Vivência Compartilhada III (PCC 72h-a)                                                                                    | ha: 72
+EDC1535 | História da Ciência e do Ensino de Ciências e da Matemática no Brasil                                                     | ha: 36
+EDC1563 | Instrumentos Pedagogia da Alternância III (PCC 54h-a)                                                                     | ha: 54
+EDC1572 | Extensão na Educação do Campo - Espaço escolar e entorno (EXT 36h-a)                                                      | ha: 36
+EDC1584 | Fundamentos das Ciências da Natureza (Química, Física e Biologia) e Matemática na Educação Básica para Escolas do Campo I | ha: 108 | pre: EDC1580, EDC1581, EDC1582, EDC1583
+EXR1552 | Manejo de agroecossistemas I                                                                                              | ha: 36
+
+[Fase 4]
+EDC1431 | Pesquisa II                                                                                                                | ha: 36
+EDC1439 | Organização dos Processos Educativos I                                                                                     | ha: 54
+EDC1458 | Vivência Compartilhada IV (PCC 72h-a)                                                                                      | ha: 72
+EDC1549 | Teoria da Educação II (EXT 18h-a)                                                                                          | ha: 54
+EDC1564 | Instrumentos Pedagogia da Alternância IV (PCC 54h-a)                                                                       | ha: 54
+EDC1565 | Aprofundamento temático I - Educação para as relações étnico-raciais (ATPA)                                                | ha: 36
+EDC1573 | Extensão na Educação do Campo e                                                                                            | ha: 36
+EDC1585 | Fundamentos das Ciências da Natureza (Química, Física e Biologia) e Matemática na Educação Básica para Escolas do Campo II | ha: 108
+EXR1553 | Manejo de agroecossistemas II                                                                                              | ha: 36
+
+[Fase 5]
+EDC1440 | Organização dos Processos Educativos II                                                                                     | ha: 54
+EDC1510 | Tecnologias Digitais na Educação (EXT 36h-a)                                                                                | ha: 36
+EDC1566 | Aprofundamento temático II - Educação para as relações sociais de gênero (ATPA)                                             | ha: 36
+EDC1586 | Fundamentos das Ciências da Natureza (Química, Física e Biologia) e Matemática na Educação Básica para Escolas do Campo III | ha: 108
+EDC1590 | Laboratório de Ensino I (EXT 18h-a)                                                                                         | ha: 54
+EDC1592 | Currículo e abordagens didático metodológicas no Ensino de Ciências da Natureza e Matemática                                | ha: 36
+EDC1593 | Estágio Docência na área de Ciências da Natureza e Matemática nos anos finais do Ensino Fundamental nas escolas do campo I  | ha: 108 | pre: EDC1458, EDC1549, EDC1584, EDC1585
+EXR1554 | Manejo de agroecossistemas III                                                                                              | ha: 36
+
+[Fase 6]
+EDC1511 | História socioambiental dos sistemas agrários                                                                               | ha: 36
+EDC1515 | Projeto de Conclusão de Curso                                                                                               | ha: 36
+EDC1557 | Ensino, aprendizagem e avaliação na área de Ciências da Natureza e Matemática                                               | ha: 36
+EDC1567 | Aprofundamento temático III Educação Especial (ATPA)                                                                        | ha: 36
+EDC1574 | Extensão na Educação do Campo e Seminários de Socialização - Escola e área de formação (EXT 18h-a)                          | ha: 18
+EDC1587 | Fundamentos das Ciências da Natureza (Química, Física e Biologia) e Matemática na Educação Básica para Escolas do Campo IV  | ha: 90
+EDC1594 | Estágio Docência na área de Ciências da Natureza e Matemática nos anos finais do Ensino Fundamental nas escolas do campo II | ha: 144 | pre: EDC1586, EDC1592, EDC1593
+EXR1555 | Manejo de agroecossistemas IV                                                                                               | ha: 36
+LSB7244 | Língua Brasileira de Sinais - Libras I (PCC 18h-a)                                                                          | ha: 72
+
+[Fase 7]
+EDC1512 | Educação de Ciências da Natureza e Matemática na Educação do Campo                                                                  | ha: 36
+EDC1516 | Trabalho de Conclusão do Curso - desenvolvimento                                                                                    | ha: 36 | pre: EDC1515
+EDC1548 | Metodologias participativas de trabalho em desenvolvimento de territórios rurais (EXT 54h-a)                                        | ha: 54
+EDC1568 | Aprofundamento temático IV: Educação para as relações étnico raciais (ATPA)                                                         | ha: 36
+EDC1588 | Fundamentos das Ciências da Natureza (Química, Física e Biologia) e Matemática na Educação Básica para Escolas do Campo V           | ha: 90
+EDC1591 | Laboratório de Ensino II (EXT 18h-a)                                                                                                | ha: 54
+EDC1595 | Estágio Docência na área de Ciências da Natureza (Química, Física e Biologia) e Matemática no Ensino Médio nas escolas do campo III | ha: 108 | pre: EDC1557, EDC1587, EDC1594
+
+[Fase 8]
+EDC1506 | Desenvolvimento Sustentável e Territórios Rurais                                                                                   | ha: 36
+EDC1513 | Planejamento e Práticas Pedagógicas em Ciências da Natureza e Matemática                                                           | ha: 36
+EDC1517 | Trabalho de Conclusão do Curso - conclusão                                                                                         | ha: 54 | pre: EDC1516
+EDC1569 | Aprofundamento temático V: Educação para as relações sociais de gênero (ATPA)                                                      | ha: 36
+EDC1575 | Extensão na Educação do Campo e Seminários de Socialização: Escola do campo e Agroecologia (EXT 18h-a)                             | ha: 18
+EDC1589 | Fundamentos das Ciências da Natureza (Química, Física e Biologia) e Matemática na Educação Básica para Escolas do Campo VI         | ha: 72
+EDC1596 | Estágio Docência na área de Ciências da Natureza (Química, Física e Biologia) e Matemática no Ensino Médio nas escolas do campo IV | ha: 126 | pre: EDC1512, EDC1588, EDC1595
+OPT        | Optativas | ha: 144 | optativa
+
+[Optativas Profissionalizantes]
+EDC1476 | Introdução a Permacultura                                                          | ha: 72
+EDC1514 | Participação em Eventos Científicos e/ou Ações de Pesquisa                         | ha: 72
+EDC1523 | Movimento Sertanejo do Contestado: Território, Sujeitos e Produção de Conhecimento | ha: 72
+EDC1524 | Tópicos Especiais em Ciências da Natureza                                          | ha: 36
+EDC1525 | Tópicos Especiais em Matemática                                                    | ha: 36
+EDC1526 | Santa Catarina: história, povos e culturas                                         | ha: 72
+EDC1527 | Tópicos Especiais em Ciências Humanas e Sociais                                    | ha: 72
+EDC1536 | Turismo de Base Comunitária                                                        | ha: 36
+EDC7295 | Tópicos Especiais: questões da pandemia da COVID-19 e a educação                   | ha: 36
+EDC1576 | Atividades de Extensão (ações em projetos, cursos e eventos)                       | ha: 54
+
+[Equivalências]
+EDC1407 = EDC1580
+EDC1408 = EDC1581
+EDC1409 = EDC1582
+EDC1410 = EDC1583
+EDC1419 = EDC1511
+EDC1423 = EDC1584
+EDC1424 = EDC1585
+EDC1425 = EDC1586
+EDC1426 = EDC1587
+EDC1427 = EDC1588
+EDC1428 = EDC1589
+EDC1432 = EDC1590
+EDC1433 = EDC1591
+EDC1434 = EDC1548
+EDC1443 = EDC1547
+EDC1445 = EDC1592
+EDC1446 = EDC1557
+EDC1447 = EDC1512
+EDC1448 = EDC1513
+EDC1450 = EDC1549
+EDC1452 = EDC1515
+EDC1453 = EDC1516
+EDC1454 = EDC1517
+EDC1459 = EDC1593
+EDC1460 = EDC1594
+EDC1461 = EDC1595
+EDC1462 = EDC1596
+EDC1467 = EDC1565
+EDC1468 = EDC1566
+EDC1469 = EDC1567
+EDC1470 = EDC1568
+EDC1471 = EDC1569
+EDC1472 = EDC1576
+EDC1473 = EDC1555
+EDC1474 = EDC1556
+EDC1475 = EDC1576
+EXR1434 = EXR1552
+EXR1435 = EXR1553
+EXR1436 = EXR1554
+EXR1437 = EXR1555
+EXR1438 = EXR1551
+LSB7904 = LSB7244

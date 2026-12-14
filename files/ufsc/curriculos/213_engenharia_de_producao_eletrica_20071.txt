@@ -1,0 +1,231 @@
+# Engenharia de Produção Elétrica (curso 213), currículo 20071
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=213
+#   (texto em files/ufsc/fontes/213_20071.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 213
+# curriculo: 20071
+# habilitacao: Engenharia de Produção Elétrica
+# situacao: automatico
+# ch_obrigatoria_pdf: 4338
+# ch_obrigatoria_grade: 4140
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - MTM3131: pré-requisito ilegível: (MTM3101 ou MTM3120 ou
+
+[Fase 1]
+EGR5619 | Desenho Técnico para Engenharia Elétrica | ha: 72
+EPS5120 | Introdução a Engenharia de Produção      | ha: 54
+FSC5101 | Física I                                 | ha: 72
+MTM3110 | Cálculo 1                                | ha: 72
+QMC5125 | Química Geral Experimental A             | ha: 36
+QMC5138 | Química Geral                            | ha: 36
+
+[Fase 2]
+EEL7011 | Laboratório de Eletricidade Básica      | ha: 36
+EPS5234 | Análise de Sistemas de Produção         | ha: 36 | pre: EPS5120
+EPS7001 | Informática para Engenharia de Produção | ha: 72
+FSC5002 | Física II                               | ha: 72 | pre: FSC5101, MTM3110
+FSC5103 | Estática para Engenharia                | ha: 72 | pre: FSC5101, MTM3110
+FSC5122 | Física Experimental I                   | ha: 54 | pre: FSC5101
+MTM3120 | Cálculo 2                               | ha: 72 | pre: MTM3110
+MTM3121 | Álgebra Linear                          | ha: 72
+
+[Fase 3]
+EMC5125 | Mecanica dos Solidos I               | ha: 72 | pre: FSC5103, MTM3121
+EPS7002 | Probabilidade e Modelos Estocásticos | ha: 72 | pre: MTM3120, MTM3121
+FSC5113 | Física III                           | ha: 72 | pre: FSC5002, MTM3120
+INE5202 | Cálculo Numérico em Computadores     | ha: 72 | pre: EPS7001
+MTM3103 | Cálculo 3                            | ha: 72 | pre: MTM3120
+# pre (CAGR): (MTM3101 ou MTM3120 ou
+MTM3131 | Equações Diferenciais Ordinárias     | ha: 72
+
+[Fase 4]
+# pre (CAGR): (FSC5113 ou (FSC5133 e MTM5163)) ou MTM3103
+EEL7041 | Eletromagnetismo                  | ha: 72
+EEL7045 | Circuitos Elétricos A             | ha: 108 | pre: MTM3103
+EPS7000 | Estatística e Modelos de Previsão | ha: 72 | pre: EPS7002
+EPS7009 | Teoria de Decisão                 | ha: 54 | pre: EPS7002
+EPS7060 | Gestão Ambiental                  | ha: 36 | pre: EPS5120
+FSC5114 | Física IV                         | ha: 72 | pre: FSC5113
+MTM3104 | Cálculo 4                         | ha: 72 | pre: MTM3131
+
+[Fase 5]
+EEL7051 | Materiais Elétricos    | ha: 72 | pre: FSC5114
+EEL7052 | Sistemas Lineares      | ha: 90 | pre: EEL7045, MTM3104, MTM3121
+EEL7053 | Ondas Eletromagnéticas | ha: 72 | pre: EEL7041, EEL7045
+EEL7055 | Circuitos Elétricos B  | ha: 108 | pre: EEL7045
+EPS7005 | Pesquisa Operacional   | ha: 72 | pre: EPS7001, EPS7009
+EPS7010 | Gestão Patrimonial     | ha: 54 | pre: EPS5234
+EPS7020 | Ergonomia              | ha: 54 | pre: EPS7000
+
+[Fase 6]
+DAS5317 | Sistemas de Controle                  | ha: 108 | pre: EEL7052
+EEL7061 | Eletrônica I                          | ha: 108 | pre: EEL7045, FSC5114
+EEL7064 | Conversão Eletromecânica de Energia A | ha: 72 | pre: EEL7041, EEL7051, EEL7055
+EPS7018 | Análise Gerencial de Custos           | ha: 54 | pre: EPS7010
+EPS7019 | Engenharia Econômica                  | ha: 54 | pre: EPS7009
+
+[Fase 7]
+EEL7071 | Introdução a Sistemas de Energia Elétrica | ha: 72 | pre: EEL7053, EEL7064, INE5202
+EEL7072 | Projeto de Instalações Elétricas          | ha: 72 | pre: EEL7051, EEL7055
+EEL7073 | Conversão Eletromecânica de Energia B     | ha: 72 | pre: EEL7064
+# pre (CAGR): (FSC5002 e MTM5162) ou (FSC5137 e MTM5162) ou (FSC5102 e MTM3102) ou (FSC5102 e MTM3131)
+EMC5425 | Fenômenos de Transportes                  | ha: 72
+EPS5222 | Modelos Econômicos Quantitativos          | ha: 54 | pre: EPS7005, EPS7018
+EPS5235 | Planejamento e Controle da Produção       | ha: 54 | pre: EPS7000, EPS7005
+EPS7021 | Planejamento e Projeto do Produto         | ha: 72 | pre: EPS7018, EPS7020
+
+[Fase 8]
+EEL5105 | Circuitos e Técnicas Digitais                  | ha: 90 | pre: EEL7011
+EPS5227 | Planejamento Industrial                        | ha: 54 | pre: EPS7019
+EPS5240 | Gerenciamento de Projetos                      | ha: 54 | pre: EPS7000, EPS7018
+EPS7008 | Gestão Estratégica da Tecnologia da Informação | ha: 54 | pre: EPS5235
+EPS7022 | Engenharia do Trabalho                         | ha: 72 | pre: EPS7020
+EPS7023 | Gestão e Avaliação da Qualidade                | ha: 54 | pre: EPS5235
+EPS7031 | Monografia I                                   | ha: 18
+
+[Fase 9]
+EPS7080 | Estágio Supervisionado em Engenharia de Produção (*) - 3000 horas-aula de disciplinas obrigatórias. | ha: 306 | pre: EPS5235, EPS7021 | preCH: 3000
+
+[Fase 10]
+EPS7024 | Métodos Quantitativos na Gestão da Produção Industrial | ha: 72 | pre: EPS5235
+EPS7025 | Projeto de Instalações                                 | ha: 72 | pre: EPS5227, EPS7022
+EPS7026 | Logística Empresarial                                  | ha: 54 | pre: EPS5235, EPS7018
+EPS7028 | Planejamento Estratégico                               | ha: 54 | pre: EPS7018
+EPS7029 | Ética e Exercício Profissional                         | ha: 36 | preCH: 1200
+EPS7032 | Monografia II                                          | ha: 18 | pre: EPS7031
+
+[Optativas Profissionalizantes]
+CAD7232 | Estratégia Mercadológica                                   | ha: 72
+EEL7013 | Laboratório de Transdutores                                | ha: 36
+EEL7030 | Microprocessadores                                         | ha: 72
+EEL7060 | Conversão Eletromecânica de Energia (Teoria e Laboratório) | ha: 108
+EEL7062 | Princípios de Sistemas de Comunicação                      | ha: 90
+EEL7074 | Eletrônica de Potencia I                                   | ha: 90
+EEL7081 | Aspectos de Segurança em Engenharia Elétrica               | ha: 36
+EEL7083 | Energia Elétrica e Sustentabilidade                        | ha: 72
+EEL7100 | Operação de Sistemas de Energia Elétrica                   | ha: 72
+EEL7101 | Dinâmica e Controle de Sistemas Elétricos de Potencia      | ha: 72
+EEL7102 | Sistema de Distribuição de Energia Elétrica                | ha: 72
+EEL7103 | Instalações Elétricas Industriais                          | ha: 72
+EEL7104 | Planejamento e Regulação de Mercados de Energia Elétrica   | ha: 72
+EEL7105 | Planejamento da Operação de Sistemas de Energia Elétrica   | ha: 72
+EEL7106 | Proteção de Sistemas Elétricos                             | ha: 72
+EEL7107 | Transmissão de Energia Elétrica                            | ha: 72
+EEL7120 | Introdução à Microeletrônica                               | ha: 72
+EEL7200 | Eletrônica de Potencia II                                  | ha: 72
+EEL7201 | Aspectos Construtivos e Analise de Maquinas Elétricas      | ha: 72
+EEL7203 | Projeto de Fontes Chaveadas                                | ha: 72
+EEL7210 | Modelagem Eletromagnética                                  | ha: 72
+EEL7211 | Elementos Finitos em Engenharia Elétrica                   | ha: 72
+EEL7212 | Introdução à Compatibilidade Eletromagnética               | ha: 72
+EEL7300 | Instrumentação Eletrônica                                  | ha: 90
+EEL7301 | Circuitos Eletrônicos Digitais                             | ha: 72
+EEL7302 | Projeto de Sistemas Digitais em PLDs                       | ha: 72
+EEL7303 | Circuitos Eletrônicos Analógicos                           | ha: 90
+EEL7304 | Filtros Analógicos                                         | ha: 72
+EEL7400 | Telecomunicações: Teoria e Fundamentos                     | ha: 72
+EEL7401 | Teoria da Informação                                       | ha: 72
+EEL7402 | Redes Comunicação de Computadores                          | ha: 72
+EEL7403 | Comunicações Moveis                                        | ha: 72
+EEL7404 | Sistemas de Comunicações Ópticas                           | ha: 72
+EEL7405 | Comunicação Digital                                        | ha: 72
+EEL7406 | Engenharia de Microondas                                   | ha: 72
+EEL7407 | Engenharia de Antenas                                      | ha: 72
+EEL7500 | Fundamentos de Controle e Processamento de Sinais          | ha: 72
+EEL7501 | Projeto no Espaço de Estados                               | ha: 72
+EEL7502 | Técnicas Avançadas de Controle                             | ha: 72
+EEL7503 | Introdução ao Processamento Digital de Sinais              | ha: 72
+EEL7504 | Processamento Adaptativo de Sinais                         | ha: 72
+EEL7505 | Tópico Avançado em Processamento Digitais de Sinais        | ha: 72
+EEL7600 | Fundamentos de Gestao Empresarial                          | ha: 72
+EEL7601 | Telecomunicações: Gerencia e Negócios                      | ha: 72
+EGC5013 | Gestão do Conhecimento nas Organizações                    | ha: 72
+EGC5263 | Finanças Pessoais                                          | ha: 72
+EPS2383 | Manutenção e Confiabilidade                                | ha: 54
+EPS5115 | Pesquisa Operacional III                                   | ha: 54
+EPS5141 | Tópicos Especiais em Pesquisa Operacional                  | ha: 54
+EPS7011 | Programa de Intercâmbio I
+EPS7012 | Programa de Intercâmbio II
+EPS7013 | Empreendedorismo                                           | ha: 54
+EPS7014 | Redes de Empresa                                           | ha: 54
+EPS7015 | Engenharia de Serviços                                     | ha: 54
+EPS7030 | Finanças                                                   | ha: 54
+EPS7033 | Gestão da Inovação                                         | ha: 54
+EPS7035 | Avaliação de Desempenho                                    | ha: 72
+EPS7036 | Atividades Complementares A                                | ha: 54
+EPS7037 | Atividades Complementares B                                | ha: 54
+EPS7038 | Sistemas de Produção Enxutos                               | ha: 54
+EPS7039 | Projeto para Manufatura Enxuta                             | ha: 54
+EPS7043 | Usabilidade e Projeto de Produtos                          | ha: 54
+EPS7044 | Sistemas de Gestão e Garantia da Qualidade e Meio Ambiente | ha: 54
+EPS7045 | Princípios do Programa Seis Sigma                          | ha: 36
+EPS7050 | Tópicos Especiais em Gestão da Produção                    | ha: 54
+EPS7051 | Tópicos Especiais em Engenharia Econômica                  | ha: 54
+EPS7052 | Tópicos Especiais em Engenharia Organizacional             | ha: 54
+EPS7053 | Tópicos Especiais em Engenharia da Qualidade               | ha: 54
+EPS7054 | Tópicos Especiais em Transporte e Logística                | ha: 54
+EPS7055 | Tópicos Especiais em Engenharia do Produto                 | ha: 54
+EPS7056 | Jogos de Empresas                                          | ha: 54
+EPS7062 | Desenvolvimento de Ideias e Modelagem Prática do Negócio   | ha: 36
+EPS7065 | Análise de Dados e Introdução ao Aprendizado - Máquina     | ha: 54
+EPS7066 | Introduction to Data Science and Machine Learning          | ha: 54
+EPS7067 | Principles of Six Sigma Program                            | ha: 36
+EPS7068 | Gerenciamento de Projetos II                               | ha: 36
+EPS7070 | Tópicos Especiais em Simulação                             | ha: 54
+EPS7075 | Economia Circular                                          | ha: 36
+FSC5207 | Mecânica II - Dinâmica                                     | ha: 54
+LLV5178 | Redação Técnica                                            | ha: 36
+LSB7904 | Língua Brasileira de Sinais I (PCC 18horas- aula)          | ha: 72
+PSI5112 | Relações Humanas                                           | ha: 36
+PSI5205 | Psicologia Organizacional                                  | ha: 72
+
+[Equivalências]
+EEL5346 = EEL7061
+EEL7020 = EEL5105
+EEL7040 = EEL7045
+EEL7050 = EEL7055
+EMC5128 = EMC5125
+EMC5351 = EPS2383
+EMC5361 = FSC5207
+EPS0323 = EPS7067
+EPS0423 = EPS7075
+EPS2301 = EPS7001
+EPS2302 = EPS5120
+EPS2320 = EPS5234
+EPS2330 = EPS5222
+EPS2340 = EPS7009
+EPS2350 = EPS7010
+EPS2351 = EPS5240
+EPS2361 = EPS7008
+EPS2362 = EPS7020
+EPS2363 = EPS7018
+EPS2370 = EPS7026
+EPS2372 = EPS7022
+EPS2375 = EPS5227
+EPS2382 = EPS7021
+EPS2384 = EPS7031
+EPS5241 = EPS7028
+EPS5505 = EPS7080
+EPS7003 = EPS7000
+EPS7016 = EPS7080
+EPS7040 = EPS7080
+EPS7046 = EPS7056
+FSC5050 = FSC5103
+FSC5102 = FSC5101
+FSC5124 = FSC5122
+FSC5132 = FSC5002
+FSC5137 = FSC5002
+LLE7881 = LSB7904
+LSB7244 = LSB7904
+MTM3101 = MTM3110
+MTM3102 = MTM3131
+MTM3112 = MTM3121
+MTM5161 = MTM3110
+MTM5164 = MTM3104
+MTM5245 = MTM3121
+PSI7002 = PSI5205

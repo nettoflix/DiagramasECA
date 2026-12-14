@@ -1,0 +1,98 @@
+# Ead_uab - Letras - Licenciatura em Língua Inglesa (curso 712), currículo 20092
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=712
+#   (texto em files/ufsc/fontes/712_20092.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 712
+# curriculo: 20092
+# habilitacao: Licenciatura em Língua Inglesa e Literaturas de Língua Inglesa
+# situacao: automatico
+# ch_obrigatoria_pdf: 3104
+# ch_obrigatoria_grade: 3930
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - 18 obrigatória(s) fora das fases (títulos: Carga mínima obrigatória 200 horas-aula; Carga mínima obrigatória 72 horas-aula); ficaram na fase 9
+
+[Fase 1]
+LLE9001 | Introdução à Educação a Distância                  | ha: 72
+LLE9310 | Introdução aos estudos da Linguagem                | ha: 72
+LLE9311 | Introdução à Linguistica Aplicada                  | ha: 36
+LLE9312 | Introdução ao Estudo da narrativa                  | ha: 72
+LLE9313 | Introdução aos Estudos de Tradução                 | ha: 36
+LLE9314 | Compreensão e Produção Escrita em Língua Inglesa I | ha: 72
+LLE9315 | Compreensão e Produção Oral em Lingua Inglesa I    | ha: 72
+
+[Fase 2]
+LLE9320 | Estudos Linguisticos I                              | ha: 72
+LLE9321 | Linguistica Aplicada I                              | ha: 72
+LLE9324 | Compreensão e Produção Escrita em Língua Inglesa II | ha: 72
+LLE9325 | Compreensão e Produção Oral em Língua Inglesa II    | ha: 72
+
+[Fase 3]
+LLE9322 | Introdução ao Estudo do texto Poético e Dramático    | ha: 72
+LLE9330 | Estudos Linguisticos II                              | ha: 72
+LLE9332 | Literatura Ocidental I                               | ha: 72
+LLE9333 | Estudos da Tradução I                                | ha: 72
+LLE9334 | Compreensão e produção Escrita em Língua Inglesa III | ha: 72
+LLE9335 | Compreensão e produção Oral em Língua Inglesa III    | ha: 72
+
+[Fase 4]
+LLE9341 | Linguistica Aplicada II                                            | ha: 36
+LLE9342 | Literatura Ocidental II                                            | ha: 36
+LLE9343 | Estudos da Tradução II                                             | ha: 36
+LLE9344 | Compreensão e Produção Escrita em Língua Inglesa IV (PCC 18 horas) | ha: 72
+LLE9345 | Compreensão e Produção Oral em Língua Inglesa IV (PCC 18 horas)    | ha: 72
+LLE9346 | Pesquisa em letras Estrangeiras Inglês (PCC 18 horas)              | ha: 72
+
+[Fase 5]
+LLE9351 | Literatura Norte Americana I (PCC 36 horas)                                | ha: 72
+LLE9354 | Compreensão e Produção Escrita em Língua Inglesa V (PCC 36 horas)          | ha: 72
+LLE9355 | Compreensão e Produção Oral em Língua Inglesa V (PCC 36 horas)             | ha: 72
+MEN9113 | Didática (PCC 12 horas/aula)                                               | ha: 72
+PSI9403 | Psicologia Educacional: Desenvolvimento e Aprendizagem (PCC 12 horas/aula) | ha: 72
+
+[Fase 6]
+EED9404 | Organização Escolar (PCC 18 horas/aula)                            | ha: 72
+LLE9361 | Literatura Norte Americana II (PCC 18 horas)                       | ha: 72
+LLE9364 | Compreensão e Produção Escrita em Língua Inglesa VI (PCC 36 horas) | ha: 72
+LLE9365 | Compreensão e Produção Oral em Língua Inglesa VI (PCC 36horas)     | ha: 72
+MEN9143 | Metodologia do Ensino de Inglês (PCC 36 horas)                     | ha: 108
+MEN9311 | Estágio Supervisionado I - Inglês                                  | ha: 54
+
+[Fase 7]
+LLE9371 | Literatura Inglesa I (PCC 36 horas)                   | ha: 72
+LLE9374 | Inglês VII: Produção Textual Acadêmica (PCC 18 horas) | ha: 72
+LLE9375 | Inglês VII: Descrição Linguistica (PCC 54 horas)      | ha: 72
+MEN9312 | Estágio Supervisionado II - Inglês                    | ha: 198
+
+[Fase 8]
+LLE9381 | Literatura Inglesa II (PCC 18 horas)                           | ha: 72
+LLE9385 | Inglês VIII: Análise do Discurso Oral e Escrito (PCC 36 horas) | ha: 72
+LSB9904 | Língua Brasileira de Sinais I (PCC 18 horas-aula)              | ha: 72
+MEN9313 | Estágio Supervisionado III - Inglês                            | ha: 234
+
+[Fase 9]
+LLE9391 | Tópicos Especiais em EaD e Língua Estrangeira (PCC 18 h/a)            | ha: 36
+LLE9392 | Tópico Especial em Língua Inglesa I                                   | ha: 36
+LLE9393 | Tópico Especial em Língua Inglesa II (PCC 18 h/a)                     | ha: 36
+LLE9394 | Tópico Especial em Literatura de Língua Inglesa I                     | ha: 36
+LLE9395 | Tópico Especial em Literatura de Língua Inglesa I (PCC 18 horas-aula) | ha: 36
+LLE9301 | Ensino em Letras I                                                    | ha: 60
+LLE9302 | Ensino em Letras II                                                   | ha: 30
+LLE9303 | Ensino em Letras III                                                  | ha: 30
+LLE9304 | Pesquisa em Letras I                                                  | ha: 60
+LLE9305 | Pesquisa em Letras II                                                 | ha: 30
+LLE9306 | Pesquisa em Letras III                                                | ha: 30
+LLE9386 | Pesquisa/Extensão em Letras I                                         | ha: 60
+LLE9387 | Pesquisa/Extensão em letras II                                        | ha: 60
+LLE9388 | Pesquisa/Extensão em Letras III                                       | ha: 60
+LLE9389 | Pesquisa/Extensão em Letras IV                                        | ha: 60
+LLE9396 | Extensão em Letras I                                                  | ha: 60
+LLE9397 | Extensão em Letras II                                                 | ha: 30
+LLE9398 | Extensão em Letras III                                                | ha: 30
+
+[Equivalências]
+LLE9120 = LSB9904

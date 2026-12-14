@@ -1,0 +1,160 @@
+# Ciências Contábeis (Noturno) (curso 317), currículo 20191
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=317
+#   (texto em files/ufsc/fontes/317_20191.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 317
+# curriculo: 20191
+# habilitacao: Bacharelado em Ciências Contábeis
+# situacao: automatico
+# ch_obrigatoria_pdf: 3624
+# ch_obrigatoria_grade: 3264
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - 1 obrigatória(s) fora das fases (títulos: Complementares conforme as normatizações estabelecidad pelo Colegiado do Curso.); ficaram na fase 9
+
+[Fase 1]
+CAD5103 | Administração I              | ha: 72
+CCN6000 | Contabilidade Introdutória I | ha: 72
+DIR6010 | Direito Empresarial          | ha: 72
+FIL5109 | Ética e Filosofia Política   | ha: 72
+MTM3100 | Pré-Cálculo                  | ha: 72
+
+[Fase 2]
+CCN6001 | Contabilidade Introdutória II | ha: 72 | pre: CCN6000
+CNM5145 | Teoria Econômica              | ha: 72
+DIR5991 | Legislação Tributária         | ha: 72
+INE6010 | Métodos Estatísticos          | ha: 72
+MTM3561 | Matemática Financeira         | ha: 72
+
+[Fase 3]
+CCN6002 | Contabilidade Intermediária I                                                                                                                                                                                                                                                                                                                | ha: 72 | pre: CCN6001
+CCN6004 | Matemática Financeira aplicada a Contabilidade                                                                                                                                                                                                                                                                                               | ha: 72 | pre: MTM3561
+CCN6005 | Contabilometria                                                                                                                                                                                                                                                                                                                              | ha: 72 | pre: INE6010
+CNM5305 | Mercado de Capitais 1. Noções gerais sobre o Direito do trabalho. 2. Empregado. 3. Empregador. 4. Contrato do trabalho e relações de trabalho. 5. Salário e remuneração. 6. Estabilidade e garantias de emprego. 7. Extinção do contrato de trabalho. 8. Acidente de trabalho. 9. Direito processual do trabalho. 10. Direito Previdenciário | ha: 72
+DIR5972 | Legislação Social e Previdenciária                                                                                                                                                                                                                                                                                                           | ha: 72
+
+[Fase 4]
+CCN6003 | Contabilidade Intermediária II                   | ha: 72 | pre: CCN6002
+CCN6006 | Contabilidade de Custos                          | ha: 72 | pre: CCN6002
+CCN6007 | Teoria da Contabilidade                          | ha: 72 | pre: CCN6002
+CCN6008 | Tributação das Empresas Comerciais e Industriais | ha: 36 | pre: DIR5991
+CCN6009 | Contabilidade e Responsabilidade Socioambiental  | ha: 36 | pre: CCN6001
+LLV7801 | Produção Textual Acadêmica                       | ha: 72
+
+[Fase 5]
+CCN6010 | Contabilidade e Finanças              | ha: 72 | pre: CCN6003
+CCN6011 | Análise de Custos                     | ha: 72 | pre: CCN6006
+CCN6012 | Contabilidade Tributária              | ha: 72 | pre: DIR5991
+CCN6013 | Análise das Demonstrações Contábeis   | ha: 72 | pre: CCN6003
+CCN6014 | Tributação na Prestação de Serviços _ | ha: 36 | pre: DIR5991
+
+[Fase 6]
+CCN6015 | Contabilidade Avançada                           | ha: 72 | pre: CCN6010
+CCN6016 | Contabilidade Gerencial                          | ha: 72 | pre: CCN6011
+CCN6017 | Laboratório de Prática Contábil                  | ha: 72 | pre: CCN6012
+CCN6018 | Contabilidade Pública I                          | ha: 72 | pre: CCN6013
+CCN6020 | Metodologia da Pesquisa Aplicada à Contabilidade | ha: 36 | pre: LLV7801
+
+[Fase 7]
+CCN6019 | Contabilidade Pública II                        | ha: 72 | pre: CCN6018
+CCN6021 | Auditoria Contábil I                            | ha: 72 | pre: CCN6015
+CCN6023 | Simulação Gerencial I                           | ha: 36 | pre: CCN6016
+CCN6025 | Sistema de Informação Contábil                  | ha: 72 | pre: CCN6017
+CCN6026 | Técnicas de Elaboração de Projeto de Pesquisa _ | ha: 36 | pre: CCN6020
+
+[Fase 8]
+CCN6022 | Auditoria Contábil II                | ha: 72 | pre: CCN6021
+CCN6024 | Simulação Gerencial II               | ha: 36 | pre: CCN6023
+CCN6027 | Planejamento Tributário              | ha: 72 | pre: CCN6008, CCN6012, CCN6014
+CCN6028 | Controladoria                        | ha: 72 | pre: CCN6016
+CCN6029 | Perícia Contábil                     | ha: 36 | pre: CCN6003
+CCN6030 | Trabalho de Conclusão de Curso - TCC | ha: 216 | pre: CCN6026
+
+[Fase 9]
+CCN5301 | Atividades Complementares | ha: 384
+OPT        | Optativas | ha: 288 | optativa
+
+[Optativas Profissionalizantes]
+CCN5166 | Contabilidade Rural                                | ha: 72
+CCN5167 | Contabilidade Hotelaria Turismo                    | ha: 36
+CCN5231 | Tópicos Especiais de Contabilidade I               | ha: 36
+CCN5241 | Tópicos Especiais de Contabilidade Gerencial I     | ha: 36
+CCN5242 | Tópicos Especiais de Contabilidade Gerencial II    | ha: 36
+CCN5243 | Tópicos Especiais de Contabilidade Gerencial III   | ha: 72
+CCN5246 | Tópicos Especiais de Contabilidade Societária      | ha: 36
+CCN5247 | Contabilidade e Responsabilidade Social            | ha: 72
+CCN5248 | Controle Interno na Administração Pública          | ha: 72
+CCN5249 | Contabilidade de Ativos Intangíveis                | ha: 72
+CCN5250 | Contabilidade e Avaliação Multicriterial           | ha: 72
+CCN5251 | Tópicos Especiais de Contabilidade Pública I       | ha: 36
+CCN5252 | Tópicos Especiais de Contabilidade Pública II      | ha: 36
+CCN5254 | Sistemas de Informações Gerenciais                 | ha: 72
+CCN5255 | Perícia Societária                                 | ha: 36
+CCN5259 | Normas Internacionais de Contabilidade             | ha: 72
+CCN5261 | Contabilidade de Empresas Imobiliárias             | ha: 36
+CCN5262 | Contabilidade de Cooperativas                      | ha: 36
+CCN6100 | Tópicos Especiais de Contabilidade Societária II   | ha: 36
+CCN6101 | Tópicos Especiais de Contabilidade Societária III  | ha: 36
+CCN6102 | Contabilidade Avançada II                          | ha: 36
+CCN6103 | Governança nas Organizações                        | ha: 36
+CCN6104 | Contabilidade do Terceiro Setor                    | ha: 36
+CCN6105 | Noções de Atuária                                  | ha: 36
+CCN6106 | Tópicos Especiais de Contabilidade Gerencial IV    | ha: 36
+EGC5028 | Habitats de Inovação                               | ha: 72
+EGC5029 | Gestão da Sustentabilidade                         | ha: 36
+EGC5263 | Finanças Pessoais                                  | ha: 72
+HST7202 | História da África ( PCC 12h-a)                    | ha: 72
+HST7304 | História Indígena (PCC 12h-a)                      | ha: 72
+LSB7904 | Língua Brasileira de Sinais I (PCC 18horas- aula)  | ha: 72
+LSB7910 | Língua Brasileira de Sinais II (PCC 18 horas-aula) | ha: 72
+PSI7610 | Psicologia e Relações Étnico-Raciais               | ha: 72
+
+[Equivalências]
+CAD5151 = CAD5103
+CAD7001 = CAD5103
+CCN5115 = CCN6000
+CCN5116 = CCN6001
+CCN5117 = CCN6002
+CCN5119 = CCN6003
+CCN5120 = CCN6005
+CCN5121 = CCN6017
+CCN5124 = CCN6017
+CCN5137 = CCN6006
+CCN5139 = CCN6011
+CCN5140 = CCN6016
+CCN5147 = CCN6029
+CCN5171 = CCN6018
+CCN5172 = CCN6019
+CCN5180 = CCN6010
+CCN5181 = CCN6023
+CCN5182 = CCN6024
+CCN5184 = CCN6015
+CCN5185 = CCN6025
+CCN5186 = CCN6007
+CCN5303 = CCN6013
+CCN5318 = CCN6021
+CCN5320 = CCN6022
+CCN5322 = CCN6012
+CCN5323 = CCN6027
+CCN5325 = CCN6028
+CCN5404 = CCN6030
+CCN5405 = CCN6030
+CNM7102 = CNM5305
+CNM7307 = CNM5305
+DIR5966 = DIR6010
+DIR7002 = DIR6010
+INE5113 = INE6010
+INE5126 = INE6010
+LLV5603 = LLV7801
+LLV7003 = LLV7801
+LSB7244 = LSB7904
+LSB7269 = LSB7910
+MTM5134 = MTM3100
+MTM5151 = MTM3561
+MTM5152 = CCN6004
+MTM7003 = MTM3100
+MTM7004 = MTM3561

@@ -1,0 +1,206 @@
+# Engenharia de Computação [campus Araranguá] (curso 655), currículo 20201
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=655
+#   (texto em files/ufsc/fontes/655_20201.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 655
+# curriculo: 20201
+# habilitacao: Engenharia de Computação
+# situacao: automatico
+# ch_obrigatoria_pdf: 4320
+# ch_obrigatoria_grade: 4248
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+
+[Fase 1]
+DEC0012 | Linguagem de Programação I            | ha: 108
+DEC7070 | Introdução à Engenharia de Computação | ha: 36
+DEC7546 | Circuitos Digitais                    | ha: 72
+FQM7001 | Pré-Cálculo                           | ha: 72
+FQM7103 | Geometria Analítica                   | ha: 72
+
+[Fase 2]
+CIT7122 | Elaboração de Trabalhos Acadêmicos          | ha: 36
+DEC7123 | Organização e Arquitetura de Computadores I | ha: 72 | pre: DEC7546
+DEC7532 | Linguagem de Programação II                 | ha: 72 | pre: DEC0012
+DEC7549 | Laboratório de Circuitos Digitais           | ha: 72 | pre: DEC7546
+FQM7002 | Química Geral e Experimental                | ha: 72
+FQM7101 | Cálculo I                                   | ha: 72 | pre: FQM7001
+
+[Fase 3]
+DEC0006 | Estrutura de Dados                      | ha: 108 | pre: DEC7532
+DEC7511 | Microprocessadores e Microcontroladores | ha: 72 | pre: DEC7123
+FQM7102 | Cálculo II                              | ha: 72 | pre: FQM7101
+FQM7104 | Álgebra Linear                          | ha: 72 | pre: FQM7103
+FQM7110 | Física A                                | ha: 72 | pre: FQM7101
+
+[Fase 4]
+DEC0009 | Engenharia de Sofware              | ha: 72 | pre: DEC7532
+DEC0013 | Projeto Integrador I               | ha: 36 | preCH: 1080
+DEC7555 | Linguagem de Descrição de Hardware | ha: 72 | pre: DEC7123
+FQM7105 | Cálculo III                        | ha: 72 | pre: FQM7102
+FQM7107 | Probabilidade e Estatística        | ha: 72 | pre: FQM7102
+FQM7111 | Física B                           | ha: 72 | pre: FQM7110
+
+[Fase 5]
+DEC0008 | Planejamento e Gestão de Projetos | ha: 36 | pre: DEC0009
+DEC7129 | Banco de Dados I                  | ha: 72 | pre: DEC0006
+DEC7523 | Modelagem e Simulação             | ha: 72 | pre: DEC0012, FQM7107
+DEC7557 | Redes de Computadores             | ha: 72 | pre: FQM7107
+FQM7106 | Cálculo IV                        | ha: 72 | pre: FQM7105
+FQM7112 | Física C                          | ha: 72 | pre: FQM7102, FQM7110
+
+[Fase 6]
+DEC0007 | Programação para WEB                    | ha: 72 | pre: DEC7129
+DEC0014 | Inteligência Artificial e Computacional | ha: 72 | pre: DEC0012, FQM7107
+DEC0020 | Sistemas Digitais Embarcados            | ha: 72 | pre: DEC7511
+DEC7142 | Cálculo Numérico em Computadores        | ha: 72 | pre: DEC0012, FQM7104, FQM7106
+DEC7504 | Análise de Sinais e Sistemas Lineares   | ha: 72 | pre: FQM7106
+FQM7335 | Laboratório de Física                   | ha: 72 | pre: FQM7111, FQM7112
+
+[Fase 7]
+DEC7545 | Circuitos Elétricos para Computação  | ha: 72 | pre: DEC7504
+DEC7556 | Arquitetura de Sistemas Operacionais | ha: 72 | pre: DEC0006, DEC7123
+DEC7563 | Redes sem Fios                       | ha: 72 | pre: DEC7557
+EES7527 | Fenômenos de Transporte              | ha: 72 | pre: FQM7106, FQM7111
+# pre (CAGR): FQM7102 ou FQM7110
+FQM7436 | Estática e Dinâmica                  | ha: 72
+
+[Fase 8]
+DEC0002 | Linguagens Formais e Autômatos      | ha: 72 | pre: DEC0006
+DEC0010 | Projeto Integrador II               | ha: 36 | preCH: 2520
+DEC0019 | Controle Aplicado à Computação      | ha: 72 | pre: DEC7504
+DEC7547 | Laboratórios de Circuitos Elétricos | ha: 72 | pre: DEC7545
+DEC7558 | Sistemas Distribuídos               | ha: 72 | pre: DEC7556, DEC7563
+DEC7562 | Sistemas Operacionais Embarcados    | ha: 72 | pre: DEC7556
+
+[Fase 9]
+DEC0004 | Compiladores                                 | ha: 72 | pre: DEC0002
+DEC0015 | Tópicos Avançados em Inteligência Artificial | ha: 36 | pre: DEC0014
+DEC0017 | Trabalho de Conclusão de Curso I             | ha: 36 | pre: DEC0010
+DEC0021 | Projeto de Sistemas Ubíquos e Embarcados     | ha: 72 | pre: DEC0020, DEC7547, DEC7558
+DEC7551 | Tópicos Especiais I                          | ha: 72
+
+[Fase 10]
+DEC0016 | Estágio Curricular                                  | ha: 216 | preCH: 2160
+DEC0018 | Trabalho de Conclusão de Curso II                   | ha: 36 | pre: DEC0017
+DEC7003 | Atividades Complementares: Engenharia de Computação | ha: 144
+DEC7010 | Atividades Acadêmicas de Extensão                   | ha: 432
+
+[Optativas Profissionalizantes]
+CIT7146 | Introdução à Economia na Engenharia                                                  | ha: 36
+CIT7212 | Empreendedorismo                                                                     | ha: 72
+CIT7224 | Gestão do Conhecimento                                                               | ha: 72
+CIT7226 | Plano de Negócios                                                                    | ha: 72
+CIT7236 | Gestão de Tecnologia                                                                 | ha: 72
+CIT7581 | Gestão Estratégica Orientada ao Mercado                                              | ha: 72
+CIT7582 | Gestão de Marketing                                                                  | ha: 72
+CIT7586 | Gestão de Projetos I                                                                 | ha: 72
+CIT7587 | Visualização de Dados                                                                | ha: 72
+CIT7590 | Ciências, Tecnologia e Sociedade                                                     | ha: 72
+CIT7594 | Relações Interétnicas Disciplina optativa; com base na Resolução nº 007/CuN/99       | ha: 72
+DEC7001 | Programa de Intercâmbio I
+DEC7002 | Programa de Intercâmbio II Disciplina optativa; com base na Resolução nº 007/CuN/99
+DEC7007 | Programa de Intercâmbio III Disciplina optativa; com base na Resolução nº 007/CuN/99
+DEC7040 | Programa de Intercâmbio IV
+DEC7134 | Banco de Dados II                                                                    | ha: 72
+DEC7524 | Pesquisa Operacional                                                                 | ha: 72
+EES7180 | Desenho Técnico                                                                      | ha: 72
+EES7361 | Fundamentos de Ecologia                                                              | ha: 72
+FQM7331 | Fundamentos de Materiais                                                             | ha: 72
+LSB7244 | Língua Brasileira de Sinais - Libras I (PCC 18h-a)                                   | ha: 72
+
+[Equivalências]
+ARA7001 = DEC7001
+ARA7002 = DEC7002
+ARA7003 = DEC7003
+ARA7007 = DEC7007
+ARA7040 = DEC7040
+ARA7101 = FQM7101
+ARA7102 = FQM7102
+ARA7103 = FQM7103
+ARA7104 = FQM7104
+ARA7105 = FQM7105
+ARA7106 = FQM7106
+ARA7107 = FQM7107
+ARA7110 = FQM7110
+ARA7111 = FQM7111
+ARA7112 = FQM7112
+ARA7113 = FQM7002
+ARA7120 = DEC7070
+ARA7122 = CIT7122
+ARA7123 = DEC7123
+ARA7124 = DEC0009
+ARA7127 = DEC7532
+ARA7129 = DEC7129
+ARA7131 = DEC7556
+ARA7132 = DEC7558
+ARA7134 = DEC7134
+ARA7136 = CIT7122
+ARA7138 = DEC0009
+ARA7142 = DEC7142
+ARA7170 = DEC7545
+ARA7180 = EES7180
+ARA7210 = DEC0008
+ARA7212 = CIT7212
+ARA7224 = CIT7224
+ARA7226 = CIT7226
+ARA7331 = FQM7331
+ARA7335 = FQM7335
+ARA7374 = DEC0019
+ARA7381 = FQM7436
+ARA7501 = DEC7546
+ARA7503 = DEC0002
+ARA7504 = DEC7504
+ARA7510 = DEC0004
+ARA7511 = DEC7511
+ARA7513 = DEC0021
+ARA7523 = DEC7523
+ARA7524 = DEC7524
+ARA7527 = EES7527
+ARA7529 = FQM7335
+ARA7530 = DEC7070
+ARA7532 = DEC7532
+ARA7536 = DEC0002
+ARA7537 = FQM7436
+ARA7541 = DEC0014
+ARA7542 = DEC0015
+ARA7545 = DEC7545
+ARA7546 = DEC7546
+ARA7547 = DEC7547
+ARA7549 = DEC7549
+ARA7555 = DEC7555
+ARA7556 = DEC7556
+ARA7557 = DEC7557
+ARA7558 = DEC7558
+ARA7560 = DEC0020
+ARA7562 = DEC7562
+ARA7563 = DEC7563
+ARA7564 = DEC0021
+ARA7566 = DEC0008
+CIT7210 = DEC0008
+DEC0011 = DEC0021
+DEC7124 = DEC0009
+DEC7127 = DEC7532
+DEC7131 = DEC7556
+DEC7132 = DEC7558
+DEC7138 = DEC0009
+DEC7510 = DEC0004
+DEC7513 = DEC0021
+DEC7530 = DEC7070
+DEC7536 = DEC0002
+DEC7541 = DEC0014
+DEC7542 = DEC0015
+DEC7560 = DEC0020
+DEC7564 = DEC0021
+DEC7566 = DEC0008
+DEC7571 = DEC0017
+DEC7572 = DEC0018
+DEC7573 = DEC0016
+EES7374 = DEC0019
+FQM7113 = FQM7002
+FQM7336 = FQM7436
+FQM7529 = FQM7335
+FQM7537 = FQM7436
+LSB7904 = LSB7244

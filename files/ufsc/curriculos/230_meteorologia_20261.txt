@@ -1,0 +1,114 @@
+# Meteorologia (curso 230), currículo 20261
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=230
+#   (texto em files/ufsc/fontes/230_20261.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 230
+# curriculo: 20261
+# habilitacao: Bacharelado em Meteorologia
+# situacao: automatico
+# ch_obrigatoria_pdf: 3600
+# ch_obrigatoria_grade: 3132
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - 1 obrigatória(s) fora das fases (títulos: O aluno deverá cumprir 108h-a em disciplinas optativas.); ficaram na fase 9
+
+[Fase 1]
+FSC5101 | Física I                                                                | ha: 72
+FSC5181 | Meteorologia Básica I Conteúdos de Matemática básica para Física geral. | ha: 72
+FSC5911 | Tópicos de Matemática Básica para Física Geral                          | ha: 72
+MTM3110 | Cálculo 1                                                               | ha: 72
+QMC5125 | Química Geral Experimental A                                            | ha: 36
+QMC5138 | Química Geral                                                           | ha: 36
+
+[Fase 2]
+FSC5002 | Física II                             | ha: 72 | pre: FSC5101, MTM3110
+FSC5141 | Laboratório de Física I               | ha: 54
+FSC5182 | Meteorologia Básica II                | ha: 72
+FSC7113 | Elementos de Astronomia e Cartografia | ha: 72
+MTM3120 | Cálculo 2                             | ha: 72 | pre: MTM3110
+MTM3121 | Álgebra Linear                        | ha: 72
+
+[Fase 3]
+FSC5113 | Física III                                       | ha: 72 | pre: FSC5002, MTM3120, MTM3121
+FSC5142 | Laboratório de Física II                         | ha: 54 | pre: FSC5101, FSC5141
+FSC7111 | Agrometeorologia                                 | ha: 36 | pre: FSC5181, FSC5182
+FSC7114 | Introdução à Fisica Computacional                | ha: 72 | pre: FSC5002, MTM3121
+INE5108 | Estatística e Probabilidade para Ciências Exatas | ha: 54 | pre: MTM3120
+MTM3103 | Cálculo 3                                        | ha: 72 | pre: MTM3120, MTM3121
+
+[Fase 4]
+FSC2143 | Laboratório de Física III        | ha: 54 | pre: FSC5002, FSC5142
+FSC5114 | Física IV                        | ha: 72 | pre: FSC5113, MTM3103
+FSC5705 | Física Computacional             | ha: 72 | pre: FSC7114
+FSC7103 | Meteorologia Física I            | ha: 72 | pre: FSC5113
+MTM3131 | Equações Diferenciais Ordinárias | ha: 72 | pre: MTM3120, MTM3121
+OCN7043 | Interação Oceano Atmosfera       | ha: 72 | pre: FSC5182, MTM3103
+
+[Fase 5]
+ENS5102 | Hidrologia -Experimentos envolvendo conceitos de óptica. | ha: 72 | pre: FSC5002, FSC7111
+FSC2144 | Laboratório de Física IV                                 | ha: 54 | pre: FSC2143, FSC5113
+FSC5131 | Termodinâmica                                            | ha: 72 | pre: FSC5002, MTM3103, MTM3131
+FSC5218 | Mecânica Geral                                           | ha: 72 | pre: FSC5002, MTM3103, MTM3131
+FSC7101 | Instrumentos Meteorológicos e Técnicas de Observação I   | ha: 54 | pre: FSC5113
+MTM3104 | Cálculo 4                                                | ha: 72 | pre: MTM3131
+
+[Fase 6]
+FSC7102 | Instrumentos Meteorológicos e Técnicas de Observação II | ha: 54 | pre: FSC7101
+FSC7104 | Climatologia                                            | ha: 108 | pre: FSC5002, INE5108, MTM3121
+FSC7105 | Meteorologia Dinâmica I                                 | ha: 72 | pre: FSC5218
+FSC7107 | Meteorologia Física II                                  | ha: 72 | pre: FSC5131
+FSC7117 | Sensoriamento Remoto da Atmosfera                       | ha: 72 | pre: FSC7103
+
+[Fase 7]
+FSC7106 | Meteorologia Sinótica I                                     | ha: 72 | pre: FSC7103, FSC7105
+FSC7108 | Meteorologia Dinâmica II                                    | ha: 72 | pre: FSC7105
+FSC7110 | Micrometeorologia                                           | ha: 72 | pre: FSC7105
+FSC7115 | Modelagem Numérica da Atmosfera                             | ha: 72 | pre: FSC7105
+FSC7116 | Meteorologia de Mesoescala Trabalho de Conclusão de Curso I | ha: 72 | pre: FSC7105
+FSC7121 | Trabalho de Conclusão do Curso I (TCC)                      | ha: 54 | pre: FSC7103
+
+[Fase 8]
+FSC7109 | Meteorologia Sinótica II Trabalho de Conclusão de Curso II | ha: 72 | pre: FSC7106
+FSC7122 | Trabalho de Conclusão de Curso II Estágio Curricular       | ha: 54 | pre: FSC7121
+FSC7124 | Estágio Curricular                                         | ha: 162
+
+[Fase 9]
+FSC7202 | Atividades Complementares | ha: 108
+OPT        | Optativas | ha: 108 | optativa
+
+[Optativas Profissionalizantes]
+ECZ5102 | Conservação de Recursos Naturais                   | ha: 36
+ECZ5113 | Fundamentos de Ecologia                            | ha: 54
+FSC5106 | Introdução à Física Moderna                        | ha: 36
+FSC5515 | Física das Mudanças Climáticas Projeto de Pesquisa | ha: 36
+FSC5901 | Projeto de Pesquisa Seminário de Física            | ha: 120
+FSC5902 | Seminário de Física                                | ha: 36
+FSC5909 | Introdução à Astronomia                            | ha: 54
+FSC5921 | Programa de Intercâmbio I
+FSC5922 | Programa de Intercâmbio II
+FSC7005 | Meteorologia Estatística                           | ha: 72
+LSB7244 | Língua Brasileira de Sinais - Libras I (PCC        | ha: 72
+OCN7042 | Fenômeno de Transporte                             | ha: 72
+OCN7044 | Oceanografia Dinâmica                              | ha: 72
+
+[Equivalências]
+EMC5405 = FSC5131
+ENR5203 = FSC7111
+FSC5107 = FSC5101
+FSC5143 = FSC2143
+FSC5144 = FSC2144
+FSC5193 = FSC5113
+FSC5194 = FSC5114
+FSC5303 = FSC5131
+GCN7043 = OCN7043
+INE5201 = FSC7114
+LLE7881 = LSB7244
+MTM3100 = FSC5911
+MTM3101 = MTM3110
+MTM5161 = MTM3110
+MTM5163 = MTM3131
+MTM5245 = MTM3121

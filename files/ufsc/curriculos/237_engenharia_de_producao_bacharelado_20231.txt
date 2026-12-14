@@ -1,0 +1,147 @@
+# Engenharia de Produção - Bacharelado (curso 237), currículo 20231
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=237
+#   (texto em files/ufsc/fontes/237_20231.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 237
+# curriculo: 20231
+# habilitacao: Engenharia de Produção
+# situacao: automatico
+# ch_obrigatoria_pdf: 4320
+# ch_obrigatoria_grade: 3888
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - 1 obrigatória(s) fora das fases (títulos: (Atividades Complementares)); ficaram na fase 11
+
+[Fase 1]
+EGR5213 | Representação Gráfica Espacial            | ha: 54
+EPS2301 | Programação para Engenharia de Produção I | ha: 72
+EPS2302 | Introdução à Engenharia de Produção       | ha: 54
+EQA5119 | Química Tecnológica                       | ha: 72
+FSC5101 | Física I                                  | ha: 72
+MTM3110 | Cálculo 1                                 | ha: 72
+MTM3121 | Álgebra Linear                            | ha: 72
+
+[Fase 2]
+EGR5214 | Desenho e Modelagem Geométrica       | ha: 108 | pre: EGR5213
+EPS2320 | Introdução a Sistemas de Produção    | ha: 36 | pre: EPS2302
+EPS7002 | Probabilidade e Modelos Estocásticos | ha: 72 | pre: MTM3110, MTM3121
+FSC5002 | Física II                            | ha: 72 | pre: FSC5101, MTM3110
+FSC5103 | Estática para Engenharia             | ha: 72 | pre: FSC5101, MTM3110
+MTM3120 | Cálculo 2                            | ha: 72 | pre: MTM3110
+
+[Fase 3]
+EMC5405 | Fundamentos da Termodinâmica          | ha: 72 | pre: FSC5002, MTM3120
+EMC5425 | Fenômenos de Transportes              | ha: 72 | pre: FSC5002, MTM3120
+EPS2330 | Introdução à Economia para Engenharia | ha: 54 | pre: MTM3120
+EPS7000 | Estatística e Modelos de Previsão     | ha: 72 | pre: EPS7002
+FSC5113 | Física III                            | ha: 72 | pre: FSC5002
+INE5202 | Cálculo Numérico em Computadores      | ha: 72 | pre: EPS2301
+MTM3103 | Cálculo 3                             | ha: 72 | pre: MTM3120
+
+[Fase 4]
+EMC5201 | Materiais de Engenharia                             | ha: 72 | pre: EQA5119
+EPS2340 | Modelagem e Análise de Decisão                      | ha: 54 | pre: EPS2330, EPS7002
+EPS2341 | Gestão da Segurança e Saúde no Trabalho (Ext 18h-a) | ha: 54 | pre: EPS2320, EPS7000
+EPS5235 | Planejamento e Controle da Produção                 | ha: 54 | pre: EPS2320, EPS7000
+FSC5122 | Física Experimental I                               | ha: 54
+FSC5207 | Mecânica II - Dinâmica                              | ha: 54 | pre: FSC5002, MTM3120
+MTM3131 | Equações Diferenciais Ordinárias                    | ha: 72 | pre: MTM3120, MTM3121
+
+[Fase 5]
+EMC5128 | Mecânica dos Sólidos A                | ha: 72 | pre: FSC5103, MTM3121
+EMC5202 | Usinagem dos Materiais                | ha: 72 | pre: EMC5201
+EMC5236 | Medição de Grandezas Mecânicas        | ha: 72 | pre: EPS7000
+EPS2350 | Introdução a Finanças para Engenharia | ha: 54 | pre: EPS2330
+EPS2351 | Gerenciamento de Projetos (EXT 18h-a) | ha: 72 | pre: EPS5235
+EPS7005 | Pesquisa Operacional                  | ha: 72 | pre: EPS2301, EPS2340
+EPS7060 | Gestão Ambiental                      | ha: 36 | pre: EPS2320
+
+[Fase 6]
+EPS2306 | Projeto Integrado I (Ext 108h-a)                       | ha: 108 | preCH: 2000
+EPS2361 | Análise de Dados                                       | ha: 54 | pre: EPS7000, EPS7005
+EPS2362 | Ergonomia (Ext 18h-a)                                  | ha: 54 | pre: EPS2341
+EPS2363 | Análise de Custos para Engenharia (Ext 18h-a)          | ha: 54 | pre: EPS2350
+EPS2381 | Gestão da Qualidade                                    | ha: 36 | pre: EPS7000
+EPS7019 | Engenharia Econômica                                   | ha: 54 | pre: EPS2340, EPS2350
+EPS7024 | Métodos Quantitativos na Gestão da Produção Industrial | ha: 72 | pre: EPS5235, EPS7005
+
+[Fase 7]
+EEL5113 | Eletrotécnica Geral                           | ha: 36 | pre: FSC5113
+EMC5203 | Conformação de Metais e Moldagem de Polímeros | ha: 72 | pre: EMC5201, EMC5236
+EPS2370 | Logística e Cadeia de Suprimentos             | ha: 72 | pre: EPS2363, EPS5235
+EPS2371 | Metodologia de Pesquisa                       | ha: 36 | preCH: 2500
+EPS2372 | Engenharia de Métodos                         | ha: 54 | pre: EPS2362
+EPS2373 | Simulação de Eventos Discretos (Ext 18h- a)   | ha: 72 | pre: EPS7005, EPS7024
+EPS2374 | Gestão de Operações de Serviços               | ha: 36 | pre: EPS5235
+EPS2375 | Planejamento de Unidade Produtivas Ext 18h-a) | ha: 72 | pre: EPS2306, EPS7019
+
+[Fase 8]
+EPS2307 | Projeto Integrado II (Ext 108h-a)   | ha: 108 | pre: EPS2306 | preCH: 3000
+EPS2360 | Engenharia da Qualidade (EXT 18h-a) | ha: 72 | pre: EPS2381
+EPS2380 | Projeto de Instalações (Ext 18h-a)  | ha: 54 | pre: EPS2372, EPS2375
+EPS2382 | Desenvolvimento de Produtos (*) (*) | ha: 72 | pre: EPS2351 | preCH: 2900
+EPS2383 | Manutenção e Confiabilidade         | ha: 54 | pre: EPS2361, EPS2372
+EPS2384 | Projeto Final de Curso I            | ha: 36 | pre: EPS2371
+
+[Fase 9]
+EPS2390 | Sistemas de Produção Enxutos (Ext 18h-a) | ha: 54 | pre: EPS2370, EPS2372
+EPS2391 | Projeto Final Curso II                   | ha: 54 | pre: EPS2384
+
+[Fase 10]
+EPS2310 | Estágio Supervisionado em Engenharia de Produção (*) (*) | ha: 216 | pre: EPS2382, EPS5235 | preCH: 3000
+
+[Fase 11]
+EPS2300 | AACCs (Atividades Complementares) | ha: 36
+OPT        | Optativas | ha: 378 | optativa
+
+[Optativas Profissionalizantes]
+EPS0123 | Gerenciamento por Processos (Ext 18h-a)                              | ha: 54
+EPS0223 | Manufatura Avançada (Ext 18h-a)                                      | ha: 54
+EPS0323 | Seis Sigma (Ext 18h-a)                                               | ha: 54
+EPS0423 | Economia Circular (Ext 18h-a)                                        | ha: 54
+EPS0523 | Planejamento de Sistemas Logísticos (Ext 18h-a)                      | ha: 54
+EPS0623 | Gestão da Cadeia de Suprimentos                                      | ha: 54
+EPS0723 | Modelagem de Sistemas Logísticos                                     | ha: 54
+EPS2308 | Projeto Integrado III (Modelagem Quantitativa de Dados ( Ext 108h-a) | ha: 108
+EPS3023 | Disciplina de Pós Graduação I                                        | ha: 54
+EPS3123 | Disciplina de Pós-Graduação II                                       | ha: 54
+EPS3223 | Disciplina de Pós Graduação III                                      | ha: 54
+EPS3323 | Disciplina de Pós Graduação IV                                       | ha: 54
+EPS3423 | Disciplina de Pós Graduação V                                        | ha: 54
+EPS3523 | Disciplina de Pós Graduação VI                                       | ha: 54
+EPS0823 | Finanças Corporativas                                                | ha: 54
+EPS0923 | Análise de Dados II                                                  | ha: 54
+EPS1023 | Avaliação de Ativos                                                  | ha: 54
+EPS1123 | Programação para Engenharia de Produção II                           | ha: 54
+EPS1323 | Business Intelligence e Visualização de Dados                        | ha: 54
+EPS1423 | Simulação de Sistemas Dinâmicos (Ext 18h-a)                          | ha: 54
+EPS3623 | Disciplina de Pós Graduação VII                                      | ha: 54
+EPS3823 | Disciplina de Pós Graduação IX                                       | ha: 54
+EPS3923 | Disciplina de Pós Graduação X                                        | ha: 54
+EPS4023 | Disciplina de Pós Graduação XI                                       | ha: 54
+EPS4123 | Disciplina de Pós Graduação XII                                      | ha: 54
+ANT7001 | Cultura Brasileira                                                   | ha: 72
+ANT7003 | Relações Inter-étnicas                                               | ha: 72
+ANT7004 | Etnologia Indígena                                                   | ha: 72
+ANT7021 | Antropologia Brasileira                                              | ha: 72
+ANT7701 | Estudos Afro-Brasileiros - PCC 18 horas/aula                         | ha: 72
+LSB7244 | Língua Brasileira de Sinais - Libras I (PCC 18h-a)                   | ha: 72
+EPS0023 | Ações de Extensão (Ext 54h-a)                                        | ha: 54
+EPS0024 | Ações de Extensão I (EXT 18h-a)                                      | ha: 18
+EPS0025 | Ações de Extensão II (EXT 18h-a)                                     | ha: 18
+EPS0026 | Ações de Extensão III (EXT 18h-a)                                    | ha: 18
+
+[Equivalências]
+EPS5222 = EPS2330
+EPS7001 = EPS2301
+EPS7009 = EPS2340
+EPS7010 = EPS2350
+EPS7021 = EPS2382
+EPS7022 = EPS2372
+EPS7023 = EPS2381
+EPS7080 = EPS2310
+LSB7904 = LSB7244

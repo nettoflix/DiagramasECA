@@ -1,0 +1,152 @@
+# Engenharia Naval [campus Joinville] (curso 606), currículo 20251
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=606
+#   (texto em files/ufsc/fontes/606_20251.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 606
+# curriculo: 20251
+# habilitacao: Engenharia Naval
+# situacao: automatico
+# ch_obrigatoria_pdf: 4464
+# ch_obrigatoria_grade: 4176
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - 2 obrigatória(s) fora das fases (títulos: (projetos, cursos e eventos - atividades de livre escolha do aluno).; O aluno deverá cumprir 180h-a em atividades complementares ao longo do desenvolvimento do curso.); ficaram na fase 11
+
+[Fase 1]
+EMB5001 | Cálculo Diferencial e Integral I | ha: 72
+EMB5005 | Geometria Analítica              | ha: 72
+EMB5036 | Química para engenharia          | ha: 72
+EMB5055 | Representação Gráfica            | ha: 54
+EMB5062 | Comunicação e Expressão          | ha: 36
+EMB5648 | Programação I                    | ha: 72
+EMB5729 | Introdução à Engenharia Naval    | ha: 36
+
+[Fase 2]
+EMB5007 | Álgebra Linear                                  | ha: 72 | pre: EMB5005
+EMB5022 | Ciência dos Materiais                           | ha: 72 | pre: EMB5001, EMB5036
+EMB5029 | Cálculo Diferencial e Integral II               | ha: 72 | pre: EMB5001
+EMB5048 | Física I                                        | ha: 72
+EMB5063 | Ciência, Tecnologia e Sociedade                 | ha: 36
+EMB5730 | Laboratório de Engenharia Naval I               | ha: 54
+EMB5797 | Modelagem Geométrica Aplicada a Projetos Navais | ha: 54
+
+[Fase 3]
+EMB5016 | Cálculo Numérico                   | ha: 72 | pre: EMB5001, EMB5005, EMB5648
+EMB5030 | Cálculo Vetorial                   | ha: 72 | pre: EMB5005, EMB5029
+EMB5039 | Física II                          | ha: 72 | pre: EMB5001, EMB5048
+EMB5057 | Estatística I                      | ha: 72 | pre: EMB5001
+EMB5700 | Estruturas Navais I                | ha: 90 | pre: EMB5001
+EMB5736 | Laboratório de Engenharia Naval II | ha: 54
+
+[Fase 4]
+EMB5009 | Termodinâmica                  | ha: 72 | pre: EMB5029, EMB5039
+EMB5014 | Séries e Equações Diferenciais | ha: 72 | pre: EMB5007, EMB5016, EMB5029
+EMB5021 | Mecânica dos Sólidos I         | ha: 72 | pre: EMB5700, EMB5730
+EMB5041 | Dinâmica                       | ha: 54 | pre: EMB5700, EMB5730
+EMB5102 | Processo de Fabricação         | ha: 72 | pre: EMB5022
+EMB5733 | Arquitetura Naval I            | ha: 72
+
+[Fase 5]
+EMB5017 | Mecânica dos Fluidos               | ha: 72 | pre: EMB5009, EMB5030
+EMB5059 | Metodologia de Projeto (EXT 18h-a) | ha: 72 | preCH: 800
+EMB5061 | Metrologia                         | ha: 54 | pre: EMB5057
+EMB5104 | Mecânica dos Sólidos II            | ha: 72 | pre: EMB5021
+EMB5121 | Eletricidade Aplicada              | ha: 72 | pre: EMB5030
+EMB5726 | Arquitetura Naval II               | ha: 54 | pre: EMB5733
+
+[Fase 6]
+EMB5115 | Vibrações                          | ha: 72 | pre: EMB5014, EMB5041
+EMB5119 | Elementos de Máquinas              | ha: 72 | pre: EMB5104
+EMB5120 | Gestão e Organização               | ha: 72 | preCH: 1400
+EMB5727 | Hidrodinâmica Aplicada I           | ha: 72 | pre: EMB5017
+EMB5728 | Máquinas Marítimas                 | ha: 72 | pre: EMB5009
+EMB5780 | Transporte Marítimo e de Cabotagem | ha: 72 | pre: EMB5057
+
+[Fase 7]
+EMB5725 | Processos de Soldagem para Engenharia Naval | ha: 72 | pre: EMB5022, EMB5121
+EMB5737 | Projetos de Navio                           | ha: 108 | pre: EMB5700, EMB5726, EMB5727
+EMB5738 | Controle e Manobra de Sistemas navais       | ha: 72 | pre: EMB5115
+EMB5753 | Hidrodinâmica Aplicada II                   | ha: 72 | pre: EMB5014
+EMB5764 | Estruturas Navais II                        | ha: 72 | pre: EMB5104
+EMB5772 | Materiais de Construção Naval               | ha: 72 | pre: EMB5022
+
+[Fase 8]
+EMB5064 | Avaliação de Impactos Ambientais          | ha: 36
+EMB5117 | Introdução ao Método de Elementos Finitos | ha: 72 | pre: EMB5104
+EMB5717 | Processo de Construção Naval              | ha: 54 | pre: EMB5120, EMB5772
+EMB5766 | Projeto Final de Curso                    | ha: 72 | pre: EMB5737
+EMB5770 | Mecânica dos Fluidos Computacional Naval  | ha: 72 | pre: EMB5016, EMB5017
+EMB5961 | Engenharia Econômica                      | ha: 54 | pre: EMB5057 | preCH: 1400
+
+[Fase 10]
+EMB5790 | Estágio Curricular Obrigatório | ha: 216 | preCH: 3000
+
+[Fase 11]
+EMB5796 | Atividades Complementares | ha: 180
+EMB5798 | Atividades de Extensão    | ha: 432
+
+[Optativas Profissionalizantes]
+EMB5058 | Estatística II                                     | ha: 54
+EMB5067 | Gestão da Qualidade                                | ha: 36
+EMB5095 | Intercâmbio IV
+EMB5096 | Intercâmbio III
+EMB5097 | Intercâmbio I
+EMB5098 | Intercâmbio II
+EMB5100 | Projeto Empreender e Inovar (EXT 72h-a)            | ha: 72
+EMB5320 | Empreendedorismo e Inovação                        | ha: 36
+EMB5350 | Controle Estatístico da Qualidade                  | ha: 72
+EMB5742 | Materiais Metálicos para Construção Naval          | ha: 36
+EMB5743 | Processo de Construção Naval II                    | ha: 36
+EMB5744 | Materiais Compósitos Fibrados                      | ha: 36
+EMB5750 | Projeto de Embarcações de Serviço                  | ha: 72
+EMB5751 | Projeto de Veleiros                                | ha: 72
+EMB5752 | Projetos de Lancha                                 | ha: 72
+EMB5757 | Disciplina de Pós-Graduação P1                     | ha: 54
+EMB5758 | Disciplina de Pós-Graduação P2                     | ha: 54
+EMB5759 | Disciplina de Pós-Graduação P3                     | ha: 36
+EMB5760 | Tópicos Especiais em Ciências Navais I             | ha: 72
+EMB5761 | Tópicos Especiais em Ciências Navais II            | ha: 72
+EMB5762 | Tópicos Especiaisd em Ciências Navais III          | ha: 72
+EMB5767 | Disciplina de Pós-Graduação N1                     | ha: 54
+EMB5768 | Disciplina de Pós-Graduação N2                     | ha: 54
+EMB5769 | Disciplina de Pós-Graduação N3                     | ha: 36
+EMB5781 | Tópicos Especiais em Transporte Marítimo I         | ha: 72
+EMB5784 | Tópicos especiais em Construção Naval I            | ha: 72
+EMB5785 | Tópicos especiais em Construção Naval II           | ha: 36
+EMB5786 | Projeto final de curso II                          | ha: 108
+EMB5787 | Disciplina de Pós-Graduação T1                     | ha: 54
+EMB5788 | Disciplina de Pós-Graduação T2                     | ha: 54
+EMB5789 | Disciplina de Pós-Graduação T3                     | ha: 36
+EMB5792 | Disciplina de Pós-Graduação L1                     | ha: 54
+EMB5793 | Disciplina de Pós-Graduação L2                     | ha: 54
+LSB7244 | Língua Brasileira de Sinais - Libras I (PCC 18h-a) | ha: 72
+
+[Equivalências]
+EMB5006 = EMB5036
+EMB5032 = EMB5064
+EMB5033 = EMB5061
+EMB5034 = EMB5048
+EMB5035 = EMB5055
+EMB5037 = EMB5062
+EMB5038 = EMB5063
+EMB5110 = EMB5119
+EMB5600 = EMB5648
+EMB5707 = EMB5728
+EMB5710 = EMB5727
+EMB5716 = EMB5753
+EMB5724 = EMB5725
+EMB5731 = EMB5729
+EMB5734 = EMB5726
+EMC5507 = EMB5119
+EMC5600 = EMB5115
+EMC5807 = EMB5104
+EPS7019 = EMB5961
+EQA5116 = EMB5036
+FSC5101 = EMB5048
+INE5201 = EMB5648
+MTM3110 = EMB5001
+MTM3121 = EMB5007

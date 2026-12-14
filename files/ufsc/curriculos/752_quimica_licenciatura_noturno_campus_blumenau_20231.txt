@@ -1,0 +1,152 @@
+# Química - Licenciatura (Noturno) [campus Blumenau] (curso 752), currículo 20231
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=752
+#   (texto em files/ufsc/fontes/752_20231.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 752
+# curriculo: 20231
+# habilitacao: Licenciatura em Química
+# situacao: automatico
+# ch_obrigatoria_pdf: 3852
+# ch_obrigatoria_grade: 3708
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - CEE5502 e CEE7408 são equivalentes na mesma fase; ficou CEE5502 (CEE7408 vira equivalência)
+#   - 1 obrigatória(s) fora das fases (títulos: Ações de Extensão); ficaram na fase 10
+
+[Fase 1]
+CEE7101 | Química Geral I                              | ha: 72
+CEE7104 | Introdução à Organização Escolar (PCC 18h-a) | ha: 36
+CEE7107 | Química Geral Experimental                   | ha: 72
+CEE7108 | Introdução ao Ensino de Química (PCC 36h-a)  | ha: 36
+MAT2101 | Pré-Cálculo                                  | ha: 72
+MAT2111 | Geometria Analítica                          | ha: 72
+
+[Fase 2]
+CEE5201 | Química Inorgânica I (PCC 18 horas/aula)                                       | ha: 72 | pre: CEE7101
+CEE7207 | Fundamentos Histórico-Filosóficos da Educação (PCC 18h-a)                      | ha: 72
+CEE7208 | Psicologia Educacional: Desenvolvimento e Aprendizagem (PCC 18h-a e EXT 18h-a) | ha: 72
+CEE7924 | Libras (PCC 36h-a)                                                             | ha: 72
+MAT2201 | Cálculo 1                                                                      | ha: 72 | pre: MAT2101
+
+[Fase 3]
+CEE5191 | Filosofia e História da Química (PCC 18 horas/aula) | ha: 36
+CEE5303 | Química Inorgânica Experimental                     | ha: 72 | pre: CEE5201, CEE7107
+CEE7306 | Química Analítica (PCC 18h-a)                       | ha: 72 | pre: CEE7101
+CEE7307 | Organização e Gestão Escolar (PCC 18h-a)            | ha: 72
+CEE7308 | Química, Ciência e Sociedade (EXT 36h-a)            | ha: 36
+MAT2301 | Cálculo 2                                           | ha: 72 | pre: MAT2201
+
+[Fase 4]
+CEE5401 | Química Orgânica I (PCC 18 horas/aula)            | ha: 72 | pre: CEE7101
+# pre (CAGR): ((CEE5391 e CEE7202) ou CEE7205 ou CEE7306) ou (CEE5108 ou CEE7107)
+CEE5404 | Química Analítica Experimental                    | ha: 72
+CEE7001 | Física I                                          | ha: 72 | pre: MAT2201
+CEE7106 | Didática (PCC 18h-a)                              | ha: 72 | pre: CEE7307
+CEE7401 | Química e Extensão na Educação Básica (EXT 72h-a) | ha: 72
+
+[Fase 5]
+CEE5403 | Termodinâmica Química                            | ha: 72 | pre: CEE7101, MAT2301
+CEE5502 | Química Orgânica II                              | ha: 72 | pre: CEE5401
+CEE7005 | Física III                                       | ha: 72 | pre: CEE7001, MAT2301
+# pre (CAGR): CEE5201 ou CEE5401
+CEE7502 | Química Inorgânica II                            | ha: 72
+CEE7506 | Educação Inclusiva (PCC 18h-a/EXT 18h-a)         | ha: 72
+CEE7507 | Metodologia para o Ensino de Química (PCC 36h-a) | ha: 72 | pre: CEE5201, CEE7101, CEE7106, CEE7306
+
+[Fase 6]
+# pre (CAGR): ((CEE6106 ou CEE7195) e (MAT2111 ou MAT2301)) ou (CEE5403 e MAT3301)
+CEE5501 | Fundamentos de Química Quântica e Espectroscopia                   | ha: 72
+CEE5671 | Pesquisa em Educação Química                                       | ha: 36 | pre: CEE7507
+CEE5706 | Métodos Instrumentais de Análise I                                 | ha: 36 | pre: CEE7306
+CEE6310 | Ótica                                                              | ha: 36 | pre: CEE7001, MAT2301
+CEE7503 | Química Orgânica Experimental (EXT 18h- a)                         | ha: 72 | pre: CEE5502
+# pre (CAGR): CEE5502 ou CEE7408
+CEE7505 | Análise Orgânica (PCC 18h-a)                                       | ha: 72 | pre: CEE5502
+CEE7900 | Educação, Direitos Humanos e Diversidade Sociocultural (EXT 18h-a) | ha: 36
+
+[Fase 7]
+CEE5505 | Física Experimental                                               | ha: 36 | pre: CEE6310, CEE7001
+CEE5791 | Química Biológica I                                               | ha: 36 | pre: CEE5502
+CEE5804 | TCC 1                                                             | ha: 36 | pre: CEE5201, CEE5403, CEE5502, CEE5671, CEE7306
+CEE7605 | Fundamentos de Cinética e Catálise Química (EXT 18h-a)            | ha: 72 | pre: CEE5403
+CEE7707 | Métodos Instrumentais de Análise II (EXT 18h-a)                   | ha: 72 | pre: CEE7306
+CEE7710 | Laboratório de Prática de Ensino em Química I (PCC 72 horas/aula) | ha: 72 | pre: CEE7107, CEE7507
+# pre (CAGR): CEE5502 ou CEE7408
+CEE7714 | Química Orgânica Biológica I Estágio Supervisionado I             | ha: 36 | pre: CEE5502
+CEE7803 | Estágio Supervisionado I                                          | ha: 126 | pre: CEE5401, CEE5403, CEE5671, CEE7307, CEE7506, CEE7507
+
+[Fase 8]
+CEE5503 | Soluções e Equilíbrio entre Fases (PCC 18 horas/aula)     | ha: 72 | pre: CEE5403
+CEE7804 | Estágio Supervisionado II                                 | ha: 180 | pre: CEE7803
+CEE7808 | Laboratório de Prática de Ensino em Química II (PCC72h-a) | ha: 72 | pre: CEE7710
+# pre (CAGR): CEE5791 ou CEE7714
+CEE7809 | Química Orgânica Biológica II (PCC 18h-a)                 | ha: 72
+
+[Fase 9]
+# pre (CAGR): (CEE7701 ou CEE7707) ou (CEE5503 e (CEE5794 ou CEE7605))
+CEE5605 | Físico-Química Experimental    | ha: 72
+CEE5904 | TCC 2                          | ha: 72 | pre: CEE5804
+CEE7709 | Mineralogia (EXT 36h-a)        | ha: 72 | pre: CEE5201
+CEE7823 | Química Ambiental ( EXT 36h-a) | ha: 72 | pre: CEE7306
+CEE7907 | Estágio Supervisionado III     | ha: 180 | pre: CEE7804
+
+[Fase 10]
+CEE2301 | Ações de Extensão I - Projetos | ha: 126
+OPT        | Optativas | ha: 72 | optativa
+
+[Optativas Profissionalizantes]
+CEE7902 | Química Bioinorgânica                           | ha: 72
+CEE7909 | Laboratório de Métodos Instrumentais de Análise | ha: 72
+CEE7910 | Tópicos gerais de química                       | ha: 72
+CEE5703 | Introdução à Ciência dos Polímeros              | ha: 36
+CEE5951 | Introdução à Química Medicinal                  | ha: 72
+CEE5958 | Laboratório de Métodos Eletroanalíticos         | ha: 36
+CEE7200 | Gestão Democrática da Escola                    | ha: 72
+CEE7304 | Estatística Aplicada à Química                  | ha: 36
+CEE7805 | Práticas em Química Analítica Ambiental         | ha: 36
+CEE7903 | Química Organometálica                          | ha: 72
+CEE7904 | Pós-Graduação I                                 | ha: 54
+CEE7905 | Pós-Graduação II                                | ha: 54
+CEE7908 | Fundamentos de Produção de Cerveja              | ha: 72
+
+[Equivalências]
+BLU5958 = CEE7909
+BLU5962 = CEE7909
+CEE5101 = CEE7101
+CEE5108 = CEE7107
+CEE5391 = CEE7306
+CEE5507 = CEE7503
+CEE5602 = CEE7502
+CEE5707 = CEE7707
+CEE5708 = CEE7823
+CEE5772 = CEE7710
+CEE5794 = CEE7605
+CEE5873 = CEE7808
+CEE5891 = CEE7809
+CEE5990 = CEE7709
+CEE7100 = CEE5201
+CEE7191 = CEE7207
+CEE7192 = CEE7208
+CEE7194 = CEE7506
+CEE7195 = CEE7001
+CEE7196 = CEE7307
+CEE7199 = CEE7900
+CEE7201 = CEE5201
+CEE7202 = CEE7306
+CEE7295 = CEE7005
+CEE7302 = CEE7900
+CEE7408 = CEE5502
+CEE7504 = CEE7505
+CEE7604 = CEE5501
+CEE7606 = CEE5503
+CEE7701 = CEE5503
+CEE7702 = CEE7809
+CEE7705 = CEE7709
+CEE7708 = CEE7809
+MAT3101 = MAT2101
+MAT3111 = MAT2111
+MAT3401 = MAT2301

@@ -1,0 +1,234 @@
+                                    CURRÍCULO DO CURSO
+
+Curso:            218 - MATEMÁTICA
+
+Currículo:        19911
+
+Habilitação:      Bacharelado e Licenciatura em Matemática
+
+Documentação:     Curso reconhecido pelo Decreto Federal 75590 de 10/04/1975,  publicado no Diário Oficial da União de  11/04/1975
+
+                  Portaria Criacao = 216 - 23/10/1973-GABINETE DO REITOR
+
+                  Decreto Criacao = 75590 - 10/04/1975
+
+Objetivo:
+
+Titulação:        Licenciado e Bacharel em Matemática
+
+Diplomado em:     Matemática
+
+Período de Conclusão do Curso:      Mínimo:             6 semestres            Máximo:  14 semestres
+
+Carga Horária Obrigatória:          UFSC:               3492 H/A               CNE:  2200 H
+
+                                                                               Optativas Profissionais:  144 H/A
+
+Número de aulas semanais:           Mínimo:             14                     Máximo:  32
+
+Coordenador do Curso:               Prof. Dr. Felipe Lopes Castro
+
+Telefone:                           37212960
+
+11/12/2026 11:57  SeTIC - Superintendência de Governança Eletrônica e Tecnologia da Informação e Comunicação            Página: 1   de  7
+                                                   CURRÍCULO DO CURSO
+
+Curso:            218 - MATEMÁTICA
+
+Currículo:        19911
+
+Habilitação:      Bacharelado e Licenciatura em Matemática
+
+                                                                                Fase 01
+
+Disciplina                                                                Tipo  H/A           Aulas          Equivalentes     Pré-Requisito  Conjunto                      Pré CH
+
+                  Números reais. Desigualdades. Funções reais de variável real. Funções elementares do cálculo. Noções sobre limite e continuidade. A derivada. Aplicações
+
+                  da derivada. Integral definida e indefinida. Área de uma região do plano limitada pelo gráfico de duas ou mais funções. Volume de sólidos de revolução.
+
+MTM7001           Calculo Não Presencial A                                Op          72      4
+
+                                                   Disciplinas Optativas
+
+Disciplina                                                                Tipo  H/A           Aulas          Equivalentes     Pré-Requisito  Conjunto                      Pré CH
+
+                  Números reais. Desigualdades. Funções reais de variável real. Funções elementares do cálculo. Noções sobre limite e continuidade. A derivada. Aplicações
+
+                  da derivada. Integral definida e indefinida. Área de uma região do plano limitada pelo gráfico de duas ou mais funções. Volume de sólidos de revolução.
+
+MTM7001           Calculo Não Presencial A                                Op          72      4
+
+                  Números: propriedades básicas, valor absoluto, desigualdades, números naturais, inteiros, racionais e reais. Funções reais de uma variável real: gráficos,
+
+                  limites, continuidade, ínfimo e supremo, existência de máximo de uma função contínua em um intervalo fechado. Derivada: diferenciação, significado da
+
+                  derivada, convexidade, derivada da função inversa. Integral: somas de Riemann, Teorema fundamental do cálculo. Funções trigonométricas, logarítmica e
+
+                  exponencial. Aplicações numéricas. Uso de pacotes.
+
+MTM5801           H Cálculo I                                             Op    108           6
+
+                  Integral, Técnicas de Integração, Aproximações por Polinômios, Seqüências e Séries, Convergência Uniforme.
+
+MTM5802           H Cálculo II                                            Op    108           6
+
+                  Sistemas de coordenadas: cartesianas, polares, cilíndricas, esféricas, mudança de coordenadas. Funções reais de várias variáveis: gráficos, limite,
+
+                  continuidade, derivação, gradiente, derivada direcional. Funções vetoriais: campos de vetores, divergente, rotacional, cálculo diferencial vetorial. Derivadas de
+
+                  ordem superior: teorema de Taylor, extremos de funções reais, multiplicadores de Lagrange, teorema da função implícita. Integrais duplas: integração sobre
+
+                  diversos tipos de regiões, mudança na ordem de integração. Uso de pacotes. Aplicações numéricas.
+
+MTM5803           H Cálculo III                                           Op    108           6
+
+                  Integrais de Curva e Superfícies, Teoremas de Integração da Análise Vetorial, Aplicações.
+
+MTM5804           H-Cálculo IV                                            Op    108           6
+
+                  Espaços vetoriais. Bases e dimensão. Transformações lineares. Produto interno. Bases ortonormais. Decomposição QR. Autovalores e autovetores de um
+
+                  operador linear. Métodos numéricos para cálculo de autovalores e autovetores. Matrizes autoadjuntas e o teorema espectral. Identificação de cônicas em R2 e
+
+                  quádricas em R3. Uso de pacotes. Aplicações numéricas.
+
+MTM5812           H-Álgebra II                                            Op    108           6
+
+                  Autovalores e autovetores: aplicações, Matrizes definidas positivas, Computação com matrizes,
+
+                  Programação linear , Uso de pacotes computacionais
+
+MTM5813           H-Álgebra III                                           Op    108           6
+
+                  Convergência em Espaços Euclidianos. Teoria Geral das EDO.
+
+                  Transformada de Laplace. Séries de Fourier. Problemas de fronteira
+
+                  para EDO e EDP. Uso de Pacotes.
+
+MTM5814           H-Análise Linear                                        Op    108           6
+
+                  Convergência em Espaços Euclidianos. Teoria geral das Equações Diferenciais Ordinárias. Transformada de Laplace. Séries de Fourier. Problemas de
+
+                  fronteira para Equações Diferencias Ordinárias e Parciais. Uso de pacotes.
+
+MTM5822           H-Analise Linear                                        Op    144           8
+
+Observações
+
+- para os alunos com matricula anterior a 90.2 o pre-requisito das
+
+disciplinas mtm5331 e mtm5621 e apenas a disciplina mtm5118.
+
+11/12/2026 11:57  SeTIC - Superintendência de Governança Eletrônica e Tecnologia da Informação e Comunicação                                 Página: 2                               de  7
+                                    CURRÍCULO DO CURSO
+
+Curso:            218 - MATEMÁTICA
+
+Currículo:        19911
+
+Legenda:          Tipo: Ob=Disciplina Obrigatória; Op=Disciplina Optativa; Es=Estágio; Ex=Extracurso; H/A=Hora Aula  Equivalente:
+
+                  Disciplina equivalente; Conjunto: Disciplinas que devem ser cursadas em conjunto
+
+11/12/2026 11:57  SeTIC - Superintendência de Governança Eletrônica e Tecnologia da Informação e Comunicação         Página: 3     de  7
+                                             CURRÍCULO DO CURSO
+
+Curso:            218 - MATEMÁTICA
+
+Currículo:        19911
+
+Habilitação:      Bacharelado em Matemática
+
+Documentação:     Curso reconhecido pelo Decreto Federal 75590 de 10/04/1975,  publicado no Diário Oficial da União de  11/04/1975
+
+                  Portaria Criacao = 216 - 23/10/1973-GABINETE DO REITOR
+
+                  Decreto Criacao = 75590 - 10/04/1975
+
+Objetivo:
+
+Titulação:        Bacharel em Matemática
+
+Diplomado em:     Matemática
+
+Período de Conclusão do Curso:            Mínimo:       6 semestres            Máximo:  14 semestres
+
+Carga Horária Obrigatória:                UFSC:         3492 H/A               CNE:  2200 H
+
+                                                                               Optativas Profissionais:  144 H/A
+
+Número de aulas semanais:                 Mínimo:       14                     Máximo:  32
+
+11/12/2026 11:57  SeTIC - Superintendência de Governança Eletrônica e Tecnologia da Informação e Comunicação            Página: 4   de  7
+                                             CURRÍCULO DO CURSO
+
+Curso:            218 - MATEMÁTICA
+
+Currículo:        19911
+
+Habilitação:      Bacharelado em Matemática
+
+                                                   null
+
+Disciplina                                   Tipo  H/A   Aulas  Equivalentes                        Pré-Requisito  Conjunto       Pré  CH
+
+Observações
+
+Legenda:          Tipo: Ob=Disciplina Obrigatória; Op=Disciplina Optativa; Es=Estágio; Ex=Extracurso; H/A=Hora Aula Equivalente:
+
+                  Disciplina equivalente; Conjunto: Disciplinas que devem ser cursadas em conjunto
+
+11/12/2026 11:57  SeTIC - Superintendência de Governança Eletrônica e Tecnologia da Informação e Comunicação       Página: 5           de  7
+                                              CURRÍCULO DO CURSO
+
+Curso:            218 - MATEMÁTICA
+
+Currículo:        19911
+
+Habilitação:      Licenciatura em Matemática
+
+Documentação:     Curso reconhecido pelo Decreto Federal 75590 de 10/04/1975,  publicado no Diário Oficial da União de  11/04/1975
+
+                  Portaria Criacao = 216 - 23/10/1973-GABINETE DO REITOR
+
+                  Decreto Criacao = 75590 - 10/04/1975
+
+Objetivo:
+
+Titulação:        Licenciado em Matemática
+
+Diplomado em:     Matemática
+
+Período de Conclusão do Curso:                Mínimo:   6 semestres            Máximo:  14 semestres
+
+Carga Horária Obrigatória:                    UFSC:     3492 H/A               CNE:  2200 H
+
+                                                                               Optativas Profissionais:  144 H/A
+
+Número de aulas semanais:                     Mínimo:   14                     Máximo:  32
+
+11/12/2026 11:57  SeTIC - Superintendência de Governança Eletrônica e Tecnologia da Informação e Comunicação            Página: 6   de  7
+                                              CURRÍCULO DO CURSO
+
+Curso:            218 - MATEMÁTICA
+
+Currículo:        19911
+
+Habilitação:      Licenciatura em Matemática
+
+                                              Disciplinas Optativas
+
+Disciplina                                    Tipo  H/A  Aulas  Equivalentes                        Pré-Requisito  Conjunto       Pré  CH
+
+ZZD0041           Programa de Intercâmbio I   Op
+
+Observações
+
+Legenda:          Tipo: Ob=Disciplina Obrigatória; Op=Disciplina Optativa; Es=Estágio; Ex=Extracurso; H/A=Hora Aula Equivalente:
+
+                  Disciplina equivalente; Conjunto: Disciplinas que devem ser cursadas em conjunto
+
+11/12/2026 11:57  SeTIC - Superintendência de Governança Eletrônica e Tecnologia da Informação e Comunicação       Página: 7           de  7
+

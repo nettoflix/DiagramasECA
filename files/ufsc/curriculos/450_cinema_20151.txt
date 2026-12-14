@@ -1,0 +1,189 @@
+# Cinema (curso 450), currículo 20151
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=450
+#   (texto em files/ufsc/fontes/450_20151.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 450
+# curriculo: 20151
+# habilitacao: Bacharelado em Cinema
+# situacao: automatico
+# ch_obrigatoria_pdf: 3384
+# ch_obrigatoria_grade: 2808
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - 1 obrigatória(s) fora das fases (títulos: Atividades Complentares); ficaram na fase 9
+
+[Fase 1]
+ART5111 | Fotografia                    | ha: 72
+ART5112 | Teoria da Literatura          | ha: 72
+ART5113 | Universos da Arte I           | ha: 72
+ART5114 | Expressões Cinematográficas I | ha: 72
+HST5341 | História do Cinema I          | ha: 72
+
+[Fase 2]
+ART5211 | Montagem Cinematográfica   | ha: 72 | pre: ART5114
+ART5212 | Fotografia Cinematográfica | ha: 72 | pre: ART5111
+ART5213 | Som I                      | ha: 72
+ART5215 | Cinema Brasileiro I        | ha: 72
+ART5216 | Escrita Criativa           | ha: 72
+HST5342 | História do Cinema II      | ha: 72 | pre: HST5341
+
+[Fase 3]
+ART5311 | Montagem Cinematográfica II                                           | ha: 72 | pre: ART5211
+ART5312 | Direção de Produção                                                   | ha: 72
+ART5313 | Som II                                                                | ha: 72 | pre: ART5213
+ART5314 | Gêneros Cinematográficos Aspectos do cinema brasileiro contemporâneo. | ha: 72 | pre: ART5216
+ART5315 | Cinema Brasileiro II                                                  | ha: 72 | pre: ART5215
+
+[Fase 4]
+ART5411 | Cinema Documentário  | ha: 72 | pre: ART5315
+ART5412 | Teoria do Cinema I   | ha: 72
+ART5413 | Universos da Arte II | ha: 72 | pre: ART5113
+ART5414 | Roteirização I       | ha: 72 | pre: ART5314
+
+[Fase 5]
+ART5511 | Direção Cinematográfica I                                                      | ha: 72 | pre: ART5414
+ART5512 | Teoria do Cinema II O cinema enquanto possibilidade de expressão para além dos | ha: 72 | pre: ART5412
+ART5513 | Pós-Cinemas                                                                    | ha: 72 | pre: ART5413
+ART5514 | Roteirização II                                                                | ha: 72 | pre: ART5414
+
+[Fase 6]
+ART5611 | Direção Cinematográfica II | ha: 72 | pre: ART5514
+ART5612 | Produção Executiva         | ha: 72 | pre: ART5312
+ART5613 | Análise Fílmica            | ha: 72 | pre: ART5512
+
+[Fase 7]
+ART5711 | Técnicas de Projetos           | ha: 72 | pre: ART5212, ART5311, ART5313, ART5513, ART5514, ART5612, ART5613
+ART5712 | Expressões Cinematográficas II | ha: 72 | pre: ART5114
+
+[Fase 8]
+ART5811 | Trabalho de Conclusão de Curso | ha: 360 | pre: ART5711
+
+[Fase 9]
+ART5099 | Atividades Complementares | ha: 360
+
+[Optativas Profissionalizantes]
+ART5000 | Escrita Criativa Avançada Abordagens antropológicas da imagem. Elementos para uma etnografia do cinema e outras linguagens audiovisuais. | ha: 72
+ART5001 | Antropologia da Imagerm Múltiplas mídias e o letramento digital. Novas mídias e o                                                        | ha: 72
+ART5002 | Comunicação e Cultura                                                                                                                    | ha: 72
+ART5003 | Corpo e Cinema                                                                                                                           | ha: 72
+ART5004 | Crítica Cinematografica A ocupação do espaço pictórico: sombras, texturas, planos                                                        | ha: 72
+ART5005 | Direção de Arte                                                                                                                          | ha: 72
+ART5006 | Direção de Atores O cinema como arte, como indústria e como representação                                                                | ha: 72
+ART5007 | Estética do Cinema                                                                                                                       | ha: 72
+ART5008 | Iluminação                                                                                                                               | ha: 72
+ART5009 | Trilha Sonora                                                                                                                            | ha: 72
+ART5010 | Tecnologias do Audiovisual                                                                                                               | ha: 72
+ART5011 | Semiótica dos Meios Audiovisuais                                                                                                         | ha: 72
+ART5012 | Laboratório Fotográfico                                                                                                                  | ha: 72
+ART5013 | Dramaturgia                                                                                                                              | ha: 72
+ART5014 | Estudos Culturais                                                                                                                        | ha: 72
+ART5015 | Narrativa Cinematográfica                                                                                                                | ha: 72
+ART5016 | Cinema e Literatura O problema da identidade nacional. Questionamento dos                                                                | ha: 72
+ART5017 | Cinema e Literatura Brasileira                                                                                                           | ha: 72
+ART5018 | Cinema e Teorias do Sujeito                                                                                                              | ha: 72
+ART5019 | Análise dos Meios Audiovisuais                                                                                                           | ha: 72
+ART5021 | Práticas de Documentário Breve história do cinema educativo no Brasil e no mundo.                                                        | ha: 72
+ART5022 | Audiovisual e Processo Educativo                                                                                                         | ha: 72
+ART5023 | Laboratório de Percepção e Invenção                                                                                                      | ha: 72
+ART5024 | Roteirização III                                                                                                                         | ha: 72
+ART5025 | Corpo e Câmera                                                                                                                           | ha: 72
+ART5026 | Live Cinema Estudo de tema de interesse atual em cinema                                                                                  | ha: 72
+ART5027 | Tópicos Especiais de Cinema I Estudo de tema de interesse atual em cinema                                                                | ha: 72
+ART5028 | Tópicos Especiais de Cinema II Estudo de tema de interesse atual em cinema                                                               | ha: 72
+ART5029 | Tópicos Especiais de Cinema III Estudo de tema de interesse atual em cinema                                                              | ha: 72
+ART5030 | Tópicos Especiais de Cinema IV Estudo de tema de interesse atual em cinema                                                               | ha: 72
+ART5031 | Tópicos Especiais de Cinema V Estudo de tema de interesse atual em cinema                                                                | ha: 72
+ART5032 | Tópicos Especiais de Cinema VI Estudo de tema de interesse atual em cinema                                                               | ha: 72
+ART5033 | Tópicos Especiais de Cinema VII Estudo de tema de interesse atual em cinema                                                              | ha: 72
+ART5034 | Tópicos Especiais de Cinema VIII Estudo de tema de interesse atual em cinema                                                             | ha: 72
+ART5035 | Tópicos Especiais de Cinema IX Estudo de tema de interesse atual em cinema                                                               | ha: 72
+ART5036 | Tópicos Especiais de Cinema X                                                                                                            | ha: 72
+ART5037 | Tópicos Especiais de Cinema XI Estudo de tema de interesse atual em cinema                                                               | ha: 72
+ART5038 | Tópicos Especiais de Cinema XII Estudo de tema de interesse atual em cinema                                                              | ha: 72
+ART5039 | Tópicos Especiais de Cinema XIII Estudo de tema de interesse atual em cinema                                                             | ha: 36
+ART5040 | Tópicos Especiais de Cinema XIV Estudo de tema de interesse atual em cinema                                                              | ha: 36
+ART5041 | Tópicos Especiais de Cinema XV Estudo de tema de interesse atual em cinema                                                               | ha: 36
+ART5042 | Tópicos Especiais de Cinema XVI Estudo de tema de interesse atual em cinema                                                              | ha: 36
+ART5043 | Tópicos Especiais de Cinema XVII Estudo de tema de interesse atual em cinema                                                             | ha: 36
+ART5044 | Tópicos Especiais de Cinema XVIII                                                                                                        | ha: 36
+ART5090 | Programa de Intercâmbio I                                                                                                                | ha: 216
+ART5091 | Programa de Intercâmbio II                                                                                                               | ha: 216
+ART5092 | Programa de Intercâmbio III                                                                                                              | ha: 216
+ART5093 | Programa de Intercâmbio IV                                                                                                               | ha: 216
+LSB7904 | Língua Brasileira de Sinais I (PCC 18horas- aula)                                                                                        | ha: 72
+
+[Equivalências]
+ART5214 = ART5216
+CMA5001 = ART5001
+CMA5003 = ART5002
+CMA5004 = ART5003
+CMA5005 = ART5004
+CMA5006 = ART5005
+CMA5007 = ART5006
+CMA5008 = ART5007
+CMA5009 = ART5008
+CMA5010 = ART5009
+CMA5011 = ART5027
+CMA5012 = ART5028
+CMA5013 = ART5029
+CMA5014 = ART5030
+CMA5015 = ART5031
+CMA5016 = ART5032
+CMA5020 = ART5010
+CMA5023 = ART5011
+CMA5100 = ART5012
+CMA5102 = ART5111
+CMA5103 = ART5211
+CMA5104 = ART5212
+CMA5105 = ART5013
+CMA5106 = ART5014
+CMA5107 = ART5015
+CMA5108 = ART5411
+CMA5109 = ART5314
+CMA5113 = ART5112
+CMA5121 = ART5412
+CMA5201 = ART5016
+CMA5211 = ART5213
+CMA5311 = ART5313
+CMA5312 = ART5017
+CMA5313 = ART5312
+CMA5503 = ART5018
+CMA5504 = ART5215
+CMA5512 = ART5514
+CMA5522 = ART5512
+CMA5602 = ART5613
+CMA5603 = ART5019
+CMA5611 = ART5612
+CMA5804 = ART5092
+CMA5805 = ART5093
+CMA5811 = ART5113
+CMA5812 = ART5114
+CMA5821 = ART5216
+CMA5822 = ART5215
+CMA5831 = ART5315
+CMA5832 = ART5311
+CMA5841 = ART5414
+CMA5842 = ART5413
+CMA5851 = ART5511
+CMA5853 = ART5513
+CMA5861 = ART5611
+CMA5871 = ART5712
+CMA5872 = ART5711
+CMA5881 = ART5811
+CMA5902 = ART5021
+CMA5903 = ART5022
+CMA5904 = ART5023
+CMA5906 = ART5025
+CMA5907 = ART5026
+CMA5917 = ART5033
+CMA5918 = ART5034
+CMA5919 = ART5035
+CMA5920 = ART5036
+CMA5921 = ART5037
+CMA5922 = ART5038
+LLV5930 = ART5112
+PSI7302 = ART5018

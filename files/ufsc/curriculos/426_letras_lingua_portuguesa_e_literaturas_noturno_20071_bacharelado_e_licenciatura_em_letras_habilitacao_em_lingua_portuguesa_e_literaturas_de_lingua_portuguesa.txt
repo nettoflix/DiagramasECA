@@ -1,0 +1,326 @@
+# Letras - Língua Portuguesa e Literaturas (Noturno) (curso 426), currículo 20071 — Bacharelado e Licenciatura em Letras, habilitação em Língua Portuguesa e Literaturas de Língua Portuguesa
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=426
+#   (texto em files/ufsc/fontes/426_20071.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 426
+# curriculo: 20071
+# habilitacao: Bacharelado e Licenciatura em Letras, habilitação em Língua Portuguesa e Literaturas de Língua Portuguesa
+# situacao: automatico
+# ch_obrigatoria_pdf: 3852
+# ch_obrigatoria_grade: 3060
+# blocos do PDF usados: Bacharelado e Licenciatura em Letras, habilitação em Língua Portuguesa e Literaturas de Língua Portuguesa
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - 10 obrigatória(s) fora das fases (títulos: relacionadas:); ficaram na fase 6
+#   - LLV8023: pré-requisito LLV7201 não está na grade desta habilitação; ficou de fora
+#   - LLV8023: pré-requisito LLV7301 não está na grade desta habilitação; ficou de fora
+#   - LLV8023: pré-requisito LLV7401 não está na grade desta habilitação; ficou de fora
+
+[Fase 1]
+LLV8000 | História dos Estudos Linguísticos (PCC 8h- a) | ha: 72
+LLV8001 | Estudos Gramaticais (PCC 8h-a)                | ha: 72
+LLV8002 | Produção Textual Acadêmica I (PCC 8h-a)       | ha: 72
+LLV8003 | Literatura Brasileira I (PCC 8h-a)            | ha: 72
+LLV8005 | Teoria Literária I (PCC 8h-a)                 | ha: 72
+
+[Fase 2]
+LLV8004 | Literatura Portuguesa I (PCC 8h-a)          | ha: 72
+LLV8006 | Fonética e Fonologia do Português(PCC 8h-a) | ha: 72
+LLV8007 | Morfologia do Português (PCC 8h-a)          | ha: 72
+LLV8009 | Literatura Brasileira II (PCC 8h-a)         | ha: 72 | pre: LLV8003
+LLV8011 | Teoria Literária II (PCC 8h-a)              | ha: 72 | pre: LLV8005
+
+[Fase 3]
+LLV8008 | Língua Latina I                      | ha: 72
+LLV8010 | Literatura Portuguesa II (PCC 8h-a)  | ha: 72 | pre: LLV8004
+LLV8012 | Sintaxe do Português (PCC 8h-a)      | ha: 72
+LLV8014 | Literatura Brasileira III (PCC 8h-a) | ha: 72 | pre: LLV8003
+LLV8016 | Teoria Literária III (PCC 8h-a)      | ha: 72 | pre: LLV8005
+
+[Fase 4]
+LLV8013 | Língua Latina II                                                      | ha: 72 | pre: LLV8008
+LLV8015 | Literatura Portuguesa III (PCC 8h-a)                                  | ha: 72 | pre: LLV8004
+LLV8017 | Semântica (PCC 8h-a)                                                  | ha: 72 | preCH: 700
+LLV8021 | Teoria Literária IV (PCC 8h-a)                                        | ha: 72 | pre: LLV8005
+LLV8022 | Estudos Literários I: Viagens, Natureza - Novo Mundo (PCC 8h-a)       | ha: 72 | pre: LLV8003, LLV8004, LLV8005
+# pre (CAGR): LLV7201 e LLV7301 e LLV7401
+LLV8023 | Estudos Literários I: História- Literatura/Invisibilidades (PCC 8h-a) | ha: 72
+LLV8024 | Estudos Literários I: Campo, Sertão-Cidade (PCC 8h-a)                 | ha: 72
+
+[Fase 5]
+LLV8018 | Teoria da Enunciação (PCC 8h-a)                                        | ha: 72 | preCH: 700
+LLV8019 | Linguística Textual (PCC 8h-a)                                         | ha: 72 | preCH: 700
+LLV8020 | Língua Latina III                                                      | ha: 72 | pre: LLV8013
+LLV8025 | Aquisição da Linguagem (PCC 8h-a)                                      | ha: 72 | preCH: 1000
+LLV8026 | Psicolinguística (PCC 8h-a)                                            | ha: 72 | preCH: 1000
+LLV8029 | Teoria Literária V                                                     | ha: 54 | pre: LLV8005
+LLV8030 | Estudos Literários II: Literatura, Política- Ideologia (PCC 5h-a)      | ha: 54 | pre: LLV8003, LLV8004, LLV8005
+LLV8031 | Estudos Literários II: Gênero/Identidade/EtniasRepresentação (PCC5h-a) | ha: 54 | pre: LLV8003, LLV8004, LLV8005
+LLV8032 | Estudos Literários II: Literatura, Imaginário                          | ha: 54
+
+[Fase 6]
+LLV8049 | Ensino em Letras I    | ha: 90
+LLV8050 | Ensino de Letras II   | ha: 90
+LLV8051 | Pesquisa em Letra I   | ha: 90
+LLV8052 | Pesquisa em Letras II | ha: 90
+LLV8053 | Extensão em Letras I  | ha: 90
+LLV8054 | Extensão em Letras II | ha: 90
+LLV8150 | Pesquisa Extensão I   | ha: 90
+LLV8151 | Pesquisa Extensão II  | ha: 90
+LLV8152 | Pesquisa Extensão III | ha: 90
+LLV8153 | Pesquisa Extensão IV  | ha: 90
+OPT        | Optativas | ha: 270 | optativa
+
+[Optativas Profissionalizantes]
+EED5301 | Fundamentos da Língua de Sinais Brasileira                                                                        | ha: 72
+EED5331 | Teorias da Educação Aspectos do sistema ortográfico. Emprego de palavras.                                         | ha: 72
+LLV8055 | Norma Padrão Escrita II                                                                                           | ha: 72
+LLV8056 | Redação Oficial Empresarial                                                                                       | ha: 72
+LLV8057 | Filologia                                                                                                         | ha: 72
+LLV8058 | Tópicos Especiais em Sociolinguística (PCC 8h-a)                                                                  | ha: 72
+LLV8059 | Variação e Ensino de Língua (PCC 30h-a) Aspectos do uso da língua padrão escrita - estrutura frasal               | ha: 72
+LLV8060 | Norma Padrão Escrita (PCC 30h-a)                                                                                  | ha: 72
+LLV8061 | Produção Textual Acadêmica I (PCC 30h-a)                                                                          | ha: 72
+LLV8062 | Revisão de Textos I (PCC 30h-a)                                                                                   | ha: 72
+LLV8063 | Revisão de Textos II (PCC 30h-a)                                                                                  | ha: 72
+LLV8064 | Revisão de Textos III (PCC 30h-a)                                                                                 | ha: 72
+LLV8065 | Revisão de Textos IV (PCC 30h-a)                                                                                  | ha: 72
+LLV8066 | Linguística Computacional I (PCC 30h-a) Analisadores sintáticos e semânticos.                                     | ha: 72
+LLV8067 | Linguística Computacional II (PCC 30h-a)                                                                          | ha: 72
+LLV8068 | Tópicos-Fonética-Fonologia I: Variação                                                                            | ha: 72
+LLV8069 | Tópicos-Fonética-Fonologia II: Teorias                                                                            | ha: 72
+LLV8070 | Tópicos-Fonética-Fonologia III: Aplicação                                                                         | ha: 72
+LLV8071 | Tópicos em Sintaxe                                                                                                | ha: 72
+LLV8072 | Tópicos em Sintaxe de Português                                                                                   | ha: 72
+LLV8073 | Tópicos em Sintaxe I                                                                                              | ha: 36
+LLV8074 | Tópicos em Sintaxe II                                                                                             | ha: 36
+LLV8075 | Sintaxe Tradicional                                                                                               | ha: 72
+LLV8076 | Tópicos em Gramática Funcional (PCC                                                                               | ha: 72
+LLV8077 | Tópicos em Morfologia                                                                                             | ha: 72
+LLV8078 | Tópicos Especiais de Morfologia I Introdução à morfologia gerativa: flexão.                                       | ha: 36
+LLV8079 | Tópicos Especiais de Morfologia II                                                                                | ha: 36
+LLV8080 | Tópicos em Semântica I                                                                                            | ha: 72
+LLV8081 | Tópicos em Semântica II Métodos em aquisição da linguagem.                                                        | ha: 72
+LLV8082 | Tópicos em Aquisição da Linguagem I                                                                               | ha: 36
+LLV8083 | Tópicos em Aquisição da Linguagem II Experiência com atuação em sala de aula.                                     | ha: 72
+LLV8084 | Experiência de Ensino de Língua                                                                                   | ha: 72
+LLV8085 | Língua Latina IV                                                                                                  | ha: 72
+LLV8086 | Língua Latina V                                                                                                   | ha: 72
+LLV8087 | Tópicos em Linguística                                                                                            | ha: 72
+LLV8088 | Tópicos em Semântica                                                                                              | ha: 36
+LLV8089 | Língua Latina VI                                                                                                  | ha: 72
+LLV8090 | Tópicos Especiais: O Sobrenatural na Literatura                                                                   | ha: 54
+LLV8091 | Tópicos em Sintaxe do Português II                                                                                | ha: 72
+LLV8092 | Teopoética: Estudos Comparados entre Teologia e Literatura                                                        | ha: 72
+LLV8093 | Literatura em Santa Catarina (PCC 5h-a)                                                                           | ha: 72
+LLV8094 | Experiência de Criação Literária I - Poesia (PCC 54h-a) Criação e desenvolvimento de narrativas curtas : o conto. | ha: 54
+LLV8095 | Experiência de Criação Literária II - Conto (PCC 54h-a)                                                           | ha: 54
+LLV8096 | Experiência de Criação Literária III - Oficina de Conto (PCC 54h-a)                                               | ha: 54
+LLV8097 | Memória, Identidade e Representação                                                                               | ha: 54
+LLV8098 | Textualidades Contemporâneas                                                                                      | ha: 72
+LLV8099 | Literatura e Memória                                                                                              | ha: 72
+LLV8100 | Literatura e Mulher                                                                                               | ha: 72
+LLV8101 | Filosofia e Ciência da Literatura                                                                                 | ha: 72
+LLV8102 | Filosofia e Estudos Literários                                                                                    | ha: 72
+LLV8103 | Noções de Versificação                                                                                            | ha: 72
+LLV8104 | Literatura Infatil I (PCC 5h-a)                                                                                   | ha: 54
+LLV8105 | Literatura Latina: Leituras/Reescrituras                                                                          | ha: 72
+LLV8106 | Literatura Latina: Tradução                                                                                       | ha: 72
+LLV8107 | Teoria Literária: Pós-Estruturalismo e seus Desdobramentos                                                        | ha: 72
+LLV8108 | Análise do Texto Literário (PCC 8h-a)                                                                             | ha: 72
+LLV8109 | Teoria Literária: O Pós- Estruturalismo                                                                           | ha: 72
+LLV8110 | Leitura, Instituições Literárias e as Margens da Crítica                                                          | ha: 72
+LLV8111 | Teoria Literária e Crítica Cultural                                                                               | ha: 72
+LLV8112 | Teoria Literária: Teoria da Modernidade                                                                           | ha: 72
+LLV8113 | A Questão da História Literária                                                                                   | ha: 72
+LLV8114 | Tópicos Especiais de Teoria da Literatura I                                                                       | ha: 72
+LLV8115 | Tópicos Especiais de Teoria da Literatura II                                                                      | ha: 72
+LLV8116 | Tópicos Especiais de Teoria da Literatura III                                                                     | ha: 72
+LLV8117 | Épica Ameríndia                                                                                                   | ha: 72
+LLV8118 | Literatura e Cosmogonia                                                                                           | ha: 72
+LLV8119 | Poesia Visual e Sonora                                                                                            | ha: 72
+LLV8120 | Análise Cultural                                                                                                  | ha: 72
+LLV8121 | História da Música Popular Brasileira I                                                                           | ha: 72
+LLV8122 | História da Música Popular Braileira II                                                                           | ha: 72
+LLV8123 | Letras e Informática                                                                                              | ha: 72
+LLV8124 | Literatura e Cinema                                                                                               | ha: 72
+LLV8125 | Dramaturgia                                                                                                       | ha: 54
+LLV8126 | Tópicos em Literatura                                                                                             | ha: 72
+LLV8127 | Literaturas Africanas de Língua Portuguesa Tradução de textos em latim.                                           | ha: 72
+LLV8128 | Prática de Tradução de Textos Latinos                                                                             | ha: 72
+LLV8129 | O Diabo na Literatura Infanto Juvenil                                                                             | ha: 54
+LLV8130 | Pesquisas Qualitativas Aplicadas a Área da Linguagem                                                              | ha: 36
+LTR5009 | Programa de Intercâmbio III
+LTR5010 | Programa de Intercâmbio IV
+MEN7100 | Processos e Métodos de Alfabetização                                                                              | ha: 72
+
+[Equivalências]
+EED5101 = EED5331
+LLV5102 = LLV8017
+LLV5103 = LLV8018
+LLV5104 = LLV8012
+LLV5110 = LLV8057
+LLV5111 = LLV8084
+LLV5112 = LLV8058
+LLV5113 = LLV8059
+LLV5121 = LLV8060
+LLV5122 = LLV8055
+LLV5131 = LLV8062
+LLV5132 = LLV8063
+LLV5133 = LLV8064
+LLV5134 = LLV8065
+LLV5210 = LLV8075
+LLV5214 = LLV8056
+LLV5247 = LLV8093
+LLV5271 = LLV8003
+LLV5272 = LLV8009
+LLV5273 = LLV8014
+LLV5281 = LLV8004
+LLV5282 = LLV8010
+LLV5283 = LLV8015
+LLV5318 = LLV8105
+LLV5319 = LLV8106
+LLV5343 = LLV8094
+LLV5357 = LLV8095
+LLV5358 = LLV8096
+LLV5383 = LLV8104
+LLV5570 = LLV8112
+LLV5571 = LLV8098
+LLV5572 = LLV8099
+LLV5573 = LLV8100
+LLV5601 = LLV8006
+LLV5602 = LLV8007
+LLV5603 = LLV8002
+LLV5606 = LLV8082
+LLV5608 = LLV8071
+LLV5609 = LLV8097
+LLV5610 = LLV8061
+LLV5611 = LLV8066
+LLV5612 = LLV8067
+LLV5613 = LLV8069
+LLV5616 = LLV8083
+LLV5631 = LLV8076
+LLV5641 = LLV8080
+LLV5642 = LLV8081
+LLV5643 = LLV8068
+LLV5644 = LLV8070
+LLV5645 = LLV8077
+LLV5646 = LLV8072
+LLV5657 = LLV8019
+LLV5661 = LLV8078
+LLV5662 = LLV8079
+LLV5663 = LLV8073
+LLV5664 = LLV8074
+LLV5821 = LLV8008
+LLV5822 = LLV8013
+LLV5823 = LLV8020
+LLV5854 = LLV8085
+LLV5855 = LLV8086
+LLV5931 = LLV8005
+LLV5932 = LLV8016
+LLV5933 = LLV8011
+LLV5934 = LLV8021
+LLV5935 = LLV8029
+LLV5936 = LLV8108
+LLV5948 = LLV8121
+LLV5950 = LLV8123
+LLV7001 = LLV8000
+LLV7002 = LLV8001
+LLV7003 = LLV8002
+LLV7005 = LLV8007
+LLV7008 = LLV8018
+LLV7009 = LLV8019
+LLV7011 = LLV8026
+LLV7101 = LLV8008
+LLV7102 = LLV8013
+LLV7201 = LLV8003
+LLV7202 = LLV8009
+LLV7203 = LLV8014
+LLV7301 = LLV8004
+LLV7302 = LLV8010
+LLV7303 = LLV8015
+LLV7401 = LLV8005
+LLV7402 = LLV8011
+LLV7403 = LLV8016
+LLV7404 = LLV8021
+LLV7405 = LLV8029
+LLV7501 = LLV8022
+LLV7502 = LLV8023
+LLV7504 = LLV8030
+LLV7505 = LLV8031
+LLV7600 = LLV8057
+LLV7601 = LLV8058
+LLV7602 = LLV8059
+LLV7603 = LLV8060
+LLV7605 = LLV8061
+LLV7607 = LLV8062
+LLV7608 = LLV8063
+LLV7609 = LLV8064
+LLV7610 = LLV8065
+LLV7620 = LLV8075
+LLV7622 = LLV8077
+LLV7623 = LLV8078
+LLV7624 = LLV8079
+LLV7625 = LLV8080
+LLV7627 = LLV8082
+LLV7630 = LLV8086
+LLV7632 = LLV8087
+LLV7633 = LLV8088
+LLV7635 = LLV8130
+LLV7637 = LLV8090
+LLV7700 = LLV8092
+LLV7701 = LLV8093
+LLV7702 = LLV8094
+LLV7703 = LLV8095
+LLV7704 = LLV8096
+LLV7705 = LLV8097
+LLV7706 = LLV8098
+LLV7708 = LLV8099
+LLV7709 = LLV8100
+LLV7710 = LLV8101
+LLV7711 = LLV8102
+LLV7712 = LLV8103
+LLV7713 = LLV8104
+LLV7714 = LLV8105
+LLV7715 = LLV8106
+LLV7716 = LLV8107
+LLV7717 = LLV8108
+LLV7718 = LLV8109
+LLV7719 = LLV8110
+LLV7720 = LLV8111
+LLV7721 = LLV8112
+LLV7722 = LLV8113
+LLV7723 = LLV8114
+LLV7724 = LLV8115
+LLV7725 = LLV8116
+LLV7726 = LLV8117
+LLV7727 = LLV8118
+LLV7728 = LLV8119
+LLV7729 = LLV8120
+LLV7730 = LLV8121
+LLV7731 = LLV8122
+LLV7732 = LLV8123
+LLV7733 = LLV8124
+LLV7734 = LLV8125
+LLV7735 = LLV8126
+LLV7736 = LLV8127
+LLV7737 = LLV8128
+LLV7738 = LLV8129
+LLV7910 = LLV8049
+LLV7911 = LLV8050
+LLV7912 = LLV8051
+LLV7913 = LLV8052
+LLV7914 = LLV8053
+LLV7915 = LLV8054
+LLV7916 = LLV8150
+LLV7917 = LLV8151
+LLV7918 = LLV8152
+LLV7919 = LLV8153
+LTR5011 = LLV8049
+LTR5012 = LLV8050
+LTR5013 = LLV8051
+LTR5016 = LLV8054
