@@ -1,0 +1,147 @@
+# Engenharia de Materiais [semestral] (curso 236), currículo 20181
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=236
+#   (texto em files/ufsc/fontes/236_20181.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 236
+# curriculo: 20181
+# habilitacao: Engenharia de Materiais
+# situacao: automatico
+# ch_obrigatoria_pdf: 4320
+# ch_obrigatoria_grade: 3846
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - 1 obrigatória(s) fora das fases (títulos: de integralização curricular conforme as regras estabelecidas pelo Colegiado do Curso.); ficaram na fase 11
+
+[Fase 1]
+EMC6711 | Introdução à Engenahria de Materiais               | ha: 72
+ENS6122 | Elementos de Engenharia Ambiental                  | ha: 36
+FSC5101 | Física I                                           | ha: 72
+GMT6603 | Desenho Técnico e CAD para Engenharia de Materiais | ha: 72
+MTM3110 | Cálculo 1                                          | ha: 72
+QMC5125 | Química Geral Experimental A                       | ha: 36
+QMC5138 | Química Geral                                      | ha: 36
+
+[Fase 2]
+EMC6719 | Materiais e Microestruturas                 | ha: 72 | pre: EMC6711
+EMC6731 | Caracterização Microestrutural de Materiais | ha: 72
+FSC5002 | Física II                                   | ha: 72 | pre: FSC5101, MTM3110
+MTM3120 | Cálculo 2                                   | ha: 72 | pre: MTM3110
+MTM3121 | Álgebra Linear                              | ha: 72
+QMC6118 | Química para Engenharia de Materiais 2      | ha: 72 | pre: QMC5138
+
+[Fase 3]
+EMC5223 | Estatística e Metrologia para Engenheiros | ha: 72 | pre: MTM3110
+EMC6714 | Mecanismos de Deformação e Fratura        | ha: 72 | pre: EMC6719
+EMC6715 | Metais Ferrosos e não Ferrosos            | ha: 72 | pre: EMC6719
+EMC6716 | Materiais Poliméricos                     | ha: 72 | pre: EMC6711, QMC6118
+MTM3103 | Cálculo 3                                 | ha: 72 | pre: MTM3120
+MTM3131 | Equações Diferenciais Ordinárias          | ha: 72 | pre: MTM3120, MTM3121
+
+[Fase 4]
+EMC6130 | Mecânica dos Sólidos para Engenharia de Materiais | ha: 72 | pre: MTM3120
+EMC6713 | Termodinâmica de Materiais                        | ha: 72 | pre: MTM3120
+EMC6733 | Análise Termofísica de Materiais                  | ha: 36 | pre: EMC6716, EMC6719
+EMC6734 | Propriedades Mecânicas                            | ha: 54 | pre: EMC6714
+EMC6735 | Caracterização de Materiais Poliméricos           | ha: 36 | pre: EMC6716
+FSC5113 | Física III                                        | ha: 72 | pre: MTM3110
+# pre (CAGR): MTM3102 ou MTM3120 ou MTM3131 ou MTM5163
+MTM3104 | Cálculo 4                                         | ha: 72
+
+[Fase 5]
+# pre (CAGR): FSC5002 ou MTM3102 ou MTM3120
+EMC5425 | Fenômenos de Transportes               | ha: 72
+EMC6718 | Análise de Falhas em Materiais         | ha: 36 | pre: EMC6734
+EMC6742 | Conformação Mecânica                   | ha: 54 | pre: EMC6734
+EMC6743 | Fundição                               | ha: 36 | pre: EMC6715
+EMC6744 | Processamento de Materiais Poliméricos | ha: 72 | pre: EMC6716
+EMC6746 | Materiais Vítreos                      | ha: 72 | pre: EMC6719
+FSC5114 | Física IV                              | ha: 72 | pre: FSC5113
+
+[Fase 6]
+EMC6551 | Estágio Supervisionado 1 | ha: 258
+
+[Fase 7]
+EMC6717 | Estrutura e Propriedades de Materiais Cerâmicos | ha: 72 | pre: EMC6746
+EMC6726 | Ferramentas da Qualidade                        | ha: 36 | pre: EMC5223
+EMC6747 | Soldagem                                        | ha: 36 | pre: EMC6715
+EMC6748 | Usinagem                                        | ha: 36 | pre: EMC6715
+EMC6749 | Engenharia de Superfície                        | ha: 72 | pre: EMC6713, EMC6719, EMC6731
+EQA6745 | Processamento de Materiais Cerâmicos            | ha: 72 | pre: EMC6746
+FSC6062 | Física dos Materiais                            | ha: 90 | pre: FSC5114
+INE5201 | Introdução à Ciência da Computação              | ha: 54 | pre: MTM3110
+
+[Fase 8]
+EMC6552 | Estágio Supervisionado 2 | ha: 258 | pre: EMC6551
+
+[Fase 9]
+EGC6021 | Engenharia e Gestão do Conhecimento                         | ha: 72 | pre: EMC6551
+EMC6763 | Materiais Sinterizados                                      | ha: 54 | pre: EMC6713, EQA6745
+EMC6771 | Trabalho de Conclusão de Curso 1                            | ha: 36 | pre: EMC6551
+EMC6900 | Técnicas de Simulação Numérica para Engenharia de Materiais | ha: 36 | pre: EMC5425, EMC6130, INE5201, MTM3104
+EMC6901 | Ciência, Tecnologia e Sociedade                             | ha: 72
+EMC6902 | Processo de Desenvolvimento de Produtos                     | ha: 54 | pre: EMC6742, EMC6744, EQA6745
+EQA6900 | Introdução à Modelagem e Simulação de Materiais             | ha: 72 | pre: EMC6713, INE5201, MTM3104
+
+[Fase 10]
+EMC6772 | Trabalho de Conclusão de Curso 2 | ha: 252 | pre: EMC6771
+
+[Fase 11]
+EMC6000 | Atividades Complementares | ha: 126
+
+[Optativas Profissionalizantes]
+EGC5015 | Teoria Geral de Sistemas                                                | ha: 72
+EGC5027 | Criatividade e Inovação                                                 | ha: 72
+EGC5028 | Habitats de Inovação                                                    | ha: 72
+EGC6022 | Engenharia e Gestão da Inovação                                         | ha: 72
+EGC6710 | Governança do Conhecimento para a Inovação                              | ha: 72
+EGC6711 | Planejamento da Cadeia de Valor em Organização Industrial               | ha: 72
+EMC5217 | Trabalho em Chapas                                                      | ha: 54
+EMC5763 | Materiais Sinterizados: tecnologia de fabricação, produtos e aplicações | ha: 56
+EMC6001 | Programa de Intercâmbio I
+EMC6002 | Programa de Intercâmbio II
+EMC6003 | Programa de Intercâmbio III
+EMC6004 | Programa de Intercâmbio IV
+EMC6005 | Disciplina de Iniciação Científica
+EMC6006 | Disciplina de Pós-Graduação I                                           | ha: 36
+EMC6007 | Disciplina de Pós-Graduação II .                                        | ha: 54
+EMC6008 | Tópicos Especiais 1                                                     | ha: 36
+EMC6009 | Tópicos Especiais 2                                                     | ha: 36
+EMC6010 | Tópicos Especiais 3                                                     | ha: 54
+EMC6011 | Tópicos Especiais 4 .                                                   | ha: 54
+EMC6012 | Tópicos Especiais 5                                                     | ha: 72
+EMC6013 | Tópicos Especiais 6                                                     | ha: 72
+EMC6015 | Tópicos Especiais Avançados 2                                           | ha: 36
+EMC6016 | Tópicos Especiais Avançados 3                                           | ha: 36
+EMC6017 | Tópicos Especiais Avançados 4                                           | ha: 54
+EMC6018 | Tópicos Especiais Avançados 5                                           | ha: 54
+EMC6019 | Tópicos Especiais Avançados 6                                           | ha: 54
+EMC6020 | Tópicos Especiais Avançados 7                                           | ha: 72
+EMC6021 | Tópicos Especiais Avançados 8                                           | ha: 72
+EMC6022 | Tópicos Especiais Avançados 9                                           | ha: 72
+EMC6553 | Estágio Supervisionado 3                                                | ha: 258
+EMC6706 | Materiais Compósitos                                                    | ha: 54
+EMC6710 | Técnicas de Aquisição e Tratamento de Dados                             | ha: 54
+EMC6712 | Eletroquímica e Corrosão                                                | ha: 54
+EMC6720 | Materiais Magnéticos                                                    | ha: 54
+EMC6721 | Valorização de Resíduos e Desenvolvimento de Novos Produtos             | ha: 54
+EMC6722 | Introdução à Tribologia                                                 | ha: 54
+EMC6723 | Soldagem e Automação                                                    | ha: 36
+EMC6728 | Introdução à Segurança do Trabalho                                      | ha: 36
+INE6730 | Métodos Estatísticos para Engenharia de                                 | ha: 72
+LSB7904 | Língua Brasileira de Sinais I (PCC 18horas- aula)                       | ha: 72
+
+[Equivalências]
+EGR6603 = GMT6603
+FSC5112 = FSC5002
+MTM3102 = MTM3131
+MTM3112 = MTM3121
+MTM5115 = MTM3110
+MTM5117 = MTM3131
+MTM5161 = MTM3110
+MTM5163 = MTM3131
+MTM5245 = MTM3121
+MTM5247 = MTM3121

@@ -1,0 +1,32 @@
+name: Problema no fluxograma
+description: Pré-requisito errado, disciplina faltando, erro no site...
+title: "Problema: "
+labels: ["problema"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado! Reportando esse problema você ajuda toda a comunidade da UFSC a se organizar 🙂
+  - type: input
+    id: curso
+    attributes:
+      label: Currículo
+      placeholder: "ex.: Engenharia de Controle e Automação (2024)"
+  - type: input
+    id: disciplina
+    attributes:
+      label: Disciplina
+      placeholder: "ex.: DAS5334 (se for de uma disciplina)"
+  - type: textarea
+    id: descricao
+    attributes:
+      label: O que está errado
+      placeholder: "ex.: no CAGR, DAS5214 exige só DAS5210"
+    validations:
+      required: true
+  - type: textarea
+    id: contexto
+    attributes:
+      label: Detalhes técnicos
+      description: Preenchido pelo site.
+      render: text

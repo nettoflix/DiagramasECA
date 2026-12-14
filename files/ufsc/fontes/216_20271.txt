@@ -1,0 +1,351 @@
+                                            CURRÍCULO DO CURSO
+
+Curso:            216 - ENGENHARIA QUÍMICA
+
+Currículo:        20271
+
+Habilitação:      Engenharia Química
+
+Documentação:     Curso Reconhecido pela Portaria/MEC n° 06/1985 de 11/01/1985, publicado no D.O.U. de 15/01/1985. Renovação de
+
+                  Reconhecimento do Curso Portaria nº 1.316 de 03/09/2010, D.O.U. 06/09/2010
+
+                  Portaria n° 427/GR/1978 de 13/10/1978
+
+                  Renovação de Reconhecimento do Curso pela Portaria nº 111 de 04/02/2021 e Publicada no D.O.U. em 05/02/2021.
+
+Objetivo:         O curso de Engenharia Química tem por objetivo formar profissionais para atuarem em vários setores da indústria química, tais
+
+                  como: petróleo, petroquímica, tintas, papel e celulose, têxtil, cerâmica, podendo atuar como Engenheiros de Projetos,
+
+                  Engenheiros de Processo e de Produção, trabalhando no desenvolvimento e aprimoramento de novos processos e novos
+
+                  produtos.
+
+Titulação:        Engenheiro Químico
+
+Diplomado em:     Engenharia, área Química, habilitação Engenharia Química
+
+Período de Conclusão do Curso:        Mínimo:            10 semestres       Máximo:           18 semestres
+
+Carga Horária Obrigatória:            UFSC:    4320 H/A                     CNE:  3600 H
+
+Número de aulas semanais:             Mínimo:            15                 Máximo:           33
+
+Coordenador do Curso:                 Prof.ª Dr.ª Camila Michels
+
+Telefone:                             37212503
+
+10/12/2026 10:35  SeTIC - Superintendência de Governança Eletrônica e Tecnologia da Informação e Comunicação                    Página: 1        de  8
+                                                      CURRÍCULO DO CURSO
+
+Curso:            216 - ENGENHARIA QUÍMICA
+
+Currículo:        20271
+
+Habilitação:      Engenharia Química
+
+                                                                                    Fase 01
+
+Disciplina                                                 Tipo                     H/A  Aulas  Equivalentes  Pré-Requisito                       Conjunto           Pré CH
+
+                  Introdução, Normalização, Técnicas de traçado a mão livre, Sistemas de Representação em Desenho Técnico, Cotagem, Cortes e Seções, Desenho de
+
+                  Equipamentos, Desenho de Lay-Out, Desenho de Fluxograma, Desenho de Tubulações Industriais, Introdução ao CAD.
+
+EGR5617           Desenho Técnico para Engenharia Química  Ob                       72       4
+
+                  e de Alimentos
+
+                  O conceito de Engenharia. Metodologia da solução de problemas de Engenharia. Modelos e otimização. A Engenharia Química. Atribuições do Engenheiro
+
+                  Químico. Legislação e regulamentação profissional. Importância dos laboratórios na Engenharia Química. Organização Curricular.
+
+EQA5103           Introdução à Engenharia Química          Ob                       36       2
+
+                  Noções de sistemas de computação. Formulação de algoritmos e sua representação. Noções sobre linguagem de programação e programas. Implementação
+
+                  prática de algoritmos em uma linguagem de programação. Descrição de algumas aplicações típicas. Métodos computacionais na área científica e tecnológica.
+
+INE5201           Introdução à Ciência da Computação       Ob                       54       3
+
+                  Cálculo de funções de uma variável real: limites; continuidade; derivada; aplicações da derivada (taxas de variação, retas tangentes e normais, problemas de
+
+                  otimização e máximos e mínimos); integral definida e indefinida.
+
+MTM3110           Cálculo 1                                Ob                       72       4
+
+                  Estrutura Atômica e Tabela Periódica. Propriedades Periódicas. Ligações Químicas. Reações Químicas e Estequiometria. Teoria Ácido-Base. Soluções.
+
+                  Compostos de Coordenação.
+
+QMC5152           Química Geral e Inorgânica I             Ob                       72       4
+
+10/12/2026 10:35  SeTIC - Superintendência de Governança Eletrônica e Tecnologia da Informação e Comunicação                                      Página: 2                     de  8
+                                                                 CURRÍCULO DO CURSO
+
+Curso:            216 - ENGENHARIA QUÍMICA
+
+Currículo:        20271
+
+Habilitação:      Engenharia Química
+
+                                                                                    Fase 02
+
+Disciplina                                                       Tipo               H/A    Aulas  Equivalentes                     Pré-Requisito  Conjunto              Pré CH
+
+                  Introdução aos conceitos fundamentais da cinemática, dinâmica e estática. Leis de conservação da energia e do momento linear.
+
+FSC5101           Física I                                                      Ob  72       4                                     MTM3110
+
+                  Teoria da probabilidade. Variáveis aleatórias e distribuição      de probabilidade. Principais distribuições de  probabilidade  discretas. Distribuição normal.
+
+                  Outras distribuições de probabilidade contínuas. Estimação de parâmetros. Testes de hipóteses.
+
+INE5108           Estatística e Probabilidade para Ciências                     Ob  54       3                                     MTM3110
+
+                  Exatas
+
+                  -Aplicações da integral definida. Técnicas de integração (por partes, substituição trigonométrica, frações parciais). Integral imprópria. Álgebra vetorial. Estudo
+
+                  da reta e do plano. Curvas planas. Superfícies. Funções de várias variáveis. Derivadas parciais. Máximos e mínimos de funções de duas variáveis.
+
+MTM3120           Cálculo 2                                                     Ob  72       4                                     MTM3110
+
+                  -Matrizes. Determinantes. Sistemas lineares. Espaço vetorial real. Produto interno. Transformações lineares. Autovalores e autovetores de um operador linear.
+
+                  Diagonalização. Aplicações da Álgebra Linear.
+
+MTM3121           Álgebra Linear                                                Ob  72       4
+
+                  Matéria. Conceitos gerais. Teoria atômica. Estrutura atômica. ConfiguraçãoEletrônica. Orbital Atômico. Ligações químicas: iônicas, covalentes, metálicas. Leis
+
+                  dos gases. Conceito de Mol. Funções químicas. Misturas. Soluções. Concentração de soluções. Equações químicas. Reações redox. Introdução ao Equilíbrio
+
+                  químico; ácidos ebases; ph. Calor de reação. Introdução á Termoquímica.
+
+QMC5125           Química Geral Experimental A                                  Ob  36       2                                     QMC5152
+
+                  Fundamentos: estrutura, ligações, isomeria de compostos orgânicos, estereoquímica. Classificação de reagentes e reações. Métodos de obtenção,
+
+                  propriedades químicas e físicas de alcanos, alcenos, alcadienos, alcinos e cicloalcanos. Efeitos eletrônicos. Ressonância e aromaticidade. Benzeno e
+
+                  compostos aromáticos relacionados.
+
+QMC5222           Química Orgânica Teórica A                                    Ob  72       4                                     QMC5152
+
+10/12/2026 10:35            SeTIC - Superintendência de Governança Eletrônica e Tecnologia da Informação e Comunicação                            Página: 3                           de  8
+                                                             CURRÍCULO DO CURSO
+
+Curso:            216 - ENGENHARIA QUÍMICA
+
+Currículo:        20271
+
+Habilitação:      Engenharia Química
+
+                                                                                Fase 03
+
+Disciplina                                                   Tipo               H/A            Aulas  Equivalentes  Pré-Requisito   Conjunto                                 Pré CH
+
+                  Estudo da Cinemática e Dinâmica da rotação de corpos rígidos. Oscilações e ondas Mecânicas(som). Estática e Dinãmica dos Fluídos. Noções sobre
+
+                  temperatura, calor, princípios da Termodiâmica e teoria cinética dos gases.
+
+FSC5002           Física II                                                 Ob  72             4                    FSC5101
+
+                  Complementação  dos conteúdos de mecânica, acústica, termologia. Obtida através de montagem e realização de experiências, em número de 12 (doze),
+
+                  versando sobre os tópicos acima.
+
+FSC5122           Física Experimental I                                     Ob  54             3                    FSC5101
+
+                  -Integração múltipla: integrais duplas e triplas. Noções de cálculo vetorial: curvas e superfícies. Campos escalares e vetoriais. Integrais de linha e de
+
+                  superfícies. Teoremas de Green, Stokes e da Divergência.
+
+MTM3103           Cálculo 3                                                 Ob  72             4                    MTM3120
+
+                  -Equações diferenciais ordinárias de primeira ordem. Equações diferenciais ordinárias lineares homogêneas de ordem n. Equações diferenciais ordinárias
+
+                  lineares não homogêneas de ordem 2. Noções gerais de Transformada de Laplace. Sistemas de Equações Diferenciais.
+
+MTM3131           Equações Diferenciais Ordinárias                          Ob  72             4                    (MTM3120 eh
+
+                                                                                                                    MTM3121)
+
+                  Haletos de alquila e arila. Compostos organometálicos. Compostos orgânicos oxigenados. Compostos orgânicos nitrogenados. Compostos orgânicos
+
+                  sulfurados. Compostos polifuncionais carbonilados. Heterocíclicos. Compostos de interesse biológico. Compostos orgânicos de interesse tecnológico.
+
+QMC5229           Química Orgânica                                          Ob  72             4                    QMC5222
+
+                  Equilíbrio químico ácido-base. Equilíbrio químico em sistemas heterogêneos. Equilíbrios químico de óxido-redução. Equilíbrio químico de complexação.
+
+                  Princípios da gravimétrica e volumétrica.
+
+QMC5350           Fundamentos da Química Analítica                          Ob  36             2                    QMC5152
+
+10/12/2026 10:35             SeTIC - Superintendência de Governança Eletrônica e Tecnologia da Informação e Comunicação             Página: 4                                de      8
+                                                                    CURRÍCULO DO CURSO
+
+Curso:            216 - ENGENHARIA QUÍMICA
+
+Currículo:        20271
+
+Habilitação:      Engenharia Química
+
+                                                                                Fase 04
+
+Disciplina                                                          Tipo        H/A  Aulas          Equivalentes  Pré-Requisito  Conjunto                             Pré CH
+
+                  Análise dos principais fenômenos da eletricidade  e magnetismo abrangendo o estudo de campo elétrico, potencial elétrico, capacitor, corrente elétrica, força
+
+                  eletromotriz, campo magnético e indução eletromagnética.
+
+FSC5113           Física III                                                Ob  72               4                FSC5002
+
+                  Sequências e séries numéricas. Sequências e séries de funções: séries de potências e séries de Fourier. Equações diferenciais parciais: método da
+
+                  separação de variáveis nas equações clássicas da onda, do calor e de Laplace.
+
+MTM3104           Cálculo 4                                                 Ob  72               4                (MTM3102 ou
+
+                                                                                                                  MTM3131)
+
+                  Síntese e técnicas de purificação de substâncias orgânicas líquidas: Destilação simples e fracionada. Destilação por arraste de vapor. Síntese e técnicas de
+
+                  purificação de substâncias orgânicas sólidas: Recristalização e uso de carvão ativo. Técnicas de refluxo e utilização de Tubo Dean-Stark. Determinação de
+
+                  pureza de compostos orgânicos através de constantes físicas. Purificação de sólidos por sublimação. Técnicas e extração: líquido-líquido e Soxhlet
+
+                  Cromatografia: Camada delgada e coluna.
+
+QMC5230           Química Orgânica Experimental I                           Ob  72               4                QMC5229
+
+                  Condutimetria.Potenciometria. Espectroscopia de absorção mlecular no ultravioleta e visível. Espectrometria de absorção atômica. Espectrometria de emissão
+
+                  óptica por plasma indutivamente acoplado (ICP OES) e espectrometria de masssa com plasma indutivamente acoplado (ICP-MS). Fotometria de chama.
+
+                  Cromatografia gasosa. Cromatografia líquida de alta eficiência. Métodos térmicos de análise.
+
+QMC5351           Química Analítica Instrumental                            Ob  72               4                QMC5350
+
+10/12/2026 10:35  SeTIC - Superintendência de Governança Eletrônica e Tecnologia da Informação e Comunicação                     Página: 5                                      de  8
+                                                           CURRÍCULO DO CURSO
+
+Curso:            216 - ENGENHARIA QUÍMICA
+
+Currículo:        20271
+
+Habilitação:      Engenharia Química
+
+                                                                                  Fase 05
+
+Disciplina                                                 Tipo                   H/A           Aulas  Equivalentes  Pré-Requisito              Conjunto                   Pré CH
+
+                  Pessoas. Bens. Fato jurídico. Direito de vizinhança. A empresa. Registro do Comércio. Nome comercial. Propriedade industrial. Sociedades comerciais.
+
+                  Títulos de crédito. Empregado. Empregador. Contrato de trabalho. Estabilidade e Fundo de Garantia do Tempo de Serviço. Segurança e Medicina do
+
+                  Trabalho. Previdência Social. Legislação relativa aos profissionais da engenharia. CONFEA. CREA. Exercício profissional. Responsabilidade profissional.
+
+                  Registro de autonomia de planos e projetos. Remuneração profissional.
+
+DIR5996           Noções Gerais de Direito                 Ob                     54            3
+
+                  Operações básicas com vetores (forças).  Definição de momento de uma força.          Equivalência entre conjuntos de forças.  Equilíbrio de ponto material e de
+
+                  corpo rígido, no plano e no espaço.  Definição, cálculo e representação gráfica das cargas internas em vigas no plano.        Definição de deformações e de
+
+                  tensões.  Relações entre deformações e tensões (Lei de Hooke).  Análise dos efeitos individuais das cargas internas em vigas: cargas axiais, torques,
+
+                  momentos fletores e esforços cortantes.  Superposição de tensões normais.     Transformação de tensões (Círculo de Mohr).
+
+EMC5131           Estática e Introdução à Mecânica dos     Ob                     72            4                    FSC5002
+
+                  Sólidos
+
+                  Matemática financeira: juros simples e compostos; relações de equivalência; taxas de juros e taxa ajustada à inflação; sistemas de amortização. Análise de
+
+                  investimentos: payback descontado; valor presente líquido; taxa interna de retorno; projeção de fluxo de caixa. Análise de demonstrações financeiras: balanço
+
+                  patrimonial; demonstração de resultado do exercício; indicadores de análise.
+
+EPS7076           Gestão Econômica e de Investimentos      Ob                     54            3                    MTM3110
+
+                  Primeira Lei da Termodinâmica e o balanço de energia; Entropia e a Segunda Lei da Termodinâmica; Máquinas Térmicas; Equações de estado; Propriedades
+
+                  termodinâmicas de substâncias reais; Equilíbrio, estabilidade e mudanças de fase de substâncias puras; Fugacidade.
+
+EQA5341           Termodinâmica para Engenharia Química I  Ob                     72            4                    MTM3131
+
+10/12/2026 10:35            SeTIC - Superintendência de Governança Eletrônica e Tecnologia da Informação e Comunicação                          Página: 6                        de  8
+                                                      CURRÍCULO DO CURSO
+
+Curso:            216 - ENGENHARIA QUÍMICA
+
+Currículo:        20271
+
+Habilitação:      Engenharia Química
+
+                                                                  Fase 06
+
+Disciplina                                                  Tipo  H/A  Aulas                             Equivalentes  Pré-Requisito                 Conjunto             Pré CH
+
+                  Estrutura celular de organismos procarióticos e eucarióticos. Crescimento microbiano: cinética requerimentos nutricionais. Estrutura geral e função de
+
+                  proteínas, carboidratos, lipídios e ácidos nucléicos. Enzimas: cinética e regulação. Bioenergética celular. Principais vias do metabolismo de carboidratos e
+
+                  lipídios. Bases bioquímicas dos processos biotecnológicos. Interrelações e regulação metabólica. Introdução à biologia molecular.
+
+BQA5126           Introdução à Engenharia Bioquímica        Ob    72       4                                           QMC5229
+
+                  Propriedades termodinâmicas das misturas homogêneas. Propriedade molar parcial. Propriedade em excesso. Coeficiente de atividade. Equilíbrio de fase.
+
+                  Coeficientes de atividades obtido experimentalmente. Equilíbrio químico. Equilíbrio multireacional.
+
+EQA5342           Termodinâmica para Engenharia Química II  Ob    72       4                                           (EQA5341  eh
+
+                                                                                                                       MTM3104)
+
+                                                                  Fase 07
+
+Disciplina                                                  Tipo  H/A  Aulas                             Equivalentes  Pré-Requisito                 Conjunto             Pré CH
+
+                  Modelos matemáticos para sistemas de Engenharia Química. Resolução numérica a parâmetros concentrados. Resolução numérica a parâmetros
+
+                  distribuídos. Noções de balanço de massa e energia de plantas químicas em computador.
+
+EQA5312           Análise e Simulação de Processos          Ob    72       4
+
+10/12/2026 10:35  SeTIC - Superintendência de Governança Eletrônica e Tecnologia da Informação e Comunicação                                         Página: 7                  de  8
+                                                    CURRÍCULO DO CURSO
+
+Curso:            216 - ENGENHARIA QUÍMICA
+
+Currículo:        20271
+
+Habilitação:      Engenharia Química
+
+                                                          Fase 09
+
+Disciplina                                          Tipo  H/A  Aulas  Equivalentes                  Pré-Requisito  Conjunto                                                 Pré CH
+
+                  - Qualidade total: conceitos; o planejamento e a gestão; modelos in-line, off-line e on-line; qualidade total em produtos e serviços; estratégias e ferramentas
+
+                  para a implantação da qualidade; avaliação da qualidade. Normalização e certificaão para a qualidade. Gráficos de controle. Inspeção por atributos e por
+
+                  variáveis. Planos de amostragem.
+
+EPS7023           Gestão e Avaliação da Qualidade   Ob    54       3                                INE5108
+
+Observações
+
+null
+
+Legenda:          Tipo: Ob=Disciplina Obrigatória; Op=Disciplina Optativa; Es=Estágio; Ex=Extracurso; H/A=Hora Aula Equivalente:
+
+                  Disciplina equivalente; Conjunto: Disciplinas que devem ser cursadas em conjunto
+
+10/12/2026 10:35  SeTIC - Superintendência de Governança Eletrônica e Tecnologia da Informação e Comunicação       Página: 8                                                       de  8
+

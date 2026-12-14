@@ -1,0 +1,162 @@
+# Educação Física - Licenciatura (curso 404), currículo 20061
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=404
+#   (texto em files/ufsc/fontes/404_20061.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 404
+# curriculo: 20061
+# habilitacao: Licenciatura em Educação Física
+# situacao: automatico
+# ch_obrigatoria_pdf: 3516
+# ch_obrigatoria_grade: 3588
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - DEF5870 e MEN5164 são equivalentes na mesma fase; ficou DEF5870 (MEN5164 vira equivalência)
+#   - DEF5871 e MEN5186 são equivalentes na mesma fase; ficou DEF5871 (MEN5186 vira equivalência)
+#   - DEF5872 e MEN5321 são equivalentes na mesma fase; ficou DEF5872 (MEN5321 vira equivalência)
+#   - DEF5873 e MEN5322 são equivalentes na mesma fase; ficou DEF5873 (MEN5322 vira equivalência)
+#   - 1 obrigatória(s) fora das fases (títulos: Atividades Complemtares); ficaram na fase 9
+
+[Fase 1]
+DEF5829 | Teoria e Metodologia do Atletismo I (PCC 18 horas)                                                                       | ha: 72
+DEF5835 | Teoria e Metodologia da Ginástica (PCC 18 horas)                                                                         | ha: 72
+DEF5843 | Teoria e Metodologia do Futebol (PCC 18 horas) (*)                                                                       | ha: 72
+DEF5844 | Teoria e Metodologia do Handebol (PCC 18 horas) (*)                                                                      | ha: 72
+DEF5884 | Fundamentos Histórico - Pedagógicos da Educação Física                                                                   | ha: 54
+DEF5892 | Crescimento e Desenvolvimento Humano (PCC 18 horas)                                                                      | ha: 72
+DEF5894 | Metodologia do Trabalho Acadêmico (PCC 18 horas)                                                                         | ha: 36
+MOR5219 | Anatomia Aplicada à Educação Física (PCC 18 horas) (*) (*) O aluno deverá eleger uma das disciplinas:DEF5843 ou DEF5844. | ha: 72
+
+[Fase 2]
+CFS5148 | Fisiologia Humana (PCC 18 horas)                            | ha: 72 | pre: MOR5219
+DEF5807 | Fundamentos Sócio-Antropológicos da Educação Física         | ha: 54
+DEF5845 | Teoria e Metodologia do Basquetebol (PCC 18 horas) (**)     | ha: 72
+DEF5846 | Teoria e Metodologia do Futsal (PCC 18 horas) (**)          | ha: 72
+DEF5870 | Seminário Pedagógico em Educação Física (PCC 18 horas) (**) | ha: 36
+DEF5886 | Fundamentos Teórico - Metodológicos do Lazer (PCC 18 horas) | ha: 72
+DEF5893 | Aprendizagem e Controle Motor (PCC 18 horas)                | ha: 72
+DEF5896 | Teoria e Metodologia da Natação I - PCC 18 horas            | ha: 72
+
+[Fase 3]
+DEF5810 | Planejamento e Organização de Eventos (PCC 18 horas)                                                                                              | ha: 72
+DEF5847 | Teoria- Metodologia- Voleibol (PCC 18 horas) (***)                                                                                                | ha: 72
+DEF5848 | Teoria e Metodologia do Tênis (PCC 18 horas) (***)                                                                                                | ha: 72
+DEF5897 | Adaptações Orgânicas ao Exercício A (PCC 18 horas)                                                                                                | ha: 72 | pre: CFS5148
+DEF5898 | Biomecânica (PCC 18 horas)                                                                                                                        | ha: 54 | pre: MOR5219
+EED5331 | Teorias da Educação                                                                                                                               | ha: 72
+PSI5137 | Psicologia Educacional: Desenvolvimento e Aprendizagem (PCC 12h-a) (*) (***) O estudante deverá eleger uma das disciplinas: DEF5847 ou DEF5848. _ | ha: 72
+
+[Fase 4]
+DEF5818 | Educação Física Adaptada (PCC 18 horas)                                                                      | ha: 72
+DEF5849 | Teoria e Metodologia do Judô (PCC 18 horas) (****)                                                           | ha: 72
+DEF5850 | Teoria e Metodologia da Capoeira (PCC 18 horas) (****)                                                       | ha: 72
+DEF5869 | Jogos e Brinquedos da Cultura Popular (PCC 18 horas)                                                         | ha: 72
+DEF5887 | Fundamentos Teórico - Metodológicos da Dança (PCC 18 horas)                                                  | ha: 72
+EED5187 | Organização Escolar (PCC 18h-a)                                                                              | ha: 72
+MEN5603 | Didática C - PCC 18 horas/aula (*) (****) O estudante deverá eleger uma das disciplinas: DEF5849 ou DEF5850. | ha: 72
+
+[Fase 5]
+DEF5821 | Medidas e Avaliações em Educação Física A (PCC 18horas)      | ha: 72
+DEF5840 | Teoria e Metodologia dos Esportes Adaptados (PCC 18 horas)   | ha: 72 | pre: DEF5818
+DEF5841 | Teoria e Metodologia dos Esportes de Aventura (PCC 18 horas) | ha: 72
+DEF5871 | Metodologia - Ensino - Educação Física (PCC 18 horas) (*)    | ha: 72
+DEF5885 | Educação Física na Infância (PCC 18 horas)                   | ha: 72 | pre: DEF5892
+DEF5890 | Educação Física - Saúde - Qualidade de Vida (PCC 18 horas)   | ha: 72
+
+[Fase 6]
+DEF5808 | Princípios de Conduta Profissional A (PCC 18 horas)       | ha: 54
+DEF5826 | Metodologia da Pesquisa em Educação Física (PCC 18 horas) | ha: 72 | pre: MEN5603
+DEF5872 | Estágio Supervisionado em Educação Física I (*)           | ha: 252 | pre: DEF5870, DEF5871, EED5187, EED5331, MEN5603
+
+[Fase 7]
+# pre (CAGR): DEF5872 ou MEN5321
+DEF5873 | Estágio Supervisionado em Educação Física II (*)              | ha: 252 | pre: DEF5872
+DEF5874 | Seminário de Conclusão de Curso I                             | ha: 72 | pre: DEF5826
+EED5188 | Seminário Temático/Educação/Processos Inclusivos - PCC 18 h/a | ha: 36
+
+[Fase 8]
+DEF5875 | Seminário de Conclusão de Curso II                 | ha: 72 | pre: DEF5874
+LSB7244 | Língua Brasileira de Sinais - Libras I (PCC 18h-a) | ha: 72
+
+[Fase 9]
+DEF5899 | Atividades Acadêmico-Científico-Culturais (*****) | ha: 240
+OPT        | Optativas | ha: 216 | optativa
+
+[Optativas Profissionalizantes]
+DEF5170 | Programa de Intercâmbio I
+DEF5171 | Programa de Intercâmbio II
+DEF5172 | Programa de Intercâmbio III
+DEF5173 | Programa de Intercâmbio IV
+DEF5813 | Cineantropometria (PCC 18 horas)                                        | ha: 72
+DEF5816 | Atividade Física para Grupos Especiais A (PCC 18 horas)                 | ha: 54
+DEF5817 | Envelhecimento, Atividade Física e Saúde (PCC 18 horas)                 | ha: 54
+DEF5822 | Avaliação e Prescrição de Exercícios (PCC 18 horas)                     | ha: 54
+DEF5830 | Teoria e Metodologia do Atletismo II (PCC 18 horas)                     | ha: 72
+DEF5832 | Teoria e Metodologia da Natação II (PCC 18 horas)                       | ha: 72
+DEF5833 | Atividades Rítmicas e Expressão (PCC 18 horas)                          | ha: 72
+DEF5834 | Informática Aplicada à Educação Física (PCC 18 horas)                   | ha: 72
+DEF5836 | Teoria e Metodologia da Ginástica Esportiva (PCC 18 horas)              | ha: 72
+DEF5851 | Tópicos Avançados em Biomecânica (PCC 18 horas)                         | ha: 72
+DEF5867 | Corporeidade (PCC 18 horas)                                             | ha: 72
+DEF5876 | Tópicos Avançados em Atividade Motora Adaptada (PCC 18 horas)           | ha: 72
+DEF5879 | Educação Física Escolar e Saúde - (PCC 18 horas)                        | ha: 72
+DEF5880 | Saúde e Urgências na Escola - (PCC 18 horas)                            | ha: 72
+DEF5881 | Educação Física e Mídia - (PCC 18 horas)                                | ha: 72
+DEF5882 | Educação Física - Tecnologias - Informação - Comunicação (PCC 18 horas) | ha: 72
+DEF5883 | Gênero na Educação Física - PCC 18 horas                                | ha: 72
+DEF5888 | Fundamentos Pedagógicos - Esporte Escolar (PCC 18 horas)                | ha: 72
+DEF5889 | Fundamentos Filosóficos da Educação Física (PCC 18 horas)               | ha: 54
+DEF5891 | Vivências Corporais A (PCC 18 horas)                                    | ha: 72
+DEF5901 | Método Pilates I                                                        | ha: 72
+DEF5903 | Teoria e Metodologia do Xadrez                                          | ha: 72
+DEF5910 | Cinesiologia                                                            | ha: 72
+INE5119 | Introdução à Bioestatística (PCC 18 horas)                              | ha: 72
+NTR5107 | Nutrição e Atividade Física (PCC 18 horas)                              | ha: 54
+PSI5415 | Psicologia do Esporte (PCC 18 horas)                                    | ha: 54
+
+[Equivalências]
+CFS5147 = CFS5148
+DEF5108 = DEF5845
+DEF5115 = DEF5884
+DEF5118 = DEF5844
+DEF5119 = DEF5847
+DEF5123 = DEF5843
+DEF5125 = DEF5846
+DEF5127 = DEF5871
+DEF5128 = DEF5897
+DEF5132 = DEF5821
+DEF5140 = DEF5887
+DEF5160 = DEF5874
+DEF5210 = DEF5849
+DEF5221 = DEF5848
+DEF5223 = DEF5810
+DEF5225 = DEF5850
+DEF5233 = DEF5894
+DEF5235 = DEF5826
+DEF5310 = DEF5893
+DEF5311 = DEF5896
+DEF5314 = DEF5898
+DEF5418 = DEF5836
+DEF5425 = DEF5886
+DEF5701 = DEF5808
+DEF5702 = DEF5807
+DEF5815 = DEF5890
+DEF5831 = DEF5896
+DEF5837 = DEF5887
+DEF5838 = DEF5886
+DEF5868 = DEF5881
+EED5129 = EED5187
+FIL5132 = EED5331
+LLE7881 = LSB7244
+LSB7904 = LSB7244
+MEN5138 = MEN5603
+MEN5164 = DEF5870
+MEN5186 = DEF5871
+MEN5321 = DEF5872
+MEN5322 = DEF5873
+MEN5602 = MEN5603
+MOR5203 = MOR5219
+PSI5136 = PSI5137

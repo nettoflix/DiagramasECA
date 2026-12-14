@@ -1,0 +1,143 @@
+# Química - Bacharelado (curso 226), currículo 20211
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=226
+#   (texto em files/ufsc/fontes/226_20211.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 226
+# curriculo: 20211
+# habilitacao: Bacharel em Química
+# situacao: automatico
+# ch_obrigatoria_pdf: 3780
+# ch_obrigatoria_grade: 3348
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - QMC5511: pré-requisito QMC5236 não está na grade desta habilitação; ficou de fora
+#   - QMC5511: pré-requisito QMC5239 está na mesma fase ou depois; ficou de fora
+
+[Fase 1]
+GMT5620 | Desenho Técnico Aplicado a Química                            | ha: 72
+MTM3110 | Cálculo 1                                                     | ha: 72
+QMC5129 | Tópicos Especiais                                             | ha: 36
+QMC5517 | Química Geral I                                               | ha: 72
+QMC5518 | Química Geral Experimental I                                  | ha: 36
+QMC5901 | Segurança no Laboratório e Tratamento de Resíduos (Ext 72h-a) | ha: 72
+
+[Fase 2]
+FSC5101 | Física I                               | ha: 72
+MTM3120 | Cálculo 2                              | ha: 72 | pre: MTM3110
+MTM3121 | Álgebra Linear                         | ha: 72
+QMC5309 | Estatística Aplicada à Química         | ha: 36
+QMC5519 | Química Geral II                       | ha: 72 | pre: QMC5517
+QMC5520 | Química Geral Experimental II          | ha: 36 | pre: QMC5517, QMC5518
+QMC5902 | Química e Sustentabilidade (EXT 72h-a) | ha: 72
+
+[Fase 3]
+FSC5121 | Física IV-B                       | ha: 72 | pre: FSC5101
+MTM3131 | Equações Diferenciais Ordinárias  | ha: 72 | pre: MTM3120, MTM3121
+QMC5146 | Fundamentos de Química Inorgânica | ha: 72 | pre: QMC5519
+QMC5222 | Química Orgânica Teórica A        | ha: 72 | pre: QMC5519
+QMC5329 | Química Analítica Qualitativa     | ha: 72 | pre: QMC5519, QMC5520
+QMC5413 | Princípios de Termodinâmica       | ha: 72 | pre: MTM3110, QMC5519
+
+[Fase 4]
+QMC5136 | Química Inorgânica Experimental I | ha: 72 | pre: QMC5146, QMC5520
+QMC5223 | Química Orgânica Teórica B        | ha: 72 | pre: QMC5222
+QMC5330 | Química Analítica Quantitativa    | ha: 36 | pre: QMC5329
+QMC5423 | Fundamentos de Química Quântica   | ha: 72 | pre: MTM3120, MTM3121, QMC5519
+QMC5424 | Equilíbrio de Fases e Soluções    | ha: 72 | pre: QMC5413
+
+[Fase 5]
+FSC5123 | Física Experimental II              | ha: 54 | pre: FSC5121
+QMC5139 | Química de Compostos de Coordenação | ha: 72 | pre: QMC5136, QMC5423
+QMC5213 | Análise Orgânica                    | ha: 36 | pre: QMC5223
+QMC5221 | Química Orgânica Teórica C          | ha: 72 | pre: QMC5223
+QMC5331 | Química Analítica Experimental      | ha: 54 | pre: QMC5309, QMC5330
+QMC5414 | Cinética Química e Catálise         | ha: 72 | pre: MTM3120, QMC5413
+QMC5418 | Introdução a Ciência dos Polímeros  | ha: 36 | pre: QMC5413, QMC5424
+
+[Fase 6]
+QMC5124 | Química Bioinorgânica                                         | ha: 36 | pre: QMC5139
+QMC5145 | Mecanismos de Reações Inorgânicas e Compostos Organometálicas | ha: 72 | pre: QMC5139
+QMC5230 | Química Orgânica Experimental I                               | ha: 72 | pre: QMC5213, QMC5520
+QMC5238 | Química Orgânica Biológica                                    | ha: 54 | pre: QMC5223
+QMC5332 | Técnicas Espectrométricas de Análise                          | ha: 54 | pre: QMC5331
+QMC5333 | Técnicas Cromatográficas e Eletroforéticas de Análise         | ha: 54 | pre: QMC5331
+QMC5425 | Físico-Química dos Processos Eletroquímicos e Corrosão        | ha: 72 | pre: QMC5424
+QMC5429 | Físico-Química Experimental 1                                 | ha: 54 | pre: QMC5414, QMC5424
+
+[Fase 7]
+QMC5134 | Química Inorgânica Experimental II                       | ha: 72 | pre: QMC5136, QMC5139, QMC5145
+QMC5141 | Química do Estado Sólido e Mineralogia                   | ha: 72 | pre: QMC5139
+QMC5239 | Métodos Sintéticos em Química Orgânica                   | ha: 72 | pre: QMC5221, QMC5230
+QMC5317 | Métodos Eletroanalíticos                                 | ha: 54 | pre: QMC5331
+QMC5334 | Laboratório de Análises Espectrométricas e de Separações | ha: 54 | pre: QMC5332, QMC5333
+QMC5415 | Química de Superfície e Coloides                         | ha: 36 | pre: QMC5424
+QMC5430 | Físico-Química Experimental 2                            | ha: 54 | pre: QMC5429
+# pre (CAGR): (QMC5136 e QMC5236 e QMC5239) e (QMC5311 ou QMC5429)
+QMC5511 | Estágio I                                                | ha: 36 | pre: QMC5136, QMC5429
+
+[Fase 8]
+QMC5240 | Química Orgânica Biológica Experimental I | ha: 36 | pre: QMC5230, QMC5238
+QMC5318 | Laboratório de Métodos Eletroanalíticos   | ha: 54 | pre: QMC5317
+QMC5532 | Estágio II                                | ha: 324 | pre: QMC5511
+QMC5903 | Química Ambiental                         | ha: 72 | pre: QMC5222, QMC5330
+OPT        | Optativas | ha: 72 | optativa
+
+[Optativas Profissionalizantes]
+QMC5825 | Atividades Complementares                          | ha: 108
+QMC5827 | Atividades de Extensão (EXT 252 h-a)               | ha: 252
+LSB7244 | Língua Brasileira de Sinais - Libras I (PCC 18h-a) | ha: 72
+QMC5128 | Análise Inorgânica                                 | ha: 72
+QMC5135 | Química Computacional                              | ha: 72
+QMC5142 | Cristalografia                                     | ha: 72
+QMC5143 | Introdução à Fotoquímica Molecular                 | ha: 72
+QMC5144 | Introdução à Espectroscopia Molecular              | ha: 72
+QMC5149 | A Química na Indústria                             | ha: 72
+QMC5202 | Introdução a Síntese Orgânica                      | ha: 72
+QMC5336 | Introução à Métodos Quimiométricos                 | ha: 72
+QMC5341 | Química Analítica Forense                          | ha: 72
+QMC5353 | Preparo de Amostras                                | ha: 72
+QMC5421 | Química dos Nanomateriais e Nanotecnologia         | ha: 36
+QMC5422 | Físico-Química da Corrosão                         | ha: 36
+QMC5426 | Ferramentas Matemáticas para Químicos              | ha: 72
+QMC5428 | Princípios Teóricos da Espectroscopia              | ha: 72
+QMC5516 | História da Química                                | ha: 36
+QMC5534 | Química de Fragrâncias                             | ha: 72
+QMC5535 | Obtenção de Matérias Primas para Fragrâncias       | ha: 72
+QMC5711 | Introdução à Química Verde                         | ha: 36
+
+[Equivalências]
+EGR5620 = GMT5620
+MTM3101 = MTM3110
+MTM3111 = MTM3121
+MTM3112 = MTM3121
+MTM5161 = MTM3110
+MTM5512 = MTM3121
+MTM5801 = MTM3110
+MTM5802 = MTM3120
+MTM5812 = MTM3121
+MTM7136 = MTM3110
+MTM7137 = MTM3131
+QMC5115 = QMC5517
+QMC5119 = QMC5518
+QMC5120 = QMC5520
+QMC5123 = QMC5139
+QMC5127 = QMC5146
+QMC5137 = QMC5145
+QMC5216 = QMC5213
+QMC5217 = QMC5238
+QMC5224 = QMC5221
+QMC5232 = QMC5230
+QMC5236 = QMC5239
+QMC5320 = QMC5334
+QMC5323 = QMC5317
+QMC5402 = QMC5413
+QMC5403 = QMC5423
+QMC5404 = QMC5424
+QMC5411 = QMC5429
+QMC5416 = QMC5429
+QMC5417 = QMC5430
+QMC5705 = QMC5903

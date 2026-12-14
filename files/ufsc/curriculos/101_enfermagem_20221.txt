@@ -1,0 +1,135 @@
+# Enfermagem (curso 101), currículo 20221
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=101
+#   (texto em files/ufsc/fontes/101_20221.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 101
+# curriculo: 20221
+# habilitacao: Enfermagem
+# situacao: automatico
+# ch_obrigatoria_pdf: 4980
+# ch_obrigatoria_grade: 4788
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - NFR5113: pré-requisito INT5225 está na mesma fase ou depois; ficou de fora
+#   - INT5211: pré-requisito ilegível: (BEG5203 eh BEG5303 eh BEG5409 eh BQA5124 eh CFS5153 eh CFS5154 eh FMC5103 eh FMC5105 eh INT5201 eh INT5202 eh INT5203 eh INT5204 eh INT5205 eh INT5206 eh INT5207 eh INT5208 eh INT5227 eh INT5228 eh MIP5128 eh MIP5200 eh MIP5311 eh MOR5231 eh MOR5315 eh NFR5105 eh NFR5111 eh NFR5112 eh NFR5113 eh NFR5160 eh NFR5170 eh NFR5173 eh
+#   - NFR5181: pré-requisito ilegível: (BEG5203 eh BEG5303 eh BEG5409 eh BQA5124 eh CFS5153 eh CFS5154 eh FMC5103 eh FMC5105 eh INT5201 eh INT5202 eh INT5203 eh INT5204 eh INT5205 eh INT5206 eh INT5207 eh INT5208 eh MIP5128 eh MIP5200 eh MIP5311 eh MOR5231 eh MOR5315 eh NFR5105 eh NFR5111 eh NFR5112 eh NFR5113 eh
+
+[Fase 1]
+BEG5303 | Biologia Celular Básica                                              | ha: 36
+BQA5124 | Bioquímica Aplicada a Enfermagem                                     | ha: 54
+CFS5153 | Fisiologia I                                                         | ha: 36
+INT5221 | Processo de Viver Humano I - Sociedade, Ambiente e Saúde (EXT 18h-a) | ha: 144
+MOR5231 | Anatomia Aplicada a Enfermagem                                       | ha: 90
+MOR5315 | Histologia                                                           | ha: 90
+NFR5111 | Aprendizagem Vivencial I                                             | ha: 36
+
+[Fase 2]
+CFS5154 | Fisiologia II                                                  | ha: 72 | pre: CFS5153
+FMC5103 | Farmacologia I                                                 | ha: 54 | pre: BQA5124, CFS5153
+INT5222 | Processo de Viver Humano II - as práticas de saúde (Ext=36h-a) | ha: 216 | pre: INT5221
+MIP5128 | Microbiologia                                                  | ha: 54 | pre: BQA5124
+MIP5200 | Imunologia                                                     | ha: 36 | pre: BQA5124
+MIP5311 | Parasitologia                                                  | ha: 54 | pre: BQA5124, CFS5153
+
+[Fase 3]
+BEG5409 | Genética                                              | ha: 36 | pre: CFS5153, MOR5231
+FMC5105 | Farmacologia II                                       | ha: 36 | pre: FMC5103
+# conjunto (CAGR): NFR5112
+NFR5102 | Fundamentos para o Cuidado Profissional (Ext = 72h-a) | ha: 378 | pre: CFS5154, FMC5103, INT5222, MIP5128, MOR5231
+# conjunto (CAGR): NFR5102
+NFR5112 | Aprendizagem Vivencial II                             | ha: 36 | pre: NFR5111
+
+[Fase 4]
+BEG5203 | Embriologia                                                                     | ha: 36 | pre: CFS5153, MOR5231, MOR5315
+INT5223 | O Cuidado do Processo de Viver Humano I - Condição Clínica de Saúde (Ext=72h-a) | ha: 252 | pre: NFR5102
+NFR5160 | Sociedade, Saúde e Violência                                                    | ha: 36 | pre: INT5222
+NFR5170 | Informática em Saúde                                                            | ha: 36
+PTL5117 | Patologia Geral                                                                 | ha: 72 | pre: CFS5153, MOR5231, MOR5315
+
+[Fase 5]
+INT5224 | O Cuidado no Processo de Viver Humano II - Condição Cirúrgica de Saúde (Ext=18h-a) | ha: 216 | pre: INT5223
+INT5225 | O Cuidado no Processo III - Condição Crítica de Saúde (Ext=18h-a)                  | ha: 216 | pre: INT5223, PTL5117
+# pre (CAGR): NFR5112 e INT5225
+NFR5113 | Aprendizagem Vivencial III                                                         | ha: 36 | pre: NFR5112
+
+[Fase 6]
+# pre (CAGR): ((INT5203 ou INT5223) e (INT5204 ou (INT5205 e INT5224) ou INT5225)) ou (INT5203 e INT5204 e INT5205) ou (INT5223 e INT5224 e INT5225) ou (INT5223 e INT5224 e INT5225) ou (INT5203 e INT5205 e INT5224) ou (INT5203 e INT5204 e INT5225)
+INT5226 | O Cuidado no Processo de Viver Humano IV-Saúde da Mulher,do Neonato,da Criança e do Adolescente | ha: 432 | pre: INT5223, INT5225
+NFR5173 | Corpo Gênero e Sexualidade                                                                      | ha: 36 | pre: INT5223
+
+[Fase 7]
+INT5227 | O Cuidado no Processo de Viver V - Atenção Básica e Saúde Mental (Ext= 90h- a) | ha: 432 | pre: INT5226
+NFR5174 | Fenômeno Drogas                                                                | ha: 36 | pre: NFR5102
+
+[Fase 8]
+INT5228 | Gestão em Saúde e Enfermagem (Ext = 144h-a) | ha: 414 | pre: INT5227
+NFR5175 | Projetos de Investigação e Intervenção      | ha: 36 | pre: INT5227
+
+[Fase 9]
+# pre (CAGR): (BEG5203 eh BEG5303 eh BEG5409 eh BQA5124 eh CFS5153 eh CFS5154 eh FMC5103 eh FMC5105 eh INT5201 eh INT5202 eh INT5203 eh INT5204 eh INT5205 eh INT5206 eh INT5207 eh INT5208 eh INT5227 eh INT5228 eh MIP5128 eh MIP5200 eh MIP5311 eh MOR5231 eh MOR5315 eh NFR5105 eh NFR5111 eh NFR5112 eh NFR5113 eh NFR5160 eh NFR5170 eh NFR5173 eh
+INT5211 | Estágio Supervisionado I         | ha: 486
+# pre (CAGR): (BEG5203 eh BEG5303 eh BEG5409 eh BQA5124 eh CFS5153 eh CFS5154 eh FMC5103 eh FMC5105 eh INT5201 eh INT5202 eh INT5203 eh INT5204 eh INT5205 eh INT5206 eh INT5207 eh INT5208 eh MIP5128 eh MIP5200 eh MIP5311 eh MOR5231 eh MOR5315 eh NFR5105 eh NFR5111 eh NFR5112 eh NFR5113 eh
+NFR5181 | Trabalho de Conclusão de Curso I | ha: 36
+
+[Fase 10]
+INT5212 | Estágio Supervisionado II         | ha: 486 | pre: INT5211, NFR5181
+NFR5182 | Trabalho de Conclusão de Curso II | ha: 36 | pre: NFR5181
+OPT        | Optativas | ha: 72 | optativa
+
+[Optativas Profissionalizantes]
+LSB7244 | Língua Brasileira de Sinais - Libras I (PCC 18h-a)                            | ha: 72
+MIP5213 | Virologia Básica e Clínica                                                    | ha: 36
+MIP9108 | Diagnóstico Imuno-Molecular em Parasitologia                                  | ha: 54
+NFR5128 | Enfermagem em Primeiros Socorros                                              | ha: 36
+NFR5167 | Plantas Medicinais nas Práticas de Saúde                                      | ha: 36
+NFR5168 | Terapias Corporais                                                            | ha: 36
+NFR5169 | Mercado de Trabalho em Enfermagem e Novas Modalidades de Prestação de Serviço | ha: 36
+NFR5307 | Enfermagem Gerontogeriatrica                                                  | ha: 36
+NFR5308 | Enfermagem em Oncologia                                                       | ha: 36
+NFR7005 | Enfermagem Dermatológica                                                      | ha: 36
+NFR5421 | Atividade Extracurricular: Monitoria                                          | ha: 72
+NFR5422 | Atividade Extracurricular: Estágio                                            | ha: 72
+NFR5423 | Programa de Intercâmbio I
+NFR5424 | Programa de Intercâmbio II
+NFR5428 | Programa de Intercâmbio III
+
+[Equivalências]
+AGC7101 = BEG5303
+BEG5101 = BEG5303
+BEG5103 = BEG5303
+BEG5109 = BEG5303
+BEG7001 = BEG5303
+BQA5114 = BQA5124
+CBV7104 = BQA5124
+FIT5303 = BEG5409
+FMC5104 = FMC5105
+INT5120 = INT5228
+INT5131 = INT5227
+INT5133 = INT5228
+INT5141 = INT5222
+INT5145 = INT5227
+INT5146 = INT5228
+INT5161 = INT5211
+INT5162 = INT5212
+INT5201 = INT5221
+INT5202 = INT5222
+INT5203 = INT5223
+INT5205 = INT5225
+INT5207 = INT5227
+INT5208 = INT5228
+LSB7409 = LSB7244
+MOR5317 = MOR5315
+NFR5101 = INT5221
+NFR5105 = NFR5102
+NFR5106 = INT5223
+NFR5161 = NFR5160
+NFR5163 = NFR5173
+NFR5164 = NFR5174
+NFR5171 = NFR5170
+NFR5212 = INT5227
+NFR5412 = NFR5175
+SPB7010 = NFR5167

@@ -1,0 +1,201 @@
+# Engenharia Têxtil [campus Blumenau] (curso 755), currículo 20211
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=755
+#   (texto em files/ufsc/fontes/755_20211.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 755
+# curriculo: 20211
+# habilitacao: Engenharia Têxtil
+# situacao: automatico
+# ch_obrigatoria_pdf: 4518
+# ch_obrigatoria_grade: 4446
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - BLU6000 e CAC6000 são equivalentes na mesma fase; ficou BLU6000 (CAC6000 vira equivalência)
+#   - 2 obrigatória(s) fora das fases (títulos: SIGPEX e devem ter seus objetivos/temas relacionados à temática do curso, conforme indica a política de extensão do seu projeto pedagógico.; curricular.); ficaram na fase 11
+#   - DET1944: pré-requisito DET1943 está na mesma fase ou depois; ficou de fora
+
+[Fase 1]
+BLU6000 | Introdução à Ciência da Computação | ha: 72
+CEE1101 | Química Experimental               | ha: 54
+CEE7101 | Química Geral I                    | ha: 72
+DET1100 | Introdução à Engenharia Têxtil     | ha: 54
+MAT2101 | Pré-Cálculo                        | ha: 72
+MAT2111 | Geometria Analítica                | ha: 72
+
+[Fase 2]
+CAC6002 | Desenho Técnico para Engenharia              | ha: 72
+CAC7006 | Sociedade, Tecnologia e História (EXT18h- a) | ha: 54
+CEE2400 | Química Orgânica                             | ha: 72 | pre: CEE7101
+DET1202 | Ciências dos Materiais Têxteis               | ha: 54 | pre: CEE7101
+DET1203 | Introdução a Elementos de Máquinas           | ha: 36
+DET1205 | Polímeros e Fibras I                         | ha: 54 | pre: CEE7101
+MAT2201 | Cálculo 1                                    | ha: 72 | pre: MAT2101
+
+[Fase 3]
+CAC6013 | Estatística                   | ha: 72 | pre: MAT2201
+CEE1221 | Química Orgânica Experimental | ha: 36 | pre: CEE2400
+CEE6106 | Física I                      | ha: 72 | pre: MAT2201
+CEE6206 | Física Experimental I         | ha: 36 | pre: MAT2201
+DET1305 | Tecnologia de Fiação I        | ha: 54 | pre: DET1205
+DET1306 | Polímeros e Fibras II         | ha: 72 | pre: CEE2400
+MAT2301 | Cálculo 2                     | ha: 72 | pre: MAT2111, MAT2201
+
+[Fase 4]
+CAC6011 | Mecânica dos Sólidos                            | ha: 72 | pre: CEE6106, MAT2301
+CAC7002 | Ciência, Tecnologia e Sociedade (EXT 36h- a)    | ha: 72
+CEE6109 | Física II                                       | ha: 72 | pre: CEE6106, MAT2201
+CEE7004 | Física Experimental II                          | ha: 36 | pre: CEE6106, CEE6206
+DET1405 | Tecnologia de Fiação II                         | ha: 54 | pre: DET1305
+DET1408 | Fenômenos de Superfície                         | ha: 36 | pre: CEE7101
+DET1413 | Introdução ao Design e Moda (PIDRIS / EXT36h-a) | ha: 90 | pre: CAC7006
+
+[Fase 5]
+CAC1403 | Eletrotécnica                                  | ha: 54 | pre: MAT2201
+CEE7005 | Física III                                     | ha: 72 | pre: CEE6109, MAT2301
+DET1501 | Mecânica dos Fluidos                           | ha: 72 | pre: CEE6109, MAT2301
+DET1502 | Termodinâmica                                  | ha: 72 | pre: CEE6109, MAT2301
+DET1506 | Preparação à Tecelagem                         | ha: 54 | pre: DET1405
+DET1507 | Tecnologia de Malharia por Trama               | ha: 90 | pre: DET1405
+# pre (CAGR): DET1943
+DET1944 | Projetos e Dimensionamento da Indústria Textil | ha: 72
+
+[Fase 6]
+CEE6310 | Ótica                             | ha: 36 | pre: CEE7005
+DET1600 | Operações na Indústria Têxtil     | ha: 54 | pre: DET1501, DET1502
+DET1607 | Transferência de Calor e Massa    | ha: 90 | pre: DET1501
+DET1608 | Tecnologia de Beneficiamento I    | ha: 72 | pre: DET1506, DET1507
+DET1609 | Tecnologia de Tecelagem           | ha: 90 | pre: DET1506
+DET1610 | Tecnologia de Nãotecido           | ha: 36 | pre: DET1405
+DET1611 | Tecnologia de Malharia por Urdume | ha: 54 | pre: DET1405
+
+[Fase 7]
+CAC2505 | Metodologia Científica                              | ha: 36
+CAC3404 | Automação para Indústria Têxtil                     | ha: 36 | pre: CAC1403
+# conjunto (CAGR): DET1705
+DET1703 | Ciência das Cores                                   | ha: 54
+# conjunto (CAGR): DET1703
+DET1705 | Tecnologia de Beneficiamento II                     | ha: 90 | pre: DET1608
+DET1706 | Engenharia da Qualidade (EXT 18h/a)                 | ha: 72 | pre: CAC6013
+DET1712 | Gestão Ambiental em Organizações (PIDRIS/EXT 36h-a) | ha: 90 | preCH: 720
+
+[Fase 8]
+DET1704 | CAD/CAM no Vestuário (EXT 18h-a)   | ha: 54 | pre: DET1507, DET1609
+DET1800 | Projeto de Final de Curso I        | ha: 36 | preCH: 2556
+DET1804 | Modelagem e Simulação de Processos | ha: 36 | pre: BLU6000, DET1501, DET1607
+DET1805 | Têxteis Técnicos e Interativos     | ha: 90 | pre: DET1507, DET1609, DET1610, DET1611
+DET1806 | Tecnologia de Beneficiamento III   | ha: 72 | pre: DET1705
+DET1808 | Tratamento de Água e Efluentes     | ha: 54 | pre: DET1600, DET1705
+DET1809 | Tecnologia de Estamparia           | ha: 54 | pre: DET1608
+DET1813 | Microeconomia                      | ha: 36
+
+[Fase 9]
+DET1525 | Segurança do Trabalho                          | ha: 36 | preCH: 720
+DET1803 | Planejamento e Controle da Produção            | ha: 54 | preCH: 2916
+DET1810 | Tecnologia de Confecção (EXT 18h-a)            | ha: 72 | pre: DET1704
+DET1812 | Administração                                  | ha: 36
+DET1900 | Projeto de Final de Curso II                   | ha: 72 | pre: DET1800
+DET1906 | Conservação de Substratos Têxteis              | ha: 36 | pre: DET1705
+DET1943 | Projetos e Dimensionamento da Indústria Têxtil | ha: 72 | pre: DET1600, DET1705
+
+[Fase 10]
+DET1002 | Estágio Supervisionado | ha: 324 | preCH: 3366
+
+[Fase 11]
+DET1003 | Atividades Acadêmico - Científico - Culturais                                   | ha: 72
+DET1004 | Ações de Extensão em Engenharia Têxtil: cursos, projetos e eventos (EXT 288h-a) | ha: 288
+
+[Optativas Profissionalizantes]
+DET1021 | Ética                                                                   | ha: 36
+DET1022 | Ergonomia                                                               | ha: 36
+DET1023 | Gestão, Reciclagem e Tratamento de Rejeitos Sólidos, Líquidos e Gasosos | ha: 36
+DET1024 | Gestão da Inovação                                                      | ha: 36
+DET1025 | Empreendedorismo                                                        | ha: 36
+DET1028 | Lean Manufacturing                                                      | ha: 36
+DET1029 | Custos Industriais                                                      | ha: 36
+DET1030 | Planejamento Estratégico                                                | ha: 36
+DET1031 | Engenharia Econômica                                                    | ha: 36
+DET1050 | Gestão de Projetos                                                      | ha: 72
+EQA6901 | Transição Energética                                                    | ha: 54
+MAT2211 | Álgebra Linear                                                          | ha: 72
+MAT2401 | Cálculo 3                                                               | ha: 72
+DET1040 | Representação Gráfica do Vestuário                                      | ha: 36
+DET1041 | Nanotecnologia                                                          | ha: 36
+DET1042 | Biotecnologia Têxtil                                                    | ha: 36
+DET1043 | Tópicos Especiais em Engenharia Têxtil I                                | ha: 36
+DET1044 | Tópicos Especiais em Engenharia Têxtil II                               | ha: 36
+DET1045 | Moda                                                                    | ha: 36
+
+[Equivalências]
+BLU1002 = DET1002
+BLU1021 = DET1043
+BLU1022 = DET1022
+BLU1023 = DET1023
+BLU1024 = DET1024
+BLU1025 = DET1025
+BLU1029 = DET1029
+BLU1040 = DET1040
+BLU1041 = DET1041
+BLU1042 = DET1042
+BLU1045 = DET1045
+BLU1100 = DET1100
+BLU1101 = CEE1101
+BLU1202 = DET1202
+BLU1221 = CEE1221
+BLU1305 = DET1205
+BLU1401 = DET1501
+BLU1402 = DET1502
+BLU1403 = CAC1403
+BLU1406 = DET1306
+BLU1500 = DET1600
+BLU1506 = DET1506
+BLU1507 = DET1507
+BLU1508 = DET1408
+BLU1608 = DET1608
+BLU1609 = DET1609
+BLU1610 = DET1610
+BLU1611 = DET1611
+BLU1612 = DET1712
+BLU1613 = DET1413
+BLU1703 = DET1703
+BLU1705 = DET1705
+BLU1706 = DET1706
+BLU1803 = DET1803
+BLU1806 = DET1806
+BLU1807 = DET1943
+BLU1809 = DET1809
+BLU1810 = DET1810
+BLU1812 = DET1812
+BLU1813 = DET1813
+BLU1904 = DET1704
+BLU1905 = DET1808
+BLU1906 = DET1906
+BLU2400 = CEE2400
+BLU2505 = CAC2505
+BLU3706 = DET1050
+BLU6001 = MAT2201
+BLU6002 = CAC6002
+BLU6004 = MAT2301
+BLU6009 = CEE7004
+BLU6010 = CEE7005
+BLU6011 = CAC6011
+BLU6013 = CAC6013
+BLU6106 = CEE6106
+BLU6109 = CEE6109
+BLU6110 = CEE7005
+BLU6206 = CEE6206
+BLU6209 = CEE7004
+BLU6310 = CEE6310
+BLU6905 = MAT2111
+BLU7000 = CAC7002
+BLU7005 = CAC7006
+BLU7006 = CAC2505
+CAC6000 = BLU6000
+CEE5101 = CEE7101
+CEE6003 = CEE7101
+CEE6110 = CEE7005
+CEE6209 = CEE7004
+DET7025 = DET1525

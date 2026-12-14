@@ -1,8 +1,8 @@
 // Tema e menus comuns das quatro páginas. Carregado no <head>, antes do CSS
 // da página, para o tema certo aparecer já no primeiro desenho.
 //
-// Tema: 'claro', 'escuro', 'papel' ou nada salvo (segue o sistema, entre
-// claro e escuro). Fica em <html data-tema="...">.
+// Tema: 'claro', 'escuro', 'papel' ou 'auto' (segue o sistema, entre claro
+// e escuro). Sem nada salvo, o padrão é 'papel'. Fica em <html data-tema="...">.
 //
 // Menus: um botão com data-menu="<id>" abre e fecha o elemento <id>.
 // Fecha ao clicar fora, com Esc ou ao escolher um item.
@@ -13,23 +13,24 @@
   const sistemaEscuro = matchMedia('(prefers-color-scheme: dark)');
   let escolha = null;
   try { escolha = localStorage.getItem(CHAVE); } catch (e) {}
-  if (!['claro', 'escuro', 'papel'].includes(escolha)) escolha = null;
+  const PADRAO = 'papel';
+  if (!['auto', 'claro', 'escuro', 'papel'].includes(escolha)) escolha = PADRAO;
 
   function aplicar() {
-    raiz.dataset.tema = escolha || (sistemaEscuro.matches ? 'escuro' : 'claro');
+    raiz.dataset.tema = escolha === 'auto' ? (sistemaEscuro.matches ? 'escuro' : 'claro') : escolha;
     document.querySelectorAll('[data-tema-valor]').forEach(b =>
-      b.setAttribute('aria-checked', b.dataset.temaValor === (escolha || 'auto')));
+      b.setAttribute('aria-checked', b.dataset.temaValor === escolha));
     document.dispatchEvent(new CustomEvent('tema'));
   }
   aplicar();
-  sistemaEscuro.addEventListener('change', () => { if (!escolha) aplicar(); });
+  sistemaEscuro.addEventListener('change', () => { if (escolha === 'auto') aplicar(); });
 
   window.Tema = {
-    get escolha() { return escolha || 'auto'; },
+    get escolha() { return escolha; },
     get atual() { return raiz.dataset.tema; },
     trocar(valor) {
-      escolha = valor === 'auto' ? null : valor;
-      try { escolha ? localStorage.setItem(CHAVE, escolha) : localStorage.removeItem(CHAVE); } catch (e) {}
+      escolha = ['auto', 'claro', 'escuro', 'papel'].includes(valor) ? valor : PADRAO;
+      try { localStorage.setItem(CHAVE, escolha); } catch (e) {}
       aplicar();
     },
   };

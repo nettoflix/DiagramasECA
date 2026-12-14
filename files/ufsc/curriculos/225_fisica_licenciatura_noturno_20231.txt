@@ -1,0 +1,111 @@
+# Física - Licenciatura (Noturno) (curso 225), currículo 20231
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=225
+#   (texto em files/ufsc/fontes/225_20231.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 225
+# curriculo: 20231
+# habilitacao: Licenciatura em Física
+# situacao: automatico
+# ch_obrigatoria_pdf: 3996
+# ch_obrigatoria_grade: 3996
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - 2 obrigatória(s) fora das fases (títulos: -Devem ser integralizadas 252h-a em ações de extensão em Projetos, Cursos e Eventos.; -Devem ser integralizadas 72h-a em Atividades complementares. Portaria nº 334/PROGRAD/2022.); ficaram na fase 11
+
+[Fase 1]
+EED8007 | Organização Escolar (PCC 18h-a) Integração com o Curso                   | ha: 90
+FSC2310 | Integração com o Curso Conteúdos de Matemática básica para Física geral. | ha: 72
+FSC5911 | Tópicos de Matemática Básica para Física Geral                           | ha: 72
+MTM3110 | Cálculo 1                                                                | ha: 72
+
+[Fase 2]
+FSC5106 | Introdução à Física Moderna                                        | ha: 36
+FSC5107 | Física Geral - I-A                                                 | ha: 108
+MTM3120 | Cálculo 2                                                          | ha: 72 | pre: MTM3110
+PSI5137 | Psicologia Educacional: Desenvolvimento e Aprendizagem (PCC 12h-a) | ha: 72
+
+[Fase 3]
+FSC5141 | Laboratório de Física I        | ha: 54 | pre: FSC5107
+FSC5166 | Física Geral II-B              | ha: 72 | pre: FSC5107, MTM3110
+MEN5601 | Didática A - PCC 12 horas-aula | ha: 72 | pre: EED8007
+MTM3103 | Cálculo 3                      | ha: 72 | pre: MTM3120
+MTM3121 | Álgebra Linear                 | ha: 72
+
+[Fase 4]
+FSC2311 | Tecnologias Digitais de Informação e Comunicação no Ensino de Física (PCC24h-a) | ha: 72
+FSC5142 | Laboratório de Física II                                                        | ha: 54 | pre: FSC5141
+FSC5165 | Física Geral II-A                                                               | ha: 72 | pre: FSC5107, MTM3110
+LSB7244 | Língua Brasileira de Sinais - Libras I (PCC 18h-a)                              | ha: 72
+MTM3131 | Equações Diferenciais Ordinárias                                                | ha: 72 | pre: MTM3120, MTM3121
+
+[Fase 5]
+FSC2143 | Laboratório de Física III                         | ha: 54 | pre: FSC5141
+FSC2193 | Física Geral III                                  | ha: 108 | pre: FSC5165, MTM3103
+FSC5171 | Prática de Ensino de Física I(PCC 54 horas- aula) | ha: 54 | pre: FSC5165
+MTM3104 | Cálculo 4                                         | ha: 72 | pre: MTM3131
+QMC5138 | Química Geral                                     | ha: 36
+
+[Fase 6]
+FSC2144 | Laboratório de Física IV -Física Geral IV          | ha: 54 | pre: FSC2143
+FSC2312 | Física Geral IV                                    | ha: 72 | pre: FSC2193
+FSC2313 | Motivação para Aprender (PCC 36h-a)                | ha: 72 | pre: PSI5137
+FSC5172 | Prática de Ensino de Física II (PCC 36 horas-aula) | ha: 36 | pre: FSC5166, FSC5171
+FSC5909 | Introdução à Astronomia                            | ha: 54
+MEN7095 | Estágio Supervisionado em Ensino de Física A       | ha: 54 | pre: EED8007, PSI5137
+
+[Fase 7]
+FSC2314 | Extensão em Astronomia (Ext 90h-a)           | ha: 90 | pre: FSC5909
+FSC5506 | Estrutura da Matéria I                       | ha: 108 | pre: FSC2312
+MEN7099 | Metodologia de Ensino de Física (PCC 90h- a) | ha: 108 | pre: EED8007, FSC5166, PSI5137
+QMC5125 | Química Geral Experimental A                 | ha: 36
+
+[Fase 8]
+FSC5117 | Instrumentação para o Ensino de Física A (PCC 72h/a) | ha: 72 | pre: FSC2193
+FSC5151 | Laboratório de Física Moderna I                      | ha: 72 | pre: FSC5506
+FSC5303 | Fundamentos de Termodinâmica                         | ha: 72 | pre: FSC5166, MTM3120
+FSC5539 | Estrutura da Matéria II                              | ha: 72 | pre: FSC5506
+MEN7096 | Estágio Supervisionado em Ensino de Física B         | ha: 144 | pre: MEN7095
+
+[Fase 9]
+FSC2315 | Pré-TCC                                              | ha: 72 | pre: MEN7096
+FSC5118 | Instrumentação para o Ensino de Física B (PCC 72h/a) | ha: 72 | pre: FSC5117, FSC5506
+FSC5218 | Mecânica Geral                                       | ha: 72 | pre: FSC5165, MTM3103, MTM3131
+FSC5540 | Estrutura da Matéria III                             | ha: 72 | pre: FSC5539
+FSC7114 | Introdução à Fisica Computacional                    | ha: 72 | pre: FSC5165, MTM3120
+MEN7097 | Eságio Supervisionado em Ensino de Física C          | ha: 108 | pre: MEN7096
+
+[Fase 10]
+FSC2316 | Instrumentação para o Ensino de Física C (Ext 72h-a)                     | ha: 72 | pre: FSC5118
+FSC5173 | Prática de Ensino de Física Moderna (PCC 36 horas - aula) Orientação TCC | ha: 36 | pre: FSC5539
+FSC5174 | Orientação TCC                                                           | ha: 54 | pre: MEN7096
+FSC5602 | Evolução dos Conceitos da Física                                         | ha: 72 | pre: FSC5506
+FSC5705 | Física Computacional                                                     | ha: 72 | pre: FSC7114
+MEN7098 | Estágio Supervisionado em Ensino de Física D                             | ha: 180 | pre: MEN7096
+
+[Fase 11]
+FSC2023 | Ações de Extensão                                 | ha: 252
+FSC2300 | Atividades Acadêmico-Científico-Culturais (AACCs) | ha: 72
+
+[Equivalências]
+FSC2194 = FSC2312
+FSC5119 = FSC2316
+FSC5143 = FSC2143
+FSC5144 = FSC2144
+FSC5193 = FSC2193
+FSC5194 = FSC2312
+LSB7904 = LSB7244
+MEN5911 = FSC2311
+MEN7090 = MEN7099
+MEN7091 = MEN7095
+MEN7092 = MEN7096
+MEN7093 = MEN7097
+MEN7094 = MEN7098
+MTM3100 = FSC5911
+MTM3102 = MTM3131
+MTM5115 = MTM3110
+MTM5118 = MTM3104
+MTM5245 = MTM3121

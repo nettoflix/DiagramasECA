@@ -1,0 +1,160 @@
+# Engenharia de Materiais (curso 233), currículo 20011
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=233
+#   (texto em files/ufsc/fontes/233_20011.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 233
+# curriculo: 20011
+# habilitacao: Engenharia de Materiais
+# situacao: automatico
+# ch_obrigatoria_pdf: 4344
+# ch_obrigatoria_grade: 4174
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+
+[Fase 1]
+EGR5603 | Desenho Técnico para Engenharia de Materiais                                                                                                               | ha: 56
+EMC5710 | Técnicas de Aquisição e Tratamento de Dados                                                                                                                | ha: 56
+EMC5711 | Introdução à Engenharia Materiais Introdução à caracterização microestrutural: conceitos de microestrutura, fase cristalina, grão, contorno de grão, poro. | ha: 56
+EMC5731 | Caracterização Microestrutural de Materiais                                                                                                                | ha: 56
+MTM5205 | Cálculo para Engenharia de Materiais 1                                                                                                                     | ha: 112
+QMC5119 | Introdução ao Laboratório de Química                                                                                                                       | ha: 54
+
+[Fase 2]
+EMC5719 | Materiais e Microestruturas Introdução à caracterização microestrutural: conceitos de microestrutura, fase cristalina, grão, contorno de grão, poro. | ha: 56 | pre: EMC5711
+EMC5732 | Estrutura Cristalina de Sólidos                                                                                                                      | ha: 28 | pre: EMC5711
+FSC5062 | Física para Engenharia de Materiais A                                                                                                                | ha: 108 | pre: MTM5205
+MTM5206 | Cálculo para Engenharia de Materiais 2                                                                                                               | ha: 112 | pre: MTM5205
+
+[Fase 3]
+EMC5713 | Termodinâmica para Engenharia de Materiais                                                           | ha: 56 | pre: EMC5719, MTM5205
+EMC5728 | Segurança do Trabalho para Engenharia de Materiais                                                   | ha: 28 | pre: EMC5732
+EMC5733 | Análise Termo-Fisica de Materiais Eletrostática. Eletrodinâmica. Propriedades da Luz. Óptica Física. | ha: 28 | pre: EMC5732
+FSC5063 | Física para Engenharia de Materiais B                                                                | ha: 108 | pre: FSC5062
+MTM5207 | Cálculo para Engenharia de Materiais 3                                                               | ha: 56 | pre: MTM5206
+
+[Fase 4]
+EMC5130 | Mecânica dos Sólidos para Engenharia de Materiais | ha: 70 | pre: MTM5206
+EMC5714 | Mecanismos de Deformação e Fratura                | ha: 56 | pre: EMC5713
+EMC5715 | Metais Ferrosos e Não Ferrosos                    | ha: 56 | pre: EMC5733
+EMC5730 | Métodos Estatísticos para Engenharia de Materiais | ha: 56 | pre: EMC5710, MTM5205
+EMC5734 | Propriedades Mecânicas                            | ha: 28 | pre: EMC5733
+EMC5746 | Materiais Vítreos                                 | ha: 42 | pre: EMC5733
+
+[Fase 5]
+EMC5551 | Estágio Supervisionado 1 | ha: 280 | pre: EMC5713
+
+[Fase 6]
+EMC5426 | Fenomenos de Transporte para Engenharia de Materiais | ha: 56 | pre: EMC5714
+EMC5742 | Conformação Mecânica                                 | ha: 42 | pre: EMC5551
+EMC5743 | Soldagem, Usinagem e Fundição                        | ha: 70 | pre: EMC5746
+FSC5509 | Fundamentos de Estrutura da Matéria                  | ha: 108 | pre: FSC5063, MTM5206
+QMC5118 | Química para Engenharia de Materiais 2               | ha: 56 | pre: EMC5714
+
+[Fase 7]
+EMC5552 | Estágio Supervisionado 2 | ha: 280 | pre: EMC5714
+
+[Fase 8]
+EMC5716 | Materiais Poliméricos                                  | ha: 84 | pre: EMC5552, QMC5118, QMC5119
+EMC5718 | Análise de Falhas em Materiais                         | ha: 28 | pre: EMC5715
+EMC5735 | Caracterização de Materiais Poliméricos                | ha: 28 | pre: EMC5734, QMC5118, QMC5119
+EMC5744 | Processamento de Materiais Poliméricos                 | ha: 56 | pre: EMC5743
+FSC5535 | Propriedades Elétrica, Óptica e Magnética de Materiais | ha: 72 | pre: FSC5509
+
+[Fase 9]
+EMC5553 | Estágio Supervisionado 3 | ha: 280 | pre: EMC5742
+
+[Fase 10]
+DIR5995 | Noções de Direito                    | ha: 28 | pre: EMC5716
+EMC5717 | Materiais Cerâmicos                  | ha: 56 | pre: EMC5553
+EMC5725 | Metodologia de Projeto               | ha: 56 | pre: EMC5716
+EMC5726 | Ferramentas da Qualidade             | ha: 28 | pre: EMC5716
+ENS5122 | Elementos de Engenharia Ambiental    | ha: 28 | pre: EMC5716
+EQA5745 | Processamento de Materiais Cerâmicos | ha: 56 | pre: EMC5744
+
+[Fase 11]
+EMC5554 | Estágio Supervisionado 4 | ha: 280 | pre: EMC5716
+
+[Fase 12]
+EGC5021 | Engenharia e gestão do Conhecimento                 | ha: 56 | pre: EMC5717
+EGC5022 | Engenharia e gestão da Inovação                     | ha: 56 | pre: EMC5717
+EMC5727 | Teoria do Conhecimento para Engenharia de Materiais | ha: 56 | pre: EMC5717
+EMC5729 | Modelagem Matemática                                | ha: 56 | pre: EMC5130, EMC5426, MTM5207
+EMC5771 | Trabalho de Graduação em Engenharia de Materiais 1  | ha: 28 | pre: EMC5717
+
+[Fase 13]
+EMC5555 | Estágio Supervisionado 5 | ha: 280 | pre: EMC5717
+
+[Fase 14]
+EMC5772 | Trabalho de Graduação em Engenharia de Materiais 2 | ha: 112 | pre: EMC5771
+
+[Fase 15]
+EMC5556 | Estágio Supervisionado 6 | ha: 280 | pre: EMC5717
+OPT        | Optativas | ha: 198 | optativa
+
+[Optativas Profissionalizantes]
+EGC5023 | Introdução às Técnicas de Engenharia do Conhecimento A                  | ha: 56
+EGC5026 | Técnicas de Engenharia do Conhecimento I A                              | ha: 56
+EMC5217 | Trabalho em Chapas                                                      | ha: 54
+EMC5224 | Metalurgia do Pó e Materiais Conjugados                                 | ha: 54
+EMC5557 | Iniciação Cientifica                                                    | ha: 18
+EMC5706 | Materiais Compósitos                                                    | ha: 56
+EMC5707 | Tecnologia de Polímeros                                                 | ha: 56
+EMC5722 | Projetos de Engenharia de Materiais II                                  | ha: 18
+EMC5753 | Seminários III                                                          | ha: 18
+EMC5763 | Materiais Sinterizados: tecnologia de fabricação, produtos e aplicações | ha: 56
+EMC5791 | Tópicos Especiais em Materiais 1                                        | ha: 56
+EMC5792 | Tópicos Especiais em Materiais 2                                        | ha: 56
+EMC5793 | Tópicos Especiais em Materiais 3                                        | ha: 54
+EMC5794 | Tópicos Especiais em Materiais 4                                        | ha: 54
+EMC5795 | Tópicos Especiais em Materiais 5                                        | ha: 36
+EMC5796 | Tópicos Especiais em Materiais 6                                        | ha: 28
+EMC5797 | Tópicos Especiais em Materiais 7 Disciplina de Pós-Graduação            | ha: 42
+EMC5901 | Disciplina de Pós-Graduação I Disciplina de Pós-Graduação               | ha: 54
+EMC5902 | Disciplina de Pós-Graduação II Disciplina de Pós-Graduação              | ha: 54
+EMC5903 | Disciplina de Pós-Graduação III Disciplina de Pós-Graduação             | ha: 54
+EMC5904 | Disciplina de Pós-Graduação IV                                          | ha: 54
+EMC5950 | Programa de Intercâmbio I
+EMC5951 | Programa de Intercâmbio II
+EQA5319 | Materiais Poliméricos                                                   | ha: 54
+EQA5344 | Termodinâmica para Materiais                                            | ha: 54
+FSC5527 | Estado Sólido                                                           | ha: 72
+LSB7904 | Língua Brasileira de Sinais I (PCC 18horas- aula)                       | ha: 72
+
+[Equivalências]
+DIR5996 = DIR5995
+DIR5997 = DIR5995
+ECZ5112 = ENS5122
+EGR5618 = EGR5603
+EMC5002 = EMC5731
+EMC5101 = EMC5713
+EMC5103 = EMC5734
+EMC5125 = EMC5130
+EMC5128 = EMC5130
+EMC5223 = EMC5730
+EMC5245 = EMC5743
+EMC5279 = EMC5726
+EMC5340 = EMC5725
+EMC5425 = EMC5426
+EMC5531 = EMC5551
+EMC5532 = EMC5552
+EMC5533 = EMC5553
+EMC5534 = EMC5554
+EMC5535 = EMC5555
+EMC5536 = EMC5556
+EMC5700 = EMC5710
+EMC5712 = EMC5719
+EMC5720 = EMC5730
+EMC5741 = EMC5746
+EPS5121 = EGC5021
+EPS5122 = EGC5022
+MTM5115 = MTM5205
+MTM5161 = MTM5205
+MTM5162 = MTM5206
+MTM5163 = MTM5207
+MTM5168 = MTM5205
+MTM5169 = MTM5206
+MTM5170 = MTM5207
+MTM7001 = MTM5205
+QMC5117 = QMC5119

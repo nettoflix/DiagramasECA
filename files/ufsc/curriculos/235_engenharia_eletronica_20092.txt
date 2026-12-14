@@ -1,0 +1,187 @@
+# Engenharia Eletrônica (curso 235), currículo 20092
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=235
+#   (texto em files/ufsc/fontes/235_20092.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 235
+# curriculo: 20092
+# habilitacao: Engenharia Eletrônica
+# situacao: automatico
+# ch_obrigatoria_pdf: 4644
+# ch_obrigatoria_grade: 4014
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - EEL7303: pré-requisito EEL7097 está na mesma fase ou depois; ficou de fora
+
+[Fase 1]
+EEL7011 | Laboratório de Eletricidade Básica                            | ha: 36
+EEL7014 | Introdução às Engenharias Elétrica e Eletrônica               | ha: 36
+EEL7091 | Laboratório de Eletricidade Básica, Eletrônica e Transdutores | ha: 36
+EGR5619 | Desenho Técnico para Engenharia Elétrica                      | ha: 72
+FSC5101 | Física I                                                      | ha: 72
+INE5201 | Introdução à Ciência da Computação                            | ha: 54
+MTM3110 | Cálculo 1                                                     | ha: 72
+QMC5125 | Química Geral Experimental A                                  | ha: 36
+QMC5138 | Química Geral                                                 | ha: 36
+
+[Fase 2]
+EEL5105 | Circuitos e Técnicas Digitais | ha: 90 | pre: INE5201
+EEL7013 | Laboratório de Transdutores   | ha: 36 | pre: EEL7011
+FSC5002 | Física II                     | ha: 72 | pre: FSC5101, MTM3110
+FSC5122 | Física Experimental I         | ha: 54 | pre: FSC5101
+MTM3120 | Cálculo 2                     | ha: 72 | pre: MTM3110
+MTM3121 | Álgebra Linear                | ha: 72 | pre: MTM3110
+
+[Fase 3]
+ECZ5102 | Conservação de Recursos Naturais                   | ha: 36 | preCH: 700
+EEL7092 | Sistemas Digitais (EEL7092)                        | ha: 72 | pre: EEL5105
+FSC5113 | Física III                                         | ha: 72 | pre: FSC5002
+INE5118 | Probabilidade Estatística e Processos Estocásticos | ha: 72 | pre: MTM3120
+INE5202 | Cálculo Numérico em Computadores                   | ha: 72 | pre: INE5201, MTM3120, MTM3121
+MTM3103 | Cálculo 3                                          | ha: 72 | pre: MTM3120
+MTM3131 | Equações Diferenciais Ordinárias                   | ha: 72 | pre: MTM3120, MTM3121
+
+[Fase 4]
+EEL7035 | Microprocessadores e Microcontroladores                                           | ha: 72 | pre: EEL7092
+# pre (CAGR): FSC5113 ou MTM3103
+EEL7041 | Eletromagnetismo                                                                  | ha: 72
+EEL7045 | Circuitos Elétricos A                                                             | ha: 108 | pre: EEL7013, FSC5113, MTM3120
+EEL7093 | Circuitos Elétricos                                                               | ha: 72 | pre: EEL7091, FSC5113, MTM3131
+EEL7094 | Metodologia Científica e Processo de Design Tecnológico e Universal em Engenharia | ha: 36 | preCH: 700
+EPS7019 | Engenharia Econômica                                                              | ha: 54 | preCH: 900
+FSC5114 | Física IV                                                                         | ha: 72 | pre: FSC5002, FSC5113
+MTM3104 | Cálculo 4                                                                         | ha: 72 | pre: MTM3131
+
+[Fase 5]
+EEL7095 | Laboratório de Medidas               | ha: 36 | pre: EEL7093
+EEL7096 | Materiais e Dispositivos Eletrônicos | ha: 108 | pre: EEL7041, QMC5125, QMC5138
+EEL7051 | Materiais Elétricos                  | ha: 72 | pre: FSC5114, QMC5125, QMC5138
+EEL7052 | Sistemas Lineares                    | ha: 90 | pre: EEL7093, MTM3104, MTM3121
+EEL7053 | Ondas Eletromagnéticas               | ha: 72 | pre: EEL7041, EEL7093
+EEL7061 | Eletrônica I                         | ha: 108 | pre: EEL7045, FSC5114
+EEL7801 | Projeto em Eletrônica I              | ha: 54 | pre: EEL7092
+INE5406 | Sistemas Digitais (INE5406)          | ha: 90 | pre: EEL5105
+
+[Fase 6]
+EEL7097 | Eletrônica                            | ha: 90 | pre: EEL7093, EEL7096
+EEL7062 | Princípios de Sistemas de Comunicação | ha: 90 | pre: EEL7052, INE5118
+# pre (CAGR): EEL7052 e EEL7097
+EEL7303 | Circuitos Eletrônicos Analógicos      | ha: 90 | pre: EEL7052
+EEL7522 | Processamento Digital de Sinais       | ha: 72 | pre: EEL7052
+EEL7885 | Fundamentos de Engenharia Biomédica   | ha: 72 | pre: EEL7096
+FSC5506 | Estrutura da Matéria I                | ha: 108 | pre: FSC5114, MTM3103
+INE5411 | Organização de Computadores I         | ha: 108 | pre: EEL7035
+
+[Fase 7]
+EEL7098 | Circuitos Eletrônicos Realimentados | ha: 72 | pre: EEL7052
+EEL7125 | Instrumentação Biomédica            | ha: 72 | pre: EEL7097, EEL7885
+EEL7319 | Circuitos RF                        | ha: 72 | pre: EEL7053, EEL7062, EEL7097
+EEL7322 | Dispositivos Eletrônicos            | ha: 72 | pre: FSC5506
+EEL7417 | Fundamentos de Comunicação Digital  | ha: 72 | pre: EEL7062
+EEL7610 | Tópico Especial em Gestão           | ha: 54 | pre: EPS7019
+EEL7802 | Projeto em Eletrônica II            | ha: 54 | pre: EEL7097, EEL7801
+
+[Fase 8]
+EEL7805 | Anteprojeto TCC | ha: 72 | preCH: 2370
+
+[Fase 9]
+INE5407 | Ciência, Tecnologia e Sociedade | ha: 54
+
+[Fase 10]
+EEL7806 | Projeto Final TCC | ha: 288 | pre: EEL7805
+OPT        | Optativas | ha: 720 | optativa
+
+[Optativas Profissionalizantes]
+EEL7701 | Programa de Intercâmbio I
+EEL7702 | Programa de Intercâmbio II
+EEL7703 | Programa de Intercâmbio III
+EEL7704 | Programa de Intercâmbio IV
+EEL7853 | Atividade Complementar - Monitoria I                | ha: 18
+EEL7854 | Atividade Complementar - Monitoria II               | ha: 36
+EEL7855 | Atividade Complementar - Monitoria III              | ha: 54
+EEL7856 | Atividade Complementar - Monitoria IV               | ha: 72
+EEL7873 | Atividade Complementar Pesquisa I                   | ha: 18
+EEL7874 | Atividade Complementar Pesquisa II                  | ha: 36
+EEL7875 | Atividade Complementar Pesquisa III                 | ha: 54
+EEL7876 | Atividade Complementar Pesquisa IV                  | ha: 72
+EEL7877 | Atividade Complementar Extensão I                   | ha: 18
+EEL7878 | Atividade Complementar Extensão II                  | ha: 36
+EEL7879 | Atividade Complementar Extensão III                 | ha: 54
+EEL7880 | Atividade Complementar Extensão IV                  | ha: 72
+EEL7616 | Circuitos Eletrônicos para Processamento de Energia | ha: 72
+EEL7120 | Introdução à Microeletrônica                        | ha: 72
+EEL7121 | Tópico Avançado em Sistemas Eletrônicos             | ha: 72
+EEL7122 | Circuitos Integrados MOS de Sinais Mistos           | ha: 72
+EEL7320 | Optoeletrônica                                      | ha: 72
+EEL7614 | Circuitos Aritméticos                               | ha: 72
+EEL7123 | Tópico Avançado em Sistemas Digitais                | ha: 72
+EEL7323 | Programação C++ para Sistemas Embarcados            | ha: 72
+INE5436 | Arquitetura de Computadores I                       | ha: 72
+INE5442 | Circuitos e Sistemas Integrados                     | ha: 72
+EEL7617 | Aprendizado de Máquina                              | ha: 72
+EEL7126 | Rádio Definido por Software                         | ha: 72
+EEL7403 | Comunicações Moveis                                 | ha: 72
+EEL7416 | Introdução à Codificação                            | ha: 72
+EEL7418 | Engenharia de Antenas                               | ha: 72
+EEL7514 | Tópico Avançado em Processamento de Sinais          | ha: 72
+EEL7515 | Tópico Avançado em Processamento de Sinais II       | ha: 72
+EEL7124 | Tópico Avançado em Engenharia Biomédica             | ha: 72
+EEL7307 | Introdução a Informática Médica                     | ha: 72
+EEL7324 | Engenharia Clínica para Uso Médico                  | ha: 72
+ANT7002 | Relações de Gênero                                  | ha: 72
+ANT7003 | Relações Inter-étnicas                              | ha: 72
+DAS5306 | Programação Concorrente e Sistemas de Tempo Real    | ha: 72
+EEL7063 | Sistemas de Controle (Teoria e Laboratório)         | ha: 108
+EEL7074 | Eletrônica de Potencia I                            | ha: 90
+EEL7127 | Circuitos e Sistemas Integrados de RF               | ha: 72
+EEL7212 | Introdução à Compatibilidade Eletromagnética        | ha: 72
+EEL7300 | Instrumentação Eletrônica                           | ha: 90
+EEL7304 | Filtros Analógicos                                  | ha: 72
+EEL7406 | Engenharia de Microondas                            | ha: 72
+EEL7600 | Fundamentos de Gestao Empresarial                   | ha: 72
+EEL7803 | Tópico Especial em Sistemas Eletrônicos I           | ha: 72
+EEL7804 | Tópico Especial em Sistemas Eletrônicos II          | ha: 72
+EPS5211 | Programação Econômica e Financeira                  | ha: 54
+EPS5227 | Planejamento Industrial                             | ha: 54
+EPS5240 | Gerenciamento de Projetos                           | ha: 54
+EPS7013 | Empreendedorismo                                    | ha: 54
+EPS7023 | Gestão e Avaliação da Qualidade                     | ha: 54
+EPS7028 | Planejamento Estratégico                            | ha: 54
+LSB7904 | Língua Brasileira de Sinais I (PCC 18horas- aula)   | ha: 72
+EEL7901 | Estágio Curricular Curto I (ECC I) Não se aplica.   | ha: 180
+EEL7902 | Estágio Curricular Curto II (ECC II)                | ha: 180
+EEL7903 | Estágio Curricular Longo (ECL)                      | ha: 360
+
+[Equivalências]
+DAS5317 = EEL7063
+EEL5104 = EEL7045
+EEL7012 = EEL7011
+EEL7020 = EEL5105
+EEL7021 = INE5201
+EEL7030 = EEL7035
+EEL7031 = INE5202
+EEL7308 = EEL7885
+EPS5209 = EPS7019
+FSC5112 = FSC5002
+FSC5421 = EEL7041
+FSC5422 = EEL7053
+MTM3101 = MTM3110
+MTM3102 = MTM3131
+MTM3112 = MTM3121
+MTM5163 = MTM3103
+MTM5164 = MTM3104
+MTM5183 = MTM3110
+MTM5184 = MTM3120
+MTM5185 = MTM3103
+MTM5186 = MTM3104
+MTM5245 = MTM3121
+MTM5247 = MTM3121
+MTM5801 = MTM3110
+MTM5802 = MTM3120
+MTM5803 = MTM3103
+MTM5804 = MTM3104
+MTM5812 = MTM3121
+QMC5150 = QMC5138

@@ -1,0 +1,111 @@
+# Ead_uab Letras - Licenciatura em Língua Espanhola (curso 711), currículo 20111
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=711
+#   (texto em files/ufsc/fontes/711_20111.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 711
+# curriculo: 20111
+# habilitacao: Licenciatura em Língua Espanhola e Literaturas de Língua Espanhola
+# situacao: automatico
+# ch_obrigatoria_pdf: 3104
+# ch_obrigatoria_grade: 3350
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+
+[Fase 1]
+LLE9400 | Introdução à Educação a Distância    | ha: 90
+LLE9401 | Leitura e Produção Textual Acadêmica | ha: 30
+LLE9411 | Língua Espanhola I                   | ha: 90
+
+[Fase 2]
+LLE9020 | Introdução aos Estudos da Narrativa                  | ha: 60
+LLE9030 | Introdução aos Estudos da Tradução                   | ha: 60
+LLE9040 | Introdução aos Estudos da Linguagem                  | ha: 60
+LLE9050 | Introdução à Linguística Aplicada (PCC 2 horas-aula) | ha: 30
+LLE9412 | Língua Espanhola II                                  | ha: 90
+
+[Fase 3]
+LLE9023 | Introdução ao Estudo do Texto Poético e Dramático | ha: 60
+LLE9413 | Língua Espanhola III                              | ha: 90
+LLE9421 | Literatura Ocidental I                            | ha: 60
+LLE9441 | Estudos Linguísticos I                            | ha: 60
+
+[Fase 4]
+LLE9414 | Língua Espanhola IV     | ha: 108
+LLE9422 | Literatura Ocidental II | ha: 60
+LLE9431 | Estudos da Tradução I   | ha: 60
+LLE9442 | Estudos Linguisticos II | ha: 60
+
+[Fase 5]
+LLE9402 | Língua e Ensino I (PCC 60 horas)     | ha: 80
+LLE9403 | Literatura e Ensino I (PCC 60 horas) | ha: 80
+LLE9415 | Língua Espanhola V                   | ha: 60
+LLE9432 | Estudos da Tradução II               | ha: 60
+LLE9451 | Literatura Hispânica I               | ha: 60
+LLE9460 | Pesquisa em Letras Estrangeiras      | ha: 60
+
+[Fase 6]
+EED9403 | Organização Escolar - PCC 20 horas/aula Estudo da sintaxe do Espanhol. | ha: 80
+LLE9416 | Língua Espanhola VI                                                    | ha: 90
+LLE9452 | Literatura Hispânica II                                                | ha: 60
+LLE9461 | Linguística Aplicada I                                                 | ha: 60
+MEN9114 | Didática (PCC 20 horas)                                                | ha: 108
+
+[Fase 7]
+LLE9404 | Língua e Ensino II (PCC 60 horas)                                     | ha: 80
+LLE9417 | Língua Espanhola VII                                                  | ha: 90
+LLE9453 | Literatura Hispânica III                                              | ha: 60
+MEN9115 | Metodologia do Ensino (PCC 20 horas)                                  | ha: 180
+PSI9405 | Psicologia Educacional: Desenvolvimento e Aprendizagem (PCC 20 horas) | ha: 60
+
+[Fase 8]
+LLE9405 | Literatura e Ensino II (PCC 60 horas) | ha: 80
+LLE9418 | Língua Espanhola VIII                 | ha: 60
+LLE9454 | Literatura Hispânica IV               | ha: 60
+LLE9462 | Linguística Aplicada II               | ha: 108
+MEN9116 | Estágio Supervisionado I              | ha: 234
+
+[Fase 9]
+LLE9129 | Libras para Licenciatura em Letras - Espanhol | ha: 60
+LLE9406 | Língua e Ensino III (PCC 60 horas)            | ha: 80
+LLE9407 | Literatura e Ensino III (PCC 60 horas)        | ha: 80
+MEN9117 | Estágio Supervisionado II                     | ha: 252
+
+[Optativas Profissionalizantes]
+LLE9010 | Ensino em Letras I    | ha: 50
+LLE9011 | Ensino em Letras II   | ha: 50
+LLE9012 | Pesquisa em Letras I  | ha: 50
+LLE9013 | Pesquisa em Letras II | ha: 50
+LLE9014 | Extensão em Letras I  | ha: 50
+LLE9015 | Extensão em Letras II | ha: 50
+
+[Equivalências]
+EED9504 = EED9403
+LLE9000 = LLE9400
+LLE9021 = LLE9421
+LLE9022 = LLE9422
+LLE9031 = LLE9431
+LLE9032 = LLE9432
+LLE9041 = LLE9441
+LLE9051 = LLE9461
+LLE9052 = LLE9462
+LLE9060 = LLE9460
+LLE9211 = LLE9411
+LLE9212 = LLE9412
+LLE9213 = LLE9413
+LLE9214 = LLE9414
+LLE9215 = LLE9415
+LLE9216 = LLE9416
+LLE9217 = LLE9417
+LLE9218 = LLE9418
+LLE9221 = LLE9451
+LLE9222 = LLE9452
+LLE9223 = LLE9453
+LLE9224 = LLE9454
+LLE9705 = LLE9442
+MEN9106 = MEN9115
+MEN9107 = MEN9116
+MEN9108 = MEN9117
+MEN9112 = MEN9114
+PSI9404 = PSI9405

@@ -1,0 +1,168 @@
+# Filosofia - Licenciatura (curso 307), currículo 20191
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=307
+#   (texto em files/ufsc/fontes/307_20191.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 307
+# curriculo: 20191
+# habilitacao: Licenciatura em Filosofia
+# situacao: automatico
+# ch_obrigatoria_pdf: 3894
+# ch_obrigatoria_grade: 3642
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - 6 obrigatória(s) fora das fases (títulos: Disciplimas Optativas; em atividades genuinamente filosóficas de acordo com as normas estabelecidas pelo Colegiado do Curso.); ficaram na fase 10
+
+[Fase 1]
+FIL6000 | História da Filosofia I (PCC 18h-a) Questões clássicas da Teoria do Conhecimento | ha: 90
+FIL6004 | Teoria do Conhecimento (PCC 18h-a)                                               | ha: 90
+FIL6006 | Ética I (PCC 18h-a)                                                              | ha: 90
+FIL6017 | Iniciação à Pesquisa em Filosofia (PCC 36h-a)                                    | ha: 90
+
+[Fase 2]
+FIL6010 | História da Filosofia II (PCC 18h-a)                               | ha: 90
+FIL6011 | Ontologia I (PCC 18h-a)                                            | ha: 90
+FIL6012 | Ética II (PCC 18h-a)                                               | ha: 90 | pre: FIL6006
+FIL6013 | Filosofia Política I (PCC 18h-a)                                   | ha: 90
+PSI5137 | Psicologia Educacional: Desenvolvimento e Aprendizagem (PCC 12h-a) | ha: 72
+
+[Fase 3]
+EED8007 | Organização Escolar (PCC 18h-a)       | ha: 90
+FIL6018 | História da Filosofia III (PCC 18h-a) | ha: 90
+FIL6019 | Filosofia Política II (PCC18h-a)      | ha: 90 | pre: FIL6013
+FIL6020 | Estética (PCC18h-a)                   | ha: 90
+FIL6021 | Lógica I (PCC18h-a)                   | ha: 90
+
+[Fase 4]
+FIL6022 | História da Filosofia IV (PCC 18h-a) | ha: 90
+FIL6023 | Filosofia da Ciência (PC 18h-a)      | ha: 90
+FIL6024 | Ontologia II (PCC 18h-a)             | ha: 90
+FIL6025 | Lógica II (PCC 18h-a)                | ha: 90 | pre: FIL6021
+FIL6090 | Filosofia da Educação (PCC 18h-a)    | ha: 90
+
+[Fase 5]
+FIL6026 | Ética Aplicada (PCC 18h-a)                  | ha: 90
+FIL6028 | Filosofia da Linguagem (PCC18h-a)           | ha: 90
+FIL6091 | Seminário de Ensino em Filosofia (PCC36h-a) | ha: 90 | pre: FIL6017
+MEN5602 | Didática B (PCC 12h-a)                      | ha: 72
+
+[Fase 6]
+FIL6030 | Pesquisa Supervisionada em Filosofia I             | ha: 108 | pre: FIL6091
+FIL6031 | Teoria do Conhecimento II (PCC 18h-a)              | ha: 90
+LSB7244 | Língua Brasileira de Sinais - Libras I (PCC 18h-a) | ha: 72
+
+[Fase 7]
+FIL6032 | Pesquisa Supervisionada em Filosofia II -Jogos, brinquedos, brincadeiras, imaginação. Brinquedoteca e espaços lúdicos e criativos. Práticas e mediações lúdico-educativas | ha: 108 | pre: FIL6030
+MEN1942 | Metodologia de Ensino de Filosofia (PCC 43h-a)                                                                                                                            | ha: 108 | pre: MEN5602
+
+[Fase 8]
+MEN5315 | Estágio Supervisionado de Ensino de Filosofia I | ha: 252 | pre: MEN1942
+
+[Fase 9]
+MEN5316 | Estágio Supervisionado de Ensino de Filosofia II | ha: 252 | pre: MEN5315
+
+[Fase 10]
+FIL7061 | Monitoria em Filosofia I                  | ha: 90
+FIL7062 | Monitoria em Filosofia II                 | ha: 90
+FIL7063 | Estágio Não Obrigatório I                 | ha: 90
+FIL7064 | Estágio Não Obrigatório II                | ha: 90
+FIL2021 | Atividades Acadêmico-Científico-Culturais | ha: 240
+FIL5668 | Atividade de Extensão em Filosofia        | ha: 18
+OPT        | Optativas | ha: 12 | optativa
+
+[Optativas Profissionalizantes]
+FIL5801 | Programa de Intercâmbio I
+FIL5802 | Programa de Intercâmbio II Programa de Intercâmbio III
+FIL5803 | Programa de Intercâmbio III
+FIL7005 | Filosofia e Questões de Gênero                                                      | ha: 90
+FIL7011 | Metafísica                                                                          | ha: 90
+FIL7012 | Flosofia da Ciência I                                                               | ha: 90
+FIL7013 | Filosofia da Ciência II                                                             | ha: 90
+FIL7014 | Filosofia das Ciências Biológicas                                                   | ha: 90
+FIL7015 | Epistemologia das Ciências Humanas                                                  | ha: 90
+FIL7016 | Filosofia da Física                                                                 | ha: 90
+FIL7017 | Filosofia da Matemática (PCC 18h-a)                                                 | ha: 90
+FIL7018 | Filosofia da Psicanálise                                                            | ha: 90
+FIL7019 | Filosofia da Psicologia                                                             | ha: 90
+FIL7020 | Filosofia da Mente                                                                  | ha: 90
+FIL7021 | Filosofia da História                                                               | ha: 90
+FIL7022 | Filosofia da Religião                                                               | ha: 90
+FIL7023 | Filosofia da Tecnologia                                                             | ha: 90
+FIL7024 | Filosofia da Educação I                                                             | ha: 90
+FIL7025 | Lógicas Não-Clássicas                                                               | ha: 90
+FIL7026 | História da Lógica                                                                  | ha: 90
+FIL7027 | Filosofia da Lógica                                                                 | ha: 90
+FIL7028 | Metalógica                                                                          | ha: 90
+FIL7029 | Teoria dos Conjuntos                                                                | ha: 90
+FIL7030 | Filosofia Política III                                                              | ha: 90
+FIL7031 | Tópicos de Filosofia Política Século XX                                             | ha: 90
+FIL7032 | Fundamentos Filosóficos da Bioética                                                 | ha: 90
+FIL7033 | Meta-Ética                                                                          | ha: 90
+FIL7034 | Ética Global                                                                        | ha: 90
+FIL7035 | Filosofia do Direito                                                                | ha: 90
+FIL7036 | Estética I                                                                          | ha: 90
+FIL7037 | Estética II                                                                         | ha: 90
+FIL7038 | Filosofia da Arte I                                                                 | ha: 90
+FIL7039 | Filosofia da Arte II                                                                | ha: 90
+FIL7040 | Filosofia da Música                                                                 | ha: 90
+FIL7041 | Filosofia e Literatura                                                              | ha: 90
+FIL7042 | Filosofia Hermenêutica                                                              | ha: 90
+FIL7043 | Análise de textos Filosóficos em Grego I                                            | ha: 90
+FIL7044 | Análise de Textos Filosóficos em Grego II                                           | ha: 90
+FIL7045 | Análise de Textos Filosóficos em Grego III                                          | ha: 90
+FIL7046 | Análise de Textos Filosóficos em Grego IV                                           | ha: 90
+FIL7047 | Filosofia Antiga I                                                                  | ha: 90
+FIL7048 | Filosofia Antiga II                                                                 | ha: 90
+FIL7049 | Filosofia Medieval I                                                                | ha: 90
+FIL7050 | Filosofia Medieval II                                                               | ha: 90
+FIL7051 | Filosofia Comtemporânea I                                                           | ha: 90
+FIL7052 | Filosofia Contemporânia II                                                          | ha: 90
+FIL7053 | Idealismo Alemão I                                                                  | ha: 90
+FIL7054 | Idealismo Alemão II                                                                 | ha: 90
+FIL7055 | Tópicos Especiais de Semiótica Filosófica I                                         | ha: 90
+FIL7056 | Tópicos Especiais de Semiótica Filosófica II                                        | ha: 90
+FIL7057 | Fenomenologia e Existencialismo                                                     | ha: 90
+FIL7058 | Pesquisa Supervisionada em Filosofia III                                            | ha: 108
+FIL7059 | Pesquisa Supervisionada em Filosofia IV                                             | ha: 108
+FIL7206 | Filosofia Brasileira I                                                              | ha: 90
+FIL7207 | Filosofia Brasileira II                                                             | ha: 90
+FIL7208 | Filosofia e Economia Tópicos de Filosofia Moderna (séc. XVII).                      | ha: 90
+FIL7209 | Filosofia Moderna I Tópicos de Filosofia Moderna (séc. XVIII)                       | ha: 90
+FIL7210 | Filosofia Moderna II                                                                | ha: 90
+FIL7211 | Filosofia Social                                                                    | ha: 90
+FIL7212 | Teoria Crítica                                                                      | ha: 90
+FIL7213 | Filosofia e Questões de Gênero I Tópicos em Filosofia e Psicanálise.                | ha: 90
+FIL7214 | Filosofia e Psicanálise II                                                          | ha: 90
+FIL7215 | Filosofia, Interseccionalidade e Decolonialidade Tópicos de Filosofia e Literatura. | ha: 90
+FIL7216 | Filosofia e Literatura I                                                            | ha: 90
+FIL7217 | Filosofia da Música                                                                 | ha: 90
+FIL7218 | Filosofia da Informação                                                             | ha: 90
+FIL7219 | Filosofia da Inteligência Artificial                                                | ha: 90
+FIL7220 | Epistemologia Social                                                                | ha: 90
+FIL7221 | Filosofias Africanas                                                                | ha: 90
+FIL7222 | Filosofias Asiáticas                                                                | ha: 90
+FIL7223 | Teorias da Democracia                                                               | ha: 90
+
+[Equivalências]
+FIL5600 = FIL6004
+FIL5601 = FIL6000
+FIL5602 = FIL6010
+FIL5603 = FIL6018
+FIL5604 = FIL6022
+FIL5611 = FIL6006
+FIL5612 = FIL6012
+FIL5621 = FIL6011
+FIL5622 = FIL6024
+FIL5631 = FIL6021
+FIL5632 = FIL6025
+FIL5641 = FIL6013
+FIL5642 = FIL6019
+FIL5650 = FIL6020
+FIL5651 = FIL6028
+FIL5652 = FIL6023
+FIL5680 = FIL6090
+LLE7881 = LSB7244
+LSB7904 = LSB7244

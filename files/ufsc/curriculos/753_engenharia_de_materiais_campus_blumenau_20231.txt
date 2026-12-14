@@ -1,0 +1,221 @@
+# Engenharia de Materiais [campus Blumenau] (curso 753), currículo 20231
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=753
+#   (texto em files/ufsc/fontes/753_20231.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 753
+# curriculo: 20231
+# habilitacao: Engenharia de Materiais
+# situacao: automatico
+# ch_obrigatoria_pdf: 4320
+# ch_obrigatoria_grade: 3816
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - EMT2030 e EMT2033 são equivalentes na mesma fase; ficou EMT2030 (EMT2033 vira equivalência)
+#   - EMT2020 e EMT2029 são equivalentes na mesma fase; ficou EMT2020 (EMT2029 vira equivalência)
+#   - EMT2037 e EMT2039 são equivalentes na mesma fase; ficou EMT2037 (EMT2039 vira equivalência)
+
+[Fase 1]
+CAC2505 | Metodologia Científica               | ha: 36
+CAC6000 | Introdução a Ciência da Computação   | ha: 72
+CAC6002 | Desenho Técnico para Engenharia      | ha: 72
+CEE7101 | Química Geral I                      | ha: 72
+EMT2102 | Introdução à Engenharia de Materiais | ha: 36
+MAT2101 | Pré-Cálculo                          | ha: 72
+MAT2111 | Geometria Analítica                  | ha: 72
+
+[Fase 2]
+CEE1101 | Química Experimental                     | ha: 54 | pre: CEE7101
+CEE2400 | Química Orgânica                         | ha: 72 | pre: CEE7101
+CEE6106 | Física I                                 | ha: 72 | pre: MAT2101
+CEE6206 | Física Experimental I                    | ha: 36 | pre: MAT2101
+EMT2206 | Fundamentos de Engenharia de Materiais I | ha: 72 | pre: EMT2102, MAT2101
+MAT2201 | Cálculo 1                                | ha: 72 | pre: MAT2101
+MAT2211 | Álgebra Linear                           | ha: 72 | pre: MAT2111
+
+[Fase 3]
+CAC6013 | Estatística                                                | ha: 72 | pre: MAT2201
+CEE6109 | Física II Fluídos. Oscilações. Ondas e Som. Termodinâmica. | ha: 72 | pre: CEE6106, MAT2201
+# conjunto (CAGR): CEE6109
+CEE6209 | Física Experimental II                                     | ha: 36 | pre: CEE6106, CEE6206
+EMT2207 | Fundamentos de Engenharia de Materiais II                  | ha: 72 | pre: EMT2206, MAT2201
+# conjunto (CAGR): EMT2207
+EMT2208 | Caracterização de Materiais I                              | ha: 36
+EMT2502 | Química Aplicada aos Materiais                             | ha: 36 | pre: CEE7101
+EMT2506 | Síntese e Química de Polímeros                             | ha: 72 | pre: CEE2400
+MAT2301 | Cálculo 2                                                  | ha: 72 | pre: MAT2201
+
+[Fase 4]
+CAC6011 | Mecânica dos Sólidos                       | ha: 72 | pre: CEE6106, MAT2201
+CEE6110 | Física III                                 | ha: 72 | pre: CEE6109, MAT2301
+# conjunto (CAGR): CEE6110
+CEE6210 | Física Experimental III                    | ha: 36 | pre: CEE6109, CEE6209
+DET1812 | Administração                              | ha: 36
+DET6014 | Fenômenos de Transporte                    | ha: 72 | pre: CEE6109, MAT2301
+EMT2030 | Introdução aos Materiais Metálicos         | ha: 36 | pre: EMT2207
+EMT2302 | Termodinâmica para Engenharia de Materiais | ha: 72 | pre: CEE6109, EMT2502
+MAT2401 | Cálculo 3                                  | ha: 72 | pre: MAT2301
+
+[Fase 5]
+CEE2500 | Física IV                             | ha: 72 | pre: CEE6110, MAT2401
+EMT2010 | Estrutura e Propriedades de Polímeros | ha: 72 | pre: EMT2506
+EMT2015 | Materiais Cerâmicos e suas Aplicações | ha: 72 | pre: EMT2207
+EMT2034 | Propriedades Mecânicas de Materiais   | ha: 72 | pre: CAC6011, EMT2207
+EMT2104 | Introdução à Metalurgia Física        | ha: 72 | pre: EMT2030
+EMT2209 | Caracterização de Materiais II        | ha: 72 | pre: CEE6110, EMT2208
+
+[Fase 6]
+CAC7002 | Ciência, Tecnologia e Sociedade (EXT 36h- a) | ha: 72
+DET1815 | Empreendedorismo (EXT 18h-a)                 | ha: 36
+EMT2011 | Processamento de Materiais Poliméricos       | ha: 72 | pre: EMT2010
+EMT2020 | Processamento de Materiais Metálicos         | ha: 72 | pre: EMT2104
+EMT2037 | Propriedades Térmicas dos Materiais          | ha: 36 | pre: CEE6109, EMT2207
+EMT2038 | Propriedades Magnéticas dos Materiais        | ha: 36 | pre: CEE6110, EMT2207
+EMT2403 | Ensaios Mecânicos de Materiais (EXT 36h- a)  | ha: 72 | pre: EMT2034
+EMT2504 | Processamento de Materiais Cerâmicos         | ha: 72 | pre: EMT2015
+
+[Fase 7]
+EMT2040 | Estágio Supervisionado A | ha: 198 | preCH: 2502
+
+[Fase 8]
+DET1813 | Microeconomia                                                 | ha: 36
+EMT2041 | Propriedades Ópticas dos Materiais                            | ha: 36 | pre: CEE2500
+EMT2042 | Propriedades Elétricas dos Materiais                          | ha: 36 | pre: CEE2500, EMT2207
+EMT2043 | Manufatura Aditiva e Metalurgia do Pó                         | ha: 36 | pre: EMT2020
+EMT2044 | Degradação e Falha de Materiais (EXT 18h- a)                  | ha: 72 | pre: EMT2034
+EMT2404 | Reciclagem de Materiais e Valorização de Resíduos (EXT 18h-a) | ha: 72 | pre: EMT2040
+EMT2705 | Fundamentos de Materiais Compósitos                           | ha: 72 | pre: EMT2010
+
+[Fase 9]
+CAC2904 | Ética, Direitos Humanos e Diversidade Sociocultural (EXT 18h-a) | ha: 36
+DET1024 | Gestão da Inovação                                              | ha: 36
+EMT2045 | Fenômenos e Processamento de Superfície                         | ha: 72 | pre: EMT2020, EMT2302
+EMT2046 | Nanomateriais e nanotecnologia                                  | ha: 36 | pre: EMT2209
+EMT2047 | Materiais Vítreos                                               | ha: 36 | pre: EMT2504
+EMT2048 | Processamento de Materiais Compósitos                           | ha: 36 | pre: EMT2705
+EMT2406 | Seleção de Materiais (EXT 18h-a)                                | ha: 36 | pre: EMT2040
+
+[Fase 10]
+EMT2049 | Estágio Supervisionado B       | ha: 180 | pre: EMT2040, EMT2705
+EMT2050 | Trabalho de Conclusão de Curso | ha: 72 | pre: EMT2044, EMT2705
+OPT        | Optativas | ha: 144 | optativa
+
+[Optativas Profissionalizantes]
+EMT2601 | Engenharia de Materiais e Sociedade (EXT 36h-a)                                                                                                                                                                                                                                                                        | ha: 36
+CAC7004 | Tecnologias para o Desenvolvimento Inclusivo                                                                                                                                                                                                                                                                           | ha: 72
+CAC7005 | Sociedade, Tecnologia e História                                                                                                                                                                                                                                                                                       | ha: 72
+CEE7923 | Língua Brasileira de Sinais                                                                                                                                                                                                                                                                                            | ha: 72
+DET1022 | Ergonomia                                                                                                                                                                                                                                                                                                              | ha: 36
+DET7025 | Segurança do Trabalho                                                                                                                                                                                                                                                                                                  | ha: 36
+EMT2021 | Blendas Poliméricas                                                                                                                                                                                                                                                                                                    | ha: 36
+EMT2023 | Nanocompósitos poliméricos                                                                                                                                                                                                                                                                                             | ha: 36
+EMT2028 | Projeto de Materiais                                                                                                                                                                                                                                                                                                   | ha: 36
+EMT2032 | Ciência e Tecnologia dos Elastômeros                                                                                                                                                                                                                                                                                   | ha: 36
+EMT2053 | Aditivação de Polímeros                                                                                                                                                                                                                                                                                                | ha: 36
+EMT2054 | Fundamentos de Reologia                                                                                                                                                                                                                                                                                                | ha: 36
+EMT2057 | Noções de Usinagem                                                                                                                                                                                                                                                                                                     | ha: 36
+EMT2058 | Metalurgia da soldagem                                                                                                                                                                                                                                                                                                 | ha: 36
+EMT2059 | Processamento de Materiais Magnéticos                                                                                                                                                                                                                                                                                  | ha: 36
+EMT2060 | Máquinas Térmicas Introdução aos Metais não-ferrosos. Metais não-ferrosos                                                                                                                                                                                                                                              | ha: 36
+EMT2061 | Materiais Metálicos Não-Ferrosos Conceitos básicos, classificação, estrutura, propriedade, aplicação dos biomateriais e possíveis reações teciduais. Comportamento da Interface Biomaterial/Osso/Tecido. Ciência dos Materiais aplicada ao Desenvolvimento dos Biomateriais: Materiais Metálicos; Materiais Cerâmicos; | ha: 36
+EMT2062 | Biomateriais                                                                                                                                                                                                                                                                                                           | ha: 36
+EMT2063 | Colorimetria e Espectrofotometria UVVis Aplicadas à Indústria                                                                                                                                                                                                                                                          | ha: 36
+EMT2064 | Cerâmicas Refratárias Mecanismos de condução de cargas elétricas. Defeitos em cristais. Condução eletrônica e iônica. Materiais cerâmicos condutores iônicos e eletrônicos. Aplicações de condutores iônicos e eletrônicos. Materiais cerâmicos semicondutores                                                         | ha: 36
+EMT2065 | Cerâmicas Eletroeletrônicas                                                                                                                                                                                                                                                                                            | ha: 36
+EMT2066 | Fundamentos de Metalurgia Extrativa Introdução a Elementos de Mineralogia e de Petrografia;                                                                                                                                                                                                                            | ha: 36
+EMT2067 | Introdução às Matérias Primas Minerais para Engenharia de Materiais                                                                                                                                                                                                                                                    | ha: 36
+EMT2068 | Polímeros Biodegradáveis                                                                                                                                                                                                                                                                                               | ha: 36
+EMT2069 | Manufatura Aditiva de Polímeros Princípios fundamentais. Tensões de trabalho. Parafusos e                                                                                                                                                                                                                              | ha: 36
+EMT2070 | Elementos de Máquinas                                                                                                                                                                                                                                                                                                  | ha: 36
+EMT3034 | Programa de Intercâmbio I
+EMT3035 | Programa de Intercâmbio II
+MAT4741 | Métodos Numéricos                                                                                                                                                                                                                                                                                                      | ha: 72
+EMT3003 | Atividades Complementares                                                                                                                                                                                                                                                                                              | ha: 90
+EMT3004 | Ações de Extensão - Projetos, Eventos, Cursos e Oficinas (EXT = 234h-a)                                                                                                                                                                                                                                                | ha: 234
+
+[Equivalências]
+BLU1022 = DET1022
+BLU1024 = DET1024
+BLU1101 = CEE1101
+BLU1812 = DET1812
+BLU1813 = DET1813
+BLU2010 = EMT2010
+BLU2011 = EMT2011
+BLU2013 = EMT2053
+BLU2014 = EMT2104
+BLU2015 = EMT2015
+BLU2017 = EMT2047
+BLU2018 = EMT2043
+BLU2020 = EMT2020
+BLU2021 = EMT2021
+BLU2022 = EMT2032
+BLU2023 = EMT2023
+BLU2024 = EMT2054
+BLU2025 = EMT2041
+BLU2026 = EMT2042
+BLU2027 = EMT2038
+BLU2028 = EMT2028
+BLU2102 = EMT2102
+BLU2203 = EMT2206
+BLU2204 = EMT2208
+BLU2205 = EMT2206
+BLU2301 = EMT2206
+BLU2302 = EMT2302
+BLU2400 = CEE2400
+BLU2405 = EMT2034
+BLU2500 = CEE2500
+BLU2504 = EMT2504
+BLU2505 = CAC2505
+BLU2506 = EMT2506
+BLU2701 = DET1812
+BLU2702 = EMT2045
+BLU2901 = EMT2209
+BLU2903 = CAC2904
+BLU3034 = EMT3034
+BLU4702 = MAT4741
+BLU6000 = CAC6000
+BLU6001 = MAT2201
+BLU6002 = CAC6002
+BLU6003 = CEE7101
+BLU6004 = MAT2301
+BLU6011 = CAC6011
+BLU6013 = CAC6013
+BLU6014 = DET6014
+BLU6106 = CEE6106
+BLU6109 = CEE6109
+BLU6110 = CEE6110
+BLU6206 = CEE6206
+BLU6209 = CEE6209
+BLU6210 = CEE6210
+BLU7004 = CAC7004
+BLU7005 = CAC7005
+CAC2506 = CAC2505
+CAC2903 = CAC2904
+CAC6005 = CAC6000
+CAC6006 = CAC6002
+CEE6003 = CEE7101
+CEE6202 = CEE6206
+CEE7924 = CEE7923
+EMT2013 = EMT2053
+EMT2014 = EMT2104
+EMT2017 = EMT2047
+EMT2018 = EMT2043
+EMT2024 = EMT2054
+EMT2025 = EMT2041
+EMT2026 = EMT2042
+EMT2027 = EMT2038
+EMT2029 = EMT2020
+EMT2033 = EMT2030
+EMT2039 = EMT2037
+EMT2103 = EMT2102
+EMT2204 = EMT2208
+EMT2205 = EMT2206
+EMT2405 = EMT2034
+EMT2702 = EMT2045
+EMT2704 = EMT2048
+EMT2901 = EMT2209
+MAT8101 = MAT2201
+MAT8201 = MAT2301

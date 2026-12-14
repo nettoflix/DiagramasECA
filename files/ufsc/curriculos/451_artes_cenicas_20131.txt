@@ -1,0 +1,206 @@
+# Artes Cênicas (curso 451), currículo 20131
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=451
+#   (texto em files/ufsc/fontes/451_20131.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 451
+# curriculo: 20131
+# habilitacao: Bacharelado em Artes Cênicas
+# situacao: automatico
+# ch_obrigatoria_pdf: 3348
+# ch_obrigatoria_grade: 4356
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - ART6811 e ART6816 são equivalentes na mesma fase; ficou ART6811 (ART6816 vira equivalência)
+#   - 1 obrigatória(s) fora das fases (títulos: form. prof., tais como congres., simpósios, visitas progr., s/ estág. montag, de acordo com reg. est. Cur); ficaram na fase 10
+
+[Fase 1]
+ART6111 | Teoria das Artes Cênicas I                      | ha: 72
+ART6112 | Improvisação I                                  | ha: 72
+ART6113 | Ética e Estética Teatral                        | ha: 72
+ART6115 | História da Arte, Estética e e Linguagem Visual | ha: 72
+ART6116 | Saberes do Corpo                                | ha: 72
+
+[Fase 2]
+ART6211 | Teoria das Artes Cênicas II | ha: 72 | pre: ART6111
+ART6212 | Improvisação II             | ha: 72 | pre: ART6112
+ART6213 | Consciência Vocal           | ha: 72
+ART6216 | Espacialidades dos Corpos   | ha: 72 | pre: ART6116
+
+[Fase 3]
+ART6311 | Teoria das Artes Cênicas III | ha: 72 | pre: ART6211
+ART6312 | Teatro de Animação I         | ha: 72
+ART6313 | Poéticas Vocais              | ha: 72 | pre: ART6213
+ART6314 | Crítica em Artes Cênicas     | ha: 72
+ART6315 | Maquiagem Cênica             | ha: 72 | pre: ART6115
+
+[Fase 4]
+ART6411 | Teoria das Artes Cênicas IV              | ha: 72 | pre: ART6311
+ART6412 | Teatro de Animação II                    | ha: 72 | pre: ART6312
+ART6415 | Direção de Arte, Cenografia e Figurino I | ha: 72 | pre: ART6315
+
+[Fase 5]
+ART6511 | Escrita Dramática I                       | ha: 72 | pre: ART6411
+ART6512 | Atuação I                                 | ha: 72 | pre: ART6212, ART6216, ART6313
+ART6513 | Performance I                             | ha: 72
+ART6514 | Encenação Teatral I                       | ha: 72 | pre: ART6411
+ART6515 | Direção de Arte, Cenografia e Figurino II | ha: 72 | pre: ART6415
+
+[Fase 6]
+ART6611 | Escrita Dramática II                               | ha: 72 | pre: ART6511
+ART6612 | Atuação II                                         | ha: 72 | pre: ART6512
+ART6613 | Performance II                                     | ha: 72 | pre: ART6513
+ART6614 | Encenação Teatral II                               | ha: 72 | pre: ART6514
+ART6616 | Artes Negras da Cena e Culturas de Matriz Africana | ha: 72
+
+[Fase 7]
+ART6711 | Escrita Dramática III         | ha: 144 | pre: ART6611
+ART6712 | Atuação III                   | ha: 144 | pre: ART6612
+ART6713 | Performance III               | ha: 144 | pre: ART6613
+ART6714 | Encenação Teatral III         | ha: 144 | pre: ART6614
+ART6715 | Produção e Divulgação Teatral | ha: 72
+
+[Fase 8]
+ART6811 | Escrita Dramática IV       | ha: 288 | pre: ART6711
+ART6812 | Atuação IV                 | ha: 288 | pre: ART6712
+ART6813 | Performance IV             | ha: 288 | pre: ART6713
+ART6814 | Encenação Teatral IV       | ha: 288 | pre: ART6714
+# pre (CAGR): CMA6711 ou (ART6711 ou CMA6712) ou (ART6712 ou CMA6713) ou (ART6713 ou CMA6714) ou ART6714
+ART6815 | Pesquisa em Artes Cênicias | ha: 72
+
+[Fase 9]
+ART6911 | Trabalho de Conclusão de Curso | ha: 216 | pre: ART6815
+ART6912 | Teatro Brasileiro              | ha: 72
+
+[Fase 10]
+CMA7900 | Atividades Científico-Culturais | ha: 252
+OPT        | Optativas | ha: 252 | optativa
+
+[Optativas Profissionalizantes]
+ANT7003 | Relações Inter-étnicas                                     | ha: 72
+ANT7068 | Identidades e Diversidade                                  | ha: 72
+ANT7701 | Estudos Afro-Brasileiros - PCC 18 horas/aula               | ha: 72
+ART6001 | Direção de Arte para Cinema de Ficção                      | ha: 72
+ART6002 | Canto Coral                                                | ha: 72
+ART6003 | Teatro de Sombras                                          | ha: 72
+ART6004 | Ópera                                                      | ha: 72
+ART6005 | Dança-Teatro                                               | ha: 72
+ART6006 | Teatro Político                                            | ha: 72
+ART6007 | Adaptação, Citação e Tradução: Cinema, Teatro e Literatura | ha: 72
+ART6008 | Literatura Infantojuvenil                                  | ha: 72
+ART6009 | Dança                                                      | ha: 72
+ART6010 | Produção Escrita Acadêmica                                 | ha: 72
+ART6011 | Dramaturgia e Intertextualidade                            | ha: 72
+ART6012 | Direção de Atores no Cinema                                | ha: 72
+ART6013 | Clown                                                      | ha: 72
+ART6014 | Bufão                                                      | ha: 72
+ART6015 | Yoga I                                                     | ha: 72
+ART6016 | Yoga II                                                    | ha: 72
+ART6017 | Voz na Atuação                                             | ha: 72
+ART6018 | Teoria Crítica Contemporânea                               | ha: 72
+ART6019 | Tópicos de Artes Ciências I                                | ha: 72
+ART6020 | Tópicos de Artes Cênicas II                                | ha: 72
+ART6021 | Tópicos de Artes Cênicas III                               | ha: 72
+ART6022 | Tópicos de Artes Cênicas IV                                | ha: 72
+ART6023 | Tópicos de Artes Cênicas V                                 | ha: 72
+ART6024 | Tópicos de Artes Cênicas VI                                | ha: 72
+ART6041 | Intercâmbio I                                              | ha: 72
+ART6042 | Intercâmbio II                                             | ha: 72
+ART6043 | Intercâmbio III                                            | ha: 72
+ART6044 | Intercâmbio IV                                             | ha: 72
+ART6615 | Iluminação Teatral                                         | ha: 72
+ECZ7070 | Meio Ambiente e Desenvolvimento                            | ha: 54
+LSB7904 | Língua Brasileira de Sinais I (PCC 18horas- aula)          | ha: 72
+
+[Equivalências]
+ART6114 = ART6116
+ART6214 = ART6216
+ART6816 = ART6811
+ART6900 = CMA7900
+CMA5105 = ART6511
+CMA6001 = ART6001
+CMA6002 = ART6002
+CMA6003 = ART6003
+CMA6004 = ART6004
+CMA6005 = ART6005
+CMA6006 = ART6006
+CMA6007 = ART6007
+CMA6008 = ART6008
+CMA6009 = ART6009
+CMA6010 = ART6010
+CMA6011 = ART6011
+CMA6012 = ART6012
+CMA6013 = ART6013
+CMA6014 = ART6014
+CMA6015 = ART6015
+CMA6016 = ART6016
+CMA6017 = ART6017
+CMA6018 = ART6018
+CMA6019 = ART6019
+CMA6020 = ART6020
+CMA6021 = ART6021
+CMA6022 = ART6022
+CMA6023 = ART6023
+CMA6024 = ART6024
+CMA6041 = ART6041
+CMA6042 = ART6042
+CMA6043 = ART6043
+CMA6044 = ART6044
+CMA6111 = ART6111
+CMA6112 = ART6112
+CMA6113 = ART6113
+CMA6114 = ART6116
+CMA6115 = ART6115
+CMA6211 = ART6211
+CMA6212 = ART6212
+CMA6214 = ART6216
+CMA6311 = ART6311
+CMA6312 = ART6312
+CMA6314 = ART6314
+CMA6315 = ART6315
+CMA6411 = ART6411
+CMA6412 = ART6412
+CMA6415 = ART6415
+CMA6511 = ART6511
+CMA6512 = ART6512
+CMA6513 = ART6513
+CMA6514 = ART6514
+CMA6515 = ART6515
+CMA6611 = ART6611
+CMA6612 = ART6612
+CMA6613 = ART6613
+CMA6614 = ART6614
+CMA6615 = ART6615
+CMA6711 = ART6711
+CMA6712 = ART6712
+CMA6713 = ART6713
+CMA6714 = ART6714
+CMA6715 = ART6715
+CMA6811 = ART6811
+CMA6812 = ART6812
+CMA6813 = ART6813
+CMA6814 = ART6814
+CMA6815 = ART6815
+CMA6911 = ART6911
+CMA6912 = ART6912
+CMA7112 = ART6511
+CMA7114 = ART6112
+CMA7115 = ART6111
+CMA7211 = ART6313
+CMA7214 = ART6512
+CMA7215 = ART6912
+CMA7311 = ART6612
+CMA7314 = ART6212
+CMA7411 = ART6712
+CMA7413 = ART6314
+CMA7502 = ART6615
+CMA7503 = ART6515
+CMA7511 = ART6216
+CMA7604 = ART6815
+CMA7801 = ART6715
+CMA7802 = ART6911
+CMA7943 = ART6315
+JOR5306 = ART6815

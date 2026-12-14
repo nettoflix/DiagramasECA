@@ -1,0 +1,75 @@
+# Ead_uab Filosofia (curso 709), currículo 20171
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=709
+#   (texto em files/ufsc/fontes/709_20171.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 709
+# curriculo: 20171
+# habilitacao: Licenciatura em Filosofia
+# situacao: automatico
+# ch_obrigatoria_pdf: 2800
+# ch_obrigatoria_grade: 3072
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - FIL9681 (Programa de Intercâmbio I) sem h/a no PDF; ficou de fora
+#   - FIL9682 (Programa de Intercâmbio II) sem h/a no PDF; ficou de fora
+#   - 1 obrigatória(s) fora das fases (títulos: Atividades Complementares); ficaram na fase 9
+
+[Fase 1]
+FIL9600 | Teoria do Conhecimento                      | ha: 72
+FIL9601 | História da Filosofia I (PCC 36 horas/aula) | ha: 90
+FIL9621 | Ontologia I                                 | ha: 72
+FIL9641 | Filosofia Política I (PCC 36 horas/aula)    | ha: 90
+MEN9101 | Introdução à Educação a Distância           | ha: 60
+
+[Fase 2]
+FIL9602 | História da Filosofia II (PCC 36 horas/aula) | ha: 90
+FIL9622 | Ontologia II                                 | ha: 72
+FIL9631 | Lógica I                                     | ha: 72
+FIL9642 | Filosofia Política II                        | ha: 72
+
+[Fase 3]
+FIL9603 | História da Filosofia III (PCC 36 horas/aula) | ha: 90
+FIL9611 | Ética I (PCC - 36 horas/aula)                 | ha: 90
+FIL9632 | Lógica II                                     | ha: 72
+FIL9650 | Estética                                      | ha: 72
+
+[Fase 4]
+FIL9604 | História da Filosofia IV (PCC 36 horas/aula) | ha: 90
+FIL9612 | Ética II (PCC - 36 horas/aula)               | ha: 90
+FIL9651 | Filosofia da Linguagem I                     | ha: 72
+FIL9652 | Filosofia da Ciência                         | ha: 72
+
+[Fase 5]
+FIL9313 | Filosofia do Direito (PCC - 40 h/a)                    | ha: 94
+FIL9660 | Seminário de Ensino da Filosofia (PCC 36 horas/aula)   | ha: 90
+MEN9602 | Didática Geral - PCC 36 horas/aula                     | ha: 90
+PSI9137 | Psicologia Educacional: Desenvolvimento e Aprendizagem | ha: 72
+
+[Fase 6]
+EED9185 | Organização Escolar I              | ha: 72
+FIL9613 | Ética III (PCC - 36 horas/aula)    | ha: 90
+FIL9653 | Filosofia da Ciência II            | ha: 72
+MEN9142 | Metodologia de Ensino de Filosofia | ha: 72
+
+[Fase 7]
+FIL9187 | Filosofia Política III Tópicos de Ontologia Contemporânea. | ha: 72
+FIL9326 | Ontologia III                                              | ha: 72
+FIL9680 | Filosofia da Educação (PCC 36 horas/aula)                  | ha: 90
+MEN9315 | Estágio Supervisionado de Ensino de Filosofia I            | ha: 216
+
+[Fase 8]
+FIL9633 | Lógica III Tópicos de Filosofia da Linguagem Contemporânea. | ha: 72
+FIL9654 | Filosofia da Linguagem II                                   | ha: 72
+LSB9244 | Língua Brasileira de Sinais - Libras I (PCC 18h-a)          | ha: 72
+MEN9316 | Estágio Supervisionado de Ensino de Filosofia II            | ha: 216
+
+[Fase 9]
+FIL9110 | Atividades Complementares | ha: 200
+
+[Equivalências]
+LLE9127 = LSB9244
+LSB9904 = LSB9244

@@ -1,0 +1,73 @@
+# Letras - Língua Alemã e Literaturas (Noturno) (curso 422), currículo 19981 — Bacharelado em Letras, habilitação em Língua Alemã e Literaturas de Língua Alemã
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=422
+#   (texto em files/ufsc/fontes/422_19981.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 422
+# curriculo: 19981
+# habilitacao: Bacharelado em Letras, habilitação em Língua Alemã e Literaturas de Língua Alemã
+# situacao: automatico
+# ch_obrigatoria_pdf: 4584
+# ch_obrigatoria_grade: 756
+# blocos do PDF usados: Bacharelado em Letras, habilitação em Língua Alemã e Literaturas de Língua Alemã
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - LLE5447: pré-requisito LLE5440 não está na grade desta habilitação; ficou de fora
+#   - LLE5447: pré-requisito LLE5445 não está na grade desta habilitação; ficou de fora
+#   - LLE5447: pré-requisito LLV5931 não está na grade desta habilitação; ficou de fora
+#   - LLE5705: pré-requisito LLE5704 não está na grade desta habilitação; ficou de fora
+#   - LLE5448: pré-requisito LLE5440 não está na grade desta habilitação; ficou de fora
+#   - LLE5448: pré-requisito LLE5445 não está na grade desta habilitação; ficou de fora
+#   - LLE5448: pré-requisito LLV5931 não está na grade desta habilitação; ficou de fora
+
+[Fase 5]
+CIN5100 | Pesquisa Bibliográfica                 | ha: 36
+# pre (CAGR): LLE5440 e LLE5445 e LLV5931
+LLE5447 | Tópico Especial de Literatura Alemã II | ha: 60
+# pre (CAGR): LLE5704
+LLE5705 | Língua Alemã V                         | ha: 120
+
+[Fase 6]
+LLE5424 | Gramática do Alemão                                            | ha: 60 | pre: LLE5705
+LLE5467 | Tradução do Alemão Introdução à pesquisa e redação acadêmicas. | ha: 30 | pre: LLE5705
+LLE5486 | Pesquisa Dirigida em Alemão I                                  | ha: 30 | pre: LLE5705
+LLE5706 | Língua Alemã VI                                                | ha: 60 | pre: LLE5705
+
+[Fase 7]
+# pre (CAGR): LLE5440 e LLE5445 e LLV5931
+LLE5448 | Tópico Especial de Literatura Alemã III | ha: 60
+LLE5487 | Pesquisa Dirigida em Alemão II          | ha: 60 | pre: LLE5486
+LLE5707 | Língua Alemã VII                        | ha: 90 | pre: LLE5706
+
+[Fase 8]
+LLE5708 | Língua Alemã VIII                    | ha: 90 | pre: LLE5707
+LLE5760 | Trabalho de Conclusão de Curso (TCC) | ha: 60 | pre: LLE5487
+OPT        | Optativas | ha: 180 | optativa
+
+[Optativas Profissionalizantes]
+LLE5042 | Inglês para Negócios II                 | ha: 60
+LLE5045 | Lingüística Aplicada Língua Estrangeira | ha: 60
+LLE5710 | Teoria da Tradução                      | ha: 30
+LLE5801 | Grego I                                 | ha: 60
+LLE5802 | Grego II                                | ha: 60
+LLV5210 | Sintaxe Tradicional                     | ha: 60
+LTR5007 | Programa de Intercâmbio I
+LTR5008 | Programa de Intercâmbio II
+
+[Equivalências]
+LLE5415 = LLE5705
+LLE5416 = LLE5706
+LLE5417 = LLE5707
+LLE5418 = LLE5708
+LLE5421 = LLE5424
+LLE5423 = LLE5424
+LLE5452 = LLE5447
+LLE5453 = LLE5447
+LLE5454 = LLE5448
+LLE5455 = LLE5448
+LLE5458 = LLE5447
+LLE5461 = LLE5467
+LLE5484 = LLE5760

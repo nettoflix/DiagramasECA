@@ -1,0 +1,241 @@
+# Engenharia Mecânica (curso 203), currículo 20251
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=203
+#   (texto em files/ufsc/fontes/203_20251.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 203
+# curriculo: 20251
+# habilitacao: Engenharia Mecânica
+# situacao: automatico
+# ch_obrigatoria_pdf: 4608
+# ch_obrigatoria_grade: 3888
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+
+[Fase 1]
+EGR5213 | Representação Gráfica Espacial               | ha: 54
+EMC5000 | Cálculo 1 Aplicado à Engenharia Mecânica     | ha: 18
+EMC5004 | Introdução à Engenharia Mecânica             | ha: 72
+EMC5092 | Introdução à Ciência dos Materiais           | ha: 72
+EMC5500 | Introdução à Pesquisa e Extensão (EXT 36h-a) | ha: 36
+FSC5101 | Física I                                     | ha: 72
+INE5201 | Introdução à Ciência da Computação           | ha: 54
+MTM3110 | Cálculo 1                                    | ha: 72
+
+[Fase 2]
+EGR5214 | Desenho e Modelagem Geométrica           | ha: 108 | pre: EGR5213
+EMC5132 | Estática                                 | ha: 72 | pre: FSC5101, MTM3110
+EMC5510 | Cálculo 2 Aplicado à Engenharia Mecânica | ha: 18 | pre: MTM3110
+FSC5002 | Física II                                | ha: 72 | pre: FSC5101
+FSC5122 | Física Experimental I                    | ha: 54
+MTM3120 | Cálculo 2                                | ha: 72 | pre: MTM3110
+MTM3121 | Álgebra Linear                           | ha: 72
+
+[Fase 3]
+EMC5128 | Mecânica dos Sólidos A                   | ha: 72 | pre: EMC5132, MTM3121
+EMC5405 | Fundamentos da Termodinâmica             | ha: 72 | pre: FSC5002, MTM3120
+EMC5520 | Materiais Metálicos                      | ha: 72
+EMC5521 | Cálculo 3 Aplicado à Engenharia Mecânica | ha: 18 | pre: MTM3120
+INE5202 | Cálculo Numérico em Computadores         | ha: 72 | pre: INE5201
+MTM3103 | Cálculo 3                                | ha: 72 | pre: MTM3120
+MTM3131 | Equações Diferenciais Ordinárias         | ha: 72 | pre: MTM3110
+
+[Fase 4]
+EMC5223 | Estatística e Metrologia para Engenheiros                                                                            | ha: 72 | pre: MTM3110
+EMC5302 | Metodologia de Projeto em Engenharia Mecânica                                                                        | ha: 72 | pre: EGR5214, EMC5004
+EMC5418 | Termodinâmica Aplicada                                                                                               | ha: 54 | pre: EMC5405
+EMC5806 | Cálculo 4 Aplicado à Engenharia Mecânica Introduzir conceitos de campos de deslocamentos, de tensões e de energia de | ha: 18 | pre: MTM3103
+EMC5807 | Mecânica dos Sólidos B                                                                                               | ha: 72 | pre: EMC5128
+FSC5113 | Física III                                                                                                           | ha: 72 | pre: MTM3110
+MTM3104 | Cálculo 4                                                                                                            | ha: 72 | pre: MTM3131
+
+[Fase 5]
+EEL5113 | Eletrotécnica Geral                   | ha: 36 | pre: FSC5113
+EMC5110 | Laboratório em Propriedades Mecânicas | ha: 54 | pre: EMC5092, EMC5807
+EMC5202 | Usinagem dos Materiais                | ha: 72 | pre: EMC5520
+EMC5361 | Dinâmica de Corpos Rígidos            | ha: 72 | pre: FSC5101, MTM3120
+EMC5407 | Mecânica dos Fluidos I                | ha: 72 | pre: EMC5405
+EMC5506 | Laboratório em Ciências Térmicas      | ha: 54 | pre: EMC5405
+EPS5229 | Organização Industrial                | ha: 54 | preCH: 1500
+
+[Fase 6]
+EMC5003 | Tecnologia e Desenvolvimento                         | ha: 54 | preCH: 1500
+EMC5336 | Controle de Sistemas Dinâmicos                       | ha: 72 | pre: MTM3104
+EMC5417 | Transmissão de Calor                                 | ha: 72 | pre: EMC5405, INE5201, MTM3103
+EMC5505 | Mecanismos                                           | ha: 72 | pre: EMC5361
+EMC5507 | Elementos de Máquinas                                | ha: 72 | pre: EMC5807
+EMC5509 | Conformação de Metais                                | ha: 54 | pre: EMC5520, EMC5807
+EMC5550 | Estrutura, propriedades e Processamento de Polímeros | ha: 54 | pre: EMC5092
+
+[Fase 7]
+EMC5005 | Projeto Integrado em Engenharia Mecânica          | ha: 72 | pre: EMC5302
+EMC5006 | Eletrônica                                        | ha: 72 | pre: EEL5113
+EMC5404 | Transmissão de Calor II                           | ha: 54 | pre: EMC5407, EMC5417
+EMC5419 | Mecânica de Fluidos II                            | ha: 54 | pre: EMC5407, MTM3104
+EMC5443 | Fundamentos de Sistemas Hidráulicos e Pneumáticos | ha: 54 | pre: EMC5407
+EMC5600 | Fundamentos de Vibrações                          | ha: 72 | pre: EMC5361, EMC5807
+EMC5800 | Soldagem                                          | ha: 72 | pre: EEL5113, EMC5520
+
+[Fase 8]
+EMC5210 | Laboratório em Manufatura e Metrologia | ha: 72 | pre: EMC5202, EMC5223, EMC5302, EMC5509
+EMC5508 | Mecânica dos Sólidos Computacional     | ha: 72 | pre: EMC5807
+EMC5801 | Planejamento do Projeto Final de Curso | ha: 36 | preCH: 2200
+EMC5802 | Mecânica dos Fluídos Computacional     | ha: 72 | pre: EMC5407
+
+[Fase 9]
+EMC5803 | Projeto Final de Curso                 | ha: 90 | pre: EMC5801
+EMC5804 | Análise Integrada de Sistemas Térmicos | ha: 72 | pre: EMC5404, EMC5419
+ENS5146 | Introdução à Engenharia Ambiental      | ha: 36 | preCH: 1500
+
+[Fase 10]
+EMC5805 | Estágio Profissional em Engenharia Mecânica | ha: 324 | preCH: 2500
+OPT        | Optativas | ha: 288 | optativa
+
+[Optativas Profissionalizantes]
+EMC5007 | Aspectos de Segurança do Trabalho _                                      | ha: 36
+EMC5091 | Estágio Profissional 2
+EMC5219 | Tecnologia de Comando Numérico                                           | ha: 72
+EMC5227 | Automação de Processos de Soldagem                                       | ha: 54
+EMC5236 | Medição de Grandezas Mecânicas                                           | ha: 72
+EMC5251 | Introdução à Robótica Industrial                                         | ha: 72
+EMC5275 | Tecnologia da Usinagem com Ferramentas de Geometria Definida             | ha: 54
+EMC5279 | Projeto de Sistemas de Qualidade                                         | ha: 54
+EMC5317 | Controle de Ruído                                                        | ha: 54
+EMC5356 | Veículos Automotores I                                                   | ha: 72
+EMC5413 | Introdução aos Escoamentos Multifásicos                                  | ha: 54
+EMC5432 | Análise Experimental de Máquinas e Sistemas Térmicos                     | ha: 54
+EMC5452 | Conservação de e Energia                                                 | ha: 54
+EMC5464 | Tópicos de Sistemas Hidráulicos                                          | ha: 54
+EMC5465 | Tópicos de Pneumática                                                    | ha: 54
+EMC5471 | Geração e Distribuição de Vapor                                          | ha: 54
+EMC5489 | Energias Renováveis                                                      | ha: 54
+EMC5808 | Engenharia Integrada por Computador e Sistemas CAx CAD/CAM/CAx/CNC       | ha: 54
+EMC5809 | Manufatura auxiliada por computador, programação e simulação da usinagem | ha: 72
+EMC6200 | Construindo Carreira em Engenharia                                       | ha: 72
+EMC6279 | Projeto de Sistemas de Qualidade                                         | ha: 72
+EMC7090 | Empreendedorismo: Startups                                               | ha: 54
+ANT7003 | Relações Inter-étnicas                                                   | ha: 72
+EPS5235 | Planejamento e Controle da Produção                                      | ha: 54
+EPS5240 | Gerenciamento de Projetos                                                | ha: 54
+EPS7005 | Pesquisa Operacional                                                     | ha: 72
+EPS7010 | Gestão Patrimonial                                                       | ha: 54
+EPS7013 | Empreendedorismo                                                         | ha: 54
+EPS7018 | Análise Gerencial de Custos                                              | ha: 54
+EPS7019 | Engenharia Econômica                                                     | ha: 54
+EPS7020 | Ergonomia                                                                | ha: 54
+EPS7022 | Engenharia do Trabalho                                                   | ha: 72
+EPS7026 | Logística Empresarial                                                    | ha: 54
+LSB7244 | Língua Brasileira de Sinais - Libras I (PCC 18h-a)                       | ha: 72
+EMC5901 | Disciplina de Pós-Graduação I Disciplina de Pós-Graduação                | ha: 54
+EMC5902 | Disciplina de Pós-Graduação II Disciplina de Pós-Graduação               | ha: 54
+EMC5903 | Disciplina de Pós-Graduação III Disciplina de Pós-Graduação              | ha: 54
+EMC5904 | Disciplina de Pós-Graduação IV Disciplina de Pós-Graduação               | ha: 54
+EMC5905 | Disciplina de Pós-Graduação V Disciplina de Pós-Graduação                | ha: 54
+EMC5906 | Disciplina de Pós-Graduação VI Disciplina de Pós-Graduação               | ha: 54
+EMC5908 | Disciplina de Pós-Graduação VIII Disciplina de Pós-Graduação             | ha: 36
+EMC5909 | Disciplina de Pós-Graduação IX                                           | ha: 36
+EMC5910 | Disciplina de Pós-Graduação X                                            | ha: 18
+EMC5911 | Disciplina de Pós-Graduação XI                                           | ha: 18
+EMC5243 | Tópicos Especiais em Fabricação                                          | ha: 54
+EMC5292 | Tópicos Especiais em Fabricação II                                       | ha: 54
+EMC5293 | Tópicos Especiais em Fabricação III                                      | ha: 54
+EMC5294 | Tópicos Especiais em Fabricação IV                                       | ha: 72
+EMC5295 | Tópicos Especiais em Fabricação V                                        | ha: 72
+EMC5296 | Tópicos Especiais em Fabricação VI                                       | ha: 72
+EMC5297 | Tópicos Especiais em Fabricação VII                                      | ha: 54
+EMC5298 | Tópicos Especiais em Fabricação VIII                                     | ha: 54
+EMC5322 | Tópicos Especiais em Projeto                                             | ha: 54
+EMC5362 | Tópicos Especiais em Projeto II                                          | ha: 54
+EMC5363 | Tópicos Especiais em Projeto III                                         | ha: 54
+EMC5364 | Tópicos Especiais em Projeto IV                                          | ha: 72
+EMC5365 | Tópicos Especiais em Projeto V                                           | ha: 72
+EMC5366 | Tópicos Especiais em Projeto VI                                          | ha: 72
+EMC5367 | Tópicos Especiais em Projeto VII                                         | ha: 54
+EMC5368 | Tópicos Especiais em Projeto VIII                                        | ha: 54
+EMC5482 | Tópicos Especiais Ciências Térmicas II                                   | ha: 54
+EMC5483 | Tópicos Especiais Ciências Térmicas III                                  | ha: 54
+EMC5484 | Tópicos Especiais Ciências Térmicas IV                                   | ha: 72
+EMC5485 | Tópicos Especiais Ciências Térmicas V                                    | ha: 36
+EMC5486 | Tópicos Especiais Ciências Térmicas VI                                   | ha: 54
+EMC5487 | Tópicos Especiais Ciências Térmicas VII                                  | ha: 54
+EMC5488 | Tópicos Especiais Ciências Térmicas VIII                                 | ha: 54
+EMC5955 | Intercâmbio Projeto 1                                                    | ha: 18
+EMC5956 | Intercâmbio Projeto 2                                                    | ha: 18
+EMC5957 | Intercâmbio Projeto 3                                                    | ha: 36
+EMC5958 | Intercâmbio Projeto 4                                                    | ha: 36
+EMC5959 | Intercâmbio Projeto 5                                                    | ha: 36
+EMC5960 | Intercâmbio Projeto 6                                                    | ha: 54
+EMC5961 | Intercâmbio Projeto 7                                                    | ha: 54
+EMC5962 | Intercâmbio Projeto 8                                                    | ha: 54
+EMC5963 | Intercâmbio Projeto 9                                                    | ha: 72
+EMC5964 | Intercâmbio Projeto 10                                                   | ha: 72
+EMC5965 | Intercâmbio Projeto 11                                                   | ha: 72
+EMC5966 | Intercâmbio Projeto 12                                                   | ha: 72
+EMC5967 | Intercâmbio Termo 1                                                      | ha: 18
+EMC5968 | Intercâmbio Termo 2                                                      | ha: 18
+EMC5969 | Intercâmbio Termo 3                                                      | ha: 36
+EMC5970 | Intercâmbio Termo 4                                                      | ha: 36
+EMC5971 | Intercâmbio Termo 5                                                      | ha: 36
+EMC5972 | Intercâmbio Termo 6                                                      | ha: 54
+EMC5973 | Intercâmbio Termo 7                                                      | ha: 54
+EMC5974 | Intercâmbio Termo 8                                                      | ha: 54
+EMC5975 | Intercâmbio Termo 9                                                      | ha: 72
+EMC5976 | Intercâmbio termo 10                                                     | ha: 72
+EMC5977 | Intercâmbio Termo 11                                                     | ha: 72
+EMC5978 | Intercâmbio Termo 12                                                     | ha: 72
+EMC5979 | Intercâmbio Fabricação 1                                                 | ha: 18
+EMC5980 | Intercâmbio Fabricação 2                                                 | ha: 18
+EMC5981 | Intercâmbio Fabricação 3                                                 | ha: 36
+EMC5982 | Intercâmbio Fabricação 4                                                 | ha: 36
+EMC5983 | Intercâmbio Fabricação 5                                                 | ha: 36
+EMC5984 | Intercâmbio Fabricação 6                                                 | ha: 54
+EMC5985 | Intercâmbio de Fabricação 7                                              | ha: 54
+EMC5986 | Intercâmbio de Fabricação 8                                              | ha: 54
+EMC5987 | Intercâmbio de Fabricação 9                                              | ha: 72
+EMC5988 | Intercâmbio de Fabricação 10                                             | ha: 72
+EMC5989 | Intercâmbio de Fabricação 11                                             | ha: 72
+EMC5990 | Intercâmbio Fabricação 12                                                | ha: 72
+EMC5041 | Intercâmbio Extra Curso 1                                                | ha: 18
+EMC5042 | Intercâmbio Extra Curso 2                                                | ha: 18
+EMC5043 | Intercâmbio Extra Curso 3                                                | ha: 36
+EMC5044 | Intercâmbio Extra Curso 4                                                | ha: 36
+EMC5045 | Intercâmbio Extra Curso 5                                                | ha: 36
+EMC5046 | Intercâmbio Extra Curso 6                                                | ha: 54
+EMC5047 | Intercâmbio Extra Curso 7                                                | ha: 54
+EMC5048 | Intercâmbio Extra Curso 8                                                | ha: 54
+EMC5049 | Intercâmbio Extra Curso 9                                                | ha: 72
+EMC5050 | Intercâmbio Extra Curso 10                                               | ha: 72
+EMC5051 | Intercâmbio Extra Curso 11                                               | ha: 72
+EMC5052 | Intercâmbio Extra Curso 12                                               | ha: 72
+EMC5950 | Programa de Intercâmbio I
+EMC5951 | Programa de Intercâmbio II
+EMC5952 | Programa de Intercâmbio III
+EMC5953 | Programa de Intercâbio IV
+EMC5954 | Programa de Intercâmbio V
+EMC5031 | Atividades Complementares de Monitoria I - 18 h/aulas                    | ha: 18
+EMC5032 | Atividades Complementares de Monitoria II - 18 h/aulas                   | ha: 18
+EMC5033 | Atividades Complementares de Monitoria III - 18 h/aulas                  | ha: 18
+EMC7000 | Atividades de Extensão (ações em projetos, cursos e eventos)             | ha: 432
+
+[Equivalências]
+EMC5021 = EMC5801
+EMC5022 = EMC5803
+EMC5123 = EMC5505
+EMC5140 = EMC5600
+EMC5201 = EMC5092
+EMC5335 = EMC5507
+EMC5522 = EMC5805
+FSC5102 = FSC5101
+FSC5103 = EMC5132
+FSC5112 = FSC5002
+FSC5133 = FSC5113
+FSC5207 = EMC5361
+INE5231 = INE5201
+INE5232 = INE5202
+LSB7904 = LSB7244
+MTM5801 = MTM3110
+MTM5803 = MTM3120
+MTM5804 = MTM3103
+MTM5812 = MTM3121
+MTM5814 = MTM3131

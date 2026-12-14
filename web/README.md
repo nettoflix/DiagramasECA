@@ -19,7 +19,7 @@ carregado pelo botão).
 | `editor.html` | Editor de currículo em formulário: lê e grava um `disciplinas.txt` sem precisar mexer no texto. |
 | `enfases.html` | Editor de ênfases em formulário: lê e grava `../files/enfases/<curso>.txt` e, se preciso, acrescenta optativas ao rol dos currículos. Veja *Ênfases* › *Editar as ênfases*. |
 | `tema.css` | Cores, fontes, espaçamentos e componentes comuns das quatro páginas, nos temas Claro, Escuro e Papel. Regras em `../docs/design.md`. |
-| `tema.js` | Aplica o tema escolhido (ou o do sistema) antes do primeiro desenho e abre e fecha os menus do cabeçalho. |
+| `tema.js` | Aplica o tema escolhido (padrão: Papel; "Automático" segue o sistema) antes do primeiro desenho e abre e fecha os menus do cabeçalho. |
 | `editor.css` | Estilo comum dos dois editores. |
 | `enfases.js` | Lê as ênfases (`../files/enfases/`) e calcula o progresso de cada uma. Testado por `../.github/testar_enfases.js`. |
 | `historico.js` | Lê o texto do histórico do CAGR e da declaração do CAPG (pós) e devolve as disciplinas com nota, situação e semestre. Usado pelo *Importar do PDF…*. Testado por `../.github/testar_historico.js`. |
@@ -90,6 +90,28 @@ carregado pelo botão).
 - Ênfases: nos currículos que têm ênfases, um painel embaixo do
   fluxograma (veja a seção "Ênfases").
 
+## Reportar problema
+
+- **Botão da bandeira** (barra de cima): abre a janela *Reportar problema*
+  (tipo, disciplina, descrição). *Enviar* (principal) manda o relato pelo
+  [Web3Forms](https://web3forms.com), sem login: chega por e-mail para a
+  equipe (o endereço da conta do formulário; a chave pública fica em
+  `WEB3FORMS` no index.html). A janela mostra "Enviado, obrigado 🙂" ou,
+  sem internet, um aviso, sem perder o texto. Um campo escondido segura
+  robôs (`botcheck`). *Abrir issue* (precisa de conta no GitHub) abre uma issue com o
+  modelo `.github/ISSUE_TEMPLATE/problema.yml` já preenchido (currículo,
+  disciplina, descrição e detalhes técnicos: arquivo, página, tela e
+  navegador).
+- **Aviso de currículo não revisado:** ao abrir um currículo com
+  `# situacao: automatico` no cabeçalho (os gerados por
+  `ferramentas/baixar_curriculos.py`), aparece uma vez por currículo uma
+  janela pedindo para reportar o que estiver errado. Fica salvo em
+  `fluxograma-eca:aviso-automatico:v1` (lista de arquivos já avisados).
+  Para tirar o aviso de um currículo revisado, troque para
+  `# situacao: revisado`.
+- O tom desses textos é mais próximo que o do resto do site, de propósito
+  (pedido da equipe): é um convite para ajudar.
+
 ## Publicar para todo mundo (GitHub Pages)
 
 1. Suba a pasta `web/` para um repositório no GitHub.
@@ -113,6 +135,25 @@ ciencias_da_computacao_20071.txt             | Ciências da Computação (2007)
 O primeiro é o padrão. Para acrescentar um currículo, coloque o `.txt` em
 `files/curriculos/` e uma linha na lista; depois do push, ele aparece para
 todo mundo.
+
+Junto com esses vêm os currículos gerados do CAGR, de
+`../files/ufsc/lista.txt` (`arquivo.txt | Nome | grupo`, feita por
+`ferramentas/baixar_curriculos.py`), agrupados por campus, EaD e
+"Currículos antigos" (antes de 2015); os de `files/curriculos/` entram em
+Florianópolis ou nos antigos, pelo ano do nome. Os arquivos ficam em
+`files/ufsc/curriculos/`.
+
+O seletor é um botão que abre a lista com busca (lupa): a busca ignora
+acentos e maiúsculas e procura todas as palavras no nome, no grupo e no
+nome do arquivo ("eng contr", "medicina ara"). Setas escolhem, `Enter`
+abre, `Esc` fecha. Por trás continua o `<select id="curriculo">`
+escondido, que o resto da página lê e muda.
+
+**Primeira visita:** sem escolha nem progresso salvos no navegador, abre a
+janela *Qual é o seu curso?* com a mesma lista e busca. Escolher grava a
+escolha e abre o curso; *Agora não* (ou `Esc`) fica no padrão e a janela
+volta na próxima visita. Quem já tem progresso salvo (os usuários antigos
+do ECA 2024) não vê a janela.
 
 - A página baixa a lista e o currículo escolhido a cada abertura, então
   uma correção no arquivo aparece na hora.

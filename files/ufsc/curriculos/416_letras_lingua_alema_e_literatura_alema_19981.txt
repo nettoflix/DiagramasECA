@@ -1,0 +1,69 @@
+# Letras - Língua Alemã e Literatura Alemã (curso 416), currículo 19981
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=416
+#   (texto em files/ufsc/fontes/416_19981.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 416
+# curriculo: 19981
+# habilitacao: Licenciatura em Letras, habilitação em Língua Alemã e Literaturas de Língua Alemã
+# situacao: automatico
+# ch_obrigatoria_pdf: 3276
+# ch_obrigatoria_grade: 1050
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+
+[Fase 1]
+LLE5701 | Língua Alemã I                                                                      | ha: 150
+LLV5101 | Introdução aos Estudos Gramaticais História de Roma. Panorama da literatura latina. | ha: 60
+LLV5801 | Língua e Cultura Latina I                                                           | ha: 30
+LLV5931 | Teoria da Literatura I                                                              | ha: 60
+
+[Fase 2]
+LLE5440 | Estudos Culturais                             | ha: 30
+LLE5702 | Língua Alemã II                               | ha: 150 | pre: LLE5701
+LLV5102 | Semântica                                     | ha: 60 | pre: LLV5101
+LLV5240 | Introdução ao Estudo da Literatura Brasileira | ha: 60
+LLV5802 | Língua e Cultura Latina II                    | ha: 30 | pre: LLV5801
+
+[Fase 3]
+LLE5445 | Estudos Literários                            | ha: 30 | pre: LLE5440
+LLE5703 | Língua Alemã III                              | ha: 120 | pre: LLE5702
+LLV5260 | Introdução ao Estudo da Literatura Portuguesa | ha: 60
+
+[Fase 4]
+LLE5446 | Tópico Especial de Literatura Alemã I | ha: 60 | pre: LLE5440, LLE5445, LLV5931
+LLE5704 | Língua Alemã IV                       | ha: 120 | pre: LLE5703
+LLE5710 | Teoria da Tradução                    | ha: 30
+OPT        | Optativas | ha: 306 | optativa
+
+[Optativas Profissionalizantes]
+LLE5716 | Literatura e Cultura Alemã Concepções de linguagem na lingüística e filosofia. | ha: 30
+LLE5718 | Linguagem e Filosofia                                                          | ha: 30
+LLE5719 | Estudos Culturais Contemporâneos                                               | ha: 30
+LLE5731 | Tópico Especial Linguagem Comercial Alemã I                                    | ha: 30
+LLE5732 | Tópico Especial Linguagem Comercial Alemã II                                   | ha: 30
+LLE5745 | Tópico Especial Língua Oficial do Alemão                                       | ha: 30
+LLE5751 | Conversação I Criação e desenvolvimento de narrativas curtas: O Conto.         | ha: 60
+LLV5357 | Experiências de Criação Literárias II - O Conto                                | ha: 45
+
+[Equivalências]
+LLE5401 = LLE5731
+LLE5402 = LLE5732
+LLE5403 = LLE5745
+LLE5411 = LLE5701
+LLE5412 = LLE5702
+LLE5413 = LLE5703
+LLE5414 = LLE5704
+LLE5430 = LLE5440
+LLE5432 = LLE5716
+LLE5450 = LLE5440
+LLE5451 = LLE5446
+LLE5602 = LLE5710
+LLE5711 = LLE5701
+LLV5241 = LLV5240
+LLV5256 = LLV5102
+LLV5651 = LLV5101
+LLV5851 = LLV5802
+LLV5852 = LLV5802
+LLV5853 = LLV5802

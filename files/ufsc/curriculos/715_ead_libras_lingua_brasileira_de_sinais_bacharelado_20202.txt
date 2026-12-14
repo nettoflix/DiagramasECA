@@ -1,0 +1,106 @@
+# Ead Libras - Língua Brasileira de Sinais - Bacharelado (curso 715), currículo 20202
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=715
+#   (texto em files/ufsc/fontes/715_20202.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 715
+# curriculo: 20202
+# habilitacao: Bacharelado em Letras, habilitação em Língua Brasileira de Sinais - LIBRAS
+# situacao: automatico
+# ch_obrigatoria_pdf: 3444
+# ch_obrigatoria_grade: 3444
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - 2 obrigatória(s) fora das fases (títulos: Aprofundamento prevista pelo curso.; mínimo 72h-a deverão ser cursar em cada uma das modalidades de ações de extensão (Projetos, Cursos e Eventos).); ficaram na fase 9
+
+[Fase 1]
+LSB9011 | Fundamentos dos estudos da Tradução e da Interpretação | ha: 72
+LSB9012 | Introdução aos Estudos Linguísticos                    | ha: 72
+LSB9013 | Fundamentos da Educação de Surdos                      | ha: 72
+LSB9015 | Tecnologia de Informação Comunicação e EaD             | ha: 72
+LSB9017 | Estudos da Tradução I                                  | ha: 72
+
+[Fase 2]
+LSB9021 | Políticas Linguísticas da Libras | ha: 72
+LSB9022 | Fonologia da Libras              | ha: 72
+LSB9024 | Sistemas de Notação da Libras    | ha: 72
+LSB9027 | Estudos da Tradução II           | ha: 72
+LSB9028 | Estudos da Interpretação I       | ha: 72
+
+[Fase 3]
+LSB9031 | Morfologia da Libras             | ha: 72
+LSB9032 | Aquisição da Linguagem da Libras | ha: 72
+LSB9034 | Libras Escrita I                 | ha: 72
+LSB9037 | Estudos da Interpretação II      | ha: 72
+LSB9038 | Prática de Interpretação I       | ha: 72
+
+[Fase 4]
+LSB9041 | Introdução aos Estudos da Literatura | ha: 72
+LSB9042 | Semântica da Libras                  | ha: 72
+LSB9043 | Sintaxe da Libras                    | ha: 72
+LSB9045 | Estudos Surdos                       | ha: 108
+LSB9047 | Sociolinguística da Libras           | ha: 72
+
+[Fase 5]
+LSB9051 | Seminário de Pesquisa      | ha: 72
+LSB9052 | Psicolinguística da Libras | ha: 72
+LSB9054 | Literatura Surda           | ha: 72
+LSB9057 | Prática de Tradução I      | ha: 72
+LSB9058 | Português I                | ha: 72
+
+[Fase 6]
+LSB9061 | Análise do Discurso da Libras | ha: 72
+LSB9063 | Libras Escrita II             | ha: 72
+LSB9067 | Português II                  | ha: 72
+LSB9068 | Tradução Literária            | ha: 72
+LSB9069 | Prática de Interpretação II   | ha: 72
+
+[Fase 7]
+LSB9071 | Direitos Humanos e Sustentabilidade                     | ha: 72
+LSB9072 | Pragmática da Libras                                    | ha: 72
+LSB9075 | Prática de Interpretação III                            | ha: 72
+LSB9076 | Estágio em Tradução e Interpretação da Língua de Sinais | ha: 144
+
+[Fase 8]
+LSB9086 | Prática de Interpretação IV    | ha: 72
+LSB9087 | Terminologia e Tradução        | ha: 72
+LSB9088 | Prática de Tradução II         | ha: 72
+# pre (CAGR): LSB7090 ou LSB9176
+LSB9089 | Trabalho de Conclusão de Curso | ha: 72
+
+[Fase 9]
+LSB9083 | Atividades de Extensão como Componente Curricular (EXT 360h-a) | ha: 360
+LSB9081 | Atividades Teórico Práticas de Aprofundamento                  | ha: 240
+
+[Equivalências]
+EED9201 = LSB9013
+LLE9152 = LSB9027
+LLE9164 = LSB9024
+LLV9101 = LSB9012
+LSB7022 = LSB9011
+LSB7031 = LSB9012
+LSB7032 = LSB9017
+LSB7043 = LSB9028
+LSB7060 = LSB9038
+LSB7065 = LSB9058
+LSB7073 = LSB9057
+LSB7075 = LSB9067
+LSB7080 = LSB9075
+LSB7101 = LSB9013
+LSB7105 = LSB9015
+LSB9104 = LSB9051
+LSB9111 = LSB9034
+LSB9112 = LSB9063
+LSB9152 = LSB9027
+LSB9162 = LSB9043
+LSB9164 = LSB9024
+LSB9165 = LSB9047
+LSB9166 = LSB9042
+LSB9201 = LSB9013
+LSB9301 = LSB9012
+LSB9302 = LSB9041
+LSB9304 = LSB9031
+LSB9306 = LSB9032

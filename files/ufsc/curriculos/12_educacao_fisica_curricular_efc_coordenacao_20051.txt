@@ -1,0 +1,83 @@
+# Educação Física Curricular - Efc - (Coordenação) (curso 12), currículo 20051
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=12
+#   (texto em files/ufsc/fontes/12_20051.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 12
+# curriculo: 20051
+# habilitacao: Licenciatura em Educação Física, Técnico em Desportos
+# situacao: automatico
+# ch_obrigatoria_pdf: 3114
+# ch_obrigatoria_grade: 144
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - ZZD0047 (Estágio Internacional) sem h/a no PDF; ficou de fora
+
+[Fase 2]
+MTM3100 | Pré-Cálculo | ha: 72
+MTM3101 | Cálculo 1   | ha: 72
+
+[Optativas Profissionalizantes]
+MTM5812 | H-Álgebra II                                         | ha: 108
+MTM5814 | H-Análise Linear                                     | ha: 108
+MTM7001 | Calculo Não Presencial A                             | ha: 72
+EFC5509 | Xadrez Misto                                         | ha: 54
+EFC5546 | Voleibol Feminino de Areia I                         | ha: 72
+EFC5550 | Basquetebol Masculino: Iniciação                     | ha: 72
+EFC5551 | Futebol de Campo: Iniciação                          | ha: 72
+EFC5552 | Futebol Suíço Masculino: Iniciação                   | ha: 72
+EFC5553 | Futebol de Salão Masculino: Iniciação                | ha: 54
+EFC5554 | Handebol Feminino: Iniciação                         | ha: 72
+EFC5555 | Voleibol Feminino: Iniciação                         | ha: 72
+EFC5556 | Natação Mista: Iniciação                             | ha: 72
+EFC5557 | Tênis: Iniciação                                     | ha: 72
+EFC5558 | Xadrez: Iniciação                                    | ha: 72
+EFC5559 | Judô Misto: Iniciação                                | ha: 72
+EFC5561 | Handebol Masculino                                   | ha: 72
+EFC5567 | Voleibol Masculino de Areia I                        | ha: 72
+EFC5568 | Basquetebol Feminino: Iniciação                      | ha: 72
+EFC5569 | Futebol Suíço Feminino: Iniciação                    | ha: 72
+EFC5571 | Capoeira Mista: Iniciação                            | ha: 72
+EFC5650 | Basquetebol Masculino: Aperfeiçoamento               | ha: 72
+EFC5651 | Futebol de Campo: Aperfeiçoamento                    | ha: 72
+EFC5652 | Futebol Suíço Feminino: Aperfeiçoamento              | ha: 72
+EFC5653 | Futebol de Salão Masculino: Aperfeiçoamento          | ha: 54
+EFC5654 | Handebol Feminino: Aperfeiçoamento                   | ha: 72
+EFC5655 | Voleibol Feminino: Aperfeiçoamento                   | ha: 72
+EFC5656 | Natação Mista: Aperfeiçoamento                       | ha: 72
+EFC5657 | Tênis: Aperfeiçoamento                               | ha: 72
+EFC5658 | Xadrez: Aperfeiçoamento                              | ha: 72
+EFC5659 | Judô Misto: Aperfeiçoamento                          | ha: 72
+EFC5668 | Voleibol Masculino: Aperfeiçoamento                  | ha: 72
+EFC5671 | Capoeira Mista: Aperfeiçoamento                      | ha: 72
+EFC5756 | Natação Mista: Treinamento                           | ha: 72
+EFC5800 | Práticas Corporais na Natureza                       | ha: 72
+EFC5801 | Condicionamento Físico                               | ha: 72
+EFC5802 | Ginástica Mista                                      | ha: 72
+EFC5806 | Pilates Solo                                         | ha: 72
+EFC5866 | Ginástica de Estabilização                           | ha: 54
+MTM5801 | H Cálculo I                                          | ha: 108
+MTM5802 | H Cálculo II                                         | ha: 108
+MTM5803 | H Cálculo III                                        | ha: 108
+MTM5804 | H-Cálculo IV                                         | ha: 108
+MTM5813 | H-Álgebra III                                        | ha: 108
+PFC5000 | Atividade de Ensino de Formação Continuada do PROFOR | ha: 54
+PFC5001 | Educação e Tecnologias (PROFOR)                      | ha: 54
+ZZD0000 | Situacao Regular
+ZZD0040 | Programa de Mobilidade Acadêmica - Andifes
+ZZD0041 | Programa de Intercâmbio I
+ZZD0042 | Programa de Intercâmbio II
+ZZD0046 | Programa Internacional de Dupla Diplomação
+ZZD0050 | Semestre para complementação de menção I
+EFC5573 | Futsal - Iniciação                                   | ha: 72
+EFC5649 | Basquetebol Feminino: Aperfeiçoamento                | ha: 72
+EFC5673 | Futsal - Aperfeiçoamento                             | ha: 72
+EFC5803 | Dança e Improvisação                                 | ha: 54
+EFC5804 | Yoga                                                 | ha: 72
+EFC5805 | Pólo Aquático                                        | ha: 72
+ZZD0043 | Programa de Intercâmbio III
+ZZD0044 | Programa de Intercâmbio IV
+ZZD2020 | Situação Regular UFSC - Pandemia - COVID-19

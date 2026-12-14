@@ -1,0 +1,172 @@
+# Letras Francês - Bacharelado (curso 467), currículo 20191
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=467
+#   (texto em files/ufsc/fontes/467_20191.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 467
+# curriculo: 20191
+# habilitacao: Bacharel em Letras
+# situacao: automatico
+# ch_obrigatoria_pdf: 3012
+# ch_obrigatoria_grade: 4740
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - 32 obrigatória(s) fora das fases (títulos: Rol de Disciplinas Optativas de Tronco Comum; como Componente Curricular - PCC", preferencialmente durante a terceira e a quarta fase do ciclo básico.; universitárias divididas entre pesquisa, ensino e extenção.); ficaram na fase 9
+#   - LLE8323: pré-requisito LLE7316 não está na grade desta habilitação; ficou de fora
+
+[Fase 1]
+LLE8020 | Estudos Literários I                                | ha: 72
+LLE8030 | História da Tradução                                | ha: 72
+LLE8040 | Introdução aos Estudos da Linguagem                 | ha: 72
+LLE8311 | Compreensão e Produção Oral em Língua Francesa I    | ha: 72
+LLE8391 | Compreensão e Produção Escrita em Língua Francesa I | ha: 72
+
+[Fase 2]
+LLE8021 | Estudos Literários II                                | ha: 72 | pre: LLE8020
+LLE8041 | Estudos Linguísticos I                               | ha: 72 | pre: LLE8040
+LLE8050 | Linguística Aplicada                                 | ha: 72 | pre: LLE8040
+LLE8312 | Compreensão e Produção Oral em Língua Francesa II    | ha: 72 | pre: LLE8311
+LLE8392 | Compreensão e Produção Escrita em Língua Francesa II | ha: 72 | pre: LLE8391
+
+[Fase 3]
+LLE8022 | Estudos Literários III                                | ha: 72 | pre: LLE8020, LLE8021
+LLE8031 | Teorias da Tradução                                   | ha: 72 | pre: LLE8030
+LLE8042 | Estudos Linguísticos II                               | ha: 72 | pre: LLE8021
+LLE8313 | Compreensão e Produção Oral em Língua Francesa III    | ha: 72 | pre: LLE8312
+LLE8393 | Compreensão e Produção Escrita em Língua Francesa III | ha: 72 | pre: LLE8392
+
+[Fase 4]
+LLE8010 | Pesquisa em Letras Estrangeiras                      | ha: 72 | pre: LLE8041, LLE8393
+LLE8023 | Estudos Literários IV                                | ha: 72 | pre: LLE8021
+LLE8032 | Prática de Tradução                                  | ha: 72 | pre: LLE8031, LLE8393
+LLE8314 | Compreensão e Produção Oral em Língua Francesa IV    | ha: 72 | pre: LLE8313
+LLE8394 | Compreensão e Produção Escrita em Língua Francesa IV | ha: 72 | pre: LLE8393
+
+[Fase 5]
+LLE8315 | Compreensão e Produção Oral em Língua Francesa V    | ha: 72 | pre: LLE8314
+LLE8321 | Literaturas de Expressão Francesa I                 | ha: 72 | pre: LLE8314, LLE8394
+LLE8395 | Compreensão e Produção Escrita em Língua Francesa V | ha: 72 | pre: LLE8314
+
+[Fase 6]
+LLE8316 | Compreensão e Produção Oral em Língua Francesa VI    | ha: 72 | pre: LLE8315
+LLE8322 | Literaturas de Expressão Francesa II                 | ha: 72 | pre: LLE8315, LLE8395
+LLE8396 | Compreensão e Produção Escrita em Língua Francesa VI | ha: 72 | pre: LLE8395
+
+[Fase 7]
+LLE8317 | Compreensão e Produção Oral em Língua Francesa VII                | ha: 72 | pre: LLE8316
+# pre (CAGR): LLE8316 e LLE7316
+LLE8323 | Literaturas de Expressão Francesa III                             | ha: 72 | pre: LLE8316
+# pre (CAGR): (LLE7060 e LLE7316) ou (LLE8010 e LLE8316) ou LLE8396
+LLE8340 | Elaboração de Projeto de Trabalho de Conclusão de Curso - Francês | ha: 72
+LLE8397 | Compreensão e Produção Escrita em Língua Francesa VII             | ha: 36 | pre: LLE8396
+
+[Fase 8]
+LLE8324 | Literaturas de Expressão Francesa IV           | ha: 72 | pre: LLE8397
+LLE8341 | Trabalho de Conclusão de Curso (TCC) - Francês | ha: 144 | pre: LLE8010, LLE8340, LLE8397
+
+[Fase 9]
+LLE8061 | Avaliação no Contexto de Ensino- Aprendizagem de Língua Estrangeira (PCC 72h-a)          | ha: 72
+LLE8062 | Ensino e Aprendizagem de Literatura em Língua Estrangeira I (PCC 72h-a)                  | ha: 72 | pre: LLE8021, LLE8392
+LLE8063 | Ensino e Aprendizagem de Literatura em Língua Estrangeira II (PCC 72h-a)                 | ha: 72 | pre: LLE8021, LLE8392
+LLE8064 | Ensino e Aprendizagem de Literatura em Língua Estrangeira III (PCC 72h-a)                | ha: 72 | pre: LLE8021, LLE8392
+LLE8065 | Ensino da Leitura (PCC 72h-a)                                                            | ha: 72
+LLE8066 | Ensino de Língua em Diferentes Contextos de Aprendizagem (PCC 72h-a)                     | ha: 72
+LLE8067 | Jogos e Dinâmicas no Ensino e Língua Estrangeira (PCC 72h-a)                             | ha: 72
+LLE8068 | Língua, Ensino e Interculturalidade na Educação Básica (PCC 72h-a)                       | ha: 72
+LLE8069 | Língua, Norma(s) e Ideologias (PCC 72h-a)                                                | ha: 72
+LLE8070 | Literatura e Ensino no Contexto de Outras Mídias e Tecnologias (PCC 72h-a)               | ha: 72
+LLE8071 | Vygotsky e Educação (PCC 72h-a)                                                          | ha: 72
+LLE8072 | O Uso de Mídias Digitais em Educação Linguística (PCC 72h-a)                             | ha: 72
+LLE8073 | Plurilinguismo em Educação (PCC 72h-a)                                                   | ha: 72
+LLE8074 | Debates no Contexto da Iniciação à Docência (PCC 72h-a)                                  | ha: 72
+LLE8076 | Debates Glotopolíticos e Escola (PCC 72h- a)                                             | ha: 72
+LLE8077 | Multiletramentos e Multimodalidade no Ensino de Línguas (PCC 72h-a)                      | ha: 72
+LLE8078 | Planejamento de Materiais e Recursos Didáticos para o Ensino de Línguas (PCC 72h-a)      | ha: 72
+LLE8079 | Perspectivas Críticas de Ensino e Aprendizagem de Línguas Adicionais (PCC 72h-a)         | ha: 72
+LLE8080 | Ensino e Aprendizagem de Literatura em Língua Estrangeira IV (PCC 72h-a)                 | ha: 72
+LLE8081 | Concepções de Língua e suas Implicações para o Ensino (PCC 72h-a)                        | ha: 72
+LLE8082 | Introdução aos Estudos da Linguagem e Gênero (PCC 72h-a)                                 | ha: 72
+LLE8083 | Linguagem e Decolonialidade (PCC 72h-a)                                                  | ha: 72
+LLE8084 | Políticas Culturais na Educação (PCC 72h- a)                                             | ha: 72
+LLE8330 | Francofonia e Ensino I                                                                   | ha: 72
+LLE8331 | Francofonia e Ensino II                                                                  | ha: 72
+LLE8332 | Língua-cultura e Ensino de Língua Francesa                                               | ha: 72
+LLE8335 | Tradução de Textos Acadêmicos Francês/Português e Português/Francês e Ensino (PCC 72h-a) | ha: 72
+LLE8336 | Fonética e Fonologia da Língua Francesa e Ensino A (PCC 72h-a)                           | ha: 72
+LLE8337 | Fonética e Fonologia da Língua Francesa e Ensino B (PCC 72h-a)                           | ha: 72
+LLE8910 | Atividades Acadêmico-científico-culturais                                                | ha: 240
+LLE8333 | Fonética Francesa e Ensino A (PCC 36h-a)                                                 | ha: 36 | pre: LLE8312
+LLE8334 | Fonética Francesa e Ensino B (PCC 36h-a)                                                 | ha: 36 | pre: LLE8312
+
+[Optativas Profissionalizantes]
+LLE8000 | Introdução à Teoria e Prática da Legendagem                        | ha: 36
+LLE8002 | Literatura e Filosofia                                             | ha: 36
+LLE8003 | Introdução ao Ensino/Aprendizagem de Português como Segunda Língua | ha: 72
+LLE8004 | Literatura e Cinema A                                              | ha: 36
+LLE8005 | Literatura e Cinema B                                              | ha: 72
+LLE8006 | Variação Linguística e Ensino de Português como Segunda Língua     | ha: 72
+LLE8007 | Leitura e Produção Textual Acadêmica                               | ha: 72
+LLE8008 | Literatura Infanto-Juvenil                                         | ha: 72
+LLE8009 | Teoria e Crítica Literária                                         | ha: 72
+LLE8012 | Conexões entre a Literatura Italiana e a Literatura Brasileira     | ha: 72
+LLE8013 | Produção Editorial                                                 | ha: 72
+LLE8045 | Linguagem e Filosofia                                              | ha: 36
+LLE8075 | Tradução Literária Comentada                                       | ha: 72
+LLE8372 | Tópicos Especiais em Língua Francesa I                             | ha: 72
+LLE8373 | Tópicos Especiais em Língua Francesa II                            | ha: 36
+LLE8374 | Tópicos Especiais em Literatura Francesa I                         | ha: 72
+LLE8375 | Tópicos Especiais em Literatura Francesa                           | ha: 36
+LLE8380 | Estudos Canadenses                                                 | ha: 72
+LLE8381 | Fonética Francesa I                                                | ha: 72
+LLE8382 | Fonética Francesa II                                               | ha: 72
+LLE8384 | História da Língua Francesa                                        | ha: 72
+LLE8386 | Literatura e Escrita de Textos Acadêmicos em Francês               | ha: 36
+LLE8387 | Prática da Tradução Português/Francês                              | ha: 72
+LSB7244 | Língua Brasileira de Sinais - Libras I (PCC 18h-a)                 | ha: 72
+
+[Equivalências]
+LLE5045 = LLE8050
+LLE5060 = LLE8031
+LLE5605 = LLE8023
+LLE5606 = LLE8022
+LLE7000 = LLE8000
+LLE7002 = LLE8002
+LLE7005 = LLE8003
+LLE7006 = LLE8003
+LLE7014 = LLE8004
+LLE7015 = LLE8005
+LLE7020 = LLE8020
+LLE7021 = LLE8022
+LLE7022 = LLE8023
+LLE7023 = LLE8021
+LLE7032 = LLE8031
+LLE7040 = LLE8040
+LLE7041 = LLE8041
+LLE7042 = LLE8042
+LLE7060 = LLE8010
+LLE7077 = LLE8007
+LLE7078 = LLE8008
+LLE7079 = LLE8009
+LLE7321 = LLE8321
+LLE7322 = LLE8322
+LLE7323 = LLE8323
+LLE7324 = LLE8324
+LLE7361 = LLE8340
+LLE7362 = LLE8341
+LLE7380 = LLE8380
+LLE7460 = LLE8010
+LLE7910 = LLE8910
+LLE8292 = LLE8070
+LLE8492 = LLE8070
+LLE8592 = LLE8070
+LLV5601 = LLE8041
+LLV5931 = LLE8022
+LLV5932 = LLE8021
+LLV7007 = LLE8041
+LLV7017 = LLE8042
+LLV7401 = LLE8022
+LLV7403 = LLE8021
+LSB7904 = LSB7244

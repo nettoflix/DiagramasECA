@@ -1,0 +1,156 @@
+# Animação - Bacharelado (curso 455), currículo 20271
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=455
+#   (texto em files/ufsc/fontes/455_20271.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 455
+# curriculo: 20271
+# habilitacao: Animação Bacharelado
+# situacao: automatico
+# ch_obrigatoria_pdf: 2880
+# ch_obrigatoria_grade: 2772
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - 1 obrigatória(s) fora das fases (títulos: O estudante deve cursar 288h-a em Ações de Extensão (cursos, projetos, eventos) registradas no SIGPEX.); ficaram na fase 9
+
+[Fase 1]
+GMT1101 | História da Arte, Animação e Cinema | ha: 72
+GMT1102 | Semiótica e Teoria da Forma         | ha: 72
+GMT1103 | Fotografia e Tratamento de Imagem   | ha: 72
+GMT1104 | Teoria da Cor                       | ha: 54
+GMT1105 | Sustentabilidade e Animação         | ha: 54
+LLV7801 | Produção Textual Acadêmica          | ha: 72
+
+[Fase 2]
+GMT1201 | Roteiro e Storyboard         | ha: 72
+GMT1202 | Edição de Vídeo e Som        | ha: 72 | pre: GMT1103
+GMT1203 | Desenho de Observação        | ha: 72
+GMT1204 | Stop-motion                  | ha: 72 | pre: GMT1103
+GMT1205 | Ilustração Digital           | ha: 72
+GMT1206 | Narrativa e Linguagem Visual | ha: 72 | pre: GMT1102
+
+[Fase 3]
+GMT1301 | Design de Cenários e Direção de Arte | ha: 72 | pre: GMT1203
+GMT1302 | Gestão de Projetos                   | ha: 36
+GMT1303 | Design de Personagens e Concept Art  | ha: 72 | pre: GMT1203
+GMT1304 | Projeto 1                            | ha: 72 | pre: GMT1206
+GMT1305 | Princípios da Animação               | ha: 72
+
+[Fase 4]
+GMT1401 | Pós-Produção e Efeitos Visuais | ha: 72 | pre: GMT1202
+GMT1402 | Laboratório de Animação        | ha: 72 | pre: GMT1304
+GMT1403 | Projeto 2                      | ha: 72 | pre: GMT1304
+GMT1404 | Animação de Personagens        | ha: 72 | pre: GMT1304
+
+[Fase 5]
+GMT1501 | Pré-Produção de Animação 3D | ha: 72 | pre: GMT1403
+GMT1502 | Modelagem para Animação 3D  | ha: 72 | pre: GMT1403
+GMT1503 | Empreendedorismo            | ha: 54
+GMT1504 | Animação 3D                 | ha: 72 | pre: GMT1403, GMT1404
+
+[Fase 6]
+GMT1601 | Captura de Movimentos Iluminação, texturização e renderização de animações 3d. | ha: 72 | pre: GMT1504
+GMT1602 | Rendering de Animação                                                          | ha: 72 | pre: GMT1501
+GMT1603 | Projeto 3                                                                      | ha: 72 | pre: GMT1501
+
+[Fase 7]
+GMT1701 | Estágio Curricular Obrigatório | ha: 360 | pre: GMT1603
+GMT1702 | Pré-Projeto 4 - TCC            | ha: 54 | pre: GMT1603
+
+[Fase 8]
+GMT1801 | Projeto 4 - TCC | ha: 144 | pre: GMT1702
+
+[Fase 9]
+GMT1000 | Unidade Curricular de Extensão (EXT 288h- a) | ha: 288
+
+[Optativas Profissionalizantes]
+GMT1901 | Programa de Intercâmbio I
+GMT1902 | Programa de Intercâmbio II
+GMT1903 | Design e Cultura                                             | ha: 36
+GMT1904 | Marketing                                                    | ha: 54
+GMT1905 | Caricatura e Charge Animada                                  | ha: 54
+GMT1906 | Laboratório de Gestão: Prática Profissional                  | ha: 72
+GMT1907 | Arte para Games                                              | ha: 72
+GMT1908 | Criação de Série Animada                                     | ha: 72
+GMT1909 | Gestão do Entretenimento                                     | ha: 54
+GMT1910 | Motion Design                                                | ha: 72
+GMT1911 | Tópicos Especiais em Animação 1                              | ha: 54
+GMT1912 | Tópicos Especiais em Animação 2                              | ha: 72
+GMT1913 | Tópicos Especiais em Animação 3                              | ha: 54
+GMT1914 | Tópicos Especiais em Animação 4                              | ha: 72
+GMT1915 | Criação e Produção de História em Quadrinhos                 | ha: 72
+GMT1916 | Gestão do Design nas Organizações                            | ha: 72
+GMT1917 | Figurino para Animação                                       | ha: 54
+GMT1918 | Introdução a programação para jogos                          | ha: 72
+LSB7244 | Língua Brasileira de Sinais - Libras I (PCC 18h-a)           | ha: 72
+GMT1001 | Atividade Complementar de Pesquisa I                         | ha: 36
+GMT1002 | Atividade Complementar de Pesquisa II                        | ha: 36
+GMT1003 | Atividade Complementar de Monitoria I                        | ha: 36
+GMT1004 | Atividade Complementar de Monitoria II                       | ha: 36
+GMT1005 | Atividade Complementar de Estágio I                          | ha: 36
+GMT1006 | Atividade Complementar de Estágio II                         | ha: 36
+GMT1007 | Atividade Complementar de Eventos e Cursos I                 | ha: 36
+GMT1008 | Atividade Complementar de Eventos e Cursos II                | ha: 36
+GMT1009 | Atividade Complementar de Produção Científica e Acadêmica I  | ha: 36
+GMT1010 | Atividade Complementar de Produção Científica e Acadêmica II | ha: 36
+GMT1011 | Atividade Complementar de Empresa Júnior I                   | ha: 36
+GMT1012 | Atividade Complementar de Empresa Júnior II                  | ha: 36
+GMT1013 | Atividade Complementar Atlética I                            | ha: 36
+GMT1014 | Atividade Complementar Atlética II                           | ha: 36
+GMT1015 | Atividade Complementar de Bancas de TCC I                    | ha: 18
+GMT1016 | Atividade Complementar de Bancas de TCC II                   | ha: 18
+
+[Equivalências]
+CAD7303 = GMT1906
+EGR5686 = GMT1007
+EGR7109 = GMT1104
+EGR7113 = GMT1102
+EGR7118 = GMT1903
+EGR7190 = GMT1205
+EGR7424 = GMT1201
+EGR7441 = GMT1504
+EGR7468 = GMT1801
+EGR7600 = GMT1001
+EGR7601 = GMT1003
+EGR7602 = GMT1005
+EGR7603 = GMT1009
+EGR7604 = GMT1011
+EGR7729 = GMT1916
+GMT5014 = GMT1302
+GMT5026 = GMT1303
+GMT5030 = GMT1402
+GMT5315 = GMT1601
+GMT5801 = GMT1901
+GMT5802 = GMT1902
+GMT7105 = GMT1203
+GMT7129 = GMT1204
+GMT7186 = GMT1105
+GMT7191 = GMT1904
+GMT7195 = GMT1503
+GMT7212 = GMT1101
+GMT7224 = GMT1905
+GMT7303 = GMT1906
+GMT7411 = GMT1206
+GMT7425 = GMT1304
+GMT7431 = GMT1301
+GMT7434 = GMT1305
+GMT7435 = GMT1403
+GMT7444 = GMT1602
+GMT7445 = GMT1603
+GMT7455 = GMT1701
+GMT7467 = GMT1702
+GMT7468 = GMT1801
+GMT7471 = GMT1907
+GMT7472 = GMT1401
+GMT7481 = GMT1404
+GMT7483 = GMT1909
+GMT7484 = GMT1910
+GMT7485 = GMT1911
+GMT7486 = GMT1912
+GMT7487 = GMT1913
+GMT7488 = GMT1914
+LLV5603 = LLV7801
+LSB7904 = LSB7244

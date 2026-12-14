@@ -1,0 +1,65 @@
+# Letras - Língua Alemã e Literaturas (Noturno) (curso 422), currículo 19981 — Licenciatura em Letras, habilitação em Língua Alemã e Literaturas de Língua Alemã
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=422
+#   (texto em files/ufsc/fontes/422_19981.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 422
+# curriculo: 19981
+# habilitacao: Licenciatura em Letras, habilitação em Língua Alemã e Literaturas de Língua Alemã
+# situacao: automatico
+# ch_obrigatoria_pdf: 4584
+# ch_obrigatoria_grade: 1038
+# blocos do PDF usados: Licenciatura em Letras, habilitação em Língua Alemã e Literaturas de Língua Alemã
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - LLE5447: pré-requisito LLE5440 não está na grade desta habilitação; ficou de fora
+#   - LLE5447: pré-requisito LLE5445 não está na grade desta habilitação; ficou de fora
+#   - LLE5447: pré-requisito LLV5931 não está na grade desta habilitação; ficou de fora
+#   - LLE5705: pré-requisito LLE5704 não está na grade desta habilitação; ficou de fora
+#   - LLE5448: pré-requisito LLE5440 não está na grade desta habilitação; ficou de fora
+#   - LLE5448: pré-requisito LLE5445 não está na grade desta habilitação; ficou de fora
+#   - LLE5448: pré-requisito LLV5931 não está na grade desta habilitação; ficou de fora
+
+[Fase 5]
+EED5129 | Estrutura e Funcionamento do Ensino de 1º e 2º Graus I             | ha: 72
+# pre (CAGR): LLE5440 e LLE5445 e LLV5931
+LLE5447 | Tópico Especial de Literatura Alemã II                             | ha: 60
+# pre (CAGR): LLE5704
+LLE5705 | Língua Alemã V                                                     | ha: 120
+PSI5137 | Psicologia Educacional: Desenvolvimento e Aprendizagem (PCC 12h-a) | ha: 72
+
+[Fase 6]
+LLE5424 | Gramática do Alemão | ha: 60 | pre: LLE5705
+LLE5467 | Tradução do Alemão  | ha: 30 | pre: LLE5705
+LLE5706 | Língua Alemã VI     | ha: 60 | pre: LLE5705
+MEN5131 | Didática Geral      | ha: 72
+
+[Fase 7]
+# pre (CAGR): LLE5440 e LLE5445 e LLV5931
+LLE5448 | Tópico Especial de Literatura Alemã III | ha: 60
+LLE5707 | Língua Alemã VII                        | ha: 90 | pre: LLE5706
+MEN5504 | Metodologia do Ensino de Alemão         | ha: 108 | pre: LLE5706, MEN5131
+
+[Fase 8]
+LLE5708 | Língua Alemã VIII                                        | ha: 90 | pre: LLE5707
+MEN5228 | Prática de Ensino de Língua Estrangeira Moderna - Alemão | ha: 144 | pre: EED5129, LLE5707, MEN5504, PSI5137
+OPT        | Optativas | ha: 180 | optativa
+
+[Equivalências]
+LLE5415 = LLE5705
+LLE5416 = LLE5706
+LLE5417 = LLE5707
+LLE5418 = LLE5708
+LLE5421 = LLE5424
+LLE5423 = LLE5424
+LLE5452 = LLE5447
+LLE5453 = LLE5447
+LLE5454 = LLE5448
+LLE5455 = LLE5448
+LLE5458 = LLE5447
+LLE5461 = LLE5467
+MEN5225 = MEN5228
+PSI5107 = PSI5137

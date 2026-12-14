@@ -1,0 +1,179 @@
+# Odontologia (curso 104), currículo 20071
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=104
+#   (texto em files/ufsc/fontes/104_20071.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 104
+# curriculo: 20071
+# habilitacao: Odontologia
+# situacao: automatico
+# ch_obrigatoria_pdf: 5274
+# ch_obrigatoria_grade: 5076
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+
+[Fase 1]
+BEG7001 | Biologia Celular                                              | ha: 72
+BEG7200 | Introdução à Genética Humana                                  | ha: 36
+MOR7002 | Anatomia Humana                                               | ha: 126
+MOR7101 | Histologia                                                    | ha: 72
+ODT7017 | Bioética O contexto histórico no surgimento da Sociologia. As | ha: 36
+SPO7110 | Sociologia da Saúde                                           | ha: 72
+
+[Fase 2]
+BEG7101 | Embriologia -Química e importância biológica d as biomoléculas relevantes para a área de odontologia . Bioenergética. Metabolismo dos carboidratos, lipídios e proteínas. Inter - relação metabólica e regulação do metabolismo. Bioquímica da saliva. Bioquímica da placa bacteriana e a cárie dental. Relação entre | ha: 54 | pre: BEG7001, MOR7002, MOR7101
+BQA7006 | Bioquímica Aplicada à Odontologia                                                                                                                                                                                                                                                                                     | ha: 90 | pre: BEG7001
+CFS7101 | Fisiologia Humana I                                                                                                                                                                                                                                                                                                   | ha: 72 | pre: MOR7002, MOR7101
+MIP7103 | Microbiologia Aplicada à Odontologia                                                                                                                                                                                                                                                                                  | ha: 72 | pre: BEG7001
+MOR7004 | Anatomia Dentária                                                                                                                                                                                                                                                                                                     | ha: 54 | pre: MOR7002
+MOR7102 | Histologia Buco-Dental                                                                                                                                                                                                                                                                                                | ha: 72 | pre: MOR7002, MOR7101
+ODT7000 | Biossegurança Aplicada á Odontologia                                                                                                                                                                                                                                                                                  | ha: 36 | pre: SPO7110
+SPB7111 | Políticas e Sistemas de Saúde                                                                                                                                                                                                                                                                                         | ha: 54 | pre: SPO7110
+
+[Fase 3]
+BEG7201 | Genética Humana Aplicada à odontologia      | ha: 36 | pre: BEG7200
+CFS7102 | Fisiologia Humana II                        | ha: 72 | pre: CFS7101
+FMC7001 | Farmacologia Aplicada à Odontologia         | ha: 72 | pre: BQA7006, CFS7101
+MIP7004 | Imunologia Aplicada à Odontologia           | ha: 54 | pre: BEG7001, MOR7002, MOR7101
+ODT7101 | Materiais Dentários I                       | ha: 90 | pre: CFS7101, ODT7000
+PTL7002 | Patologia Geral                             | ha: 72 | pre: CFS7101
+SPB7112 | Introdução à Epidemiologia e Bioestatística | ha: 72 | pre: SPB7111
+
+[Fase 4]
+ODT7002 | Estomatologia                       | ha: 54 | pre: BEG7201, FMC7001, MIP7103, MOR7004, PTL7002
+ODT7004 | Ergonomia Aplicada à Odontologia    | ha: 36 | pre: CFS7102, ODT7000
+ODT7021 | Radiologia I                        | ha: 90 | pre: MOR7002, MOR7004, ODT7000, PTL7002
+ODT7102 | Materiais Dentários II              | ha: 54 | pre: ODT7000, ODT7101
+ODT7111 | Terapêutica Medicamentosa I         | ha: 36 | pre: CFS7102, FMC7001
+PTL7003 | Patologia Bucal                     | ha: 126 | pre: MIP7103, MOR7004, MOR7102, PTL7002
+SPB7113 | Planejamento e Programação em Saúde | ha: 72 | pre: SPB7112
+
+[Fase 5]
+ODT7005 | Endodontia Pré-Clínica                      | ha: 144 | pre: ODT7000, ODT7002, ODT7021, ODT7101, PTL7003
+ODT7006 | Dentística Pré-Clínica                      | ha: 144 | pre: ODT7000, ODT7101
+ODT7022 | Radiologia II                               | ha: 72 | pre: ODT7002, ODT7021, PTL7003
+ODT7121 | Cirurgia e Traumatologia Bucomaxilofacial I | ha: 72 | pre: ODT7000, ODT7002, ODT7021, ODT7111
+ODT7131 | Oclusão I                                   | ha: 54 | pre: CFS7102, ODT7000, ODT7101, PTL7003
+ODT7141 | Periodontia I                               | ha: 54 | pre: ODT7000, PTL7003
+SPB7114 | Epidemiologia Aplicada à Saúde Bucal        | ha: 72 | pre: SPB7113
+
+[Fase 6]
+ACL7100 | Análises Clínicas                            | ha: 36 | pre: ODT7002, ODT7111, ODT7121, PTL7003
+ODT7007 | Prótese Total - Pré-Clínica                  | ha: 90 | pre: ODT7000, ODT7102, ODT7131
+ODT7008 | Prótese Parcial - Pré-Clínica                | ha: 126 | pre: ODT7000, ODT7005, ODT7006, ODT7102, ODT7131
+ODT7009 | Clínica I                                    | ha: 216 | pre: ODT7000, ODT7005, ODT7006, ODT7022, ODT7111, ODT7121, ODT7141
+ODT7112 | Terapêutica Medicamentosa II                 | ha: 36 | pre: ODT7005, ODT7111, ODT7121, ODT7141
+ODT7122 | Cirurgia e Traumatologia Bucomaxilofacial II | ha: 36 | pre: ODT7111, ODT7121
+ODT7142 | Periodontia II                               | ha: 36 | pre: ODT7141
+ODT7190 | Odontologia em Saúde Coletiva                | ha: 54
+
+[Fase 7]
+ODT7010 | Ortodontia                                        | ha: 108 | pre: ODT7000, ODT7009, ODT7190
+ODT7011 | Clínica II                                        | ha: 216 | pre: ODT7000, ODT7007, ODT7008, ODT7009, ODT7122, ODT7142
+ODT7012 | Odontogeriatria                                   | ha: 54 | pre: ODT7007, ODT7008, ODT7009, ODT7122, ODT7142
+ODT7100 | Metodologia da Pesquisa /TCC                      | ha: 54 | pre: ODT7009
+ODT7132 | Oclusão II                                        | ha: 54 | pre: ODT7007, ODT7008, ODT7009, ODT7131
+ODT7191 | Processo de Trabalho na Atenção Primária em Saúde | ha: 72 | pre: ODT7009, ODT7190
+
+[Fase 8]
+CLM7007 | Emergências Médicas                                   | ha: 18 | pre: FMC7001, ODT7000, PTL7002
+ODT7001 | Odontologia para Pacientes com Necessidades Especiais | ha: 36 | pre: ODT7002, ODT7011
+ODT7013 | Odontopediatria                                       | ha: 72 | pre: ODT7011, ODT7022, ODT7112, ODT7132
+ODT7014 | Implantodontia                                        | ha: 36 | pre: ODT7008, ODT7011, ODT7122, ODT7142
+ODT7016 | Clínica III                                           | ha: 216 | pre: ODT7000, ODT7010, ODT7011, ODT7112, ODT7132
+ODT7123 | Cirurgia e Traumatologia Bucomaxilofacial III         | ha: 36 | pre: ODT7011
+ODT7181 | TCC I - Trabalho de Conclusão de Curso                | ha: 18 | pre: ODT7011, ODT7100
+ODT7192 | Clínica Ampliada em Saúde Bucal                       | ha: 72 | pre: ODT7011, ODT7191
+
+[Fase 9]
+ODT7151 | Estágio Supervisionado em Clínica Int. do Adulto e do Idoso I | ha: 252 | pre: CLM7007, ODT7000, ODT7016
+ODT7161 | Estágio Supervisionado da Criança e do Adolescente I          | ha: 108 | pre: ODT7000, ODT7013, ODT7016
+ODT7171 | Estágio Supervisionado Interdisciplinar I                     | ha: 90 | pre: ODT7000, ODT7001, ODT7016
+ODT7182 | TCC II - Trabalho de Conclusão de Curso                       | ha: 18 | pre: ODT7181
+
+[Fase 10]
+ODT7018 | Odontologia Legal                                              | ha: 18 | pre: ODT7151, ODT7161
+ODT7152 | Estágio Supervisionado em Clínica Int. do Adulto e do Idoso II | ha: 252 | pre: ODT7000, ODT7151
+ODT7162 | Estágio Supervisionado da Criança e do Adolescente II          | ha: 72 | pre: ODT7000, ODT7161
+ODT7172 | Estágio Supervisionado Interdisciplinar II                     | ha: 90 | pre: ODT7000, ODT7171
+ODT7183 | TCC III - Trabalho de Conclusão de Curso                       | ha: 18 | pre: ODT7182
+OPT        | Optativas | ha: 198 | optativa
+
+[Optativas Profissionalizantes]
+FMC7002 | Uso, Abuso e Dependências de Drogas                                                  | ha: 36
+LSB7244 | Língua Brasileira de Sinais - Libras I (PCC 18h-a)                                   | ha: 72
+MIP5213 | Virologia Básica e Clínica                                                           | ha: 36
+ODT5113 | Dentística Clínica                                                                   | ha: 72
+ODT7015 | Gestão e Marketing Aplicado à Odontologia                                            | ha: 36
+ODT7019 | Cariologia                                                                           | ha: 36
+ODT7020 | Endodontia Clínica                                                                   | ha: 72
+ODT7023 | Odontologia do Esporte                                                               | ha: 36
+ODT7024 | Tópicos Especiais em Clínica Integrada                                               | ha: 54
+ODT7025 | Textual Analysis of Dentistry Abstracts in English - Basic Level                     | ha: 36
+ODT7026 | Textual Analysis of Dentistry Texts in English - Intermediate Level                  | ha: 36
+ODT7027 | Textual Analysis of Dentistry Texts in English - Advanced Level                      | ha: 36
+ODT7911 | Programa de Intercâmbio I
+ODT7912 | Programa de Intercâmbio II
+ODT7913 | Programa de Intercâmbio III
+PTL7010 | Práticas em Estomatologia Ambulatorial em Ambiente Hospitalar                        | ha: 90
+PTL7012 | Introdução à Saúde Digital                                                           | ha: 36
+ODT7905 | Atividades Complementares: Eventos                                                   | ha: 18
+ODT7906 | Atividades ComplemeNtares Pesquisa, Extensão, Monitoria e/ou Estágio não Obrigatório | ha: 90
+
+[Equivalências]
+BEG5102 = BEG7001
+LSB7904 = LSB7244
+MOR5106 = MOR7102
+MOR5111 = MOR7101
+MOR5113 = MOR7101
+MOR5116 = MOR7101
+MOR5118 = MOR7101
+MOR5316 = MOR7101
+MOR5317 = MOR7101
+MOR7003 = MOR7101
+ODT5109 = ODT7132
+ODT5111 = ODT7009
+ODT5125 = ODT7142
+ODT5132 = ODT7122
+ODT5133 = ODT7123
+ODT5303 = ODT7013
+ODT5304 = ODT7162
+ODT7107 = ODT7191
+ODT7108 = ODT7192
+PTL5129 = PTL7002
+PTL7005 = PTL7012
+SPB7102 = SPB7111
+SPB7103 = SPB7112
+SPB7104 = SPB7113
+SPB7105 = SPB7114
+SPO7101 = SPO7110
+STM5108 = ODT7131
+STM5110 = ODT7006
+STM5127 = ODT7005
+STM5135 = ODT7002
+STM7000 = ODT7000
+STM7001 = ODT7001
+STM7002 = ODT7002
+STM7005 = ODT7005
+STM7006 = ODT7006
+STM7008 = ODT7008
+STM7009 = ODT7009
+STM7012 = ODT7012
+STM7014 = ODT7014
+STM7015 = ODT7015
+STM7018 = ODT7018
+STM7112 = ODT7112
+STM7121 = ODT7121
+STM7122 = ODT7122
+STM7131 = ODT7131
+STM7132 = ODT7132
+STM7141 = ODT7141
+STM7142 = ODT7142
+STM7151 = ODT7151
+STM7152 = ODT7152
+STM7162 = ODT7162
+STM7171 = ODT7171
+STM7172 = ODT7172
+STM7911 = ODT7911
+STM7912 = ODT7912

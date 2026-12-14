@@ -1,0 +1,169 @@
+# Arquitetura e Urbanismo (curso 207), currículo 20261
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=207
+#   (texto em files/ufsc/fontes/207_20261.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 207
+# curriculo: 20261
+# habilitacao: Arquiteto e Urbanista
+# situacao: automatico
+# ch_obrigatoria_pdf: 4572
+# ch_obrigatoria_grade: 4500
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+
+[Fase 1]
+ARQ2101 | ATELIÊ INTEGRADO DE ARQUITETURA E URBANISMO I                 | ha: 144
+ARQ2102 | PERSPECTIVAS HISTÓRICO-CRÍTICAS DA ARQUITETURA E DO URBANISMO | ha: 72
+ARQ2103 | ESPAÇO E SOCIEDADE (EXT 72h-a)                                | ha: 72
+ARQ2104 | CANTEIRO EXPERIMENTAL 1                                       | ha: 72
+EGR2105 | GEOMETRIA DESCRITIVA APLICADA À ARQUITETURA                   | ha: 72
+EGR2106 | DESENHO LIVRE E ARQUITETÔNICO                                 | ha: 72
+
+[Fase 2]
+ARQ2201 | ATELIÊ INTEGRADO DE ARQUITETURA E URBANISMO II       | ha: 144 | pre: ARQ2101
+ARQ2202 | FUNDAMENTOS DA ARQUITETURA, DO URBANISMO E DA CIDADE | ha: 72
+# conjunto (CAGR): ARQ2205
+ARQ2204 | CANTEIRO EXPERIMENTAL II                             | ha: 72 | pre: ARQ2104
+# conjunto (CAGR): ARQ2204
+ARQ2205 | SISTEMAS ESTRUTURAIS I                               | ha: 72 | pre: ARQ2104
+ECV3203 | TOPOGRAFIA APLICADA À ARQUITETURA E URBANISMO        | ha: 36
+EGR2206 | OFICINA DE DESENHO E MAQUETES                        | ha: 108 | pre: EGR2106
+
+[Fase 3]
+ARQ2301 | ATELIÊ INTEGRADO DE ARQUITETURA E URBANISMO III | ha: 216 | pre: ARQ2201, EGR2105
+ARQ2302 | ARQUITETURA E CIDADE BRASILEIRA I               | ha: 72 | pre: ARQ2102, ARQ2103
+ARQ2304 | SISTEMAS CONSTRUTIVOS I                         | ha: 72 | pre: ARQ2204
+ECV3305 | SISTEMAS ESTRUTURAIS II                         | ha: 72 | pre: ARQ2205
+EGR2306 | REPRESENTAÇÃO GRÁFICA DIGITAL                   | ha: 54 | pre: EGR2206
+
+[Fase 4]
+ARQ2401 | ATELIÊ INTEGRADO DE ARQUITETURA E URBANISMO IV              | ha: 216 | pre: ARQ2301
+ARQ2402 | ARQUITETURA E CIDADE BRASILEIRA II                          | ha: 72 | pre: ARQ2302
+ARQ2403 | GEOPROCESSAMENTO APLICADO AO PLANEJAMENTO URBANO E REGIONAL | ha: 36 | pre: ECV3203
+ARQ2404 | SISTEMAS CONSTRUTIVOS II                                    | ha: 72 | pre: ARQ2304
+ARQ2406 | INTRODUÇÃO AO CONFORTO AMBIENTAL                            | ha: 36
+ECV3405 | SISTEMAS ESTRUTURAIS PARA ARQUITETURA: MADEIRA              | ha: 54 | pre: ECV3305
+
+[Fase 5]
+ARQ2501 | ATELIÊ INTEGRADO DE ARQUITETURA E URBANISMO V    | ha: 216 | pre: ARQ2401
+ARQ2502 | TEORIA URBANA                                    | ha: 72 | pre: ARQ2202, ARQ2402
+ARQ2503 | ARQUITETURA E CIDADE NA AMÉRICA LATINA           | ha: 72 | pre: ARQ2102, ARQ2103
+ARQ2504 | SISTEMAS CONSTRUTIVOS III                        | ha: 72 | pre: ARQ2404
+ARQ2506 | CONFORTO TÉRMICO                                 | ha: 54 | pre: ARQ2406
+ECV3505 | SISTEMAS ESTRUTURAIS PARA ARQUITETURA - CONCRETO | ha: 72 | pre: ECV3305
+
+[Fase 6]
+ARQ2601 | ATELIÊ INTEGRADO DE ARQUITETURA E URBANISMO VI      | ha: 216 | pre: ARQ2501
+ARQ2602 | TEORIA DA ARQUITETURA                               | ha: 72 | pre: ARQ2202, ARQ2402
+ARQ2603 | PROJETO ARQUITETÔNICO DIGITAL                       | ha: 54 | pre: EGR2306
+ARQ2606 | CONFORTO VISUAL                                     | ha: 54 | pre: ARQ2406
+ECV3604 | SISTEMAS PREDIAIS I                                 | ha: 54 | pre: ARQ2304
+ECV3605 | SISTEMAS ESTRUTURAIS PARA ARQUITETURA: AÇO E MISTAS | ha: 54 | pre: ECV3305
+
+[Fase 7]
+ARQ2701 | ATELIÊ DE ARQUITETURA                         | ha: 144 | pre: ARQ2601
+ARQ2702 | ATELIÊ DE URBANISMO                           | ha: 72 | pre: ARQ2601
+ARQ2703 | ARQUITETURA, PATRIMÔNIO E MEMÓRIA             | ha: 72 | pre: ARQ2202, ARQ2402
+ARQ2706 | CONFORTO ACÚSTICO E DESEMPENHO DE EDIFICAÇÕES | ha: 72 | pre: ARQ2406
+ECV3704 | SISTEMAS PREDIAIS II                          | ha: 54 | pre: ARQ2304
+EGR2703 | LINGUAGENS GRÁFICAS                           | ha: 36 | pre: EGR2306
+
+[Fase 8]
+ARQ2801 | ATELIÊ E SOCIEDADE 1 (EXT 144h-a)       | ha: 144 | pre: ARQ2702
+ARQ2802 | ESTÉTICA                                | ha: 72 | pre: ARQ2402
+ARQ2803 | ATIVIDADE ESPECIAL DE CAMPO (EXT 36h-a) | ha: 36 | pre: ARQ2402, ARQ2501
+ARQ2804 | SISTEMAS CONSTRUTIVOS IV                | ha: 72 | pre: ARQ2504
+ARQ2805 | ESTÁGIO CURRICULAR I                    | ha: 180 | pre: ARQ2501
+
+[Fase 9]
+ARQ2901 | ATELIÊ E SOCIEDADE II (EXT 144h-a) | ha: 144 | pre: ARQ2801
+ARQ2905 | ESTÁGIO CURRICULAR II              | ha: 180 | pre: ARQ2805
+ARQ2911 | TRABALHO DE CONCLUSÃO DE CURSO I   | ha: 90 | pre: ARQ2801
+
+[Fase 10]
+ARQ2100 | TRABALHO DE CONCLUSÃO DE CURSO II | ha: 90
+OPT        | Optativas | ha: 162 | optativa
+
+[Optativas Profissionalizantes]
+ARQ2001 | TÓPICOS ESPECIAIS EM PRÁTICAS CONSTRUTIVAS I                                           | ha: 36
+ARQ2002 | TÓPICOS ESPECIAIS EM PRÁTICAS CONSTRUTIVAS II                                          | ha: 54
+ARQ2003 | TÓPICOS ESPECIAIS EM PRÁTICAS CONSTRUTIVAS III                                         | ha: 72
+ARQ2004 | TÓPICOS ESPECIAIS EM ARQUITETURA E URBANISMO I (EXT 36h-a)                             | ha: 36
+ARQ2005 | TÓPICOS ESPECIAIS EM ARQUITETURA E URBANISMO II (EXT 54h-a)                            | ha: 54
+ARQ2006 | TÓPICOS ESPECIAIS EM ARQUITETURA E URBANISMO III (EXT 72h-a)                           | ha: 72
+ARQ2007 | ATELIÊ LIVRE DE ARQUITETURA E URBANISMO I                                              | ha: 36
+ARQ2008 | ATELIÊ LIVRE DE ARQUITETURA E URBANISMO II                                             | ha: 54
+ARQ2009 | ATELIÊ LIVRE DE ARQUITETURA E URBANISMO III                                            | ha: 72
+ARQ2010 | RESTAURAÇÃO ARQUITETÔNICA E INTERVENÇÕES CONTEMPORÂNEAS                                | ha: 72
+ARQ2011 | PSICOLOGIA AMBIENTAL                                                                   | ha: 54
+ARQ2012 | PROJETO REGENERATIVO                                                                   | ha: 72
+ARQ2013 | PROJETO DE INTERIORES                                                                  | ha: 72
+ARQ2014 | PROCESSOS ARTÍSTICOS CONTEMPORÂNEOS NA EXPERIÊNCIA CORPORAL DA ARQUITETURA E DA CIDADE | ha: 72
+ARQ2015 | MAQUETES PARA ARQUITETURA E URBANISMO                                                  | ha: 72
+ARQ2016 | ESBOÇOS PELA CIDADE                                                                    | ha: 72
+ARQ2017 | COMPUTAÇÃO CRIATIVA                                                                    | ha: 54
+ARQ2018 | PLANEJAMENTO AMBIENTAL URBANO I                                                        | ha: 54
+ARQ2019 | PLANEJAMENTO AMBIENTAL URBANO II (EXT 18h-a)                                           | ha: 72
+ARQ2020 | PESQUISA APLICADA AO PLANEJAMENTO URBANO                                               | ha: 54
+ARQ2021 | PAISAGISMO                                                                             | ha: 54
+ARQ2022 | INTRODUÇÃO À PERMACULTURA                                                              | ha: 72
+ARQ2023 | CIDADE E CINEMA                                                                        | ha: 54
+ARQ2024 | VIDROS NA CONSTRUÇÃO CIVIL                                                             | ha: 54
+ARQ2025 | SUSTENTABILIDADE E INOVAÇÃO NA CONSTRUÇÃO CIVIL                                        | ha: 54
+ARQ2026 | PROJETOS INTEGRADOS EM BIM                                                             | ha: 54
+ARQ2027 | EDIFICAÇÕES AUTOSSUFICIENTES EM ENERGIA                                                | ha: 54
+ARQ2028 | TÓPICOS ESPECIAIS EM TEORIA E HISTÓRIA URBANA                                          | ha: 72
+ARQ2029 | TÓPICOS ESPECIAIS EM TEORIA E HISTÓRIA DA ARTE                                         | ha: 72
+ARQ2030 | TÓPICOS ESPECIAIS EM TEORIA E HISTÓRIA DA ARQUITETURA                                  | ha: 72
+ARQ2031 | MODOS DE MORAR                                                                         | ha: 72
+ARQ2032 | METODOLOGIA CIENTÍFICA EM CIÊNCIAS SOCIAIS                                             | ha: 72
+ARQ2033 | HORIZONTES UTÓPICOS E PRÁTICAS EXPERIMENTAIS                                           | ha: 72
+ARQ2034 | HISTÓRIA DA ARTE                                                                       | ha: 72
+ARQ2035 | HISTÓRIA URBANA DE FLORIANÓPOLIS                                                       | ha: 72
+ARQ2036 | ESTÉTICA E POLÍTICA: DAS VANGUARDAS AO CONTEMPORÂNEO                                   | ha: 72
+ARQ2037 | ARQUITETURA CONTEMPORÂNEA NO BRASIL                                                    | ha: 72
+ARQ2038 | ARQUITETURA E CIDADE CONTEMPORÂNEAS                                                    | ha: 72
+ARQ2039 | ARQUITETURA CATARINENSE                                                                | ha: 72
+LSB7244 | Língua Brasileira de Sinais - Libras I (PCC 18h-a)                                     | ha: 72
+ARQ2040 | Atividades Complementares                                                              | ha: 18
+ARQ2000 | Atividades de extensão: Ações de Extensão em Cursos, Projetos e Eventos (EXT 90h-a)    | ha: 90
+
+[Equivalências]
+ARQ5607 = ARQ2702
+ARQ5614 = ARQ2028
+ARQ5618 = ARQ2202
+ARQ5621 = ARQ2102
+ARQ5622 = ARQ2802
+ARQ5623 = ARQ2602
+ARQ5624 = ARQ2302
+ARQ5625 = ARQ2402
+ARQ5626 = ARQ2503
+ARQ5627 = ARQ2703
+ARQ5631 = ARQ2101
+ARQ5633 = ARQ2201
+ARQ5634 = ARQ2301
+ARQ5638 = ARQ2701
+ARQ5640 = ARQ2205
+ARQ5641 = ARQ2104
+ARQ5654 = ARQ2406
+ARQ5655 = ARQ2506
+ARQ5656 = ARQ2606
+ARQ5658 = ARQ2706
+ARQ5661 = ARQ2304
+ARQ5662 = ARQ2404
+ARQ5663 = ARQ2504
+ARQ5664 = ARQ2804
+ARQ5680 = ARQ2911
+ARQ5692 = ARQ2100
+ECV5631 = ECV3203
+ECV5643 = ECV3604
+ECV5644 = ECV3704
+ECV5647 = ECV3305
+ECV5648 = ECV3505
+EGR5605 = EGR2105
+EGR5607 = EGR2306
+EGR5611 = EGR2106
+EGR5612 = EGR2206
+LSB7904 = LSB7244

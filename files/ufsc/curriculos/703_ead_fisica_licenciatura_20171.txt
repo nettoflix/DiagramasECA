@@ -1,0 +1,86 @@
+# Ead Física - Licenciatura (curso 703), currículo 20171
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=703
+#   (texto em files/ufsc/fontes/703_20171.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 703
+# curriculo: 20171
+# habilitacao: Licenciatura em Física
+# situacao: automatico
+# ch_obrigatoria_pdf: 3600
+# ch_obrigatoria_grade: 3182
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - FSC9127 (Atividades Complementares) sem h/a no PDF; ficou de fora
+#   - 8 obrigatória(s) fora das fases (títulos: participação do aluno- ativ. c/seminários, congressos, ativ. extra-curso a critério do colegiado do curso); ficaram na fase 11
+
+[Fase 1]
+FSC9101 | Física Básica A - PCC 10 horas    | ha: 80
+FSC9115 | Fundamentos de Física I           | ha: 30
+MEN9101 | Introdução à Educação a Distância | ha: 60
+MTM9109 | Cálculo I                         | ha: 80
+
+[Fase 2]
+FSC9116 | Fundamentos de Física II       | ha: 30
+FSC9202 | Física Básica B - PCC 10 horas | ha: 50
+MTM9110 | Cálculo II                     | ha: 80
+MTM9210 | Geometria Analítica            | ha: 80
+
+[Fase 3]
+FSC9103 | Física Básica C-I - PCC 10 horas                                      | ha: 80
+FSC9301 | Laboratório de Física I                                               | ha: 60
+MTM9111 | Cálculo III                                                           | ha: 80
+PSI9401 | Psicologia Educacional: Desenvolvimento e Aprendizagem - PCC 10 horas | ha: 80
+
+[Fase 4]
+EED9501 | Organização Escolar - PCC 10 horas | ha: 80
+FSC9104 | Física Básica C-II - PCC 10 horas  | ha: 80
+FSC9402 | Laboratório de Física II           | ha: 60
+MTM9112 | Cálculo IV                         | ha: 80
+
+[Fase 5]
+FSC9105 | Física Básica - D - PCC 10 horas   | ha: 90
+FSC9117 | Introdução à Física Computacional  | ha: 40
+FSC9503 | Laboratório de Física III          | ha: 60
+MEN9603 | Didática Geral - PCC 20 horas/aula | ha: 80
+
+[Fase 6]
+FSC9106 | Física Básica - E - PCC 10 horas | ha: 90
+FSC9108 | Mecânica Geral I                 | ha: 60
+FSC9604 | Laboratório de Física IV         | ha: 60
+QMC9602 | Tópicos de Química               | ha: 80
+
+[Fase 7]
+FSC9109 | Mecânica Geral II                                        | ha: 60
+FSC9111 | Instrumentação para o Ensino de Física I - PCC 60 horas  | ha: 80
+LSB9904 | Língua Brasileira de Sinais I (PCC 18 horas-aula)        | ha: 72
+MEN9703 | Metodologia e Prática do Ensino de Física - PCC 90 horas | ha: 90
+
+[Fase 8]
+FSC9112 | Instrumentação para o Ensino de Física II - PCC 70 horas | ha: 80
+FSC9121 | Estrutura da Matéria I                                   | ha: 80
+MEN9801 | Estágio Supervisionado para Ensino de Física A           | ha: 100
+
+[Fase 9]
+FSC9113 | Instrumentação para o Ensino de Física III - PCC 80 horas | ha: 80
+FSC9122 | Estrutura da Matéria II                                   | ha: 80
+FSC9901 | Laboratório de Física Moderna                             | ha: 80
+MEN9802 | Estágio Supervisionado Para Ensino de Física B            | ha: 100
+
+[Fase 10]
+FSC9903 | Evolução dos Conceitos de Física               | ha: 80
+MEN9803 | Estágio Supervisionado para Ensino de Física C | ha: 200
+
+[Fase 11]
+EED9105 | Educação e Sociedade                                | ha: 70
+EED9304 | Fundamentos Filosóficos da Educação                 | ha: 60
+FSC9001 | Tópicos de Física Nuclear e Partículas              | ha: 40
+FSC9002 | Tópicos de Física da Matéria Condensada             | ha: 40
+FSC9003 | Tópicos de Astrofísica                              | ha: 40
+FSC9118 | Introdução à Termodinâmica e à Mecânica Estatística | ha: 40
+FSC9125 | Seminários I                                        | ha: 20
+FSC9126 | Seminários II                                       | ha: 40
+OPT        | Optativas | ha: 288 | optativa

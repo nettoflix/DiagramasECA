@@ -1,0 +1,90 @@
+# Ead - Licenciatura em Educação Quilombola (curso 717), currículo 20251
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=717
+#   (texto em files/ufsc/fontes/717_20251.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 717
+# curriculo: 20251
+# habilitacao: Licenciatura
+# situacao: automatico
+# ch_obrigatoria_pdf: 4266
+# ch_obrigatoria_grade: 3906
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - 1 obrigatória(s) fora das fases (títulos: O aluno deverá cumprir 162h-a em atividades complementares ao longo do desenvolvimento do curso.); ficaram na fase 9
+
+[Fase 1]
+ANT9001 | Saberes e Fazeres Quilombolas I                                                  | ha: 72
+ANT9002 | Seminário de diagnóstico da comunidade e conhecimentos ancestrais I (EXT 126h-a) | ha: 126
+EED9001 | Educação para as Relações Étnico Raciais                                         | ha: 72
+LLV9050 | Leitura e Produção Textual                                                       | ha: 72
+MEN9001 | Introdução à História da Educação no Brasil                                      | ha: 72
+MEN9002 | Didática: fundamentos da Pedagogia Escolar Quilombola e suas teorias             | ha: 72
+MEN9003 | Etnomatemática                                                                   | ha: 72
+
+[Fase 2]
+ANT9003 | Direitos Quilombolas e Movimentos Sociais                                         | ha: 72
+ANT9005 | Antropologia dos Povos e Comunidades quilombolas                                  | ha: 72
+ANT9006 | Saberes e Fazeres Quilombolas II                                                  | ha: 72
+ANT9007 | Seminário de diagnóstico da comunidade e conhecimentos ancestrais II (EXT 126h-a) | ha: 126 | pre: ANT9002
+GCN9001 | Geografia: Brasil e África dinâmica de uma relação                                | ha: 72
+LLV9051 | Língua portuguesa, afrobrasileira e oralidades                                    | ha: 72
+MEN9004 | Metodologia do Ensino de Ciências e Biologia para Educação Escolar                | ha: 72
+
+[Fase 3]
+ANT9008 | Saberes e Fazeres Quilombolas III                                                  | ha: 72
+ANT9009 | Seminário de diagnóstico da comunidade e conhecimentos ancestrais III (EXT 126h-a) | ha: 126 | pre: ANT9007
+EDC9001 | Metodologia do Ensino de Química para Educação Escolar Quilombola                  | ha: 72
+EED9002 | Gestão Educacional em Territórios Quilombolas                                      | ha: 72
+HST9001 | História afrocentrada: protagonismos negros                                        | ha: 72
+LSB9244 | Língua Brasileira de Sinais - Libras I (PCC 18h-a)                                 | ha: 72
+PSI9001 | Psicologia e Educação Quilombola                                                   | ha: 72
+
+[Fase 4]
+ANT9010 | Saberes e Fazeres Quilombolas I V                                                 | ha: 72
+ANT9011 | Seminário de diagnóstico da comunidade e conhecimentos ancestrais IV (EXT 126h-a) | ha: 126 | pre: ANT9009
+EDC9002 | Metodologia do Ensino de Física para Educação Escolar Quilombola                  | ha: 72
+EED9007 | Organização Escolar                                                               | ha: 72
+LLV9053 | Educação Especial e Inclusiva                                                     | ha: 72
+MEN9005 | Educação de Jovens e Adultos                                                      | ha: 72
+MEN9006 | Planejamento, currículo e Avaliação na Perspectiva Quilombola                     | ha: 72
+
+[Fase 5]
+ANT9012 | Cartografia Social e Territorialidade quilombola         | ha: 72
+ANT9013 | Sociologia das Relações Étnico - Raciais                 | ha: 72
+ANT9014 | Comunidades afro -diaspóricas na América Latina e Caribe | ha: 72
+EDC9003 | Estágio Supervisionado I                                 | ha: 72
+LLV9054 | Introdução à Linguísticas e suas epistemologias          | ha: 72
+MUS9001 | Memória e Patrimônio Cultural                            | ha: 72
+
+[Fase 6]
+ANT9016 | Artes Visuais Afro brasileiras                                                                                           | ha: 72
+ANT9018 | História e Formação dos Quilombos no Brasil e em Santa Catarina Feminismo Negro. Feminismo afrodiaspórico. Agenciamentos | ha: 72 | pre: ANT9005
+ANT9019 | Estudos de gênero, mulheres negras e interseccionalidades                                                                | ha: 72
+EDC9004 | Estágio Supervisionado II - Ciências Humanas e Sociais Aplicadas                                                         | ha: 144 | pre: EDC9003
+FIL9001 | Filosofia e Epistemologias Africanas                                                                                     | ha: 72
+
+[Fase 7]
+ANT9020 | Trabalho de Conclusão de Curso                           | ha: 72
+ANT9022 | Estudos de Família Quilombola e Parentesco               | ha: 72
+ANT9023 | Pensamento social afro-brasileiro: Intérpretes do Brasil | ha: 72
+LLV9055 | Falares e Línguas africanas no Brasil                    | ha: 72
+
+[Fase 8]
+ANT9024 | Trabalho de Conclusão de Curso II                            | ha: 72 | pre: ANT9020
+LLV9056 | Estágio Supervisionado III- Linguagens e suas tecnologias    | ha: 144 | pre: EDC9003, EDC9004
+MEN9007 | Estágio Supervisionado IV- Ciências da Natureza e Matemática | ha: 144 | pre: EDC9003, EDC9004
+
+[Fase 9]
+ANT9025 | Atividades Complementares | ha: 162
+OPT        | Optativas | ha: 360 | optativa
+
+[Optativas Profissionalizantes]
+ANT9004 | Etnia e Território                                                                  | ha: 72
+LLV9052 | Literatura afrobrasileira, africana e afrodiaspórica                                | ha: 72
+ANT9015 | Expressões Artísticas, Corpo, e Movimento                                           | ha: 72
+ANT9017 | Etnodesenvolvimento e Etnossustentabilidade                                         | ha: 72
+ANT9021 | Estudos pós-coloniais e contra-coloniais Estudos de Família Quilombola e Parentesco | ha: 72

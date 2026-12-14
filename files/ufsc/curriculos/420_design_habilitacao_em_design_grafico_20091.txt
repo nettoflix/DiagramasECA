@@ -1,0 +1,246 @@
+# Design - Habilitação em Design Gráfico (curso 420), currículo 20091
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=420
+#   (texto em files/ufsc/fontes/420_20091.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 420
+# curriculo: 20091
+# habilitacao: Bacharelado em Design, habilitação Design Gráfico.
+# situacao: automatico
+# ch_obrigatoria_pdf: 3482
+# ch_obrigatoria_grade: 2894
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+
+[Fase 1]
+EGR5031 | Projeto I                | ha: 72
+EGR5033 | Métodos de Representação | ha: 72
+EGR5034 | Desenho                  | ha: 54
+EGR5035 | História da Arte         | ha: 54
+EGR5041 | Modelagem I              | ha: 54
+EGR5110 | Teoria da Luz e Cor      | ha: 72
+
+[Fase 2]
+EGR5032 | Projeto II                          | ha: 72 | pre: EGR5031
+EGR5036 | Teoria da Forma                     | ha: 54
+EGR5037 | História e Evolução do Design       | ha: 54 | pre: EGR5035
+EGR5042 | Modelagem II                        | ha: 72
+EGR5056 | Composição                          | ha: 54
+EGR5101 | Semiótica                           | ha: 54
+EGR5141 | Criatividade                        | ha: 54
+EGR5410 | Ferramentas para Ambientes Digitais | ha: 54
+
+[Fase 3]
+EGR5003 | Produção Gráfica I | ha: 72
+EGR5038 | Ergonomia          | ha: 54
+EGR5040 | Sustentabilidade   | ha: 54
+EGR5403 | Projeto III - G    | ha: 72 | pre: EGR5032
+EGR5411 | Tipografia         | ha: 54
+
+[Fase 4]
+EGR5004 | Produção Gráfica II Incorporar elementos de gerencia de projetos, custos, etc | ha: 72 | pre: EGR5003
+EGR5043 | Gestão                                                                        | ha: 54
+EGR5044 | Info                                                                          | ha: 54
+EGR5045 | Pesquisa em Design                                                            | ha: 54
+EGR5187 | Marketing                                                                     | ha: 54
+EGR5404 | Projeto IV - G                                                                | ha: 72 | pre: EGR5038, EGR5403
+EGR5412 | Editoração Eletrônica                                                         | ha: 54 | pre: EGR5003
+
+[Fase 5]
+DIR5999 | Ética Profissional e Legislação | ha: 36
+EGR5051 | Fotografia I                    | ha: 54
+EGR5057 | Imagem Digital                  | ha: 54
+EGR5405 | Projeto V - G                   | ha: 72 | pre: EGR5003, EGR5404, EGR5410
+EGR5413 | Hipermídia                      | ha: 72 | pre: EGR5404, EGR5410
+EGR5414 | Web                             | ha: 72 | pre: EGR5404, EGR5410
+FIL5101 | Filosofia I                     | ha: 54
+
+[Fase 6]
+EGR5406 | Projeto VI - G       | ha: 72 | pre: EGR5057, EGR5405
+SPO5113 | Sociologia e Cultura | ha: 36
+
+[Fase 7]
+EGR5047 | Projeto VII (Projeto de conclusão de curso) (TCC) | ha: 36 | pre: EGR5406
+EGR5049 | Estágio Obrigatório                               | ha: 266 | preCH: 2250
+EGR7195 | Empreendedorismo                                  | ha: 54
+
+[Fase 8]
+EGR5048 | Projeto VIII (Projeto de conclusão de curso) (TCC) | ha: 450 | preCH: 2322
+OPT        | Optativas | ha: 462 | optativa
+
+[Optativas Profissionalizantes]
+EGR5024 | Desenho e Criação de Personagens                                                                        | ha: 72
+EGR5025 | Infografia para Internet                                                                                | ha: 72
+EGR5027 | Experimentos em Cerâmica I                                                                              | ha: 72
+EGR5028 | Experimentos em Cerâmica II                                                                             | ha: 72
+EGR5053 | Design e Exposição em Museus                                                                            | ha: 72
+EGR5060 | Desenho em Perspectiva                                                                                  | ha: 54
+EGR5803 | Programa de Intercâmbio III                                                                             | ha: 32
+EGR7104 | Criatividade                                                                                            | ha: 72
+EGR7105 | Desenho de Observação                                                                                   | ha: 72
+EGR7106 | Representação Gráfica                                                                                   | ha: 72
+EGR7107 | História da Arte                                                                                        | ha: 54
+EGR7108 | Desenho Aplicado                                                                                        | ha: 72
+EGR7109 | Teoria da Cor                                                                                           | ha: 54
+EGR7110 | Plástica                                                                                                | ha: 54
+EGR7111 | Oficina de Portfólio                                                                                    | ha: 36
+EGR7112 | Metodologia de Projeto                                                                                  | ha: 54
+EGR7113 | Semiótica                                                                                               | ha: 54
+EGR7114 | Comportamento do Consumidor e Economia                                                                  | ha: 36
+EGR7115 | História e Evolução do Design                                                                           | ha: 54
+EGR7116 | Teoria da Forma                                                                                         | ha: 54
+EGR7117 | Composição                                                                                              | ha: 36
+EGR7118 | Design e Cultura                                                                                        | ha: 36
+EGR7120 | Projeto 1                                                                                               | ha: 72
+EGR7121 | Animação 2D                                                                                             | ha: 72
+EGR7122 | Desenho de Cenário                                                                                      | ha: 72
+EGR7123 | Roteiro e Storyboard                                                                                    | ha: 72
+EGR7124 | Projeto 2                                                                                               | ha: 72
+EGR7125 | Animação 3D                                                                                             | ha: 72
+EGR7126 | Modelagem 3D                                                                                            | ha: 72
+EGR7127 | Pós Produção I                                                                                          | ha: 72
+EGR7128 | Projeto 3 - Stop Motion                                                                                 | ha: 72
+EGR7129 | Stop-motion                                                                                             | ha: 72
+EGR7130 | Design de Som                                                                                           | ha: 72
+EGR7131 | Modelagem para Stop-motion                                                                              | ha: 72
+EGR7132 | Projeto - Branding                                                                                      | ha: 72
+EGR7133 | Branding Emocional                                                                                      | ha: 72
+EGR7134 | Identidade de Marca                                                                                     | ha: 72
+EGR7135 | Estratégias de Aplicações SIM                                                                           | ha: 72
+EGR7136 | Projeto - Editorial                                                                                     | ha: 72
+EGR7137 | Produção Gráfica                                                                                        | ha: 72
+EGR7138 | Planejamento Gráfico-Editorial                                                                          | ha: 72
+EGR7139 | Tipografia Aplicada                                                                                     | ha: 72
+EGR7140 | Projeto - Digital                                                                                       | ha: 72
+EGR7141 | Interfaces Digitais e Hipermídia                                                                        | ha: 72
+EGR7142 | Tecnologia Digital                                                                                      | ha: 72
+EGR7143 | Ergonomia e Usabilidade                                                                                 | ha: 72
+EGR7144 | Projeto 7                                                                                               | ha: 72
+EGR7145 | Laboratório de Materiais e Modelos I                                                                    | ha: 72
+EGR7146 | Experimentos em Design                                                                                  | ha: 72
+EGR7147 | Modelagem Digital                                                                                       | ha: 72
+EGR7148 | Projeto 8                                                                                               | ha: 72
+EGR7149 | Laboratório de Materiais e Modelos II                                                                   | ha: 72
+EGR7150 | Ergonomia do Produto                                                                                    | ha: 72
+EGR7151 | Materiais e Processos                                                                                   | ha: 72
+EGR7152 | Projeto 9 - Produto de Alta Complexidade                                                                | ha: 72
+EGR7153 | Materiais e Processos II                                                                                | ha: 72
+EGR7154 | Prototipagem                                                                                            | ha: 72
+EGR7155 | Desenho Técnico CAD                                                                                     | ha: 72
+EGR7156 | Projeto - Experiencial                                                                                  | ha: 72
+EGR7157 | Design Experiencial                                                                                     | ha: 72
+EGR7158 | Design Emocional                                                                                        | ha: 72
+EGR7159 | Design de Interação                                                                                     | ha: 72
+EGR7160 | Projeto 11 - Produto de Moda                                                                            | ha: 72
+EGR7161 | Produção de Moda                                                                                        | ha: 72
+EGR7162 | Modelagem Digital (moda)                                                                                | ha: 72
+EGR7163 | Acessórios de Moda                                                                                      | ha: 72
+EGR7164 | Projeto 12 - Merchandising                                                                              | ha: 72
+EGR7165 | Desenho de Representação Arquitetônica                                                                  | ha: 72
+EGR7166 | Tecnologia do Espaço Construído                                                                         | ha: 72
+EGR7167 | Visual Merchandising                                                                                    | ha: 72
+EGR7168 | Projeto - Promocional                                                                                   | ha: 72
+EGR7169 | Direção de Criação                                                                                      | ha: 72
+EGR7170 | Produção Publicitária                                                                                   | ha: 72
+EGR7171 | Planejamento de Mídia                                                                                   | ha: 72
+EGR7172 | Projeto - Tendência                                                                                     | ha: 72
+EGR7173 | Tendências                                                                                              | ha: 72
+EGR7174 | Sistema de Moda                                                                                         | ha: 72
+EGR7175 | Oficina de Materialização                                                                               | ha: 72
+EGR7184 | Resistência dos Materiais                                                                               | ha: 36
+EGR7185 | InfoDesign                                                                                              | ha: 36
+EGR7186 | Design e Sustentabilidade                                                                               | ha: 54
+EGR7187 | Ergonomia Física e Cognitiva                                                                            | ha: 36
+EGR7188 | Fotografia Digital                                                                                      | ha: 72
+EGR7189 | Gestão do Design                                                                                        | ha: 36
+EGR7190 | Ilustração Digital                                                                                      | ha: 72
+EGR7191 | Marketing                                                                                               | ha: 54
+EGR7192 | Tratamento de Imagem I                                                                                  | ha: 54
+EGR7193 | Pesquisa em Design                                                                                      | ha: 36
+EGR7194 | Comunicação Publicitária                                                                                | ha: 36
+EGR7196 | PCC 1                                                                                                   | ha: 90
+EGR7197 | PCC 2                                                                                                   | ha: 450
+EGR7198 | Estágio                                                                                                 | ha: 360
+EGR7201 | Acessibilidade e Adaptabilidade                                                                         | ha: 72
+EGR7202 | Análise do Ciclo de Vida                                                                                | ha: 36
+EGR7203 | Desenho de Personagem 2D                                                                                | ha: 72
+EGR7204 | Desenho de Personagem 3D                                                                                | ha: 72
+EGR7205 | Design de Superfície                                                                                    | ha: 54
+EGR7206 | Vídeo                                                                                                   | ha: 72
+EGR7207 | Fotografia Avançada                                                                                     | ha: 72
+EGR7208 | Fotografia de Produto                                                                                   | ha: 72
+EGR7209 | Rendering                                                                                               | ha: 72
+EGR7210 | Sinalização                                                                                             | ha: 72
+EGR7211 | Pós Produção II                                                                                         | ha: 72
+EGR7212 | Animação e Cinema                                                                                       | ha: 72
+EGR7213 | Tecnologia e Legislação da Embalagem                                                                    | ha: 72
+EGR7214 | Tratamento de Imagem II                                                                                 | ha: 72
+EGR7215 | Branding de Moda                                                                                        | ha: 54
+EGR7216 | CAD/CAM                                                                                                 | ha: 72
+EGR7217 | História da indumentária                                                                                | ha: 36
+EGR7218 | Desenho de Moda                                                                                         | ha: 54
+EGR7219 | Operacionalização da Moda                                                                               | ha: 54
+EGR7220 | Produção de Eventos                                                                                     | ha: 36
+EGR7221 | Branding Estratégico                                                                                    | ha: 54
+EGR7222 | Edição de Som e Vídeo                                                                                   | ha: 72
+EGR7223 | Design Têxtil                                                                                           | ha: 72
+EGR7224 | Caricatura e Charge Animada                                                                             | ha: 54
+EGR7225 | Metodologia de Projeto de Interiores - DNA de Projeto                                                   | ha: 72
+EGR5009 | Técnicas Expressivas                                                                                    | ha: 54
+EGR5013 | Design Têxtil                                                                                           | ha: 72
+EGR5015 | Design de Superfície                                                                                    | ha: 54
+EGR5016 | Branding de Moda                                                                                        | ha: 72
+EGR5017 | Gestão Estratégica da Tecnologia da Informação                                                          | ha: 54
+EGR5018 | Efeitos Especiais                                                                                       | ha: 72
+EGR5019 | Computação Gráfica                                                                                      | ha: 72
+EGR5020 | Perspectivas nas Histórias em Quadrinhos                                                                | ha: 54
+EGR5021 | Arte e Paisagem                                                                                         | ha: 54
+EGR5022 | Introdução a Metodologia Projetual                                                                      | ha: 54
+EGR5023 | Princípios da Sinalização                                                                               | ha: 72
+EGR5125 | Representação da Figura Humana                                                                          | ha: 72
+EGR5156 | Animação                                                                                                | ha: 72
+EGR5183 | Vinheta Eletrônica                                                                                      | ha: 72
+EGR5184 | História em Quadrinhos                                                                                  | ha: 72
+EGR5190 | Gestão Estratégica do Conhecimento                                                                      | ha: 72
+EGR5191 | Projeto Editorial                                                                                       | ha: 72
+EGR5192 | O Design na Realidade Virtual                                                                           | ha: 72
+EGR5193 | Fotografia no Design Gráfico                                                                            | ha: 72
+EGR5680 | Atividade Complementar de Pesquisa                                                                      | ha: 60
+EGR5681 | Atividade Complementar de Extensão                                                                      | ha: 72
+EGR5682 | Atividade Complementar de Monitoria                                                                     | ha: 60
+EGR5683 | Atividade Complementar de Estágio                                                                       | ha: 60
+EGR5701 | Tópicos Especiais em Comunicação e Expressão I                                                          | ha: 36
+EGR5702 | Tópicos Especiais em Comunicação e Expressão II Introdução aos diversos campos de aplicação do direito. | ha: 72
+EGR5703 | Tópicos Especiais em Ciências Jurídicas I Os diversos campos de aplicação do direito.                   | ha: 36
+EGR5704 | Tópicos Especiais em Ciências Jurídicas II                                                              | ha: 72
+EGR5705 | Tópicos Especiais em Administração e Economia I                                                         | ha: 36
+EGR5706 | Tópicos Especiais em Administração e Economia II                                                        | ha: 72
+EGR5707 | Tópicos Especiais em Filosofia e Ciências Humanas I                                                     | ha: 36
+EGR5708 | Tópicos Especiais em Filosofia e Ciências Humanas II                                                    | ha: 72
+EGR5709 | Tópicos Especiais em Educação I                                                                         | ha: 36
+EGR5710 | Tópicos Especiais em Educação II                                                                        | ha: 72
+EGR5711 | Tópicos Especiais em Ciência e Tecnologia I Teorias gerais em ciências tecnológicas e engenharias.      | ha: 36
+EGR5712 | Tópicos Especiais em Ciência e Tecnologia II                                                            | ha: 72
+EGR5713 | Tópicos Especiais em Comunicação e Expressão III                                                        | ha: 72
+EGR5714 | Tópicos Especiais em Comunicação e Expressão IV                                                         | ha: 72
+EGR5721 | Tópicos Especiais em Design de Animação I                                                               | ha: 36
+EGR5722 | Tópicos Especiais em Design de Animação II                                                              | ha: 72
+EGR5723 | Tópicos Especiais em Design de Animação III                                                             | ha: 36
+EGR5724 | Tópicos Especiais em Design de Animação IV                                                              | ha: 72
+EGR5741 | Tópicos Especiais em Design de Produto I                                                                | ha: 36
+EGR5742 | Tópicos Especiais em Design de Produto II                                                               | ha: 72
+EGR5743 | Tópicos Especiais em Design de Produto III                                                              | ha: 36
+EGR5744 | Tópicos Especiais em Design de Produto IV                                                               | ha: 72
+EGR5801 | Programa de Intercâmbio I                                                                               | ha: 32
+EGR5802 | Programa de Intercâmbio II Projeto de Iniciação Científica / PIBIC-PIBIT                                | ha: 32
+EGR7600 | Atividade Complementar de Pesquisa                                                                      | ha: 72
+EGR7601 | Atividade Complementar de Monitoria                                                                     | ha: 72
+EGR7602 | Atividade Complementar de Estágio                                                                       | ha: 72
+EGR7603 | Atividade Complementar de Produção Científica e Acadêmica                                               | ha: 72
+EGR7604 | Atividade Complementar - UIPI                                                                           | ha: 72
+
+[Equivalências]
+EGR5052 = EGR5031
+EGR5684 = EGR7603
+EGR5685 = EGR7604

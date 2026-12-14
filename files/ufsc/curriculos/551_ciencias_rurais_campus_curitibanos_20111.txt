@@ -1,0 +1,245 @@
+# Ciências Rurais [campus Curitibanos] (curso 551), currículo 20111
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=551
+#   (texto em files/ufsc/fontes/551_20111.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 551
+# curriculo: 20111
+# habilitacao: Bacharelado em Ciências Rurais
+# situacao: automatico
+# ch_obrigatoria_pdf: 2898
+# ch_obrigatoria_grade: 2754
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - 46 obrigatória(s) fora das fases (títulos: 1ª.Fase; 2ª. Fase; 3ª.Fase; 4ª.Fase; 5ª.Fase; 6ª.Fase); ficaram na fase 1
+#   - CRC7309: pré-requisito CRC7209 está na mesma fase ou depois; ficou de fora
+#   - CRC7311: pré-requisito CRC7209 está na mesma fase ou depois; ficou de fora
+#   - CRC7312: pré-requisito CRC7113 está na mesma fase ou depois; ficou de fora
+#   - CRC7316: pré-requisito CRC7209 está na mesma fase ou depois; ficou de fora
+#   - CRC7316: pré-requisito CRC7213 está na mesma fase ou depois; ficou de fora
+#   - CRC7317: pré-requisito CRC7211 está na mesma fase ou depois; ficou de fora
+#   - CRC7417: pré-requisito CRC7214 está na mesma fase ou depois; ficou de fora
+#   - CRC7315: pré-requisito CRC7216 está na mesma fase ou depois; ficou de fora
+#   - CRC7315: pré-requisito CRC7417 está na mesma fase ou depois; ficou de fora
+#   - CRC7409: pré-requisito CRC7215 está na mesma fase ou depois; ficou de fora
+#   - CRC7412: pré-requisito CRC7114 está na mesma fase ou depois; ficou de fora
+#   - CRC7412: pré-requisito CRC7214 está na mesma fase ou depois; ficou de fora
+#   - CRC7413: pré-requisito CRC7316 está na mesma fase ou depois; ficou de fora
+#   - CRC7414: pré-requisito CRC7209 está na mesma fase ou depois; ficou de fora
+#   - CRC7414: pré-requisito CRC7212 está na mesma fase ou depois; ficou de fora
+#   - CRC7414: pré-requisito CRC7213 está na mesma fase ou depois; ficou de fora
+#   - CRC7415: pré-requisito CRC7114 está na mesma fase ou depois; ficou de fora
+#   - CRC7415: pré-requisito CRC7116 está na mesma fase ou depois; ficou de fora
+#   - CRC7416: pré-requisito CRC7314 está na mesma fase ou depois; ficou de fora
+#   - CRC7509: pré-requisito CRC7111 está na mesma fase ou depois; ficou de fora
+#   - CRC7511: pré-requisito CRC7414 está na mesma fase ou depois; ficou de fora
+#   - CRC7512: pré-requisito CRC7414 está na mesma fase ou depois; ficou de fora
+#   - CRC7513: pré-requisito CRC7312 está na mesma fase ou depois; ficou de fora
+#   - CRC7514: pré-requisito CRC7214 está na mesma fase ou depois; ficou de fora
+#   - CRC7515: pré-requisito CRC7414 está na mesma fase ou depois; ficou de fora
+#   - CRC7516: pré-requisito CRC7411 está na mesma fase ou depois; ficou de fora
+#   - CRC7516: pré-requisito CRC7417 está na mesma fase ou depois; ficou de fora
+#   - CRC7517: pré-requisito CRC7114 está na mesma fase ou depois; ficou de fora
+#   - CRC7517: pré-requisito CRC7411 está na mesma fase ou depois; ficou de fora
+#   - CRC7611: pré-requisito CRC7311 está na mesma fase ou depois; ficou de fora
+#   - CRC7612: pré-requisito CRC7513 está na mesma fase ou depois; ficou de fora
+#   - CRC7614: pré-requisito CRC7512 está na mesma fase ou depois; ficou de fora
+#   - CRC7615: pré-requisito CRC7411 está na mesma fase ou depois; ficou de fora
+#   - CRC7616: pré-requisito CRC7514 está na mesma fase ou depois; ficou de fora
+#   - CRC7617: pré-requisito ilegível: (CRC7110 eh CRC7111 eh CRC7113 eh CRC7114 eh CRC7115 eh CRC7116 eh CRC7200 eh CRC7209 eh CRC7211 eh CRC7212 eh CRC7213 eh CRC7214 eh CRC7215 eh CRC7216 eh CRC7309 eh CRC7311 eh CRC7312 eh CRC7313 eh CRC7314 eh CRC7315 eh
+
+[Fase 1]
+CRC7110 | Introdução as Ciências Rurais             | ha: 36
+CRC7111 | Ecologia geral                            | ha: 72
+CRC7113 | Cálculo Diferencial e Integral            | ha: 90
+CRC7114 | Química Orgânica                          | ha: 72
+CRC7115 | Produção textual                          | ha: 36
+CRC7116 | Zoologia Geral                            | ha: 72
+CRC7200 | Ética e Filosofia da Ciência              | ha: 36
+CRC7209 | Biologia Celular                          | ha: 72
+CRC7211 | Física                                    | ha: 72
+CRC7212 | Botânica e Sistemática                    | ha: 72
+CRC7213 | Bioquímica                                | ha: 72
+CRC7214 | Química Analítica                         | ha: 72
+CRC7215 | Sociologia Rural                          | ha: 36
+CRC7216 | Geologia e Mineralogia                    | ha: 36
+# pre (CAGR): CRC7209
+CRC7309 | Embriologia e Histologia                  | ha: 54
+# pre (CAGR): CRC7209
+CRC7311 | Genética                                  | ha: 72
+# pre (CAGR): CRC7113
+CRC7312 | Desenho Técnico                           | ha: 54
+CRC7313 | Hidrologia                                | ha: 36
+CRC7314 | Estatística Básica                        | ha: 72
+# pre (CAGR): CRC7209 e CRC7213
+CRC7316 | Morfofisiologia animal                    | ha: 72
+# pre (CAGR): CRC7211
+CRC7317 | Climatologia e Meteorologia               | ha: 36
+# pre (CAGR): CRC7214
+CRC7417 | Propriedades físicas e químicas dos solos | ha: 54
+# pre (CAGR): CRC7216 e CRC7417
+CRC7315 | Morfologia e Classificação dos Solos      | ha: 54
+# pre (CAGR): CRC7215
+CRC7409 | Desenvolvimento Rural                     | ha: 54
+CRC7411 | Microbiologia Geral                       | ha: 72
+# pre (CAGR): CRC7114 e CRC7214
+CRC7412 | Legislação e Gestão Ambiental             | ha: 36
+# pre (CAGR): CRC7316
+CRC7413 | Zootecnia                                 | ha: 54
+# pre (CAGR): CRC7209 e CRC7212 e CRC7213
+CRC7414 | Morfofisiologia vegetal                   | ha: 72
+# pre (CAGR): CRC7114 e CRC7116
+CRC7415 | Entomologia                               | ha: 72
+# pre (CAGR): CRC7314
+CRC7416 | Estatística experimental                  | ha: 54
+# pre (CAGR): CRC7111
+CRC7509 | Agroecologia                              | ha: 54
+# pre (CAGR): CRC7414
+CRC7511 | Silvicultura                              | ha: 54
+# pre (CAGR): CRC7414
+CRC7512 | Conservação e Uso da Biodivesidade        | ha: 54
+# pre (CAGR): CRC7312
+CRC7513 | Topografia e georreferenciamento          | ha: 72
+# pre (CAGR): CRC7214
+CRC7514 | Poluição ambiental                        | ha: 54
+# pre (CAGR): CRC7414
+CRC7515 | Reprodução vegetal                        | ha: 54
+# pre (CAGR): CRC7411 e CRC7417
+CRC7516 | Biologia e fertilidade dos solos          | ha: 54
+# pre (CAGR): CRC7114 e CRC7411
+CRC7517 | Fitopatologia                             | ha: 72
+CRC7609 | Aquicultura                               | ha: 54
+# pre (CAGR): CRC7311
+CRC7611 | Biotecnologia                             | ha: 54
+# pre (CAGR): CRC7513
+CRC7612 | Construções rurais                        | ha: 54
+CRC7613 | Economia e administração rural            | ha: 72
+# pre (CAGR): CRC7512
+CRC7614 | Restauração Ambiental                     | ha: 36
+# pre (CAGR): CRC7411
+CRC7615 | Tecnologia Agroalimentar                  | ha: 54
+# pre (CAGR): CRC7514
+CRC7616 | Saneamento ambiental                      | ha: 54
+# pre (CAGR): (CRC7110 eh CRC7111 eh CRC7113 eh CRC7114 eh CRC7115 eh CRC7116 eh CRC7200 eh CRC7209 eh CRC7211 eh CRC7212 eh CRC7213 eh CRC7214 eh CRC7215 eh CRC7216 eh CRC7309 eh CRC7311 eh CRC7312 eh CRC7313 eh CRC7314 eh CRC7315 eh
+CRC7617 | Projetos em ciências rurais               | ha: 144
+
+[Optativas Profissionalizantes]
+CRC7010 | Programa de Intercâmbio I
+CRC7011 | Programa de Intercâmbio II
+CRC7012 | Programa de Intercâmbio III
+AGC7001 | Sistema Integrado de Produção Agropecuária                                        | ha: 54
+AGC7004 | Patologia de Sementes (Ementa Variável válida para 2017-2).                       | ha: 36
+AGC7005 | Tópicos Especiais em Agronomia I                                                  | ha: 36
+AGC7006 | Tópicos Especiais em Agronomia II                                                 | ha: 36
+AGC7007 | Agricultura de Precisão                                                           | ha: 36
+AGC7008 | Informática Aplicada às Ciências Agrárias                                         | ha: 36
+AGC7009 | Introdução a Etnobotânica                                                         | ha: 36
+AGC7117 | Hidráulica                                                                        | ha: 54
+CBV7108 | Biogeografia                                                                      | ha: 54
+CBV7114 | Biologia Molecular                                                                | ha: 72
+CBV7207 | Ergonomia e Segurança no Trabalho                                                 | ha: 36
+CBV7319 | Sistemas Agroflorestais                                                           | ha: 36
+CBV7326 | Tópicos Especiais em Engenharia Florestal I (Ementa Variável válida para 2017-2). | ha: 36
+CBV7327 | Tópicos Especiais em Engenharia Florestal II                                      | ha: 36
+CBV7328 | Unidade de Conservação                                                            | ha: 54
+CBV7331 | Manejo de Fauna Silvestre                                                         | ha: 54
+CBV7802 | Etologia e Bem Estar Animal                                                       | ha: 36
+CRC7000 | Agricultura Familiar                                                              | ha: 54
+CRC7001 | Ecologia Florestal                                                                | ha: 54
+CRC7002 | Manejo Reprodutivo em Ovinos e Bovinos                                            | ha: 36
+CRC7003 | Tópicos Especiais em Ciências Rurais I                                            | ha: 36
+CRC7004 | Tópicos Especiais em Ciências Rurais II                                           | ha: 36
+CRC7005 | Práticas Laboratoriais de Bioquímica                                              | ha: 18
+CRC7006 | Introdução à Eletricidade e à Física Nuclear                                      | ha: 36
+CRC7007 | Cultivo in vitro de plantas                                                       | ha: 36
+CRC7008 | Gestão de Impactos Ambientais                                                     | ha: 54
+CRC7009 | Biologia do Parasitismo                                                           | ha: 54
+CRC7107 | Disciplina Relacional                                                             | ha: 17
+CRC7203 | Qualidade da Água**                                                               | ha: 51
+CRC7206 | Disciplina Relacional                                                             | ha: 17
+CRC7210 | Atividade complementar                                                            | ha: 18
+CRC7221 | Ecologia de populações                                                            | ha: 51
+CRC7306 | Disciplina Relacional                                                             | ha: 17
+CRC7310 | Atividade Complementar                                                            | ha: 18
+CRC7321 | Projetos de Educação Ambiental                                                    | ha: 34
+CRC7322 | Tecnologia da Madeira                                                             | ha: 34
+CRC7323 | Gestão dos Recursos Hídricos na Bacia Hidrográfica                                | ha: 34
+CRC7400 | Formação Empreendedorial                                                          | ha: 51
+CRC7406 | Disciplina Relacional                                                             | ha: 17
+CRC7410 | Atividade Complementar                                                            | ha: 18
+CRC7510 | Atividade Complementar                                                            | ha: 18
+LLE9211 | Língua Espanhola I                                                                | ha: 36
+LLE9212 | Língua Espanhola II (PCC 12 horas-aula)                                           | ha: 36
+LSB7904 | Língua Brasileira de Sinais I (PCC 18horas- aula)                                 | ha: 72
+
+[Equivalências]
+AGC7100 = CRC7110
+AGC7101 = CRC7209
+AGC7102 = CRC7311
+AGC7103 = CRC7317
+AGC7104 = CRC7414
+AGC7105 = CRC7417
+AGC7106 = CRC7411
+AGC7107 = CRC7313
+AGC7109 = CRC7516
+AGC7110 = CRC7517
+AGC7112 = CRC7611
+AGC7128 = CRC7509
+AGC7209 = CRC7516
+AGC7210 = CRC7517
+AGC7306 = CRC7411
+CBV7102 = CRC7116
+CBV7104 = CRC7213
+CBV7105 = CRC7212
+CBV7106 = CRC7415
+CBV7107 = CRC7415
+CBV7118 = CRC7316
+CBV7201 = CRC7312
+CBV7203 = CRC7513
+CBV7204 = CRC7612
+CBV7301 = CRC7110
+CBV7309 = CRC7511
+CBV7310 = CRC7511
+CBV7315 = CRC7614
+CNS7113 = CRC7113
+CNS7114 = CRC7114
+CNS7115 = CRC7115
+CNS7200 = CRC7200
+CNS7211 = CRC7211
+CNS7214 = CRC7214
+CNS7215 = CRC7215
+CNS7216 = CRC7216
+CNS7314 = CRC7314
+CNS7315 = CRC7315
+CNS7409 = CRC7409
+CNS7412 = CRC7412
+CNS7416 = CRC7416
+CNS7514 = CRC7514
+CNS7613 = CRC7613
+CNS7615 = CRC7616
+CRC7100 = CRC7110
+CRC7101 = CRC7111
+CRC7102 = CRC7312
+CRC7103 = CRC7113
+CRC7104 = CRC7114
+CRC7105 = CRC7115
+CRC7106 = CRC7116
+CRC7201 = CRC7211
+CRC7202 = CRC7316
+CRC7204 = CRC7214
+CRC7205 = CRC7215
+CRC7220 = CRC7509
+CRC7300 = CRC7209
+CRC7301 = CRC7213
+CRC7302 = CRC7613
+CRC7304 = CRC7314
+CRC7320 = CRC7309
+CRC7401 = CRC7411
+CRC7403 = CRC7413
+CRC7405 = CRC7615
+CRC7501 = CRC7511
+CRC7503 = CRC7513
+CRC7603 = CRC7311

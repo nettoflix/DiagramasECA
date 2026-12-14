@@ -1,0 +1,20 @@
+# Filosofia (Noturno) (curso 329), currículo 20191
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=329
+#   (texto em files/ufsc/fontes/329_20191.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 329
+# curriculo: 20191
+# habilitacao: Bacharelado em Filosofia
+# situacao: automatico
+# ch_obrigatoria_pdf: 2886
+# ch_obrigatoria_grade: 360
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+
+[Fase 1]
+FIL6000 | História da Filosofia I (PCC 18h-a) Questões clássicas da Teoria do Conhecimento | ha: 90
+FIL6004 | Teoria do Conhecimento (PCC 18h-a)                                               | ha: 90
+FIL6006 | Ética I (PCC 18h-a)                                                              | ha: 90
+FIL6017 | Iniciação à Pesquisa em Filosofia (PCC 36h-a)                                    | ha: 90

@@ -1,0 +1,192 @@
+# Engenharia Sanitária e Ambiental (curso 211), currículo 20151
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=211
+#   (texto em files/ufsc/fontes/211_20151.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 211
+# curriculo: 20151
+# habilitacao: Engenharia Sanitária e Ambiental
+# situacao: automatico
+# ch_obrigatoria_pdf: 4518
+# ch_obrigatoria_grade: 4356
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - ENS7021: pré-requisito MTM5163 não está na grade desta habilitação; ficou de fora
+
+[Fase 1]
+ECZ5113 | Fundamentos de Ecologia                       | ha: 54
+EGR5213 | Representação Gráfica Espacial                | ha: 54
+ENS7001 | Introdução à Engenharia Sanitária e Ambiental | ha: 54
+FSC5101 | Física I                                      | ha: 72
+MTM3110 | Cálculo 1                                     | ha: 72
+QMC5125 | Química Geral Experimental A                  | ha: 36
+QMC5138 | Química Geral                                 | ha: 36
+
+[Fase 2]
+EGR5624 | Desenho Técnico para Engenharia Sanitária | ha: 72 | pre: EGR5213
+ENS7100 | Pesquisa Bibliográfica                    | ha: 36 | pre: ENS7001
+EQA5117 | Química Tecnológica                       | ha: 54 | pre: QMC5138
+FSC5002 | Física II                                 | ha: 72 | pre: FSC5101, MTM3110
+INE5201 | Introdução à Ciência da Computação        | ha: 54
+MTM3120 | Cálculo 2                                 | ha: 72 | pre: MTM3110
+MTM3121 | Álgebra Linear                            | ha: 72
+QMC5206 | Química Orgânica Básica                   | ha: 54 | pre: QMC5125, QMC5138
+
+[Fase 3]
+BQA5125 | Bioquímica para Engenharia Sanitária e Ambiental | ha: 54 | pre: QMC5206
+ECV7131 | Topografia                                       | ha: 72 | pre: EGR5624
+FSC5113 | Física III                                       | ha: 72 | pre: FSC5002
+FSC5122 | Física Experimental I                            | ha: 54 | pre: FSC5101
+INE5108 | Estatística e Probabilidade para Ciências Exatas | ha: 54 | pre: MTM3120
+INE5202 | Cálculo Numérico em Computadores                 | ha: 72 | pre: INE5201, MTM3120, MTM3121
+MTM3103 | Cálculo 3                                        | ha: 72 | pre: MTM3120
+MTM3131 | Equações Diferenciais Ordinárias                 | ha: 72 | pre: MTM3120, MTM3121
+
+[Fase 4]
+ECV7330 | Materiais de Construção  | ha: 72 | pre: EQA5117
+EEL5113 | Eletrotécnica Geral      | ha: 36 | pre: FSC5113
+EMC5425 | Fenômenos de Transportes | ha: 72 | pre: FSC5002
+ENS7006 | Qualidade de Água I      | ha: 54 | pre: ENS7100, EQA5117
+FSC5103 | Estática para Engenharia | ha: 72 | pre: FSC5002, MTM3120
+FSC5123 | Física Experimental II   | ha: 54 | pre: FSC5113, FSC5122
+MIP5131 | Microbiologia Ambiental  | ha: 54 | pre: BQA5125
+
+[Fase 5]
+DGL5319 | Geologia para Engenharia Sanitária e Ambiental | ha: 72 | pre: ECV7131, ENS7001
+DIR7555 | Direito Ambiental                              | ha: 36 | preCH: 1800
+ECV7331 | Construção Civil                               | ha: 90 | pre: ECV7330
+EMC5125 | Mecanica dos Solidos I                         | ha: 72 | pre: FSC5103, MTM3103
+ENS7008 | Hidráulica                                     | ha: 72 | pre: EMC5425
+ENS7009 | Qualidade de Águas II                          | ha: 54 | pre: ENS7006, MIP5131
+
+[Fase 6]
+ECV5104 | Mecânica dos Solos I                           | ha: 72 | pre: DGL5319
+ENS5173 | Controle da Poluição Atmosférica I             | ha: 72 | pre: EMC5425, FSC5123
+ENS7013 | Hidrologia                                     | ha: 72 | pre: ENS7008, INE5108
+ENS7014 | Hidráulica II                                  | ha: 72 | pre: ENS7008
+ENS7015 | Modelagem da Qualidade das Águas               | ha: 54 | pre: ENS7009, INE5202, MTM3103
+ENS7017 | Tratamento Físico-Químico de Águas e Efluentes | ha: 54 | pre: ENS7008, ENS7009
+# pre (CAGR): MTM5163
+ENS7021 | Economia Ambiental                             | ha: 72
+
+[Fase 7]
+ARQ5115 | Arquitetura I                                              | ha: 72 | pre: EGR5624
+ECV5114 | Mecânica dos Solos II                                      | ha: 72 | pre: ECV5104
+ECV5231 | Estática das Construções                                   | ha: 90 | pre: EMC5125
+ENS5159 | Sistema de Abastecimento de Água                           | ha: 72 | pre: ECV7331, EGR5624, ENS7014
+ENS5177 | Sistemas de Drenagem Urbana                                | ha: 72 | pre: ENS7013, ENS7014
+ENS7022 | Projeto de Sistemas de Tratamento de Água de Abastecimento | ha: 54 | pre: EGR5624, ENS7014, ENS7017
+ENS7024 | Tratamento de Águas Residuárias                            | ha: 54 | pre: ENS7015, ENS7017
+
+[Fase 8]
+ECV5228 | Estruturas de Concreto                                 | ha: 90 | pre: ECV5231
+ENS5142 | Toxicologia Ambiental                                  | ha: 54 | pre: ENS7009
+ENS5165 | Planejamento dos Recursos Hídricos                     | ha: 54 | pre: ENS5177
+ENS7029 | Gerenciamento e Tratamento de Resíduos Sólidos Urbanos | ha: 72 | pre: ECV5114, ENS5177
+ENS7030 | Projetos de Sistemas de Tratamento de Água Residuais   | ha: 54 | pre: ENS7022, ENS7024
+ENS7031 | Sistemas de Esgoto Sanitário                           | ha: 54 | pre: ENS5159
+
+[Fase 9]
+ENS5107 | Instalações Hidraulico-Prediais              | ha: 72 | pre: ARQ5115, ECV5228, ENS7014
+ENS7033 | Tratamento de Efluentes Líquidos Industriais | ha: 54 | pre: ENS7030
+ENS7042 | Saúde Ambiental                              | ha: 72 | pre: ENS7024, ENS7029
+ENS7043 | Gestão Ambiental                             | ha: 54 | pre: DIR7555, ENS7021
+ENS7044 | Obras Hidráulicas                            | ha: 54 | pre: ECV5114, ECV5228, ENS5165, ENS7014
+ENS7045 | Introdução Estágio Supervisionado e TCC      | ha: 18 | pre: ENS5165, ENS7029, ENS7030
+ENS7046 | Avaliação de Impacto Ambiental               | ha: 72 | pre: DIR7555, ENS5165, ENS7029
+
+[Fase 10]
+ENS5502 | Estágio Supervisionado em Engenharia Sanitária e Ambiental         | ha: 360 | preCH: 3888
+ENS7053 | Trabalho de Conclusão de Curso de Engenharia Sanitária e Ambiental | ha: 72 | preCH: 3888
+OPT        | Optativas | ha: 162 | optativa
+
+[Optativas Profissionalizantes]
+ANT7003 | Relações Inter-étnicas                                       | ha: 72
+ANT7068 | Identidades e Diversidade                                    | ha: 72
+ANT7701 | Estudos Afro-Brasileiros - PCC 18 horas/aula                 | ha: 72
+ENS5150 | Fundamentos de Educação Ambiental                            | ha: 36
+ENS7002 | Introdução à Pesquisa em Engenharia Sanitária en Ambiental I | ha: 36
+ENS7003 | Introdução à Extensão em Engenharia Sanitária e Ambiental I  | ha: 36
+EGC5029 | Gestão da Sustentabilidade                                   | ha: 36
+EGR5634 | CAD para Engenharia Sanitária e Ambiental                    | ha: 54
+LSB7904 | Língua Brasileira de Sinais I (PCC 18horas- aula)            | ha: 72
+ENS7007 | Saneamento Ambiental no Meio Rural                           | ha: 54
+MIP5316 | Parasitologia VII                                            | ha: 36
+ECV5361 | Geoprocessamento                                             | ha: 54
+ENS5180 | Poluição Sonora                                              | ha: 54
+ENS5503 | Programa de Intercâmbio I
+ENS7011 | Climatologia e Meteorologia                                  | ha: 54
+ENS7012 | Energia e Desenvolvimento Sustentável                        | ha: 36
+MIP5121 | Ecologia Microbiana                                          | ha: 54
+ENS7018 | Introdução à Pesquisa em Engenharia Sanitária e Ambiental II | ha: 36
+ENS7019 | Introdução à Extensão em Engenharia Sanitária e Ambiental    | ha: 36
+ENS7020 | Hidráulica Marítima                                          | ha: 72
+ENS7028 | Hidrogeologia                                                | ha: 72
+ENS5174 | Controle da Poluição Atmosférica II                          | ha: 36
+ENS5176 | Fundamentos de Engenharia de Segurança                       | ha: 54
+ENS7037 | Métodos Computacionais em Hidráulica e Hidrologia            | ha: 54
+GCN7043 | Interação Oceano Atmosfera                                   | ha: 72
+GCN7046 | Hidrodinâmica Costeira Estuarina                             | ha: 72
+ARQ5535 | Introdução ao Planejamento Urbano e Regional                 | ha: 72
+ECV5224 | Estruturas de Madeira                                        | ha: 36
+ENS5137 | Tratamento Anaeróbico de Despejos                            | ha: 54
+ENS5154 | Operação e Manutenção de Abastecimento de Água               | ha: 36
+ENS5182 | Produção mais Limpa (P+L)                                    | ha: 36
+ENS7035 | Gerenciamento da Drenagem Urbana                             | ha: 72
+ENS7040 | Interação Oceano Atmosfera                                   | ha: 72
+EPS5240 | Gerenciamento de Projetos                                    | ha: 54
+ECV5223 | Estruturas de Aço                                            | ha: 36
+ENS5504 | Programa de Intercâmbio II
+ENS7050 | Modelação Matemáticaem em Hidrologia                         | ha: 54
+ENS7052 | Gerenciamento e Tratamento de Resíduos Sólidos Industriais   | ha: 36
+ENS7072 | Emissários Submarinos                                        | ha: 36
+ENS7051 | Tratamento de Efluentes Líquidos Industriais II              | ha: 36
+
+[Equivalências]
+DIR5555 = DIR7555
+ECV5131 = ECV7131
+ECV5215 = EMC5125
+ECV5330 = ECV7330
+ECV5331 = ECV7331
+ECV5648 = ECV5228
+ECZ5101 = ECZ5113
+EGR5212 = EGR5213
+ENS5101 = ENS7008
+ENS5102 = ENS7013
+ENS5103 = ENS7014
+ENS5105 = ENS7013
+ENS5118 = ENS7015
+ENS5121 = ENS7042
+ENS5123 = ENS7029
+ENS5125 = ENS7043
+ENS5133 = ENS5173
+ENS5138 = ENS7001
+ENS5144 = ENS7046
+ENS5149 = ENS7021
+ENS5151 = ENS7006
+ENS5153 = ENS7009
+ENS5157 = ENS7033
+ENS5162 = ENS7031
+ENS5164 = ENS5177
+ENS5168 = ENS7044
+ENS5171 = ENS7053
+ENS5319 = DGL5319
+EQA5114 = EQA5117
+EQA5116 = EQA5117
+FSC5050 = FSC5103
+FSC5112 = FSC5002
+FSC5125 = FSC5123
+FSC5133 = FSC5113
+FSC5193 = FSC5113
+GCN5319 = DGL5319
+INE5232 = INE5202
+MIP5109 = MIP5131
+MIP5127 = MIP5131
+MTM3101 = MTM3110
+MTM3112 = MTM3121
+MTM5161 = MTM3110
+MTM5162 = MTM3120
+MTM5245 = MTM3121

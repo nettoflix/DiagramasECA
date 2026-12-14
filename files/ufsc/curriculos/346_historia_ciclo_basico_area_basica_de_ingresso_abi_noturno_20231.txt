@@ -1,0 +1,48 @@
+# História - Ciclo Básico - Área Básica de Ingresso (Abi) - Noturno (curso 346), currículo 20231
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=346
+#   (texto em files/ufsc/fontes/346_20231.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 346
+# curriculo: 20231
+# habilitacao: Ciclo Básico - Área Básica de Ingresso
+# situacao: automatico
+# ch_obrigatoria_pdf: 1708
+# ch_obrigatoria_grade: 1512
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+
+[Fase 1]
+HST7101 | Introdução aos Estudos Históricos             | ha: 72
+HST7102 | História do Oriente Antigo (PCC 12h-a)        | ha: 72
+HST7103 | História da Antiguidade Ocidental (PCC 12h-a) | ha: 72
+HST7104 | História da Arte (PCC 12h-a)                  | ha: 72
+HST8425 | Arqueologia e Povoamento Global (PCC 12h-a)   | ha: 72
+
+[Fase 2]
+EED5331 | Teorias da Educação                          | ha: 72
+HST7201 | História Medieval ( PCC 12h-a)               | ha: 72
+HST7303 | História da América Portuguesa ( PCC 12h- a) | ha: 72
+HST7304 | História Indígena (PCC 12h-a)                | ha: 72
+
+[Fase 3]
+HST7202 | História da África ( PCC 12h-a)           | ha: 72
+HST7301 | História Moderna ( PCC 12h-a)             | ha: 72
+HST7302 | História da América Colonial ( PCC 12h-a) | ha: 72
+MEN5602 | Didática B (PCC 12h-a)                    | ha: 72
+
+[Fase 4]
+HST7401 | Teoria da História I                         | ha: 72
+HST7402 | História Contemporânea I (PCC 12h-a)         | ha: 72
+HST7403 | História da América Independente (PCC 12h-a) | ha: 72
+HST7404 | História do Brasil Monárquico (PCC 12h-a)    | ha: 72
+
+[Fase 5]
+HST7501 | Teoria da História II                         | ha: 72 | pre: HST7401
+HST7502 | História do Brasil Republicano I (PCC 12h- a) | ha: 72
+HST7601 | História Contemporânea II (PCC 12h-a)         | ha: 72
+HST7603 | História de Santa Catarina (PCC 12h-a)        | ha: 72
+
+[Equivalências]
+HST1121 = HST8425

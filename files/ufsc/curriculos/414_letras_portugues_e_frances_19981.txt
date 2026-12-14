@@ -1,0 +1,87 @@
+# Letras - Português e Francês (curso 414), currículo 19981
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=414
+#   (texto em files/ufsc/fontes/414_19981.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 414
+# curriculo: 19981
+# habilitacao: Licenciatura em Letras, habilitação em Língua Portuguesa e Literaturas de Língua Portuguesa e em Língua
+# situacao: automatico
+# ch_obrigatoria_pdf: 3276
+# ch_obrigatoria_grade: 1020
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+
+[Fase 1]
+LLE5261 | Língua Francesa I                                                                   | ha: 90
+LLE5271 | Leitura em Francês I                                                                | ha: 60
+LLV5101 | Introdução aos Estudos Gramaticais História de Roma. Panorama da literatura latina. | ha: 60
+LLV5801 | Língua e Cultura Latina I                                                           | ha: 30
+LLV5931 | Teoria da Literatura I                                                              | ha: 60
+
+[Fase 2]
+LLE5262 | Lingua Francesa II                            | ha: 90 | pre: LLE5261, LLE5271
+LLE5272 | Leitura em Francês II                         | ha: 60 | pre: LLE5261, LLE5271
+LLV5102 | Semântica                                     | ha: 60 | pre: LLV5101
+LLV5240 | Introdução ao Estudo da Literatura Brasileira | ha: 60
+LLV5802 | Língua e Cultura Latina II                    | ha: 30 | pre: LLV5801
+
+[Fase 3]
+LLE5249 | Cultura Francesa                              | ha: 60 | pre: LLE5262
+LLE5263 | Lingua Francesa III                           | ha: 90 | pre: LLE5262, LLE5272
+LLV5260 | Introdução ao Estudo da Literatura Portuguesa | ha: 60
+
+[Fase 4]
+LLE5264 | Lingua Francesa IV                                                                    | ha: 90 | pre: LLE5263
+LLE5280 | Panorama da Literatura Francesa Estudo da literatura francesa do Século XVII e XVIII. | ha: 60 | pre: LLE5262, LLE5272
+LLE5281 | Literatura Francesa I                                                                 | ha: 60 | pre: LLE5263, LLV5931
+OPT        | Optativas | ha: 306 | optativa
+
+[Optativas Profissionalizantes]
+CIN5109 | Metodologia Científica                                                               | ha: 36
+FIL5102 | Filosofia                                                                            | ha: 54
+LLE5219 | Teoria da Tradução Iniciação à prática de tradução de francês e português.           | ha: 30
+LLE5221 | Tradução do Francês I Prática de tradução do francês e português.                    | ha: 60
+LLE5222 | Tradução do Francês II                                                               | ha: 60
+LLE5229 | Fonética Francesa                                                                    | ha: 60
+LLE5285 | Tópico Especial de Literatura Francesa I                                             | ha: 45
+LLE5286 | Tópico Especial Literatura Francesa II Aperfeiçoamento do estudo da língua francesa. | ha: 45
+LLE5296 | Tópico Especial de Língua Francesa II                                                | ha: 60
+LLE5606 | Literatura Ocidental II                                                              | ha: 72
+LLE5717 | Literatura e Filosofia                                                               | ha: 30
+LLV5103 | Texto e Enunciação                                                                   | ha: 60
+LLV5104 | Sintaxe do Português                                                                 | ha: 60
+LLV5105 | Análise do Discurso                                                                  | ha: 60
+LLV5106 | Sociolingüística                                                                     | ha: 60
+LLV5271 | Literatura Brasileira I                                                              | ha: 60
+LLV5272 | Literatura Brasileira II                                                             | ha: 60
+LLV5273 | Literatura Brasileira III Criação e desenvolvimento de narrativas curtas: O Conto.   | ha: 60
+LLV5357 | Experiências de Criação Literárias II - O Conto                                      | ha: 45
+LLV5601 | Fonética e Fonologia do Português                                                    | ha: 60
+LLV5602 | Morfologia do Português                                                              | ha: 60
+LLV5604 | Modelos de Análise Lingüística                                                       | ha: 45
+LLV5932 | Teoria da Literatura II                                                              | ha: 60
+LLV5933 | Teoria da Literatura III                                                             | ha: 60
+
+[Equivalências]
+BDC5109 = CIN5109
+LLE5211 = LLE5261
+LLE5212 = LLE5262
+LLE5213 = LLE5263
+LLE5214 = LLE5264
+LLE5230 = LLE5229
+LLE5250 = LLE5249
+LLE5251 = LLE5281
+LLV5241 = LLV5240
+LLV5242 = LLV5271
+LLV5254 = LLV5103
+LLV5255 = LLV5104
+LLV5256 = LLV5102
+LLV5651 = LLV5101
+LLV5652 = LLV5601
+LLV5851 = LLV5802
+LLV5852 = LLV5802
+LLV5853 = LLV5802
+LLV5942 = LLV5933
+LLV5943 = LLV5932

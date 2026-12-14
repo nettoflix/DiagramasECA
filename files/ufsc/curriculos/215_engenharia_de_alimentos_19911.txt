@@ -1,0 +1,217 @@
+# Engenharia de Alimentos (curso 215), currículo 19911
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=215
+#   (texto em files/ufsc/fontes/215_19911.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 215
+# curriculo: 19911
+# habilitacao: Engenharia de Alimentos
+# situacao: automatico
+# ch_obrigatoria_pdf: 4368
+# ch_obrigatoria_grade: 4350
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - EGR5617 e GMT5617 são equivalentes na mesma fase; ficou EGR5617 (GMT5617 vira equivalência)
+#   - 2 obrigatória(s) fora das fases (títulos: Disciplinas em Extinção; integralização curricular conforme as regras estabelecidas pelo Colegiado do Curso.Portaria nº062/PROGRAD/2022.); ficaram na fase 11
+
+[Fase 1]
+EGR5617 | Desenho Técnico para Engenharia Química e de Alimentos | ha: 72
+EQA5105 | Introdução a Engenharia de Alimentos                   | ha: 36
+FSC5101 | Física I                                               | ha: 72
+INE5201 | Introdução à Ciência da Computação                     | ha: 54
+MTM3110 | Cálculo 1                                              | ha: 72
+QMC5152 | Química Geral e Inorgânica I                           | ha: 72
+
+[Fase 2]
+FSC5002 | Física II                        | ha: 72 | pre: FSC5101
+FSC5122 | Física Experimental I            | ha: 54 | pre: FSC5101
+MIP5102 | Microbiologia Básica             | ha: 54
+MTM3120 | Cálculo 2                        | ha: 72 | pre: MTM3110
+MTM3121 | Álgebra Linear                   | ha: 72
+QMC5222 | Química Orgânica Teórica A       | ha: 72 | pre: QMC5152
+QMC5350 | Fundamentos da Química Analítica | ha: 36 | pre: QMC5152
+
+[Fase 3]
+EMC5131 | Estática e Introdução à Mecânica dos Sólidos                               | ha: 72 | pre: FSC5002, MTM3120
+FSC5113 | Física III                                                                 | ha: 72 | pre: FSC5002
+MTM3103 | Cálculo 3                                                                  | ha: 72 | pre: MTM3120
+MTM3131 | Equações Diferenciais Ordinárias                                           | ha: 72 | pre: MTM3120, MTM3121
+QMC5229 | Química Orgânica                                                           | ha: 72 | pre: QMC5222
+QMC5411 | Físico-Química Experimental Cinética química e noções de dinâmica química. | ha: 54 | pre: FSC5002
+QMC5450 | Fundamentos da Cinética Química                                            | ha: 36 | pre: MTM3120, QMC5152
+
+[Fase 4]
+CAL5403 | Microbiologia de Alimentos                       | ha: 90 | pre: MIP5102
+EQA5318 | Introdução aos Processos Químicos                | ha: 72 | pre: FSC5002
+FSC5114 | Física IV                                        | ha: 72 | pre: FSC5113
+FSC5123 | Física Experimental II                           | ha: 54 | pre: FSC5113
+INE5108 | Estatística e Probabilidade para Ciências Exatas | ha: 54 | pre: MTM3120
+MTM3104 | Cálculo 4                                        | ha: 72 | pre: MTM3131
+QMC5220 | Química Orgânica e Biológica A                   | ha: 90 | pre: QMC5229
+
+[Fase 5]
+CAL5401 | Bioquímica de Alimentos I               | ha: 72 | pre: QMC5220
+EQA5341 | Termodinâmica para Engenharia Química I | ha: 72 | pre: EQA5318, MTM3120
+EQA5415 | Fenômenos de Transferência I            | ha: 72 | pre: EQA5318, MTM3120
+FIT5301 | Matéria Primas Agropecuárias I          | ha: 54 | pre: QMC5220
+INE5202 | Cálculo Numérico em Computadores        | ha: 72 | pre: INE5201, MTM3103
+NTR5106 | Nutrição Básica                         | ha: 54 | pre: QMC5220
+QMC5351 | Química Analítica Instrumental          | ha: 72 | pre: QMC5350
+
+[Fase 6]
+CAL5402 | Bioquímica de Alimentos II                                      | ha: 72 | pre: QMC5220
+CAL5404 | Análise de Alimentos                                            | ha: 72 | pre: QMC5220
+EQA5221 | Higiene e Legislação de Alimentos                               | ha: 36 | pre: CAL5403
+EQA5313 | Operações Unitárias de Transferência de Quantidade de Movimento | ha: 72 | pre: EQA5415
+EQA5322 | Processos da Industria de Alimentos                             | ha: 72 | pre: CAL5401
+EQA5342 | Termodinâmica para Engenharia Química II                        | ha: 72 | pre: EQA5341
+EQA5416 | Fenômenos de Transferência II                                   | ha: 72 | pre: EQA5415
+
+[Fase 7]
+EPS5211 | Programação Econômica e Financeira                | ha: 54 | preCH: 2000
+EQA5218 | Industria de Produtos Vegetais                    | ha: 54 | pre: EQA5322
+EQA5316 | Engenharia Bioquímica                             | ha: 72 | pre: EQA5318
+EQA5332 | Operações Unitárias de Transferências de Calor II | ha: 72 | pre: EQA5416
+EQA5417 | Fenômenos de Transferência III                    | ha: 72 | pre: EQA5342, EQA5416
+EQA5520 | Controle de Qualidade na Industria de Alimentos   | ha: 72 | pre: EQA5322, INE5108
+PSI5112 | Relações Humanas                                  | ha: 36
+
+[Fase 8]
+EQA5216 | Industria de Laticínios                               | ha: 54 | pre: EQA5322
+EQA5217 | Industria de Carnes, Pescados e Derivados             | ha: 54 | pre: EQA5322
+EQA5225 | Acondicionamento e Embalagem para Alimentos           | ha: 72 | pre: CAL5402
+EQA5312 | Análise e Simulação de Processos                      | ha: 72 | pre: EQA5416, INE5202
+EQA5333 | Operações Unitárias de Transferência de Calor e Massa | ha: 72 | pre: EQA5416
+EQA5613 | Proposta de Trabalho de Conclusão de Curso            | ha: 36 | preCH: 2800
+
+[Fase 9]
+CAL5405 | Análise Sensorial                                                                         | ha: 54 | pre: CAL5401
+EQA5309 | Engenharia Ambiental                                                                      | ha: 72 | pre: EQA5313
+EQA5509 | Projetos da Indústria de Alimentos                                                        | ha: 72 | pre: EQA5333
+EQA5521 | Controle de Processos I                                                                   | ha: 72 | pre: EQA5417, MTM3104
+EQA5533 | Laboratório de Fenômenos de Transporte e Operações Unitárias para Engenharia de Alimentos | ha: 72 | pre: EQA5417
+EQA5616 | Trabalho de Conclusão de Curso para Engenharia de Alimentos (TCC)                         | ha: 36 | pre: EQA5333, EQA5613
+
+[Fase 10]
+EQA5611 | Estágio Supervisionado em Indústria de Alimentos I | ha: 300 | preCH: 2800
+
+[Fase 11]
+EQA5621 | Atividades Complementares | ha: 90
+QMC5406 | Físico-Química Teórica B  | ha: 90
+OPT        | Optativas | ha: 108 | optativa
+
+[Optativas Profissionalizantes]
+EGC5013 | Gestão do Conhecimento nas Organizações                                         | ha: 72
+EQA5219 | Indústrias de Óleos, Gorduras e Bebidas                                         | ha: 54
+EQA5220 | Alimentos, Tecnologia e Sociedade                                               | ha: 54
+EQA5226 | Fermentações Industriais                                                        | ha: 54
+EQA5230 | Segurança em Indústria                                                          | ha: 54
+EQA5323 | Desenvolvimento de Produtos Alimentícios                                        | ha: 54
+EQA5408 | Cálculo de Reatores I                                                           | ha: 72
+EQA5425 | Tópicos Especiais em Fenômenos de Transferência e Operações Unitárias           | ha: 54
+EQA5426 | Tópicos Especiais em Engenharia Química I                                       | ha: 54
+EQA5427 | Tópicos Especiais em Engenharia de Alimentos                                    | ha: 54
+EQA5428 | Tópicos Especiais em Química e Engenharia de Alimentos                          | ha: 54
+EQA5510 | Estágio Curricular (não obrigatório)                                            | ha: 54
+EQA5511 | Iniciação Científica em Engenharia de Alimentos                                 | ha: 54
+EQA5561 | Introdução à Engenharia Genômica                                                | ha: 54
+EQA5562 | Aplicação de Ferramentas Computacionais na Solução de Problemas de Eng. Química | ha: 54
+EQA5612 | Estágio Supervisionado em Industria de                                          | ha: 150
+EQA5801 | Programa de Intercâmbio I _
+EQA5802 | Programa de Intercâmbio II
+EQA5803 | Programa de Intercâmbio III
+LSB7244 | Língua Brasileira de Sinais - Libras I (PCC                                     | ha: 72
+EQA5325 | Físico-Química da Água nos Alimentos                                            | ha: 54
+MTM5801 | H Cálculo I                                                                     | ha: 108
+MTM5802 | H Cálculo II                                                                    | ha: 108
+MTM5803 | H Cálculo III                                                                   | ha: 108
+MTM5804 | H-Cálculo IV                                                                    | ha: 108
+MTM5811 | H-Álgebra I                                                                     | ha: 108
+MTM5812 | H-Álgebra II                                                                    | ha: 108
+MTM5813 | H-Álgebra III                                                                   | ha: 108
+MTM5814 | H-Análise Linear                                                                | ha: 108
+
+[Equivalências]
+CAL1230 = CAL5404
+CAL1231 = CAL5405
+CAL1402 = CAL5402
+CAL5122 = CAL5402
+CEC1103 = INE5202
+CEC1128 = INE5201
+CEC5201 = INE5201
+CEC5202 = INE5202
+EGR5616 = EGR5617
+ENQ1105 = EQA5105
+ENQ1216 = EQA5216
+ENQ1217 = EQA5217
+ENQ1218 = EQA5218
+ENQ1219 = EQA5219
+ENQ1221 = EQA5221
+ENQ1225 = EQA5225
+ENQ1312 = EQA5312
+ENQ1316 = EQA5316
+ENQ1318 = EQA5318
+ENQ1322 = EQA5322
+ENQ1332 = EQA5332
+ENQ1333 = EQA5333
+ENQ1341 = EQA5341
+ENQ1415 = EQA5415
+ENQ1416 = EQA5416
+ENQ1417 = EQA5417
+ENQ1509 = EQA5509
+ENQ1520 = EQA5520
+ENQ1611 = EQA5611
+ENQ1612 = EQA5612
+ENQ5105 = EQA5105
+ENQ5216 = EQA5216
+ENQ5217 = EQA5217
+ENQ5218 = EQA5218
+ENQ5219 = EQA5219
+ENQ5221 = EQA5221
+ENQ5225 = EQA5225
+ENQ5312 = EQA5312
+ENQ5313 = EQA5313
+ENQ5316 = EQA5316
+ENQ5318 = EQA5318
+ENQ5322 = EQA5322
+ENQ5332 = EQA5332
+ENQ5333 = EQA5333
+ENQ5341 = EQA5341
+ENQ5342 = EQA5342
+ENQ5415 = EQA5415
+ENQ5416 = EQA5416
+ENQ5417 = EQA5417
+ENQ5509 = EQA5509
+ENQ5520 = EQA5520
+ENQ5611 = EQA5611
+ENR5301 = FIT5301
+EPS1211 = EPS5211
+FSC1101 = FSC5101
+FSC1122 = FSC5122
+FSC5112 = FSC5002
+FSC5120 = FSC5114
+FSC5125 = FSC5123
+FSC5132 = FSC5002
+FSC5133 = FSC5113
+GMT5617 = EGR5617
+LLE7881 = LSB7244
+MIP1502 = MIP5102
+MTM1163 = MTM3103
+MTM3101 = MTM3110
+MTM3112 = MTM3121
+MTM5115 = MTM3110
+MTM5117 = MTM3131
+MTM5162 = MTM5802
+MTM5164 = MTM3104
+MTM5183 = MTM3110
+MTM5185 = MTM3131
+MTM5512 = MTM5811
+QMC1219 = QMC5220
+QMC1222 = QMC5222
+QMC1229 = QMC5229
+QMC5150 = QMC5152
+QMC5219 = QMC5220
+QMC5312 = QMC5350

@@ -1,0 +1,219 @@
+# Letras Inglês - Bacharelado (curso 470), currículo 20191
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=470
+#   (texto em files/ufsc/fontes/470_20191.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 470
+# curriculo: 20191
+# habilitacao: Bacharel em Letras
+# situacao: automatico
+# ch_obrigatoria_pdf: 3120
+# ch_obrigatoria_grade: 4416
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - 1 obrigatória(s) fora das fases (títulos: de 120h-a de cada uma das 3 instâncias universitárias divididas entre pesquisa, ensino e extensão.); ficaram na fase 9
+
+[Fase 1]
+LLE8020 | Estudos Literários I                               | ha: 72
+LLE8030 | História da Tradução                               | ha: 72
+LLE8040 | Introdução aos Estudos da Linguagem                | ha: 72
+LLE8411 | Compreensão e Produção Oral em Língua Inglesa I    | ha: 72
+LLE8491 | Compreensão e Produção Escrita em Língua Inglesa I | ha: 72
+
+[Fase 2]
+LLE8021 | Estudos Literários II                               | ha: 72 | pre: LLE8020
+LLE8041 | Estudos Linguísticos I                              | ha: 72 | pre: LLE8040
+LLE8050 | Linguística Aplicada                                | ha: 72 | pre: LLE8040
+LLE8412 | Compreensão e Produção Oral em Língua Inglesa II    | ha: 72 | pre: LLE8411
+LLE8492 | Compreensão e Produção Escrita em Língua Inglesa II | ha: 72 | pre: LLE8491
+
+[Fase 3]
+LLE8022 | Estudos Literários III                               | ha: 72 | pre: LLE8021
+LLE8031 | Teorias da Tradução                                  | ha: 72 | pre: LLE8030
+LLE8042 | Estudos Linguísticos II                              | ha: 72 | pre: LLE8040
+LLE8413 | Compreensão e Produção Oral em Língua Inglesa III    | ha: 72 | pre: LLE8412
+LLE8493 | Compreensão e Produção Escrita em Língua Inglesa III | ha: 72 | pre: LLE8492
+
+[Fase 4]
+LLE8010 | Pesquisa em Letras Estrangeiras | ha: 72 | pre: LLE8041, LLE8493
+LLE8023 | Estudos Literários IV           | ha: 72 | pre: LLE8021
+# pre (CAGR): LLE8031 ou ((LLE8193 e LLE8293) ou LLE8393 ou LLE8493 ou LLE8593)
+LLE8032 | Prática de Tradução             | ha: 72
+LLE8414 | Inglês IV: Oralidade e Escrita  | ha: 72 | pre: LLE8413, LLE8493
+LLE8494 | Gramática da Língua Inglesa     | ha: 72 | pre: LLE8413, LLE8493
+
+[Fase 5]
+LLE8415 | Inglês V: Ensino e Aprendizagem de Língua Estrangeira                                                                                 | ha: 72 | pre: LLE8042, LLE8050, LLE8414, LLE8494
+LLE8421 | Literaturas em Língua Inglesa I                                                                                                       | ha: 72 | pre: LLE8023, LLE8414
+LLE8085 | Oficina de tradução de teatro                                                                                                         | ha: 72 | pre: LLE8030, LLE8031, LLE8414, LLE8494
+LLE8086 | Variação Linguística em Língua Inglesa                                                                                                | ha: 72 | pre: LLE8413, LLE8493
+LLE8431 | Tópicos Especiais: Tradução de Textos Literários                                                                                      | ha: 72 | pre: LLE8030, LLE8031, LLE8414
+LLE8432 | Tópicos Especiais: Tradução, Tecnologia e Textos de Especialidade                                                                     | ha: 72 | pre: LLE8030, LLE8031, LLE8414
+LLE8433 | Tópico especial em Tradução Audiovisual: Fundamentos Teóricos e Práticos da Legendagem com Ênfase no Par Linguístico Inglês-Português | ha: 72 | pre: LLE8414, LLE8494
+LLE8434 | Tópicos Especiais: Tradução e IA: Aplicações e Implicações                                                                            | ha: 72 | pre: LLE8032, LLE8414, LLE8494
+LLE8450 | Tópico especial em Multimodalidade: Introdução a Gramática do Design Visual (GDV)                                                     | ha: 72 | pre: LLE8414, LLE8494
+LLE8455 | Tópicos Especiais: Introdução aos Estudos da Escrita                                                                                  | ha: 72
+LLE8471 | Tópicos Especiais: Teoria e Crítica Literária: Abordagens Contemporâneas                                                              | ha: 72
+LLE8472 | Tópicos Especiais: O Drama Radiofônico no Contexto Anglófono - Teoria e Prática                                                       | ha: 72
+LLE8473 | Tópicos Especiais: Estudo do Romance: Teoria e Crítica                                                                                | ha: 72
+LLE8474 | Tópicos Especiais: Música, Estudos Culturais e Sociedade                                                                              | ha: 72
+LLE8475 | Tópicos Especiais: Perspectivas Críticas dos Estudos Culturais                                                                        | ha: 72
+LLE8476 | Tópicos Especiais: Aprendizagem e Desenvolvimento: Uma Perspectiva Sociocultural                                                      | ha: 72
+LLE8477 | Tópicos Especiais: Teorias da Adaptação: Literatura, Cinema e outras Mídias                                                           | ha: 72
+LLE8478 | Tópicos Especiais: Estudos Queer: Introdução e Panorama                                                                               | ha: 72
+LLE8479 | Tópicos Especiais: Gêneros Literários Não- Ficcionais: Panorama                                                                       | ha: 72
+LLE8481 | Tópicos Especiais: Teoria e Crítica Literária e Cultural Anglo-Americana                                                              | ha: 72
+LLE8482 | Tópicos Especiais: Gêneros Textuais e Literários                                                                                      | ha: 72
+LLE8483 | Tópicos Especiais: Literatura e Outras Áreas de Conhecimento                                                                          | ha: 72
+LLE8484 | Tópicos Especiais: Literatura, Cultura e Alteridade                                                                                   | ha: 72
+LLE8495 | Tópicos Especiais: Literatura e Outras Artes                                                                                          | ha: 72
+
+[Fase 6]
+LLE8416 | Inglês VI: Práticas de Letramento Acadêmico                             | ha: 72 | pre: LLE8050, LLE8414, LLE8494
+LLE8422 | Literaturas em Língua Inglesa II                                        | ha: 72 | pre: LLE8023, LLE8414
+LLE8457 | Tópicos Especiais: Tarefas e o Ensino de Inglês como Língua Estrangeira | ha: 72 | pre: LLE8414, LLE8494
+LLE8458 | Tópicos Especiais: Tecnologia e Língua Estrangeira                      | ha: 72 | pre: LLE8050, LLE8413, LLE8493
+LLE8459 | Tópicos Especiais: Linguagem, Cognição e Cérebro                        | ha: 72 | pre: LLE8414, LLE8494
+
+[Fase 7]
+LLE8423 | Literaturas em Língua Inglesa III                                | ha: 72 | pre: LLE8023, LLE8414
+LLE8440 | Elaboração de Projeto de Trabalho de Conclusão de Curso - Inglês | ha: 72 | pre: LLE8010, LLE8416
+LLE8451 | Análise do Discurso                                              | ha: 72 | pre: LLE8414, LLE8494
+LLE8452 | Fonética e Fonologia Segmental                                   | ha: 72
+LLE8453 | Fonética e Fonologia Suprassegmental                             | ha: 72 | pre: LLE8041, LLE8412
+LLE8454 | Gramática Sistêmico-Funcional                                    | ha: 72 | pre: LLE8414, LLE8494
+
+[Fase 8]
+LLE8424 | Literaturas em Língua Inglesa IV              | ha: 72 | pre: LLE8023, LLE8414
+LLE8441 | Trabalho de Conclusão de Curso (TCC) - Inglês | ha: 144 | pre: LLE8440
+
+[Fase 9]
+LLE8910 | Atividades Acadêmico-científico-culturais | ha: 240
+OPT        | Optativas | ha: 144 | optativa
+
+[Optativas Profissionalizantes]
+LLE8000 | Introdução à Teoria e Prática da Legendagem                                         | ha: 36
+LLE8002 | Literatura e Filosofia                                                              | ha: 36
+LLE8003 | Introdução ao Ensino/Aprendizagem de Português como Segunda Língua                  | ha: 72
+LLE8004 | Literatura e Cinema A                                                               | ha: 36
+LLE8005 | Literatura e Cinema B                                                               | ha: 72
+LLE8007 | Leitura e Produção Textual Acadêmica                                                | ha: 72
+LLE8008 | Literatura Infanto-Juvenil                                                          | ha: 72
+LLE8009 | Teoria e Crítica Literária                                                          | ha: 72
+LLE8012 | Conexões entre a Literatura Italiana e a Literatura Brasileira                      | ha: 72
+LLE8013 | Produção Editorial                                                                  | ha: 72
+LLE8045 | Linguagem e Filosofia                                                               | ha: 36
+LLE8075 | Tradução Literária Comentada                                                        | ha: 72
+LLE8400 | Introdução à Literatura de Viagem                                                   | ha: 72
+LLE8401 | Estudos do Audivisual em Contexto Anglófono                                         | ha: 72
+LLE8402 | Escrita Criativa                                                                    | ha: 72
+LLE8405 | Estudos Fronteiriços e Artivismo nas Américas                                       | ha: 72
+LLE8406 | Introdução aos Estudos Irlandeses                                                   | ha: 72
+LLE8425 | Escritoras de Literaturas Anglófonas: passado e presente                            | ha: 72
+LLE8427 | Introdução aos Estudos Canadenses                                                   | ha: 72
+LLE8428 | Introdução aos Estudos Pós-Coloniais e Descoloniais                                 | ha: 72
+LLE8429 | O Cânone Poético Britânico                                                          | ha: 72
+LSB7244 | Língua Brasileira de Sinais - Libras I (PCC                                         | ha: 72
+LLE8061 | Avaliação no Contexto de Ensino- Aprendizagem de Língua Estrangeira (PCC 72h-a)     | ha: 72
+LLE8062 | Ensino e Aprendizagem de Literatura em Língua Estrangeira I (PCC 72h-a)             | ha: 72
+LLE8063 | Ensino e Aprendizagem de Literatura em Língua Estrangeira II (PCC 72h-a)            | ha: 72
+LLE8064 | Ensino e Aprendizagem de Literatura em Língua Estrangeira III (PCC 72h-a)           | ha: 72
+LLE8065 | Ensino da Leitura (PCC 72h-a)                                                       | ha: 72
+LLE8066 | Ensino de Língua em Diferentes Contextos de Aprendizagem (PCC 72h-a)                | ha: 72
+LLE8067 | Jogos e Dinâmicas no Ensino e Língua Estrangeira (PCC 72h-a)                        | ha: 72
+LLE8068 | Língua, Ensino e Interculturalidade na Educação Básica (PCC 72h-a)                  | ha: 72
+LLE8069 | Língua, Norma(s) e Ideologias (PCC 72h-a)                                           | ha: 72
+LLE8070 | Literatura e Ensino no Contexto de Outras Mídias e Tecnologias (PCC 72h-a)          | ha: 72
+LLE8071 | Vygotsky e Educação (PCC 72h-a)                                                     | ha: 72
+LLE8072 | O Uso de Mídias Digitais em Educação Linguística (PCC 72h-a)                        | ha: 72
+LLE8073 | Plurilinguismo em Educação (PCC 72h-a)                                              | ha: 72
+LLE8074 | Debates no Contexto da Iniciação à Docência (PCC 72h-a)                             | ha: 72
+LLE8076 | Debates Glotopolíticos e Escola (PCC 72h- a)                                        | ha: 72
+LLE8077 | Multiletramentos e Multimodalidade no Ensino de Línguas (PCC 72h-a)                 | ha: 72
+LLE8078 | Planejamento de Materiais e Recursos Didáticos para o Ensino de Línguas (PCC 72h-a) | ha: 72
+LLE8079 | Perspectivas Críticas de Ensino e Aprendizagem de Línguas Adicionais (PCC 72h-a)    | ha: 72
+LLE8080 | Ensino e Aprendizagem de Literatura em Língua Estrangeira IV (PCC 72h-a)            | ha: 72
+LLE8081 | Concepções de Língua e suas Implicações para o Ensino (PCC 72h-a)                   | ha: 72
+LLE8082 | Introdução aos Estudos da Linguagem e Gênero (PCC 72h-a)                            | ha: 72
+LLE8083 | Linguagem e Decolonialidade (PCC 72h-a)                                             | ha: 72
+LLE8084 | Políticas Culturais na Educação (PCC 72h- a)                                        | ha: 72
+LLE8461 | Ensino da Pronúncia em Língua Inglesa (PCC 36h-a)                                   | ha: 36
+LLE8462 | Avaliação de Ensino de Inglês como Língua Estrangeira (PCC 36h-a)                   | ha: 36
+LLE8463 | Ensino de Gramática da Língua Inglesa (PCC 36h-a)                                   | ha: 36
+LLE8464 | Experiência de Aprendizagem e Formação de Professores de Inglês (PCC 36h-a)         | ha: 36
+LLE8465 | Teoria e Prática de Sala de Aula (PCC 72h- a)                                       | ha: 72
+LLE8466 | Língua-Cultura e Ensino de Língua Inglesa (PCC 72h-a)                               | ha: 72
+LLE8467 | Literatura e Ensino no Contexto de Outras Mídias e Tecnologias (PCC 72h-a)          | ha: 72
+LLE8468 | Literatura e Ensino (PCC 72h-a)                                                     | ha: 72
+
+[Equivalências]
+LLE5011 = LLE8491
+LLE5012 = LLE8492
+LLE5013 = LLE8493
+LLE5021 = LLE8411
+LLE5022 = LLE8412
+LLE5023 = LLE8413
+LLE5025 = LLE8415
+LLE5026 = LLE8416
+LLE5027 = LLE8454
+LLE5028 = LLE8451
+LLE5045 = LLE8050
+LLE5051 = LLE8423
+LLE5052 = LLE8424
+LLE5055 = LLE8421
+LLE5056 = LLE8422
+LLE5060 = LLE8031
+LLE5155 = LLE8422
+LLE5605 = LLE8023
+LLE5606 = LLE8022
+LLE7000 = LLE8000
+LLE7001 = LLE8045
+LLE7002 = LLE8002
+LLE7005 = LLE8003
+LLE7006 = LLE8003
+LLE7014 = LLE8004
+LLE7015 = LLE8005
+LLE7020 = LLE8020
+LLE7021 = LLE8022
+LLE7023 = LLE8021
+LLE7032 = LLE8031
+LLE7040 = LLE8040
+LLE7041 = LLE8041
+LLE7060 = LLE8010
+LLE7071 = LLE8075
+LLE7075 = LLE8071
+LLE7077 = LLE8007
+LLE7078 = LLE8008
+LLE7079 = LLE8009
+LLE7406 = LLE8452
+LLE7407 = LLE8453
+LLE7409 = LLE8465
+LLE7411 = LLE8411
+LLE7412 = LLE8412
+LLE7413 = LLE8413
+LLE7417 = LLE8454
+LLE7418 = LLE8451
+LLE7421 = LLE8421
+LLE7422 = LLE8422
+LLE7423 = LLE8423
+LLE7424 = LLE8424
+LLE7460 = LLE8010
+LLE7461 = LLE8440
+LLE7462 = LLE8441
+LLE7491 = LLE8491
+LLE7492 = LLE8492
+LLE7493 = LLE8493
+LLE7495 = LLE8415
+LLE7496 = LLE8416
+LLE7910 = LLE8910
+LLV5601 = LLE8041
+LLV5931 = LLE8022
+LLV5932 = LLE8021
+LLV7007 = LLE8041
+LLV7017 = LLE8042
+LLV7401 = LLE8022
+LLV7403 = LLE8021
+LSB7904 = LSB7244

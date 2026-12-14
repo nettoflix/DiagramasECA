@@ -1,0 +1,87 @@
+# Ead_uab Ciências Contábeis (curso 707), currículo 20132
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=707
+#   (texto em files/ufsc/fontes/707_20132.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 707
+# curriculo: 20132
+# habilitacao: Bacharelado em Ciências Contábeis
+# situacao: automatico
+# ch_obrigatoria_pdf: 3672
+# ch_obrigatoria_grade: 3672
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - 1 obrigatória(s) fora das fases (títulos: 201/PREG/2007); ficaram na fase 10
+
+[Fase 1]
+CCN9105 | Introdução à Educação a Distância | ha: 72
+CCN9106 | Informática                       | ha: 72
+CCN9114 | Contabilidade                     | ha: 72
+LLV9603 | Produção Textual Acadêmica I      | ha: 60
+MTM9133 | Matemática                        | ha: 72
+
+[Fase 2]
+CAD9151 | Teorias das Organizações          | ha: 72
+CCN9115 | Contabilidade I                   | ha: 72
+CNM9145 | Teoria Econômica                  | ha: 72
+DIR9966 | Legislação Comercial e Societária | ha: 72
+MTM9134 | Matemática I                      | ha: 60
+
+[Fase 3]
+CCN9116 | Contabilidade II                   | ha: 72
+DIR9972 | Legislação Social e Previdenciária | ha: 72
+FIL9109 | Ética e Filosofia Política         | ha: 72
+INE9125 | Métodos Estatísticos I             | ha: 72
+MTM9151 | Matemática Financeira I            | ha: 72
+
+[Fase 4]
+CCN9117 | Contabilidade III                       | ha: 72
+CCN9124 | Laboratório de Prática Contábil         | ha: 72
+CCN9247 | Contabilidade e Responsabilidade Social | ha: 72
+INE9126 | Métodos Estatísticos II                 | ha: 72
+MTM9152 | Matemática Financeira II                | ha: 72
+
+[Fase 5]
+CCN9119 | Contabilidade Superior  | ha: 72
+CCN9120 | Contabilometria         | ha: 72
+CCN9137 | Contabilidade de Custos | ha: 72
+CNM9305 | Mercado de Capitais     | ha: 72
+DIR9991 | Legislação Tributária   | ha: 72
+
+[Fase 6]
+CCN9139 | Análise de Custos                   | ha: 72
+CCN9171 | Contabilidade Pública I             | ha: 72
+CCN9180 | Contabilidade e Finanças            | ha: 72
+CCN9303 | Análise das Demonstrações Contábeis | ha: 72
+CCN9321 | Contabilidade Tributária I          | ha: 72
+
+[Fase 7]
+CCN9140 | Contabilidade Gerencial               | ha: 72
+CCN9141 | Técnicas de Pesquisa em Contabilidade | ha: 72
+CCN9172 | Contabilidade Pública II              | ha: 72
+CCN9185 | Sistemas de Informação Contábil       | ha: 72
+CCN9322 | Contabilidade Tributária II           | ha: 72
+
+[Fase 8]
+CCN9147 | Perícia Contábil        | ha: 72
+CCN9181 | Simulação Gerencial I   | ha: 36
+CCN9183 | Contabilidade Atuarial  | ha: 36
+CCN9184 | Contabilidade Avançada  | ha: 72
+CCN9186 | Teoria da Contabilidade | ha: 72
+CCN9318 | Auditoria Contábil I    | ha: 72
+
+[Fase 9]
+CCN9182 | Simulação Gerencial II                          | ha: 36
+CCN9256 | Planejamento Tributário                         | ha: 72
+CCN9320 | Auditoria Contábil II                           | ha: 72
+CCN9325 | Controladoria                                   | ha: 72
+CCN9404 | Trabalho de Conclusão de Curso - TCC Monografia | ha: 180
+
+[Fase 10]
+CCN9301 | Atividades Complementares | ha: 384
+
+[Optativas Profissionalizantes]
+CCN9236 | Tópicos Especiais da Pesquisa em Contabilidade | ha: 36

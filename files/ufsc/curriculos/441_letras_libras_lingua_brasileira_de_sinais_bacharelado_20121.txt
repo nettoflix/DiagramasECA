@@ -1,0 +1,152 @@
+# Letras Libras - Língua Brasileira de Sinais - Bacharelado (curso 441), currículo 20121
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=441
+#   (texto em files/ufsc/fontes/441_20121.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 441
+# curriculo: 20121
+# habilitacao: Bacharelado em Língua Brasileira de Sinais - LIBRAS
+# situacao: automatico
+# ch_obrigatoria_pdf: 3708
+# ch_obrigatoria_grade: 3420
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - 3 obrigatória(s) fora das fases (títulos: carga mínima obrigatória de 252 horas-aula (210horas), de acordo com normas estabelecidas pelo Colegiado do Curso.); ficaram na fase 10
+#   - LSB7091: pré-requisito ilegível: (LSB7020 eh LSB7021 eh LSB7022 eh LSB7030 eh LSB7031 eh LSB7032 eh LSB7033 eh LSB7040 eh LSB7041 eh LSB7042 eh LSB7043 eh LSB7050 eh LSB7051 eh LSB7052 eh LSB7053 eh LSB7054 eh LSB7060 eh LSB7061 eh LSB7062 eh LSB7063 eh LSB7065 eh LSB7070 eh LSB7071 eh LSB7073 eh LSB7074 eh LSB7075 eh LSB7080 eh LSB7082 eh
+
+[Fase 1]
+LSB7101 | Fundamentos da Educação dos Surdos | ha: 72
+LSB7105 | Tecnologias da Informação e EaD    | ha: 72
+LSB7106 | Libras Iniciante (PCC 36Horas)     | ha: 144
+LSB7107 | Conversação Intercultural          | ha: 72
+
+[Fase 2]
+LSB7020 | Libras Pré-Intermediário ( PCC 36 Horas)   | ha: 216 | pre: LSB7106
+LSB7021 | Corporalidade e Escrita                    | ha: 72
+LSB7022 | Fundamentos da Tradução e da Interpretação | ha: 72
+
+[Fase 3]
+LSB7030 | Libras Intermediário (PCC 36 Horas )                   | ha: 144 | pre: LSB7020
+LSB7031 | Introdução aos Estudos Linguísticos (PCC36 horas-aula) | ha: 72
+LSB7032 | Estudos da Tradução I                                  | ha: 72 | pre: LSB7022
+LSB7033 | Estudos da Interpretação I                             | ha: 72
+
+[Fase 4]
+LSB7040 | Libras Avançado (PCC 36 Horas) | ha: 144 | pre: LSB7030
+LSB7041 | Estudos Linguísticos I         | ha: 72
+LSB7042 | Estudos da Tradução II         | ha: 72 | pre: LSB7022, LSB7032
+LSB7043 | Estudos da Interpretação II    | ha: 72 | pre: LSB7033
+
+[Fase 5]
+LSB7050 | Libras Acadêmica (PCC 36 horas-aula) | ha: 72 | pre: LSB7040
+LSB7051 | Escritas de Sinais I                 | ha: 72
+LSB7052 | Estudos Linguísticos II              | ha: 72
+LSB7053 | Metodologia Científica               | ha: 72
+LSB7054 | Português I                          | ha: 72
+
+[Fase 6]
+LSB7060 | Laboratório em Interpretação I ( PCC 36 Horas) | ha: 72 | pre: LSB7043
+LSB7061 | Estudos Surdos I                               | ha: 72
+LSB7062 | Escrita de Sinais II (PCC 36 horas-aula)       | ha: 72 | pre: LSB7051
+LSB7063 | Estudos Linguísticos III                       | ha: 72
+LSB7065 | Português II                                   | ha: 72 | pre: LSB7054
+
+[Fase 7]
+LSB7070 | Laboratório em Interpretação II ( PCC 36 Horas ) | ha: 72 | pre: LSB7060
+LSB7071 | Literatura Surda I                               | ha: 72
+LSB7073 | Prática de Tradução I                            | ha: 72 | pre: LSB7022, LSB7032, LSB7042
+LSB7074 | Estudos Linguísticos IV                          | ha: 72
+LSB7075 | Português III                                    | ha: 72 | pre: LSB7065
+
+[Fase 8]
+LSB7080 | Laboratório em Interpretação III        | ha: 144 | pre: LSB7070
+LSB7082 | Literatura Surda II (PCC 36 horas-aula) | ha: 72
+LSB7083 | Prática de Tradução II                  | ha: 144 | pre: LSB7062, LSB7073
+
+[Fase 9]
+LSB7090 | TCC (Trabalho de Conclusão de Curso) | ha: 72
+# pre (CAGR): (LSB7020 eh LSB7021 eh LSB7022 eh LSB7030 eh LSB7031 eh LSB7032 eh LSB7033 eh LSB7040 eh LSB7041 eh LSB7042 eh LSB7043 eh LSB7050 eh LSB7051 eh LSB7052 eh LSB7053 eh LSB7054 eh LSB7060 eh LSB7061 eh LSB7062 eh LSB7063 eh LSB7065 eh LSB7070 eh LSB7071 eh LSB7073 eh LSB7074 eh LSB7075 eh LSB7080 eh LSB7082 eh
+LSB7091 | Estágio em Interpretação             | ha: 144
+LSB7092 | Estágio em Tradução                  | ha: 72 | pre: LSB7020, LSB7021, LSB7022, LSB7030, LSB7031, LSB7032, LSB7033, LSB7040, LSB7041, LSB7042, LSB7043, LSB7050, LSB7051, LSB7052, LSB7053, LSB7054, LSB7060, LSB7061, LSB7062, LSB7063, LSB7065, LSB7070, LSB7071, LSB7073, LSB7074, LSB7075, LSB7080, LSB7082, LSB7083, LSB7101, LSB7105, LSB7106, LSB7107
+
+[Fase 10]
+LSB7001 | Atividades de Extensão | ha: 90
+LSB7002 | Atividades de Pesquisa | ha: 90
+LSB7003 | Atividades de Ensino   | ha: 72
+
+[Optativas Profissionalizantes]
+LSB7004 | Leitura e Escrita do Português como 2ª Língua              | ha: 72
+LSB7005 | Leitura e Escrita do Português como 2ª Língua II           | ha: 72
+LSB7006 | Produção Textual Acadêmica                                 | ha: 72
+LSB7007 | Sinais Internacionais                                      | ha: 72
+LSB7008 | Prática de Tradução: Textos Especializados                 | ha: 72
+LSB7009 | História dos estudos da Tradução e Interpretação de Libras | ha: 72
+LSB7010 | Produção de Materiais Didáticos em Libras                  | ha: 72
+LSB7011 | Letramento Digital e Líbras                                | ha: 72
+LSB7012 | Tópicos em Morfologia das Línguas de Sinais                | ha: 72
+LSB7013 | Interpretação Educacional                                  | ha: 72
+LSB7015 | Introdução à Tradução de Literatura Infanto-Juvenil        | ha: 72
+LSB7016 | Produção de Materiais em Escrita de Sinais                 | ha: 72
+LSB7017 | Laboratório de Produção Textual Argumentativa em Libras    | ha: 72
+LSB7018 | Tradução Audiovisual                                       | ha: 72
+
+[Equivalências]
+EED9204 = LSB7105
+LLE7040 = LSB7031
+LLE9101 = LSB7022
+LLE9104 = LSB7071
+LLE9107 = LSB7022
+LLE9108 = LSB7033
+LLE9111 = LSB7021
+LLE9112 = LSB7051
+LLE9113 = LSB7062
+LLE9151 = LSB7032
+LLE9152 = LSB7032
+LLE9153 = LSB7042
+LLE9171 = LSB7060
+LLE9172 = LSB7070
+LLE9173 = LSB7080
+LLE9174 = LSB7080
+LLV9101 = LSB7031
+LLV9103 = LSB7041
+LSB7103 = LSB7031
+LSB7111 = LSB7021
+LSB7202 = LSB7041
+LSB7212 = LSB7051
+LSB7232 = LSB7032
+LSB7302 = LSB7105
+LSB7313 = LSB7062
+LSB7333 = LSB7073
+LSB7402 = LSB7074
+LSB7441 = LSB7060
+LSB7451 = LSB7033
+LSB7503 = LSB7054
+LSB7542 = LSB7070
+LSB7552 = LSB7042
+LSB7604 = LSB7071
+LSB7801 = LSB7091
+LSB7802 = LSB7090
+LSB7803 = LSB7092
+LSB9101 = LSB7022
+LSB9104 = LSB7071
+LSB9107 = LSB7022
+LSB9108 = LSB7033
+LSB9109 = LSB7043
+LSB9111 = LSB7021
+LSB9112 = LSB7051
+LSB9113 = LSB7062
+LSB9151 = LSB7032
+LSB9152 = LSB7032
+LSB9153 = LSB7042
+LSB9171 = LSB7060
+LSB9172 = LSB7070
+LSB9173 = LSB7080
+LSB9174 = LSB7080
+LSB9204 = LSB7105
+LSB9301 = LSB7031
+LSB9303 = LSB7041
+LSB9401 = LSB7105
+MEN9101 = LSB7105

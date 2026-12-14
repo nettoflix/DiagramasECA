@@ -1,0 +1,134 @@
+# Química Tecnológica - Bacharelado (curso 227), currículo 20211
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=227
+#   (texto em files/ufsc/fontes/227_20211.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 227
+# curriculo: 20211
+# habilitacao: Bacharelado em Química Tecnológica
+# situacao: automatico
+# ch_obrigatoria_pdf: 3984
+# ch_obrigatoria_grade: 3582
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - 1 obrigatória(s) fora das fases (títulos: Atividades Complemetares); ficaram na fase 9
+#   - QMC5414: pré-requisito MTM3102 não está na grade desta habilitação; ficou de fora
+
+[Fase 1]
+GMT5620 | Desenho Técnico Aplicado a Química                            | ha: 72
+MTM3110 | Cálculo 1                                                     | ha: 72
+QMC5129 | Tópicos Especiais                                             | ha: 36
+QMC5517 | Química Geral I                                               | ha: 72
+QMC5518 | Química Geral Experimental I                                  | ha: 36
+QMC5901 | Segurança no Laboratório e Tratamento de Resíduos (Ext 72h-a) | ha: 72
+
+[Fase 2]
+FSC5101 | Física I                            | ha: 72
+MTM3120 | Cálculo 2                           | ha: 72 | pre: MTM3110
+MTM3121 | Álgebra Linear                      | ha: 72
+QMC5309 | Estatística Aplicada à Química      | ha: 36
+QMC5427 | Introdução à Programação com Python | ha: 72
+QMC5519 | Química Geral II                    | ha: 72 | pre: QMC5517
+QMC5520 | Química Geral Experimental II       | ha: 36 | pre: QMC5517, QMC5518
+
+[Fase 3]
+FSC5121 | Física IV-B                       | ha: 72 | pre: FSC5101
+MTM3131 | Equações Diferenciais Ordinárias  | ha: 72 | pre: MTM3120, MTM3121
+QMC5146 | Fundamentos de Química Inorgânica | ha: 72 | pre: QMC5519
+QMC5241 | Química Orgânica Tecnológica I    | ha: 72 | pre: QMC5519
+QMC5329 | Química Analítica Qualitativa     | ha: 72 | pre: QMC5519, QMC5520
+QMC5413 | Princípios de Termodinâmica       | ha: 72 | pre: MTM3110, QMC5519
+
+[Fase 4]
+EPS5209 | Economia e Organização Industrial | ha: 54
+EQA5318 | Introdução aos Processos Químicos | ha: 72 | pre: QMC5413
+FSC5123 | Física Experimental II            | ha: 54 | pre: FSC5121
+QMC5136 | Química Inorgânica Experimental I | ha: 72 | pre: QMC5146, QMC5520
+QMC5242 | Química Orgânica Tecnológica II   | ha: 72 | pre: QMC5241
+QMC5330 | Química Analítica Quantitativa    | ha: 36 | pre: QMC5329
+QMC5424 | Equilíbrio de Fases e Soluções    | ha: 72 | pre: QMC5413
+
+[Fase 5]
+CAD7004 | Cultura Empreendedora e Criatividade   | ha: 72 | pre: EPS5209
+EQA5214 | Indústrias Químicas                    | ha: 72 | pre: EQA5318
+QMC5243 | Química Orgânica Tecnológica III       | ha: 72 | pre: QMC5242
+QMC5331 | Química Analítica Experimental         | ha: 54 | pre: QMC5309, QMC5330
+# pre (CAGR): MTM3102 e QMC5413
+QMC5414 | Cinética Química e Catálise            | ha: 72 | pre: QMC5413
+QMC5902 | Química e Sustentabilidade (EXT 72h-a) | ha: 72
+
+[Fase 6]
+CAL5108 | Tecnologia de Fermentações                             | ha: 54 | pre: QMC5243
+EQA5301 | Operações Unitárias A                                  | ha: 72 | pre: EQA5318
+QMC5147 | Conceitos e Aplicações em Química Inorgânica           | ha: 72 | pre: QMC5136, QMC5414
+QMC5238 | Química Orgânica Biológica                             | ha: 54 | pre: QMC5242
+QMC5338 | Técnicas Analíticas Instrumentais                      | ha: 72 | pre: QMC5331
+QMC5340 | Gestão da Qualidade em Química                         | ha: 36 | pre: QMC5331
+QMC5425 | Físico-Química dos Processos Eletroquímicos e Corrosão | ha: 72 | pre: QMC5424
+
+[Fase 7]
+EQA5302 | Operações Unitárias B                            | ha: 72 | pre: EQA5301
+QMC5134 | Química Inorgânica Experimental II               | ha: 72 | pre: QMC5136, QMC5147
+QMC5141 | Química do Estado Sólido e Mineralogia           | ha: 72 | pre: QMC5147
+QMC5244 | Química Orgânica Tecnológica Experimental        | ha: 72 | pre: QMC5243
+QMC5339 | Laboratório de Técnicas Analíticas Instrumentais | ha: 72 | pre: QMC5338
+QMC5419 | Físico-Química Experimental I                    | ha: 72 | pre: QMC5424
+
+[Fase 8]
+QMC5533 | Estágio Supervisionado | ha: 540 | pre: EQA5302, QMC5134, QMC5244, QMC5339, QMC5419
+
+[Fase 9]
+QMC5825 | Atividades Complementares | ha: 108
+OPT        | Optativas | ha: 72 | optativa
+
+[Optativas Profissionalizantes]
+QMC5827 | Atividades de Extensão (EXT 252 h-a)               | ha: 252
+LSB7244 | Língua Brasileira de Sinais - Libras I (PCC 18h-a) | ha: 72
+QMC5128 | Análise Inorgânica                                 | ha: 72
+QMC5135 | Química Computacional                              | ha: 72
+QMC5142 | Cristalografia                                     | ha: 72
+QMC5143 | Introdução à Fotoquímica Molecular                 | ha: 72
+QMC5144 | Introdução à Espectroscopia Molecular              | ha: 72
+QMC5149 | A Química na Indústria                             | ha: 72
+QMC5202 | Introdução a Síntese Orgânica                      | ha: 72
+QMC5336 | Introução à Métodos Quimiométricos                 | ha: 72
+QMC5341 | Química Analítica Forense                          | ha: 72
+QMC5353 | Preparo de Amostras                                | ha: 72
+QMC5421 | Química dos Nanomateriais e Nanotecnologia         | ha: 36
+QMC5422 | Físico-Química da Corrosão                         | ha: 36
+QMC5426 | Ferramentas Matemáticas para Químicos              | ha: 72
+QMC5428 | Princípios Teóricos da Espectroscopia              | ha: 72
+QMC5516 | História da Química                                | ha: 36
+QMC5534 | Química de Fragrâncias                             | ha: 72
+QMC5535 | Obtenção de Matérias Primas para Fragrâncias       | ha: 72
+QMC5711 | Introdução à Química Verde                         | ha: 36
+
+[Equivalências]
+EGR5620 = GMT5620
+EPS7076 = EPS5209
+MTM3101 = MTM3110
+MTM3102 = MTM3131
+MTM3112 = MTM3121
+MTM5161 = MTM3110
+MTM5801 = MTM3110
+MTM5812 = MTM3121
+MTM5814 = MTM3131
+MTM7136 = MTM3110
+MTM7137 = MTM3131
+QMC5103 = QMC5129
+QMC5115 = QMC5517
+QMC5119 = QMC5518
+QMC5120 = QMC5520
+QMC5127 = QMC5146
+QMC5217 = QMC5238
+QMC5221 = QMC5243
+QMC5222 = QMC5241
+QMC5224 = QMC5243
+QMC5402 = QMC5413
+QMC5404 = QMC5424
+QMC5411 = QMC5419
+QMC5416 = QMC5419
+QMC5450 = QMC5414

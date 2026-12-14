@@ -1,0 +1,196 @@
+# Psicologia (curso 319), currículo 20101 — Bacharelado em Psicologia
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=319
+#   (texto em files/ufsc/fontes/319_20101.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 319
+# curriculo: 20101
+# habilitacao: Bacharelado em Psicologia
+# situacao: automatico
+# ch_obrigatoria_pdf: 4896
+# ch_obrigatoria_grade: 4770
+# blocos do PDF usados: Bacharelado e Psicólogo; Bacharelado em Psicologia
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - PSI7808: pré-requisito PSI7601 não está na grade desta habilitação; ficou de fora
+#   - PSI7808: pré-requisito PSI7602 não está na grade desta habilitação; ficou de fora
+#   - PSI7808: pré-requisito PSI7603 não está na grade desta habilitação; ficou de fora
+#   - PSI7808: pré-requisito PSI7604 não está na grade desta habilitação; ficou de fora
+#   - PSI7808: pré-requisito PSI7605 não está na grade desta habilitação; ficou de fora
+#   - PSI7808: pré-requisito PSI7606 não está na grade desta habilitação; ficou de fora
+#   - PSI7808: pré-requisito PSI7607 não está na grade desta habilitação; ficou de fora
+#   - PSI7018: pré-requisito PSI7008 não está na grade desta habilitação; ficou de fora
+#   - PSI7013: pré-requisito PSI7601 não está na grade desta habilitação; ficou de fora
+#   - PSI7013: pré-requisito PSI7602 não está na grade desta habilitação; ficou de fora
+#   - PSI7013: pré-requisito PSI7603 não está na grade desta habilitação; ficou de fora
+#   - PSI7013: pré-requisito PSI7604 não está na grade desta habilitação; ficou de fora
+#   - PSI7013: pré-requisito PSI7605 não está na grade desta habilitação; ficou de fora
+#   - PSI7013: pré-requisito PSI7606 não está na grade desta habilitação; ficou de fora
+#   - PSI7013: pré-requisito PSI7607 não está na grade desta habilitação; ficou de fora
+#   - PSI7014: pré-requisito PSI7601 não está na grade desta habilitação; ficou de fora
+#   - PSI7014: pré-requisito PSI7602 não está na grade desta habilitação; ficou de fora
+#   - PSI7014: pré-requisito PSI7603 não está na grade desta habilitação; ficou de fora
+#   - PSI7014: pré-requisito PSI7604 não está na grade desta habilitação; ficou de fora
+#   - PSI7014: pré-requisito PSI7605 não está na grade desta habilitação; ficou de fora
+#   - PSI7014: pré-requisito PSI7606 não está na grade desta habilitação; ficou de fora
+#   - PSI7014: pré-requisito PSI7607 não está na grade desta habilitação; ficou de fora
+#   - PSI7015: pré-requisito PSI7601 não está na grade desta habilitação; ficou de fora
+#   - PSI7015: pré-requisito PSI7602 não está na grade desta habilitação; ficou de fora
+#   - PSI7015: pré-requisito PSI7603 não está na grade desta habilitação; ficou de fora
+#   - PSI7015: pré-requisito PSI7604 não está na grade desta habilitação; ficou de fora
+#   - PSI7015: pré-requisito PSI7605 não está na grade desta habilitação; ficou de fora
+#   - PSI7015: pré-requisito PSI7606 não está na grade desta habilitação; ficou de fora
+#   - PSI7015: pré-requisito PSI7607 não está na grade desta habilitação; ficou de fora
+#   - PSI7016: pré-requisito PSI7601 não está na grade desta habilitação; ficou de fora
+#   - PSI7016: pré-requisito PSI7602 não está na grade desta habilitação; ficou de fora
+#   - PSI7016: pré-requisito PSI7603 não está na grade desta habilitação; ficou de fora
+#   - PSI7016: pré-requisito PSI7604 não está na grade desta habilitação; ficou de fora
+#   - PSI7016: pré-requisito PSI7605 não está na grade desta habilitação; ficou de fora
+#   - PSI7016: pré-requisito PSI7606 não está na grade desta habilitação; ficou de fora
+#   - PSI7016: pré-requisito PSI7607 não está na grade desta habilitação; ficou de fora
+#   - PSI7701: pré-requisito PSI7601 não está na grade desta habilitação; ficou de fora
+#   - PSI7701: pré-requisito PSI7602 não está na grade desta habilitação; ficou de fora
+#   - PSI7701: pré-requisito PSI7603 não está na grade desta habilitação; ficou de fora
+#   - PSI7701: pré-requisito PSI7604 não está na grade desta habilitação; ficou de fora
+#   - PSI7701: pré-requisito PSI7605 não está na grade desta habilitação; ficou de fora
+#   - PSI7701: pré-requisito PSI7606 não está na grade desta habilitação; ficou de fora
+#   - PSI7701: pré-requisito PSI7607 não está na grade desta habilitação; ficou de fora
+#   - PSI7035: pré-requisito PSI7601 não está na grade desta habilitação; ficou de fora
+#   - PSI7901: pré-requisito PSI7602 não está na grade desta habilitação; ficou de fora
+#   - PSI7901: pré-requisito PSI7603 não está na grade desta habilitação; ficou de fora
+#   - PSI7901: pré-requisito PSI7605 não está na grade desta habilitação; ficou de fora
+#   - PSI7902: pré-requisito PSI7405 não está na grade desta habilitação; ficou de fora
+#   - PSI7902: pré-requisito PSI7502 não está na grade desta habilitação; ficou de fora
+#   - PSI7902: pré-requisito PSI7504 não está na grade desta habilitação; ficou de fora
+#   - PSI7902: pré-requisito PSI7604 não está na grade desta habilitação; ficou de fora
+#   - PSI7902: pré-requisito PSI7605 não está na grade desta habilitação; ficou de fora
+#   - PSI7903: pré-requisito PSI7201 não está na grade desta habilitação; ficou de fora
+#   - PSI7903: pré-requisito PSI7401 não está na grade desta habilitação; ficou de fora
+#   - PSI7903: pré-requisito PSI7406 não está na grade desta habilitação; ficou de fora
+#   - PSI7903: pré-requisito PSI7601 não está na grade desta habilitação; ficou de fora
+#   - PSI7903: pré-requisito PSI7605 não está na grade desta habilitação; ficou de fora
+#   - PSI7904: pré-requisito PSI7306 não está na grade desta habilitação; ficou de fora
+#   - PSI7904: pré-requisito PSI7505 não está na grade desta habilitação; ficou de fora
+#   - PSI7904: pré-requisito PSI7605 não está na grade desta habilitação; ficou de fora
+
+[Fase 7]
+# pre (CAGR): PSI7601 e PSI7602 e PSI7603 e PSI7604 e PSI7605 e PSI7606 e PSI7607
+PSI7013 | Estágio Profissionalizante I A (1ª ênfase escolhida)                                                                                                                              | ha: 216
+# pre (CAGR): PSI7601 e PSI7602 e PSI7603 e PSI7604 e PSI7605 e PSI7606 e PSI7607
+PSI7014 | Estágio Profissionalizante I B (1ª ênfase escolhida)                                                                                                                              | ha: 216
+# pre (CAGR): PSI7601 e PSI7602 e PSI7603 e PSI7604 e PSI7605 e PSI7606 e PSI7607
+PSI7015 | Estágio Profissionalizante I C (1ª ênfase escolhida)                                                                                                                              | ha: 216
+# pre (CAGR): PSI7601 e PSI7602 e PSI7603 e PSI7604 e PSI7605 e PSI7606 e PSI7607
+PSI7016 | Estágio Profissionalizante I D (1ª ênfase escolhida)                                                                                                                              | ha: 216
+# pre (CAGR): PSI7601 e PSI7602 e PSI7603 e PSI7604 e PSI7605 e PSI7606 e PSI7607
+PSI7701 | Fundamentação da Ênfase I A : (1ª ênfase escolhida)                                                                                                                               | ha: 72
+PSI7702 | Fundamentação da Ênfase I B : (1ª ênfase escolhida)                                                                                                                               | ha: 72
+PSI7703 | Fundamentação da Ênfase I C: (1ª ênfase escolhida)                                                                                                                                | ha: 72
+PSI7704 | Fundamentação da Ênfase I D: (1ª ênfase escolhida) (*) ÊNFASE A - SAÚDE E PROCESSOS CLÍNICOS ÊNFASE B - TRABALHO, ORGANIZAÇÕES E GESTÃO ÊNFASE C - PSICOLOGIA ESCOLAR/EDUCACIONAL | ha: 72
+PSI7709 | Intervenções em Urgências Psicológicas                                                                                                                                            | ha: 36
+
+[Fase 8]
+# pre (CAGR): PSI7601 e PSI7602 e PSI7603 e PSI7604 e PSI7605 e PSI7606 e PSI7607
+PSI7808 | Seminários Integrados I : Introdução ao Campo           | ha: 36
+PSI7023 | Estágio Profissionalizante II A (1ª ênfase escolhida    | ha: 216 | pre: PSI7013
+PSI7024 | Estágio Profissionalizante II B : (1ª ênfase escolhida) | ha: 216 | pre: PSI7014
+PSI7025 | Estágio profissionalizante II C (1ª ênfase escolhida)   | ha: 216 | pre: PSI7015
+PSI7026 | Estágio profissionalizante II D (1ª ênfase escolhida)   | ha: 216 | pre: PSI7016
+PSI7801 | Fundamentação da Ênfase II A: (1ª ênfase escolhida)     | ha: 72 | pre: PSI7701
+PSI7802 | Fundamentação da Ênfase IIB (1ª ênfase escolhida)       | ha: 72 | pre: PSI7702
+PSI7803 | Fundamentação da Ênfase II C: (1ª ênfase escolhida)     | ha: 72 | pre: PSI7703
+PSI7804 | Fundamentação da ênfase II D: (1ª ênfase escolhida)     | ha: 72 | pre: PSI7704
+
+[Fase 9]
+PSI7033 | Estágio Profissionalizante I A (2ª ênfase escolhida)                                                                                                                              | ha: 216
+PSI7034 | Estágio profissionalizante I B (2ª ênfase escolhida)                                                                                                                              | ha: 216
+# pre (CAGR): PSI7601
+PSI7035 | Estágio Profissionalizante I C ( 2ª ênfase escolhida)                                                                                                                             | ha: 216
+PSI7036 | Estágio Profissionalizante I D (2ª ênfase escolhida)                                                                                                                              | ha: 216
+# pre (CAGR): PSI7602 e PSI7603 e PSI7605
+PSI7901 | Fundamentação da Ênfase I A: (2ª ênfase escolhida)                                                                                                                                | ha: 72
+# pre (CAGR): PSI7405 e PSI7502 e PSI7504 e PSI7604 e PSI7605
+PSI7902 | Fundamentação da Ênfase I B: (2ª ênfase escolhida)                                                                                                                                | ha: 72
+# pre (CAGR): PSI7201 e PSI7401 e PSI7406 e PSI7601 e PSI7605
+PSI7903 | Fundamentação da Ênfase I C: (2ª ênfase escolhida)                                                                                                                                | ha: 72
+# pre (CAGR): PSI7306 e PSI7505 e PSI7605
+PSI7904 | Fundamentação da Ênfase I D: (2ª ênfase escolhida) (*) ÊNFASE A - SAÚDE E PROCESSOS CLÍNICOS ÊNFASE B - TRABALHO, ORGANIZAÇÕES E GESTÃO ÊNFASE C - PSICOLOGIA ESCOLAR/EDUCACIONAL | ha: 72
+PSI7910 | Gênero, Corpos e Sexualidades                                                                                                                                                     | ha: 54
+
+[Fase 10]
+# pre (CAGR): PSI7008
+PSI7018 | Seminários Integrados II: Sistematização do Campo      | ha: 36
+PSI7003 | Fundamentação da ênfase II A: (2ª ênfase escolhida)    | ha: 72 | pre: PSI7701
+PSI7004 | Fundamentação da ênfase II B: (2ª ênfasde escolhida)   | ha: 72 | pre: PSI7702
+PSI7005 | Fundamentação da Ênfase II C : ( 2ª ênfase escolhida)  | ha: 72 | pre: PSI7703
+PSI7006 | Fundamentação da Ênfase II D: (2ª ênfase escolhida)    | ha: 72 | pre: PSI7704
+PSI7043 | Estágio Profissionalizante II A (2ª ênfase escolhida)  | ha: 216 | pre: PSI7013
+PSI7044 | Estágio Profissionalizante II B (2ª ênfase escolhida)  | ha: 216 | pre: PSI7014
+PSI7045 | Estágio profissionalizante II C ( 2ª ênfase escolhida) | ha: 216 | pre: PSI7015
+PSI7046 | Estágio profissionalizante II D ( 2ª ênfase escolhida) | ha: 216 | pre: PSI7016
+OPT        | Optativas | ha: 792 | optativa
+
+[Optativas Profissionalizantes]
+PSI7163 | Avaliação e Intervenção em Neuropsicologia                                       | ha: 72
+PSI7164 | Psicologia Positiva nas Organizações, no Trabalho e em outras Dimensões de Vida  | ha: 72
+PSI7165 | Técnicas de Autorregulação: respiração, meditação, mindfulness                   | ha: 72
+PSI7259 | Psicologia do Luto                                                               | ha: 54
+ANT9102 | Antropologia Aplicada a Administração                                            | ha: 30
+DIR5556 | Direito da Criança e do Adolescente                                              | ha: 36
+EED5220 | Educação Popular                                                                 | ha: 72
+EED5221 | Estudos da Juventude Contemporânea                                               | ha: 54
+EED5303 | Educação e Sociedade                                                             | ha: 72
+EED5331 | Teorias da Educação                                                              | ha: 72
+FIL5680 | Filosofia da Educação (PCC - 54 horas/aula)                                      | ha: 108
+LSB7244 | Língua Brasileira de Sinais - Libras I (PCC 18h-a)                               | ha: 72
+MEN5109 | Educação e Mídias                                                                | ha: 72
+PSI5153 | Introdução ao Estudo do Empreendedorismo                                         | ha: 54
+PSI5159 | Psicologia Clínica Critica - A Esquizoanálise de Gilles Deleuze e Felix Guattari | ha: 72
+PSI5160 | Psicologia e Arte                                                                | ha: 72
+PSI5527 | Psicoterapias Breves                                                             | ha: 72
+PSI5528 | Terapia Comportamental                                                           | ha: 72
+PSI5626 | Estudos de Gênero e Psicologia                                                   | ha: 72
+PSI5628 | Psicologia Jurídica                                                              | ha: 54
+PSI5650 | Gestalt Terapia Gestalt terapia aplicada à área da saúde.                        | ha: 54
+PSI5651 | Gestalt-terapia e Saúde                                                          | ha: 72
+PSI5652 | Teoria e Técnicas Psicoterápicas                                                 | ha: 72
+PSI5655 | Clinica Psicanalítica                                                            | ha: 72
+PSI5800 | Pesquisa em Psicologia                                                           | ha: 90
+PSI5801 | Pesquisa em Psicologia                                                           | ha: 54
+PSI5901 | Temas em Psicologia I                                                            | ha: 36
+PSI5902 | Temas em Psicologia II                                                           | ha: 54
+PSI5903 | Temas em Psicologia III                                                          | ha: 72
+PSI5911 | Psicologia da Saúde                                                              | ha: 72
+PSI7111 | Teoria e Técnica Psicodramática                                                  | ha: 72
+PSI7115 | Relações Estéticas e Processos de Criação                                        | ha: 54
+PSI7117 | Sociedade e Loucura                                                              | ha: 54
+PSI7120 | Avaliação Psicológica II                                                         | ha: 72
+PSI7128 | Clínica Existencialista                                                          | ha: 54
+PSI7134 | Cotidiano e Práticas Psicossociais                                               | ha: 72
+PSI7135 | Psicologia Social e Saúde                                                        | ha: 72
+PSI7137 | Psicologia Intercultural                                                         | ha: 36
+PSI7138 | Terapia Relacional Sistêmica                                                     | ha: 54
+PSI7141 | Psicologia, Saúde e Trabalho                                                     | ha: 72
+PSI7142 | Consultoria em Psicologia Organizacional e do Trabalho                           | ha: 36
+PSI7143 | Comportamento Humano nas Organizações                                            | ha: 72
+PSI7144 | Avaliação Psicológica nas Organizações                                           | ha: 54
+PSI7155 | Aplicações da Psicologia Cognitiva                                               | ha: 54
+PSI7156 | Psicologia e Educação Ambiental                                                  | ha: 36
+PSI7260 | Mídia e Subjetividade                                                            | ha: 72
+SPB5135 | Saúde Mental e Atenção Psicossocial                                              | ha: 36
+
+[Equivalências]
+LLE7881 = LSB7244
+LSB7904 = LSB7244
+LSB8201 = LSB7244
+LSB9904 = LSB7244
+PSI7125 = PSI7910
+PSI7404 = PSI7128
+PSI7502 = PSI7144
+PSI7506 = PSI7138
+PSI7507 = PSI7137
+PSI7602 = PSI7709
+PSI7604 = PSI7141

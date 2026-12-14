@@ -1,0 +1,276 @@
+# Ciências Biológicas (curso 108), currículo 20061 — Bacharelado em Ciências Biológicas
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=108
+#   (texto em files/ufsc/fontes/108_20061.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 108
+# curriculo: 20061
+# habilitacao: Bacharelado em Ciências Biológicas
+# situacao: automatico
+# ch_obrigatoria_pdf: 4806
+# ch_obrigatoria_grade: 4347
+# blocos do PDF usados: Bacharelado e Licenciatura em Ciências Biológicas; Bacharelado em Ciências Biológicas
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - 4 obrigatória(s) fora das fases (títulos: Atividades Científico-Culturais e de Extensão; Disciplinas Optativas Comuns); ficaram na fase 10
+
+[Fase 1]
+BIO7003 | Introdução a Ciência - PCC 10 horas        | ha: 36
+BIO7240 | Ciências Biológicas: Formação e Profissão  | ha: 54
+CFS7001 | Biofísica Instrumental                     | ha: 36
+ECZ7011 | Zoologia de Invertebrados I - PCC 06 horas | ha: 90
+ECZ7021 | Introdução à Ecologia - PCC 10 horas       | ha: 72
+MIP7011 | Tópicos de Biossegurança - PCC 05 horas    | ha: 36
+MOR7001 | Anatomia Aplicada a Ciências Biológicas    | ha: 72
+QMC5235 | Fundamentos de Química Geral e Orgânica    | ha: 72
+
+[Fase 2]
+BEG7012 | Biologia Celular (PCC 4 horas/aula)              | ha: 108
+BQA7002 | Bioquímica Básica - PCC 18 Horas                 | ha: 108 | pre: CFS7001, QMC5235
+CFS7002 | Biofísica Celular e das Radiações - PCC 18 horas | ha: 72
+ECZ7012 | Zoologia de Invertebrados II - PCC 06 horas      | ha: 90 | pre: ECZ7011
+MTM3100 | Pré-Cálculo                                      | ha: 72
+
+[Fase 3]
+BEG7013 | Biologia Molecular I - PCC 04 horas                       | ha: 54 | pre: BEG7012, BQA7002
+BEG7225 | Evolução (PCC 9 horas)                                    | ha: 36 | pre: BEG7012, BQA7002
+BOT1617 | Ficologia (PCC 8h-a)                                      | ha: 72 | pre: BEG7012
+BOT5152 | Micologia (PCC 7h-a)                                      | ha: 54 | pre: BEG7012
+ECZ7013 | Zoologia de Invertebrados III - PCC 20 horas              | ha: 90 | pre: ECZ7012
+INE7003 | Bioestatística                                            | ha: 54 | pre: MTM3100
+MIP7013 | Microbiologia Geral - PCC 14 horas                        | ha: 72 | pre: BEG7012, BQA7002
+MOR7003 | Histologia Aplicada às Ciências Biológicas - PCC 10 horas | ha: 72 | pre: BEG7012
+
+[Fase 4]
+BEG7024 | Embriologia Animal - PCC 10 horas                  | ha: 72 | pre: BEG7012
+BEG7034 | Citogenética - PCC 12 horas                        | ha: 72 | pre: BEG7013
+BIO7011 | Vivência em Pesquisa I                             | ha: 36 | pre: BIO7003, BIO7240 | preCH: 1300
+BOT7014 | Sistemática de Plantas Vasculares - PCC 10 horas   | ha: 126 | pre: BOT1617, BOT5152
+ECZ7024 | Ecologia de Populações - PCC 18 horas              | ha: 90 | pre: ECZ7011, INE7003
+MEN7004 | Tópicos em Biologia e Educação - PCC 18 horas/aula | ha: 36
+MIP7003 | Biologia Parasitária - PCC 10 horas                | ha: 72 | pre: BQA7002, ECZ7012
+
+[Fase 5]
+BEG7025 | Desenvolvimento Humano - PCC 10 horas         | ha: 72 | pre: BEG7024
+BEG7227 | Genética Clássica (PCC 12 horas)              | ha: 72 | pre: BEG7034
+BIO7012 | Vivência em Pesquisa II                       | ha: 36 | pre: BIO7011
+BOT7015 | Anatomia e Embriologia Vegetal - PCC 10 horas | ha: 90 | pre: BEG7012, BOT7014
+ECZ7015 | Zoologia de Vertebrados I - PCC 04 horas      | ha: 72 | pre: ECZ7013
+ECZ7025 | Ecologia de Comunidades - PCC 18 horas        | ha: 90 | pre: ECZ7024
+MIP7035 | Imunologia - PCC 04 horas                     | ha: 72 | pre: MIP7013, MOR7001
+
+[Fase 6]
+CFS7006 | Fisiologia Humana - PCC 20 horas          | ha: 108 | pre: BQA7002, MOR7003
+DGL7006 | Geologia                                  | ha: 72 | preCH: 1000
+ECZ7016 | Zoologia de Vertebrados II - PCC 04 horas | ha: 72 | pre: ECZ7015
+ECZ7036 | Fisiologia Animal Comparada               | ha: 90 | pre: BEG7012, BQA7002
+
+[Fase 7]
+BEG7017 | Biologia Molecular II                                                                         | ha: 36 | pre: BEG7013
+BEG7226 | Genética Evolutiva                                                                            | ha: 54 | pre: BEG7227
+BIO7004 | Metodologia da Pesquisa - PCC 10 horas Elaboração, sob supervisão, de um projeto de pesquisa. | ha: 36 | pre: BIO7012
+BIO7013 | Projeto de Trabalho de Conclusão de Curso (TCC)                                               | ha: 72 | pre: BIO7012
+BOT7017 | Fisiologia Vegetal - PCC 10 horas                                                             | ha: 90 | pre: BOT7015
+DGL7007 | Paleontologia                                                                                 | ha: 54 | pre: BOT7014, DGL7006, ECZ7015
+ECZ7050 | Educação, Meio Ambiente e Sustentabilidade - PCC 04 horas                                     | ha: 36 | preCH: 1400
+FIL7007 | Filosofia da Ciência                                                                          | ha: 72 | preCH: 1980
+
+[Fase 8]
+BIO7006 | Informática Aplicada às Ciências Biológicas                      | ha: 36 | pre: INE7003
+BIO7015 | Trabalho de Conclusão de Curso I (TCC)                           | ha: 90 | pre: BIO7013
+ECZ7028 | Conservação Biológica - PCC 10 horas                             | ha: 72 | pre: ECZ7025
+ECZ7038 | Introdução ao Estudo de Impacto Ambiental e ao Rel. de Imp. Amb. | ha: 54
+FMC7008 | Farmacologia                                                     | ha: 72 | pre: BQA7002, CFS7006
+
+[Fase 9]
+BIO7009 | Legislação Profissional Aplicada - PCC 04 horas Execução, sob supervisão, de um projeto de pesquisa. | ha: 36 | preCH: 1800
+BIO7016 | Trabalho de Conclusão de Curso II (TCC)                                                              | ha: 90 | pre: BIO7015
+
+[Fase 10]
+BIO7002 | Ciências Biológicas: Ciência e Profissão II | ha: 36
+BIO7031 | Atividades Científico-Culturais I           | ha: 240
+BIO7033 | Atividades de Extensão I                    | ha: 199
+BIO7034 | Atividades de Extensão II                   | ha: 200
+OPT        | Optativas | ha: 360 | optativa
+
+[Optativas Profissionalizantes]
+ANT5308 | Antropologia Cultural A                                                         | ha: 54
+AQI5105 | Aquicultura e a Preservação Ambiental                                           | ha: 54
+ARQ5685 | Planejamento Ambiental e Urbano                                                 | ha: 54
+BEG7030 | Embriologia Clínica aplicada à                                                  | ha: 54
+BEG7040 | Modelagem, Jogos Pedagógicos e Apresentações teatrais em Biologia Celular       | ha: 54
+BEG7041 | Tópicos em Biologia dos Processos Neoplásicos                                   | ha: 36
+BEG7050 | Embriologia e Histologia Comparada                                              | ha: 54
+BEG7051 | Tópicos Avançados em Biologia do Desenvolvimento                                | ha: 72
+BEG7061 | Citogenética Humana                                                             | ha: 108
+BEG7062 | Tópicos Especiais em Genética do Comportamento                                  | ha: 72
+BEG7063 | Genética Humana                                                                 | ha: 72
+BEG7064 | Evolução Humana                                                                 | ha: 72
+BEG7065 | Genética Ecológica                                                              | ha: 72
+BEG7070 | Células-Tronco                                                                  | ha: 36
+BEG7222 | Popularização Científica e Genética                                             | ha: 54
+BEG7223 | Mecanismos de Defesa em Invertebrados                                           | ha: 54
+BIO5100 | Atividades Extraclasse: monitoria                                               | ha: 54
+BIO7010 | Tópicos em História da Biologia                                                 | ha: 72
+BIO7021 | Programa de Intercâmbio I (*) Pré-Requisito - Res. 007/CUn/99
+BIO7022 | Programa de Intercâmbio II
+BIO7247 | Introdução à Extensão Universitaria                                             | ha: 36
+BOT7018 | Algas e Plantas Aquáticas em Avaliações Ambientais                              | ha: 72
+BOT7019 | Botânica Lúdica: Uso de Jogos de Tabuleiro no Ensino                            | ha: 54
+BOT7020 | Micologia de Campo - Macromicetes                                               | ha: 90
+BOT7021 | Biotecnologia Vegetal                                                           | ha: 72
+BOT7022 | Botânica de Campo                                                               | ha: 126
+BOT7027 | Diversidade e Conservação de Macrofungos                                        | ha: 54
+BOT7030 | Fitogeografia                                                                   | ha: 72
+BOT7031 | Bioprospecção Vegetal                                                           | ha: 72
+BOT7204 | Micologia Aplicada                                                              | ha: 54
+BQA7010 | Biologia Molecular III                                                          | ha: 54
+BQA7011 | Bioquímica Médica para Ciências Biológicas                                      | ha: 36
+BQA7015 | Introdução à Neurociência                                                       | ha: 54
+BQA7016 | Métodos Moléculares e Analíticos em Bioquímica                                  | ha: 36
+BQA7017 | Processos Oxidativos e Mecanismos de Defesa Antioxidante                        | ha: 36
+CFS7011 | Fisiologia Humana Aplicada                                                      | ha: 72
+DIR5555 | Direito Ambiental                                                               | ha: 36
+ECZ5114 | Redação Científica                                                              | ha: 36
+ECZ5205 | Ecologia de Campo                                                               | ha: 72
+ECZ5208 | Ecossistemas de Águas Continentais                                              | ha: 54
+ECZ5209 | Ecossistemas Costeiros de Santa Catarina                                        | ha: 72
+ECZ7060 | Biologia da Fauna Marinha                                                       | ha: 72
+ECZ7061 | Introdução aos Mamíferos Aquáticos                                              | ha: 72
+ECZ7062 | Distribuição de Vertebrados                                                     | ha: 54
+ECZ7063 | Filogenia Animal                                                                | ha: 108
+ECZ7064 | Entomologia                                                                     | ha: 90
+ECZ7065 | Bioacústica Ornitológica                                                        | ha: 72
+ECZ7070 | Meio Ambiente e Desenvolvimento                                                 | ha: 54
+ECZ7071 | Ecologia Humana                                                                 | ha: 72
+ECZ7072 | Ecologia Comportamental                                                         | ha: 72
+ECZ7073 | Educação e Problemática Ambiental                                               | ha: 36
+ECZ7074 | Ecologia Vegetal                                                                | ha: 72
+ECZ7075 | Ecossistemas Marinhos                                                           | ha: 72
+ECZ7076 | Ecologia de Insetos                                                             | ha: 36
+ECZ7218 | Organização Biológica: da auto- organização à simbiose                          | ha: 36
+EED5188 | Seminário Temático/Educação/Processos Inclusivos - PCC 18 h/a                   | ha: 36
+EED5189 | Seminário Temático - Educação Étnica e Multirracial                             | ha: 18
+EGR5630 | Desenho de Observação para Ciências Biológicas                                  | ha: 54
+ENR5406 | Sensoriamento Remoto                                                            | ha: 36
+FIL7010 | Filosofia das Ciências Biológicas                                               | ha: 72
+FIT5109 | Tópicos Especiais em Fruticultura                                               | ha: 36
+FIT5126 | Fisiologia da Semente                                                           | ha: 36
+FIT5505 | Entomologia Agrícola                                                            | ha: 108
+FIT5811 | Plantas Medicinais: Metabolismo secundário vegetais superiores e algas marinhas | ha: 72
+FIT5812 | Floricultura                                                                    | ha: 54
+FIT5911 | Prática de Laboratório de Cultura de Tecidos Vegetais                           | ha: 54
+FIT5915 | Culturas Promissoras e Alternativas                                             | ha: 54
+FMC7002 | Uso, Abuso e Dependências de Drogas                                             | ha: 36
+LSB7904 | Língua Brasileira de Sinais I (PCC 18horas- aula)                               | ha: 72
+MEN5910 | Educação à Distância                                                            | ha: 72
+MEN5911 | Introdução ao Uso de Tecnologias da                                             | ha: 72
+MEN7141 | Eduação de Jovens e Adultos (PCC20h/a)                                          | ha: 72
+MIP5213 | Virologia Básica e Clínica                                                      | ha: 36
+MIP5310 | Entomologia Medica                                                              | ha: 54
+MIP5312 | Diagnóstico Imunomolecular em Parasitologia                                     | ha: 54
+MIP7036 | Imunologia Avançada                                                             | ha: 72
+MIP7110 | Ecologia Microbiana                                                             | ha: 54
+PTL5111 | Toxicologia II                                                                  | ha: 54
+ZOT5116 | Apicultura                                                                      | ha: 54
+ANT7701 | Estudos Afro-Brasileiros - PCC 18 horas/aula                                    | ha: 72
+BEG7215 | Genética Toxicológica                                                           | ha: 54
+BIO7017 | Introdução ao Manejo e Ciências de Animais em Pesquisa                          | ha: 36
+BIO7018 | Bioinformática e Biologia Computacional                                         | ha: 54
+BIO7242 | Biologia Forense                                                                | ha: 54
+BOT1166 | Biogeografia                                                                    | ha: 36
+BOT1618 | Flora da Ilha de Santa Catarina                                                 | ha: 54
+BOT7028 | Atualidades e Aplicações em Anatomia Vegetal                                    | ha: 36
+BOT7029 | Anatomia da Madeira                                                             | ha: 54
+BOT7203 | Inventário Quali-Quantitativo de Vegetação Campestre                            | ha: 54
+BQA7018 | Efeitos Bioquímicos e Ambientais das Radiações (PCC36h/a) - 72 horas-aula       | ha: 72
+ECZ7130 | Ecologia de Paisagens Sustentáveis                                              | ha: 54
+GCN7938 | Introdução à Permacultura                                                       | ha: 72
+MEN7075 | Linguagem e Comunicação Científica                                              | ha: 72
+MEN7156 | Nade-Práticas Educativas e Relações Étnico-Raciais                              | ha: 54
+MIP1516 | Aspectos Éticos em Pesquisa e ensino com Animais                                | ha: 36
+MIP7210 | Bioinformática e Biologia Computacional                                         | ha: 54
+NFR5167 | Plantas Medicinais nas Práticas de Saúde                                        | ha: 36
+BEG7236 | Biologia de Abelhas Sociais                                                     | ha: 72
+BOT1619 | Comunicação em Plantas                                                          | ha: 72
+ECZ7205 | Ecologia de Invasões Biológicas                                                 | ha: 72
+ECZ8010 | Anatomia Comparativa de Vertebrados                                             | ha: 72
+BIO7023 | Programa de Intercâmbio III
+BIO7024 | Programa de Intercâmbio IV
+BIO7051 | Conteúdo Variável I                                                             | ha: 18
+BIO7052 | Conteúdo Variável II                                                            | ha: 36
+BIO7053 | Conteúdo Variável III                                                           | ha: 72
+BIO7054 | Conteúdo Variável IV                                                            | ha: 72
+BIO7055 | Conteúdo Variável V                                                             | ha: 108
+ECZ7215 | Malacologia                                                                     | ha: 54
+MIP7005 | Biologia de Vírus                                                               | ha: 54
+PTL7004 | Patologia Geral VI                                                              | ha: 54
+BEG7029 | Línguas da Ciência                                                              | ha: 72
+EED5331 | Teorias da Educação                                                             | ha: 72
+EED7149 | Educação Especial na Educação Básica                                            | ha: 72
+EED8005 | Organização Escolar I                                                           | ha: 72
+LSB7244 | Língua Brasileira de Sinais - Libras I (PCC 18h-a)                              | ha: 72
+MEN5601 | Didática A - PCC 12 horas-aula                                                  | ha: 72
+MEN7008 | Metodologia do Ensino de Ciências e                                             | ha: 108
+PSI5137 | Psicologia Educacional: Desenvolvimento e Aprendizagem (PCC 12h-a)              | ha: 72
+
+[Equivalências]
+BEG5215 = BEG7024
+BEG5216 = BEG7025
+BEG5426 = BEG7034
+BEG5427 = BEG7013
+BEG5429 = BEG7061
+BEG5536 = BEG7064
+BEG5538 = BEG7065
+BEG7033 = BEG7225
+BEG7035 = BEG7227
+BEG7037 = BEG7226
+BEG7205 = BEG7012
+BIO5155 = BIO7013
+BIO7005 = BIO7240
+BIO7205 = BEG7012
+BIO7214 = BOT7014
+BIO7230 = INE7003
+BOT5115 = BOT7015
+BOT5117 = BOT7017
+BOT5131 = BOT7021
+BOT7026 = BOT7014
+BQA5116 = BQA7002
+BQA5121 = BQA7002
+BQA5122 = BQA7010
+CFS5142 = CFS7006
+ECZ5103 = ECZ7021
+ECZ5106 = ECZ7024
+ECZ5107 = ECZ7072
+ECZ5108 = ECZ7074
+ECZ5109 = BIO7003
+ECZ5201 = ECZ7070
+ECZ5207 = ECZ7075
+ECZ5211 = ECZ7073
+ECZ5311 = ECZ7011
+ECZ5312 = ECZ7012
+ECZ5313 = ECZ7013
+ECZ5314 = ECZ7015
+ECZ5315 = ECZ7016
+ECZ5404 = ECZ7063
+ECZ5406 = ECZ7062
+ECZ5407 = ECZ7064
+ECZ5411 = ECZ7061
+ECZ5412 = ECZ7060
+ECZ5501 = ECZ7036
+ECZ7203 = ECZ7036
+EED5185 = EED8005
+FIL5135 = FIL7007
+GCN7006 = DGL7006
+GCN7007 = DGL7007
+INE5117 = INE7003
+MIP5125 = MIP7013
+MIP5211 = MIP7035
+MIP5318 = MIP7003
+MOR5116 = MOR7003
+MOR5215 = MOR7001
+MTM7002 = MTM3100
+QMC5225 = QMC5235

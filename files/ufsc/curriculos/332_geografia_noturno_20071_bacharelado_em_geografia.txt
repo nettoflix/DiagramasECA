@@ -1,0 +1,151 @@
+# Geografia (Noturno) (curso 332), currículo 20071 — Bacharelado em Geografia
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=332
+#   (texto em files/ufsc/fontes/332_20071.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 332
+# curriculo: 20071
+# habilitacao: Bacharelado em Geografia
+# situacao: automatico
+# ch_obrigatoria_pdf: 4322
+# ch_obrigatoria_grade: 4754
+# blocos do PDF usados: Bacharelado e Licenciatura em Geografia; Bacharelado em Geografia
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - 1 obrigatória(s) fora das fases (títulos: ATIVIDADES COMPLEMENTARES); ficaram na fase 9
+
+[Fase 1]
+GCN7100 | Astronomia                                                   | ha: 90
+GCN7101 | Fundamentos de Economia Política para Geografia - PCC 18 h/a | ha: 108
+GCN7102 | Geografia da População - PCC 18 h/a                          | ha: 108
+GCN7103 | Geologia I - PCC 18 h/a                                      | ha: 144
+GCN7104 | História do Pensamento Geográfico                            | ha: 108
+
+[Fase 2]
+GCN7200 | Cartografia I                                   | ha: 108 | pre: GCN7100
+GCN7201 | Climatologia Dinâmica e Geográfica - PCC 18 h/a | ha: 108
+GCN7202 | Geografia Rural - PCC 18 h/a                    | ha: 108
+GCN7203 | Geologia II                                     | ha: 108 | pre: GCN7103
+GCN7204 | Teoria e Métodos da Geografia                   | ha: 108
+
+[Fase 3]
+EED5331 | Teorias da Educação                   | ha: 72
+GCN7300 | Cartografia II                        | ha: 108 | pre: GCN7200
+GCN7301 | Geografia Industrial                  | ha: 108 | pre: GCN7101
+GCN7302 | Geomorfologia Estrutural - PCC 18 h/a | ha: 108 | pre: GCN7203
+GCN7304 | Oceanografia                          | ha: 108
+
+[Fase 4]
+GCN7400 | Análise de Imagens I                          | ha: 108 | pre: GCN7300
+GCN7401 | Biogeografia Básica - PCC 18 h/a              | ha: 108 | pre: GCN7201
+GCN7402 | Geografia do Comércio e Serviços - PCC 18 h/a | ha: 108
+GCN7403 | Processos Geomorfológicos                     | ha: 108 | pre: GCN7201
+GCN7404 | Teoria Regional                               | ha: 108 | pre: GCN7204
+
+[Fase 5]
+GCN7500 | Análise de Imagens II                              | ha: 108 | pre: GCN7400
+GCN7501 | Geografia Urbana - PCC 18 h/a                      | ha: 108 | pre: GCN7404
+GCN7502 | Organização do Espaço Mundial - PCC 18 horas/aula  | ha: 108
+GCN7503 | Recursos Hídricos em Geografia - PCC 18 horas/aula | ha: 144 | pre: GCN7203
+
+[Fase 6]
+GCN7600 | Análise Ambiental - PCC 36 horas/aula            | ha: 108 | pre: GCN7403
+GCN7601 | Geografia Regional do Brasil - PCC 18 horas/aula | ha: 108
+GCN7602 | Planejamento Regional e Urbano                   | ha: 108 | pre: GCN7404, GCN7501
+GCN7603 | Sensoriamento Remoto I                           | ha: 108 | pre: GCN7400
+GCN7604 | Trabalho de Conclusão de Curso (Projeto) (TCC)   | ha: 216 | pre: GCN7102, GCN7104, GCN7202, GCN7301, GCN7304, GCN7400, GCN7401, GCN7402, GCN7403, GCN7404, GCN7502, GCN7503
+
+[Fase 7]
+GCN7700 | Análise Ambiental II                            | ha: 108 | pre: GCN7600
+GCN7701 | Geografia de Santa Catarina - PCC 18 horas/aula | ha: 108
+GCN7702 | Monografia I (*)                                | ha: 360 | pre: GCN7600, GCN7601, GCN7602, GCN7604
+GCN7703 | Estágio de Conclusão de Curso I (*)             | ha: 180 | pre: GCN7600, GCN7601, GCN7602, GCN7604
+
+[Fase 8]
+GCN7802 | Monografia II (*)                    | ha: 360 | pre: GCN7603, GCN7700, GCN7702
+GCN7803 | Estágio de Conclusão de Curso II (*) | ha: 180 | pre: GCN7603, GCN7700, GCN7703
+
+[Fase 9]
+GCN7999 | Atividades Acadêmico-Científico-Culturais | ha: 200
+OPT        | Optativas | ha: 360 | optativa
+
+[Optativas Profissionalizantes]
+GCN7166 | Mapeamento Geológico de Áreas de Risco                                              | ha: 180
+GCN7941 | Tópicos Especiais em Oceanografia II                                                | ha: 72
+GCN7946 | Topografia I                                                                        | ha: 72
+GCN7947 | Topografia II                                                                       | ha: 72
+EED5301 | Fundamentos da Língua de Sinais Brasileira                                          | ha: 72
+GCN5815 | Estagio Facultativo                                                                 | ha: 180
+GCN5910 | Mineralogia                                                                         | ha: 72
+GCN7900 | Agricultura Familiar                                                                | ha: 108
+GCN7901 | Análise Estatística em Geociências                                                  | ha: 108
+GCN7902 | Análise Geográfica do Turismo                                                       | ha: 108
+GCN7903 | Bacias Fluviais                                                                     | ha: 108
+GCN7904 | Biogeografia Aplicada                                                               | ha: 108
+GCN7905 | Cartografia III                                                                     | ha: 108
+GCN7906 | Climatologia Aplicada à Pesquisa                                                    | ha: 108
+GCN7907 | Climatologia Aplicada ao Ensino                                                     | ha: 72
+GCN7908 | Ecologia Fluvial                                                                    | ha: 108
+GCN7909 | Geografia da Alimentação                                                            | ha: 108
+GCN7910 | Geografia da América latina                                                         | ha: 108
+GCN7911 | Geografia das Redes e dos Territórios                                               | ha: 108
+GCN7912 | Geografia Econômica do Brasil                                                       | ha: 108
+GCN7913 | Geografia Histórica                                                                 | ha: 108
+GCN7914 | Geografia Política                                                                  | ha: 108
+GCN7915 | Geomorfologia do Quaternário e Mudanças Climáticas Globais                          | ha: 108
+GCN7916 | Geotecnologias em Sistemas Aquáticos                                                | ha: 108
+GCN7917 | Gerenciamento e Manejo de Geossistemas Costeiros                                    | ha: 108
+GCN7918 | Gestão Ambiental                                                                    | ha: 108
+GCN7919 | Gestão de Conflitos Ambientais                                                      | ha: 108
+GCN7920 | Limnologia                                                                          | ha: 108
+GCN7921 | Metodologia de Pesquisa                                                             | ha: 72
+GCN7922 | Mobilidade Estudantil                                                               | ha: 72
+GCN7923 | Organização do Espaço                                                               | ha: 108
+GCN7924 | Pedologia                                                                           | ha: 108
+GCN7925 | Prática de Campo em Geologia e Geomorfologia                                        | ha: 108
+GCN7926 | Processos Costeiros                                                                 | ha: 108
+GCN7927 | Programa de Intercâmbio I
+GCN7928 | Programa de Intercâmbio II
+GCN7929 | Recursos Minerais do Brasil                                                         | ha: 108
+GCN7930 | Sedimentação Costeira e Marinha                                                     | ha: 108
+GCN7931 | Sensoriamento Remoto II                                                             | ha: 72
+GCN7932 | Sistemas de Informações Geográficas Conceitos e práticas para o ensino da natureza. | ha: 108
+GCN7933 | Tópicos Especiais em Geografia Física                                               | ha: 72
+GCN7934 | Tópicos Especiais em Geografia Humana                                               | ha: 72
+GCN7935 | Tópicos Especiais em Geologia                                                       | ha: 72
+GCN7936 | Topografia                                                                          | ha: 108
+GCN7937 | Leitura Dirigida                                                                    | ha: 72
+GCN7943 | Tópicos Especiais em Geografia Física II                                            | ha: 72
+GCN7944 | Tópicos Especiais em Geologia II                                                    | ha: 72
+GCN7945 | Tópicos Especiais em Geografia Humana II                                            | ha: 72
+MEN5107 | Estudos-Educação dos Negros-Brasil                                                  | ha: 72
+
+[Equivalências]
+GCN5100 = GCN7104
+GCN5101 = GCN7100
+GCN5102 = GCN7103
+GCN5202 = GCN7203
+GCN5203 = GCN7200
+GCN5204 = GCN7102
+GCN5303 = GCN7300
+GCN5304 = GCN7202
+GCN5309 = GCN7304
+GCN5402 = GCN7302
+GCN5403 = GCN7400
+GCN5404 = GCN7301
+GCN5406 = GCN7404
+GCN5502 = GCN7403
+GCN5503 = GCN7500
+GCN5504 = GCN7501
+GCN5506 = GCN7502
+GCN5511 = GCN7503
+GCN5604 = GCN7402
+GCN5607 = GCN7602
+GCN5608 = GCN7601
+GCN5711 = GCN7701
+GCN5712 = GCN7604
+GCN5959 = GCN7603
+HST5221 = GCN7101

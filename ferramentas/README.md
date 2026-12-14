@@ -4,6 +4,21 @@ Scripts para quem mantém os dados. Não fazem parte da página: rodam na
 máquina de quem atualiza os arquivos, e o resultado vai para o
 repositório por um PR.
 
+## `baixar_curriculos.py` e `conferir_gerados.js`
+
+Baixam o currículo vigente de **todos** os cursos da UFSC no CAGR e geram
+um `.txt` por habilitação em `files/ufsc/curriculos/`, com catálogo e
+relatório de conferência. Como usar e o que cada arquivo é:
+[`../files/ufsc/README.md`](../files/ufsc/README.md). Plano:
+[`../docs/plano_cursos.md`](../docs/plano_cursos.md).
+
+```
+python ferramentas/baixar_curriculos.py tudo       # descobrir + baixar + gerar
+node ferramentas/conferir_gerados.js               # relatório com nota de cada currículo
+```
+
+Usa o mesmo `pdftotext -table` do `extrair_curriculo.py` (requisito abaixo).
+
 ## `extrair_curriculo.py`
 
 Lê o PDF público do currículo no CAGR e gera, no `.txt` do currículo, as

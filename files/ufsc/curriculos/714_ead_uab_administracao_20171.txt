@@ -1,0 +1,95 @@
+# Ead_uab Administração (curso 714), currículo 20171
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=714
+#   (texto em files/ufsc/fontes/714_20171.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 714
+# curriculo: 20171
+# habilitacao: Bacharelado em Administração
+# situacao: automatico
+# ch_obrigatoria_pdf: 3045
+# ch_obrigatoria_grade: 3045
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - 1 obrigatória(s) fora das fases (títulos: Atividades Complemetares); ficaram na fase 10
+
+[Fase 1]
+CAD9101 | Introdução à Educação a Distância                 | ha: 30
+CAD9102 | Metodologia de Pesquisa                           | ha: 60
+CAD9105 | Informática Básica                                | ha: 30
+CAD9106 | Introdução à Administração                        | ha: 60
+CAD9610 | Seminário Temático I - Apresentação de Atividades | ha: 30
+SPO9101 | Ciência Política                                  | ha: 60
+SPO9102 | Sociologia                                        | ha: 60
+
+[Fase 2]
+CAD9107 | Teoria Geral da Administração                      | ha: 60
+CAD9196 | Antropologia das Organizações                      | ha: 30
+CAD9611 | Seminário Temático II - Apresentação de Atividades | ha: 30
+CNM9104 | Introdução à Economia de Empresas                  | ha: 60
+FIL9101 | Filosofia                                          | ha: 60
+MTM9104 | Matemática para Administradores                    | ha: 60
+
+[Fase 3]
+CAD9213 | Organização, Sistemas e Métodos (OSM)               | ha: 60
+CAD9232 | Estatísica Aplicada à Administração I               | ha: 60
+CAD9612 | Seminário Temático III - Apresentação de Atividades | ha: 30
+CCN9103 | Contabilidade Básica                                | ha: 60
+DIR9101 | Direito Administrativo                              | ha: 60
+PSI9103 | Psicologia Organizacional                           | ha: 60
+
+[Fase 4]
+CAD9227 | Sistemas de Informação                             | ha: 60
+CAD9233 | Estatística Aplicada á Administração II            | ha: 60
+CAD9613 | Seminário Temático IV - Apresentação de Atividades | ha: 30
+CCN9104 | Contabilidade Gerencial                            | ha: 60
+DIR9103 | Direito Empresarial                                | ha: 60
+MTM9107 | Matemática Financeira                              | ha: 60
+
+[Fase 5]
+CAD9113 | Administração de Marketing                           | ha: 60
+CAD9117 | Administração de Materiais                           | ha: 60
+CAD9121 | Administração de Recursos Humanos I                  | ha: 60
+CAD9226 | Processo Decisório                                   | ha: 60
+CAD9229 | Responsabilidade Social Corporativa e Terceiro Setor | ha: 60
+CAD9614 | Seminário Temático V - Apresentação de Atividades    | ha: 30
+EPS9120 | Pesquisa Operacional                                 | ha: 60
+
+[Fase 6]
+CAD9111 | Administração Financeira I                         | ha: 60
+CAD9116 | Pesquisa Mercadológica                             | ha: 60
+CAD9118 | Logística e Cadeia de Suprimentos                  | ha: 60
+CAD9119 | Administração da Produção                          | ha: 60
+CAD9122 | Administração de Recursos Humanos II               | ha: 60
+CAD9230 | Gestão Ambiental e Sustentabilidade                | ha: 60
+CAD9615 | Seminário Temático VI - Apresentação de Atividades | ha: 30
+
+[Fase 7]
+CAD9112 | Administração Financeira II                         | ha: 60
+CAD9123 | Administração Pública                               | ha: 60
+CAD9125 | Estratégia Mercadológica                            | ha: 60
+CAD9616 | Seminário Temático VII - Apresentação de Atividades | ha: 30
+CNM9355 | Mercado de Capitais                                 | ha: 60
+CNM9356 | Desenvolvimento Econômico                           | ha: 60
+
+[Fase 8]
+CAD9127 | Cultura Empreendedora e Criatividade      | ha: 60
+CAD9128 | Administração Orçamentária                | ha: 60
+CAD9129 | Desenvolvimento de Recursos Humanos       | ha: 60
+CAD9197 | Projeto de Trabalho de Conclusão de Curso | ha: 60
+CAD9231 | Elaboração e Administração de Projetos    | ha: 60
+
+[Fase 9]
+CAD9134 | Direção Estratégica                     | ha: 60
+CAD9135 | Empreendimentos e Modelos de Negociação | ha: 60
+CAD9198 | Trabalho de Conclusão de Curso          | ha: 120
+
+[Fase 10]
+CAD9619 | Atividades Complementares | ha: 105
+
+[Equivalências]
+CAD9130 = CAD9197
+CAD9136 = CAD9198

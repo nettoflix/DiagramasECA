@@ -1,0 +1,101 @@
+# Ead Libras - Língua Brasileira de Sinais - Licenciatura (curso 705), currículo 20202
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=705
+#   (texto em files/ufsc/fontes/705_20202.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 705
+# curriculo: 20202
+# habilitacao: Licenciatura em Letras, habilitação em Língua Brasileira de Sinais - LIBRAS
+# situacao: automatico
+# ch_obrigatoria_pdf: 4344
+# ch_obrigatoria_grade: 4104
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - 1 obrigatória(s) fora das fases (títulos: mínimo 72h-a deverão ser cursar em cada uma das modalidades de ações de extensão (Projetos, Cursos e Eventos).); ficaram na fase 9
+
+[Fase 1]
+LSB9011 | Fundamentos dos estudos da Tradução e da Interpretação  | ha: 72
+LSB9012 | Introdução aos Estudos Linguísticos                     | ha: 72
+LSB9013 | Fundamentos da Educação de Surdos                       | ha: 72
+LSB9014 | Tecnologias de Informação Comunicação e EaD (PCC 36h-a) | ha: 108
+LSB9016 | Linguística Aplicada ao Ensino da Libras (PCC 36h-a)    | ha: 144
+
+[Fase 2]
+LSB9021 | Políticas Linguísticas da Libras          | ha: 72
+LSB9022 | Fonologia da Libras                       | ha: 72
+LSB9023 | Sistemas de Notação da Libras (PPC 36h-a) | ha: 108
+LSB9025 | Ensino de Libras como L1 (PCC 36h-a)      | ha: 108
+LSB9026 | História da Edução dos Surdos             | ha: 72
+
+[Fase 3]
+LSB9031 | Morfologia da Libras                                | ha: 72
+LSB9032 | Aquisição da Linguagem da Libras                    | ha: 72
+LSB9033 | Libras Escrita I (PCC 36h-a)                        | ha: 108
+LSB9035 | Bilinguismo: Libras e Língua Portuguesa (PCC 36h-a) | ha: 144
+LSB9036 | Teoria da Educação e Estudos Surdos (PCC 36h-a)     | ha: 108
+
+[Fase 4]
+LSB9041 | Introdução aos Estudos da Literatura   | ha: 72
+LSB9042 | Semântica da Libras                    | ha: 72
+LSB9043 | Sintaxe da Libras                      | ha: 72
+LSB9044 | Estudos Surdos (PCC 36h-a)             | ha: 144
+LSB9096 | Sociolinguística da Libras (PCC 36h-a) | ha: 108
+
+[Fase 5]
+LSB9051 | Seminário de Pesquisa                      | ha: 72
+LSB9052 | Psicolinguística da Libras                 | ha: 72
+LSB9053 | Literatura Surda (PCC 36h-a)               | ha: 108
+LSB9055 | Didática e Educação de Surdos (PCC 36h- a) | ha: 108
+LSB9056 | Ensino de Libras como L2 (PCC 36h-a)       | ha: 108
+
+[Fase 6]
+LSB9061 | Análise do Discurso da Libras             | ha: 72
+LSB9062 | Libras Escrita II (PCC 36h-a)             | ha: 108
+LSB9064 | Currículo de Libras (PCC 36h-a)           | ha: 108
+LSB9065 | Psicologia da Educação de Surdos          | ha: 72
+LSB9066 | Metodologia de Ensino em Literatura Surda | ha: 108
+
+[Fase 7]
+LSB9071 | Direitos Humanos e Sustentabilidade     | ha: 72
+LSB9072 | Pragmática da Libras                    | ha: 72
+LSB9073 | Metodologia de Ensino de Libras como L1 | ha: 108
+LSB9074 | Metodologia de Ensino de Libras Como L2 | ha: 108
+
+[Fase 8]
+LSB9084 | Estágio de Libras como L1 | ha: 252
+LSB9085 | Estágio de Libras como L2 | ha: 234
+
+[Fase 9]
+LSB9082 | Atividades de Extensão como Componente Curricular (EXT 450h-a) | ha: 450
+
+[Optativas Profissionalizantes]
+LSB9081 | Atividades Teórico Práticas de Aprofundamento | ha: 240
+
+[Equivalências]
+EED9201 = LSB9013
+LLE9102 = LSB9016
+LLE9124 = LSB9023
+LLV9101 = LSB9012
+LSB7022 = LSB9011
+LSB7031 = LSB9012
+LSB7034 = LSB9065
+LSB7053 = LSB9051
+LSB7066 = LSB9025
+LSB7101 = LSB9013
+LSB7105 = LSB9014
+LSB9046 = LSB9096
+LSB9102 = LSB9016
+LSB9112 = LSB9043
+LSB9124 = LSB9023
+LSB9126 = LSB9042
+LSB9130 = LSB9066
+LSB9132 = LSB9074
+LSB9201 = LSB9013
+LSB9301 = LSB9012
+LSB9302 = LSB9041
+LSB9304 = LSB9031
+LSB9305 = LSB9043
+LSB9502 = LSB9065

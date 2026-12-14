@@ -1,0 +1,123 @@
+# Medicina (curso 103), currículo 20241
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=103
+#   (texto em files/ufsc/fontes/103_20241.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 103
+# curriculo: 20241
+# habilitacao: Medicina
+# situacao: automatico
+# ch_obrigatoria_pdf: 8640
+# ch_obrigatoria_grade: 9204
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+
+[Fase 1]
+MED7001 | Introdução ao Estudo da Medicina I (*) Módulo I | ha: 504
+MED7101 | Interação Comunitária I (*) Módulo II           | ha: 36
+
+[Fase 2]
+MED7002 | Introdução ao Estudo da Medicina II (*) Módulo III | ha: 504 | pre: MED7001
+MED7102 | Interação Comunitária II (*) Módulo IV             | ha: 36 | pre: MED7101
+
+[Fase 3]
+MED7003 | Saúde da Criança I (*) Módulo V         | ha: 72 | pre: MED7002
+MED7004 | Saúde da Mulher I (*) Módulo VI         | ha: 108 | pre: MED7002
+MED7005 | Saúde do Adulto I (*) Módulo VII        | ha: 288 | pre: MED7002
+MED7006 | Saúde e Sociedade I (*) Módulo VIII     | ha: 36 | pre: MED7002
+MED7103 | Interação Comunitária III (*) Módulo IX | ha: 36 | pre: MED7102
+
+[Fase 4]
+MED7007 | Saúde da Criança II (*) Módulo X        | ha: 72 | pre: MED7003
+MED7008 | Saúde da Mulher II (*) Módulo XI        | ha: 108 | pre: MED7004
+MED7009 | Saúde do Adulto II (*) Módulo XII       | ha: 252 | pre: MED7005
+MED7010 | Saúde e Sociedade II (*) Módulo XIII    | ha: 36 | pre: MED7006
+MED7041 | Raciocínio Clínico (*) Módulo XII       | ha: 72 | pre: MED7005
+MED7104 | Interação Comunitária IV (*) Módulo XIV | ha: 36 | pre: MED7103
+
+[Fase 5]
+MED7011 | Saúde da Criança III (*) Módulo XV     | ha: 72 | pre: MED7007
+MED7012 | Saúde da Mulher III (*) Módulo XVI     | ha: 54 | pre: MED7008
+MED7013 | Saúde do Adulto III (*) Módulo XVII    | ha: 360 | pre: MED7009
+MED7014 | Saúde e Sociedade III (*) Módulo XVIII | ha: 36 | pre: MED7010
+MED7105 | Interação Comunitária V (*) Módulo XIX | ha: 36 | pre: MED7104
+
+[Fase 6]
+MED7015 | Saúde da Criança IV (*) Módulo XX        | ha: 72 | pre: MED7011
+MED7016 | Saúde da Mulher IV (*) Módulo XXI        | ha: 72 | pre: MED7012
+MED7017 | Saúde do Adulto IV (*) Módulo XXII       | ha: 396 | pre: MED7013, MED7041
+MED7018 | Saúde e Sociedade IV (*) Módulo XXIII    | ha: 36 | pre: MED7014
+MED7106 | Interação Comunitária VI (*) Módulo XXIV | ha: 36 | pre: MED7105
+
+[Fase 7]
+MED7019 | Saúde da Criança V (*) Módulo XXV         | ha: 72 | pre: MED7015
+MED7020 | Saúde da Mulher V (*) Módulo XXVI         | ha: 72 | pre: MED7016
+MED7021 | Saúde do Adulto V (*) Módulo XXVII        | ha: 432 | pre: MED7017
+MED7022 | Saúde e Sociedade V (*) Módulo XXVIII     | ha: 36 | pre: MED7018
+MED7107 | Interação Comunitária VII (*) Módulo XXIX | ha: 36 | pre: MED7106
+
+[Fase 8]
+MED7023 | Saúde da Criança VI (*) Módulo XXX          | ha: 72 | pre: MED7019
+MED7024 | Saúde da Mulher VI (*) Módulo XXXI          | ha: 108 | pre: MED7020
+MED7025 | Saúde do Adulto VI (*) Módulo XXXII         | ha: 468 | pre: MED7021
+MED7026 | Saúde e Sociedade VI (*) Módulo XXXIII      | ha: 36 | pre: MED7022
+MED7108 | Interação Comunitária VIII (*) Módulo XXXIV | ha: 36 | pre: MED7107
+MED7301 | Trabalho de Conclusão de Curso (TCC)        | ha: 54 | pre: MED7107
+
+[Fase 9]
+MED8027 | Internato Médico I - Saúde da Criança 1 (EXT 90h-a)                 | ha: 368 | pre: MED7023, MED7024, MED7025, MED7026, MED7108
+MED8028 | Internato Médico I - Saúde da Mulher 1 (EXT 90h-a)                  | ha: 368 | pre: MED7023, MED7024, MED7025, MED7026, MED7108
+MED8029 | Internato Médico I - Medicina de Família e Comunidade 1 (EXT 90h-a) | ha: 368 | pre: MED7023, MED7024, MED7025, MED7026, MED7108
+
+[Fase 10]
+MED8030 | Internato Médico II - Saúde do Adulto - Clínico 1 (EXT 90h-a)        | ha: 368 | pre: MED8027, MED8028, MED8029
+MED8031 | Internato Médico II - Saúde do Adulto - Cirúrgico 1 (EXT 90h-a)      | ha: 368 | pre: MED8027, MED8028, MED8029
+MED8032 | Internato Médico II - Medicina de Família e Comunidade 2 (EXT 90h-a) | ha: 368 | pre: MED8027, MED8028, MED8029
+
+[Fase 11]
+MED7039 | Internato Médico III - Estágio Eletivo                | ha: 368 | pre: MED8030, MED8031, MED8032
+MED8033 | Internato Médico III - Saúde da Criança 2 (EXT 90h-a) | ha: 368 | pre: MED8027
+MED8034 | Internato Médico III - Saúde da Mulher 2 (EXT 90h-a)  | ha: 368 | pre: MED8028
+
+[Fase 12]
+MED8036 | Internato Médico IV - Saúde do Adulto - Clínico 2A (EXT 90h-a)  | ha: 368 | pre: MED8030
+MED8037 | Internato Médico IV - Saúde do Adulto - Cirúrgico 2 (EXT 90h-a) | ha: 368 | pre: MED8031
+MED8040 | Internato Médico IV - Saúde do Adulto - Clínico 2B (EXT 90h-a)  | ha: 368 | pre: MED8030
+
+[Optativas Profissionalizantes]
+BEG7030 | Embriologia Clínica aplicada à                                              | ha: 54
+CLC5701 | Anestesiologia (*) Disciplina optativa 6ª fase                              | ha: 36
+EGC5263 | Finanças Pessoais                                                           | ha: 72
+LSB7244 | Língua Brasileira de Sinais - Libras I (PCC 18h-a)                          | ha: 72
+MED7201 | Acupuntura (*) Disciplina optativa 4ª fase                                  | ha: 36
+MED7211 | Programa de Intercâmbio I
+MED7212 | Programa de Intercâmbio II
+MED7215 | Programa de Intercâmbio III
+MED7216 | Geriatria                                                                   | ha: 36
+MED7223 | Teste de progresso                                                          | ha: 18
+MED7224 | Intercâmbio CLEV                                                            | ha: 144
+MED7400 | Estudo Complementar
+MED7401 | Vivência em Medicina 1                                                      | ha: 90
+MED7402 | Vivência em Medicina 2                                                      | ha: 144
+NFR7010 | Biossegurança na Assistência em Saúde                                       | ha: 36
+PTL5319 | Medicina Legal II                                                           | ha: 54
+SPB5128 | Gênero Diversidade Sexual e Saúde                                           | ha: 54
+SPB5135 | Saúde Mental e Atenção Psicossocial (*) Disciplina optativa 5ª fase         | ha: 36
+SPB7010 | Introdução ao Estudo das Plantas Medicinais (*) Disciplina optativa 3ª fase | ha: 36
+SPB7011 | Saúde Digital e Telessaúde                                                  | ha: 36
+MED7110 | Alergia e Imunologia Clínica (*) Módulo XV                                  | ha: 36
+
+[Equivalências]
+MED7027 = MED8027
+MED7028 = MED8028
+MED7029 = MED8029
+MED7030 = MED8030
+MED7031 = MED8031
+MED7032 = MED8032
+MED7033 = MED8033
+MED7034 = MED8034
+MED7036 = MED8036
+MED7037 = MED8037
+MED7040 = MED8040
+NFR5125 = NFR7010

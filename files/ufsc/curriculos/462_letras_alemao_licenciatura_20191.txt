@@ -1,0 +1,215 @@
+# Letras Alemão - Licenciatura (curso 462), currículo 20191
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=462
+#   (texto em files/ufsc/fontes/462_20191.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 462
+# curriculo: 20191
+# habilitacao: Licenciatura em Letras - Alemão
+# situacao: automatico
+# ch_obrigatoria_pdf: 3840
+# ch_obrigatoria_grade: 3024
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+
+[Fase 1]
+LLE8020 | Estudos Literários I                             | ha: 72
+LLE8030 | História da Tradução                             | ha: 72
+LLE8040 | Introdução aos Estudos da Linguagem              | ha: 72
+LLE8111 | Compreensão e Produção Oral em Língua Alemã I    | ha: 72
+LLE8191 | Compreensão e Produção Escrita em Língua Alemã I | ha: 72
+
+[Fase 2]
+LLE8021 | Estudos Literários II                             | ha: 72 | pre: LLE8020
+LLE8041 | Estudos Linguísticos I                            | ha: 72 | pre: LLE8040
+LLE8050 | Linguística Aplicada                              | ha: 72 | pre: LLE8040
+LLE8112 | Compreensão e Produção Oral em Língua Alemã II    | ha: 72 | pre: LLE8111
+LLE8192 | Compreensão e Produção Escrita em Língua Alemã II | ha: 72 | pre: LLE8191
+
+[Fase 3]
+LLE8022 | Estudos Literários III                             | ha: 72 | pre: LLE8021
+LLE8031 | Teorias da Tradução                                | ha: 72 | pre: LLE8030
+LLE8042 | Estudos Linguísticos II                            | ha: 72 | pre: LLE8040
+LLE8113 | Compreensão e Produção Oral em Língua Alemã III    | ha: 72 | pre: LLE8112
+LLE8193 | Compreensão e Produção Escrita em Língua Alemã III | ha: 72 | pre: LLE8192
+
+[Fase 4]
+LLE8010 | Pesquisa em Letras Estrangeiras                   | ha: 72 | pre: LLE8041, LLE8193
+LLE8023 | Estudos Literários IV                             | ha: 72 | pre: LLE8021
+LLE8032 | Prática de Tradução                               | ha: 72 | pre: LLE8031, LLE8193
+LLE8114 | Compreensão e Produção Oral em Língua Alemã IV    | ha: 72 | pre: LLE8113
+LLE8194 | Compreensão e Produção Escrita em Língua Alemã IV | ha: 72 | pre: LLE8193
+
+[Fase 5]
+LLE8115 | Compreensão e Produção Oral em Língua Alemã V                      | ha: 72 | pre: LLE8114
+LLE8121 | Literatura de Língua Alemã I                                       | ha: 72 | pre: LLE8020, LLE8021, LLE8194
+LLE8195 | Compreensão e Produção Escrita em Língua Alemã V                   | ha: 72 | pre: LLE8194
+MEN5604 | Didática D - (PCC 12 h-a)                                          | ha: 72
+PSI5137 | Psicologia Educacional: Desenvolvimento e Aprendizagem (PCC 12h-a) | ha: 72
+
+[Fase 6]
+EED8007 | Organização Escolar (PCC 18h-a)                   | ha: 90
+LLE8116 | Compreensão e Produção Oral em Língua Alemã VI    | ha: 72 | pre: LLE8115
+LLE8122 | Literatura de Língua Alemã II                     | ha: 72 | pre: LLE8020, LLE8021, LLE8194
+LLE8196 | Compreensão e Produção Escrita em Língua Alemã VI | ha: 72 | pre: LLE8195
+MEN7040 | Metodologia do Ensino de Alemão (PCC 36 h/a)      | ha: 108 | pre: LLE8115, LLE8195
+
+[Fase 7]
+LLE8117 | Compreensão e Produção Oral em Língua Alemã VII    | ha: 36 | pre: LLE8116
+LLE8123 | Literatura de Língua Alemã III                     | ha: 72 | pre: LLE8020, LLE8021, LLE8194
+LLE8197 | Compreensão e Produção Escrita em Língua Alemã VII | ha: 72 | pre: LLE8196
+MEN7048 | Estágio Supervisionado I - Alemão _                | ha: 234 | pre: EED8007, LLE8116, LLE8196, MEN5604, MEN7040, PSI5137
+
+[Fase 8]
+LLE8124 | Literatura de Língua Alemã IV                      | ha: 72 | pre: LLE8020, LLE8021, LLE8194
+LSB7244 | Língua Brasileira de Sinais - Libras I (PCC 18h-a) | ha: 72
+MEN7049 | Estágio Supervisionado II - Alemão                 | ha: 252 | pre: MEN7048
+OPT        | Optativas | ha: 180 | optativa
+
+[Optativas Profissionalizantes]
+LLE8134 | Gramática do Alemão                                                                                 | ha: 72
+LLE8138 | Conversação em Alemão II                                                                            | ha: 36
+LLE8061 | Avaliação no Contexto de Ensino- Aprendizagem de Língua Estrangeira (PCC 72h-a)                     | ha: 72
+LLE8062 | Ensino e Aprendizagem de Literatura em Língua Estrangeira I (PCC 72h-a)                             | ha: 72
+LLE8063 | Ensino e Aprendizagem de Literatura em Língua Estrangeira II (PCC 72h-a)                            | ha: 72
+LLE8064 | Ensino e Aprendizagem de Literatura em Língua Estrangeira III (PCC 72h-a)                           | ha: 72
+LLE8065 | Ensino da Leitura (PCC 72h-a)                                                                       | ha: 72
+LLE8066 | Ensino de Língua em Diferentes Contextos de Aprendizagem (PCC 72h-a)                                | ha: 72
+LLE8067 | Jogos e Dinâmicas no Ensino e Língua Estrangeira (PCC 72h-a)                                        | ha: 72
+LLE8068 | Língua, Ensino e Interculturalidade na Educação Básica (PCC 72h-a)                                  | ha: 72
+LLE8069 | Língua, Norma(s) e Ideologias (PCC 72h-a)                                                           | ha: 72
+LLE8070 | Literatura e Ensino no Contexto de Outras Mídias e Tecnologias (PCC 72h-a)                          | ha: 72
+LLE8071 | Vygotsky e Educação (PCC 72h-a)                                                                     | ha: 72
+LLE8072 | O Uso de Mídias Digitais em Educação Linguística (PCC 72h-a)                                        | ha: 72
+LLE8074 | Debates no Contexto da Iniciação à Docência (PCC 72h-a)                                             | ha: 72
+LLE8076 | Debates Glotopolíticos e Escola (PCC 72h- a)                                                        | ha: 72
+LLE8077 | Multiletramentos e Multimodalidade no Ensino de Línguas (PCC 72h-a)                                 | ha: 72
+LLE8078 | Planejamento de Materiais e Recursos Didáticos para o Ensino de Línguas (PCC 72h-a)                 | ha: 72
+LLE8079 | Perspectivas Críticas de Ensino e Aprendizagem de Línguas Adicionais (PCC 72h-a)                    | ha: 72
+LLE8080 | Ensino e Aprendizagem de Literatura em Língua Estrangeira IV (PCC 72h-a)                            | ha: 72
+LLE8081 | Concepções de Língua e suas Implicações para o Ensino (PCC 72h-a)                                   | ha: 72
+LLE8082 | Introdução aos Estudos da Linguagem e Gênero (PCC 72h-a)                                            | ha: 72
+LLE8083 | Linguagem e Decolonialidade (PCC 72h-a)                                                             | ha: 72
+LLE8084 | Políticas Culturais na Educação (PCC 72h- a)                                                        | ha: 72
+LLE8170 | Ensino de Alemão em Contextos Bilíngues (PCC 72h-a)                                                 | ha: 72
+LLE8171 | Gramática no Ensino de Alemão como Língua Estrangeira (PCC 72h-a)                                   | ha: 72
+LLE8172 | Literatura no Ensino de Alemão como Língua Estrangeira nas Escolas (PCC 36h- a)                     | ha: 36
+LLE8173 | Material Didático e Progressão no Ensino como Língua Estrangeira (PCC 36h-a)                        | ha: 36
+LLE8002 | Literatura e Filosofia                                                                              | ha: 36
+LLE8003 | Introdução ao Ensino/Aprendizagem de Português como Segunda Língua                                  | ha: 72
+LLE8004 | Literatura e Cinema A                                                                               | ha: 36
+LLE8005 | Literatura e Cinema B                                                                               | ha: 72
+LLE8006 | Variação Linguística e Ensino de Português como Segunda Língua                                      | ha: 72
+LLE8007 | Leitura e Produção Textual Acadêmica                                                                | ha: 72
+LLE8008 | Literatura Infanto-Juvenil                                                                          | ha: 72
+LLE8009 | Teoria e Crítica Literária                                                                          | ha: 72
+LLE8012 | Conexões entre a Literatura Italiana e a Literatura Brasileira                                      | ha: 72
+LLE8013 | Produção Editorial                                                                                  | ha: 72
+LLE8045 | Linguagem e Filosofia                                                                               | ha: 36
+LLE8073 | Plurilinguismo em Educação (PCC 72h-a)                                                              | ha: 72
+LLE8075 | Tradução Literária Comentada                                                                        | ha: 72
+LLE8130 | Cultura Contemporânia nos Países de língua Alemã                                                    | ha: 36
+LLE8131 | Cinema em Língua Alemã                                                                              | ha: 36
+LLE8132 | Bilinguismo e Identidade - O caso do Alemão em SC                                                   | ha: 36
+LLE8133 | Estudos Culturais Teuto-Brasileiros                                                                 | ha: 36
+LLE8135 | Categorias Verbais do Alemão                                                                        | ha: 36
+LLE8136 | Fonética do Alemão                                                                                  | ha: 36
+LLE8137 | Conversação em Alemão I                                                                             | ha: 72
+LLE8139 | Tópico Especial em Literatura de Língua Alemã I                                                     | ha: 72
+LLE8140 | Tópico Especial em Literatura de Língua Alemã II                                                    | ha: 36
+LLE8141 | Literatura de Língua Alemã em Tradução                                                              | ha: 36
+LLE8142 | Estudos de Tradução em Alemão                                                                       | ha: 72
+LLE8143 | Tradução Jornalística e/ou de Especialidades                                                        | ha: 36
+LLE8144 | Introdução à Linguística Histórica e Comparativa                                                    | ha: 72
+LLE8145 | Alemão Instrumental para Ciências Sociais e Humanas                                                 | ha: 72
+LLE8146 | Alemão para Fins Acadêmicos e Profissionais                                                         | ha: 72
+LLE8174 | Tradução como Mediação Linguística/Cultural no Contexto Ensino- Aprendizagem Língua Alemã (PCC72ha) | ha: 72
+
+[Equivalências]
+EED5129 = EED8007
+EED5185 = EED8007
+EED5187 = EED8007
+LLE5045 = LLE8050
+LLE5060 = LLE8031
+LLE5424 = LLE8134
+LLE5440 = LLE8130
+LLE5447 = LLE8123
+LLE5448 = LLE8124
+LLE5605 = LLE8023
+LLE5606 = LLE8022
+LLE5710 = LLE8130
+LLE5719 = LLE8130
+LLE5751 = LLE8137
+LLE7001 = LLE8045
+LLE7002 = LLE8002
+LLE7005 = LLE8003
+LLE7006 = LLE8003
+LLE7014 = LLE8004
+LLE7015 = LLE8005
+LLE7020 = LLE8020
+LLE7021 = LLE8022
+LLE7022 = LLE8023
+LLE7023 = LLE8021
+LLE7032 = LLE8031
+LLE7040 = LLE8040
+LLE7042 = LLE8042
+LLE7060 = LLE8010
+LLE7071 = LLE8075
+LLE7077 = LLE8007
+LLE7078 = LLE8008
+LLE7079 = LLE8009
+LLE7111 = LLE8111
+LLE7112 = LLE8112
+LLE7113 = LLE8113
+LLE7114 = LLE8114
+LLE7115 = LLE8115
+LLE7116 = LLE8116
+LLE7117 = LLE8117
+LLE7121 = LLE8121
+LLE7122 = LLE8122
+LLE7123 = LLE8123
+LLE7124 = LLE8124
+LLE7170 = LLE8130
+LLE7173 = LLE8134
+LLE7176 = LLE8135
+LLE7177 = LLE8132
+LLE7178 = LLE8138
+LLE7179 = LLE8141
+LLE7182 = LLE8139
+LLE7183 = LLE8140
+LLE7186 = LLE8137
+LLE7187 = LLE8131
+LLE7188 = LLE8143
+LLE7191 = LLE8191
+LLE7192 = LLE8192
+LLE7193 = LLE8193
+LLE7194 = LLE8194
+LLE7195 = LLE8195
+LLE7196 = LLE8196
+LLE7197 = LLE8197
+LLE7198 = LLE8133
+LLE7401 = LLE8041
+LLE7460 = LLE8010
+LLE7881 = LSB7244
+LLV5601 = LLE8041
+LLV5931 = LLE8022
+LLV5932 = LLE8021
+LLV7007 = LLE8041
+LLV7017 = LLE8042
+LLV7401 = LLE8022
+LLV7403 = LLE8021
+LSB7904 = LSB7244
+LSB8201 = LSB7244
+LSB8202 = LSB7244
+LSB8203 = LSB7244
+LSB9904 = LSB7244
+MEN5131 = MEN5604
+MEN5132 = MEN5604
+MEN5134 = MEN5604
+MEN5135 = MEN5604
+MEN5504 = MEN7040
+MEN5601 = MEN5604
+MEN7042 = MEN7049
+MEN7043 = MEN7049
+PSI5107 = PSI5137

@@ -1,0 +1,116 @@
+# Letras Inglês - Ciclo Básico - Área Básica de Ingresso (Abi) (curso 469), currículo 20191
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=469
+#   (texto em files/ufsc/fontes/469_20191.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 469
+# curriculo: 20191
+# habilitacao: Ciclo Básico - Área Básica de Ingresso
+# situacao: automatico
+# ch_obrigatoria_pdf: 1584
+# ch_obrigatoria_grade: 3564
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - LLE8414 e LLE8464 são equivalentes na mesma fase; ficou LLE8414 (LLE8464 vira equivalência)
+
+[Fase 1]
+LLE8020 | Estudos Literários I                               | ha: 72
+LLE8030 | História da Tradução                               | ha: 72
+LLE8040 | Introdução aos Estudos da Linguagem                | ha: 72
+LLE8411 | Compreensão e Produção Oral em Língua Inglesa I    | ha: 72
+LLE8491 | Compreensão e Produção Escrita em Língua Inglesa I | ha: 72
+
+[Fase 2]
+LLE8021 | Estudos Literários II                               | ha: 72 | pre: LLE8020
+LLE8041 | Estudos Linguísticos I                              | ha: 72 | pre: LLE8040
+LLE8050 | Linguística Aplicada                                | ha: 72 | pre: LLE8040
+LLE8412 | Compreensão e Produção Oral em Língua Inglesa II    | ha: 72 | pre: LLE8411
+LLE8492 | Compreensão e Produção Escrita em Língua Inglesa II | ha: 72 | pre: LLE8491
+
+[Fase 3]
+LLE8022 | Estudos Literários III                               | ha: 72 | pre: LLE8021
+LLE8031 | Teorias da Tradução                                  | ha: 72 | pre: LLE8021
+LLE8042 | Estudos Linguísticos II                              | ha: 72 | pre: LLE8040
+LLE8413 | Compreensão e Produção Oral em Língua Inglesa III    | ha: 72 | pre: LLE8412
+LLE8493 | Compreensão e Produção Escrita em Língua Inglesa III | ha: 72 | pre: LLE8492
+
+[Fase 4]
+LLE8010 | Pesquisa em Letras Estrangeiras                                                      | ha: 72 | pre: LLE8041, LLE8493
+LLE8023 | Estudos Literários IV                                                                | ha: 72 | pre: LLE8021
+LLE8032 | Prática de Tradução                                                                  | ha: 72 | pre: LLE8031, LLE8493
+LLE8414 | Inglês IV: Oralidade e Escrita                                                       | ha: 72 | pre: LLE8493
+LLE8494 | Gramática da Língua Inglesa                                                          | ha: 72 | pre: LLE8413, LLE8493
+LLE8060 | Linguagem, Cultura e Sociedade (PCC 72h- a)                                          | ha: 72
+LLE8061 | Avaliação no Contexto de Ensino- Aprendizagem de Língua Estrangeira (PCC 72h-a)      | ha: 72
+LLE8062 | Ensino e Aprendizagem de Literatura em Língua Estrangeira I (PCC 72h-a)              | ha: 72 | pre: LLE8021, LLE8492
+LLE8063 | Ensino e Aprendizagem de Literatura em Língua Estrangeira II (PCC 72h-a)             | ha: 72 | pre: LLE8021, LLE8492
+LLE8064 | Ensino e Aprendizagem de Literatura em Língua Estrangeira III (PCC 72h-a)            | ha: 72 | pre: LLE8021, LLE8492
+LLE8065 | Ensino da Leitura (PCC 72h-a)                                                        | ha: 72
+LLE8066 | Ensino de Língua em Diferentes Contextos de Aprendizagem (PCC 72h-a)                 | ha: 72 | pre: LLE8411, LLE8491
+LLE8067 | Jogos e Dinâmicas no Ensino e Língua Estrangeira (PCC 72h-a)                         | ha: 72
+LLE8068 | Língua, Ensino e Interculturalidade na Educação Básica (PCC 72h-a)                   | ha: 72
+LLE8069 | Língua, Norma(s) e Ideologias (PCC 72h-a)                                            | ha: 72
+LLE8070 | Literatura e Ensino no Contexto de Outras Mídias e Tecnologias (PCC 72h-a) (LLE8070) | ha: 72 | pre: LLE8021, LLE8492
+LLE8071 | Vygotsky e Educação (PCC 72h-a)                                                      | ha: 72 | pre: LLE8040
+LLE8072 | O Uso de Mídias Digitais em Educação Linguística (PCC 72h-a)                         | ha: 72
+LLE8073 | Plurilinguismo em Educação (PCC 72h-a)                                               | ha: 72
+LLE8074 | Debates no Contexto da Iniciação à Docência (PCC 72h-a)                              | ha: 72
+LLE8076 | Debates Glotopolíticos e Escola (PCC 72h- a)                                         | ha: 72
+LLE8077 | Multiletramentos e Multimodalidade no Ensino de Línguas (PCC 72h-a)                  | ha: 72 | pre: LLE8050
+LLE8078 | Planejamento de Materiais e Recursos Didáticos para o Ensino de Línguas (PCC 72h-a)  | ha: 72 | pre: LLE8413, LLE8493
+LLE8079 | Perspectivas Críticas de Ensino e Aprendizagem de Línguas Adicionais (PCC 72h-a)     | ha: 72 | pre: LLE8040
+LLE8080 | Ensino e Aprendizagem de Literatura em Língua Estrangeira IV (PCC 72h-a)             | ha: 72 | pre: LLE8020
+LLE8081 | Concepções de Língua e suas Implicações para o Ensino (PCC 72h-a)                    | ha: 72 | pre: LLE8040
+LLE8082 | Introdução aos Estudos da Linguagem e Gênero (PCC 72h-a)                             | ha: 72 | pre: LLE8050
+LLE8083 | Linguagem e Decolonialidade (PCC 72h-a)                                              | ha: 72 | pre: LLE8050
+LLE8084 | Políticas Culturais na Educação (PCC 72h- a)                                         | ha: 72
+LLE8461 | Ensino da Pronúncia em Língua Inglesa (PCC 36h-a)                                    | ha: 36 | pre: LLE8412, LLE8492
+# pre (CAGR): (LLE7412 e LLE8412) ou (LLE7492 e LLE8492)
+LLE8462 | Avaliação de Ensino de Inglês como Língua Estrangeira (PCC 36h-a)                    | ha: 36
+LLE8463 | Ensino de Gramática da Língua Inglesa (PCC 36h-a)                                    | ha: 36
+LLE8465 | Teoria e Prática de Sala de Aula (PCC 72h- a)                                        | ha: 72
+LLE8466 | Língua-Cultura e Ensino de Língua Inglesa (PCC 72h-a)                                | ha: 72
+LLE8467 | Literatura e Ensino no Contexto de Outras Mídias e Tecnologias (PCC 72h-a) (LLE8467) | ha: 72
+LLE8468 | Literatura e Ensino (PCC 72h-a)                                                      | ha: 72
+
+[Optativas Profissionalizantes]
+LLE8012 | Conexões entre a Literatura Italiana e a Literatura Brasileira | ha: 72
+LLE8013 | Produção Editorial                                             | ha: 72
+
+[Equivalências]
+LLE5011 = LLE8491
+LLE5012 = LLE8492
+LLE5013 = LLE8493
+LLE5021 = LLE8411
+LLE5022 = LLE8412
+LLE5023 = LLE8413
+LLE5045 = LLE8050
+LLE5060 = LLE8031
+LLE5605 = LLE8023
+LLE5606 = LLE8022
+LLE7020 = LLE8020
+LLE7021 = LLE8022
+LLE7022 = LLE8023
+LLE7023 = LLE8021
+LLE7032 = LLE8031
+LLE7040 = LLE8040
+LLE7041 = LLE8041
+LLE7042 = LLE8042
+LLE7060 = LLE8010
+LLE7075 = LLE8071
+LLE7413 = LLE8413
+LLE7460 = LLE8010
+LLE7491 = LLE8491
+LLE7492 = LLE8492
+LLE7493 = LLE8493
+LLE8464 = LLE8414
+LLV5601 = LLE8041
+LLV5931 = LLE8022
+LLV5932 = LLE8021
+LLV7007 = LLE8041
+LLV7017 = LLE8042
+LLV7401 = LLE8022
+LLV7403 = LLE8021

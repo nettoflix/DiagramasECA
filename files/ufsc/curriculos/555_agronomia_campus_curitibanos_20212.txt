@@ -1,0 +1,212 @@
+# Agronomia [campus Curitibanos] (curso 555), currículo 20212
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=555
+#   (texto em files/ufsc/fontes/555_20212.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 555
+# curriculo: 20212
+# habilitacao: Bacharelado em Agronomia
+# situacao: automatico
+# ch_obrigatoria_pdf: 4464
+# ch_obrigatoria_grade: 4734
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - ABF7126 e ABF7845 são equivalentes na mesma fase; ficou ABF7126 (ABF7845 vira equivalência)
+#   - ABF7128 e ABF7846 são equivalentes na mesma fase; ficou ABF7128 (ABF7846 vira equivalência)
+#   - BSU7189 e BSU7818 são equivalentes na mesma fase; ficou BSU7189 (BSU7818 vira equivalência)
+#   - CBA7131 e CBA7832 são equivalentes na mesma fase; ficou CBA7131 (CBA7832 vira equivalência)
+#   - 4 obrigatória(s) fora das fases (títulos: Ações de Extensão; Para efeito de integralização curricular, os alunos devem cumprir 36h-a (30h) de Atividades Complementares, conforme regulamento do curso.); ficaram na fase 11
+#   - ABF7128: pré-requisito CNS7409 não está na grade desta habilitação; ficou de fora
+#   - CNS8013: pré-requisito CNS7410 não está na grade desta habilitação; ficou de fora
+#   - ABF7834: pré-requisito ABF7351 não está na grade desta habilitação; ficou de fora
+#   - CNS7336: pré-requisito ABF7127 não está na grade desta habilitação; ficou de fora
+#   - CNS7336: pré-requisito CBA7229 não está na grade desta habilitação; ficou de fora
+
+[Fase 1]
+ABF7102 | Zoologia Geral                                                       | ha: 54
+ABF7103 | Ecologia Geral                                                       | ha: 72
+CBA7101 | Biologia Celular                                                     | ha: 72
+CNS7100 | Introdução à Agronomia                                               | ha: 36
+CNS7101 | Anatomia e Morfologia Vegetal Álgebra. Geometria Elementar. Funções. | ha: 72
+CNS7112 | Pré-cálculo                                                          | ha: 36
+CNS7114 | Química Geral e Orgânica                                             | ha: 72
+CNS7200 | Ética e Filosofia da Ciência                                         | ha: 36
+
+[Fase 2]
+ABF7104 | Bioquímica                     | ha: 72
+CNS7105 | Sistemática Vegetal            | ha: 72 | pre: CNS7101
+CNS7113 | Cálculo Diferencial e Integral | ha: 72 | pre: CNS7112
+CNS7211 | Física                         | ha: 72 | pre: CNS7112
+CNS7214 | Química Analítica              | ha: 72
+CNS7215 | Sociologia Rural               | ha: 54
+CNS7216 | Geologia e Mineralogia         | ha: 36
+
+[Fase 3]
+ABF7101 | Meteorologia e Climatologia                         | ha: 54 | pre: CNS7211
+ABF7119 | Morfofisiologia Animal                              | ha: 36 | pre: ABF7104, CBA7101
+ABF7837 | Propriedades Físicas e Químicas do Solo (EXT 18h-a) | ha: 72 | pre: CNS7211, CNS7214, CNS7216
+ABF7838 | Desenho Técnico (EXT18h-a)                          | ha: 54 | pre: CNS7112
+CBA7104 | Fisiologia Vegetal                                  | ha: 72 | pre: ABF7104, CBA7101
+CNS7102 | Genética                                            | ha: 72 | pre: CBA7101
+CNS7115 | Metodologia da Pesquisa                             | ha: 36
+CNS7314 | Estatística Básica                                  | ha: 72 | pre: CNS7113
+
+[Fase 4]
+ABF7139 | Entomologia Agrícola (Ext 18h-a) (ABF7139) | ha: 72 | pre: ABF7101
+ABF7839 | Entomologia Agrícola (Ext 18h-a) (ABF7839) | ha: 72 | pre: CNS7112
+CBA7106 | Microbiologia Agrícola                     | ha: 72 | pre: ABF7103, CBA7101
+# pre (CAGR): ABF7838 ou CNS7314
+CNS7202 | Elementos de Geodésia                      | ha: 54
+CNS7315 | Gênese, Morfologia e Classificação do Solo | ha: 54 | pre: ABF7837
+CNS7412 | Legislação e Gestão Ambiental              | ha: 54 | pre: ABF7103, CNS7114, CNS7214
+CNS7416 | Estatística Experimental                   | ha: 54 | pre: CNS7314
+CNS7613 | Fundamentos de Economia Rural              | ha: 54 | pre: CNS7215
+CNS8011 | Poluição Ambiental (EXT 18h-a)             | ha: 54 | pre: CNS7214
+
+[Fase 5]
+ABF7107 | Hidrologia                                  | ha: 36 | pre: ABF7101
+ABF7309 | Silvicultura                                | ha: 54 | pre: CNS7105
+ABF7840 | Fitopatologia Agrícola (Ext 18h-a)          | ha: 72 | pre: CBA7106, CNS7114
+BSU7817 | Fundamentos de Melhoramento Animal          | ha: 36 | pre: CNS7102, CNS7416
+CBA7823 | Mecanização Agrícola (Ext 18h-a)            | ha: 72 | pre: ABF7837
+CBA7826 | Melhoramento Genético de Plantas (Ex 18h-a) | ha: 72 | pre: CNS7102, CNS7416
+CBA7833 | Fertilidade do Solo e Adubação (Ext 18h-a)  | ha: 72 | pre: CNS7315
+
+[Fase 6]
+ABF7114 | Agrometeorologia                                | ha: 54 | pre: ABF7101, ABF7103, CBA7104
+ABF7117 | Hidráulica                                      | ha: 54 | pre: ABF7107, CNS7113
+ABF7841 | Conservação e Uso da Biodiversidade (EXT 18h-a) | ha: 54 | pre: CNS7412
+BSU7115 | Nutrição Animal                                 | ha: 54 | pre: ABF7104, ABF7119
+CBA7116 | Horticultura                                    | ha: 54 | pre: CBA7104
+CBA7827 | Matologia I (Ext 18h-a)                         | ha: 54 | pre: CBA7104
+CNS7111 | Biotecnologia Vegetal                           | ha: 54 | pre: CBA7826
+CNS8012 | Topografia (EXT 18h-a)                          | ha: 72 | pre: CNS7202
+
+[Fase 7]
+ABF7842 | Manejo Integrado de Pragas e Doenças Agrícola (Ext 18h-a) | ha: 54 | pre: ABF7839, ABF7840
+ABF7843 | Construções Rurais (EXT 18h-a)                            | ha: 54 | pre: ABF7838, CNS8012
+ABF7844 | Geoprocessamento (EXT 18h-a)                              | ha: 72 | pre: CNS8012
+CBA7122 | Fruticultura I                                            | ha: 72 | pre: CBA7116
+CBA7828 | Tecnologia e Produção de Sementes (Ext 18h-a)             | ha: 54 | pre: CBA7104, CBA7826
+CBA7829 | Manejo e Conservação do Solo e da Água (EXT 18h-a)        | ha: 72 | pre: CBA7833
+CBA7830 | Forragicultura (Ext 18h-a)                                | ha: 72 | pre: BSU7115, CBA7104
+CNS7133 | Planejamento de TCC                                       | ha: 18 | pre: CNS7115
+
+[Fase 8]
+ABF7125 | Olericultura                               | ha: 54 | pre: CBA7116
+ABF7126 | Irrigação e Drenagem                       | ha: 54 | pre: ABF7114, ABF7117
+# pre (CAGR): ABF7841 e CNS7409
+ABF7128 | Agroecologia                               | ha: 54 | pre: ABF7841
+BSU7189 | Bovinocultura de Corte e Leite (Ext 18h-a) | ha: 72 | pre: BSU7115, CBA7830
+CBA7124 | Plantas de Lavoura I                       | ha: 72
+CBA7127 | Fisiologia e Manejo Pós Colheita           | ha: 54 | pre: CBA7116, CBA7122
+CBA7129 | Tecnologia de Produtos Agropecuários       | ha: 36
+CBA7831 | Plantas de Lavoura I (Ext 18h-a)           | ha: 72
+CNS7718 | Gestão dos Negócios Agroindustriais        | ha: 54
+
+[Fase 9]
+ABF7130 | Floricultura e Paisagismo                              | ha: 36 | pre: CBA7116
+ABF7418 | Avaliação, Perícia e Restauração Ambiental (EXT 18h-a) | ha: 72 | pre: ABF7844, CNS7412
+ABF7847 | Avaliação e Perícia (EXT 18h-a)                        | ha: 54
+BSU7806 | Suinocultura e Avicultura                              | ha: 72 | pre: BSU7115
+CBA7103 | Tecnologia de Aplicação de Defensivos Agrícolas        | ha: 36 | pre: ABF7114, CBA7823
+CBA7131 | Plantas de Lavoura II                                  | ha: 72
+CBA7132 | Bioenergia                                             | ha: 36 | pre: CNS7412
+CNS7135 | Trabalho de Conclusão de Curso                         | ha: 36 | pre: CNS7133
+CNS7335 | Extensão e Desenvolvimento Rural (EXT 18 h-a)          | ha: 54 | pre: CNS7718
+CNS7555 | Cooperativismo e Comercialização                       | ha: 36 | pre: CNS7718
+# pre (CAGR): CNS7410
+CNS8013 | Extensão Rural (EXT 18h-a)                             | ha: 54
+
+[Fase 10]
+# pre (CAGR): ABF7351
+ABF7834 | Sistemas Agroflorestais (EXT 18h-a) | ha: 54
+CNS7134 | Estágio Obrigatório Supervisionado  | ha: 198
+CNS7329 | Análise e Processamento de Dados    | ha: 36
+# pre (CAGR): ABF7127 e ABF7844 e CBA7229
+CNS7336 | Manejo de Bacias Hidrográficas      | ha: 36 | pre: ABF7844
+
+[Fase 11]
+CNS8017 | Atividades Complementares                         | ha: 36
+CNS8014 | Atividade Ação de Extensão - Cursos (Ext 18h-a)   | ha: 18
+CNS8015 | Atividade Ação de Extensão - Eventos (Ext 18h-a)  | ha: 18
+CNS8016 | Atividade Ação de Extensão - Projetos (Ext 18h-a) | ha: 18
+
+[Optativas Profissionalizantes]
+BSU7101 | Desenvolvimento Sustentável e Saúde Global                                 | ha: 36
+ABF5051 | Nutrição Mineral de Plantas                                                | ha: 54
+ABF7001 | Agricultura Digital                                                        | ha: 36
+ABF7004 | Patologia de Sementes                                                      | ha: 36
+ABF7009 | Introdução a Etnobotânica                                                  | ha: 36
+ABF7206 | Manejo de Bacias Hidrográficas                                             | ha: 36
+ABF7311 | Ecologia Florestal                                                         | ha: 54
+ABF7315 | Restauração Ambiental                                                      | ha: 36
+ABF7319 | Sistemas Agroflorestais                                                    | ha: 36
+ABF7328 | Unidade de Conservação                                                     | ha: 54
+ABF7729 | Plantas Medicinais, condimentares e aromáticas                             | ha: 36
+ABF7730 | Plantas Medicinais, Condimentares e Aromáticas                             | ha: 54
+ABF7803 | Instalações e Ambiência Animal                                             | ha: 54
+ABF7824 | Cultivo Protegido                                                          | ha: 54
+BSU7004 | Endocanabinologia                                                          | ha: 36
+BSU7105 | Comunicação e Relações Interpessoais                                       | ha: 36
+BSU7161 | Nutrição e Alimentação de Ruminantes                                       | ha: 36
+BSU7162 | Nutrição e Alimentação de Monogástricos                                    | ha: 36
+BSU7810 | Ovinocultura                                                               | ha: 36
+BSU7811 | Piscicultura                                                               | ha: 72
+BSU7812 | Práticas Zootécnicas I                                                     | ha: 36
+CBA7001 | Sistema Integrado de Produção Agropecuária                                 | ha: 36
+CBA7002 | Fruticultura II                                                            | ha: 36
+CBA7003 | Tecnologia de Aplicação de Defensivos Agrícolas                            | ha: 36
+CBA7010 | Matologia II                                                               | ha: 36
+CBA7019 | Manejo intensivo de pastagens                                              | ha: 36
+CBA7745 | Agricultura e Silvicultura de Precisão                                     | ha: 36
+CBA7822 | Microbiologia e Qualidade do Solo                                          | ha: 54
+CNS7000 | Agricultura Familiar                                                       | ha: 54
+CNS7001 | Análise de Regressão                                                       | ha: 54
+CNS7002 | Tecnologia de Bebidas Fermentadas                                          | ha: 54
+CNS7003 | Cultivo in vitro de Plantas (Ementa Variável)                              | ha: 36
+CNS7005 | Tópicos Especiais em Agronomia I (Ementa Variável)                         | ha: 36
+CNS7006 | Tópicos especiais em Agronomia II                                          | ha: 36
+CNS7007 | Relações e Interações Humano-Animal: mudança de paradigma e novos desafios | ha: 36
+CNS7008 | Agricultura Biodinâmica                                                    | ha: 36
+CNS7009 | Matemática Financeira e Aplicações                                         | ha: 36
+CNS7010 | Gestão de Impactos Ambientais                                              | ha: 54
+CNS7011 | Sistemas Agroalimentares                                                   | ha: 36
+CNS7012 | Intercâmbio II                                                             | ha: 36
+CNS7013 | Intercâmbio III
+CNS7015 | Cultura Brasileira                                                         | ha: 72
+CNS7018 | Educação Ambiental nas Ciências Agrárias                                   | ha: 36
+CNS7022 | Planejamento Integrado da Propriedade Rural                                | ha: 36
+CNS7023 | Bioinsumos na Agricultura                                                  | ha: 36
+CNS7108 | Biogeografia                                                               | ha: 54
+CNS7615 | Saneamento Ambiental                                                       | ha: 54
+CNS7720 | Planejamento Integrado da Propriedade Rural                                | ha: 36
+LLE9211 | Língua Espanhola I                                                         | ha: 36
+LLE9212 | Língua Espanhola II (PCC 12 horas-aula)                                    | ha: 36
+LSB7904 | Língua Brasileira de Sinais I (PCC 18horas- aula)                          | ha: 72
+
+[Equivalências]
+ABF7105 = ABF7837
+ABF7110 = ABF7840
+ABF7118 = ABF7841
+ABF7121 = ABF7842
+ABF7201 = ABF7838
+ABF7204 = ABF7843
+ABF7205 = ABF7844
+ABF7845 = ABF7126
+ABF7846 = ABF7128
+BSU7818 = BSU7189
+CBA7108 = CBA7823
+CBA7109 = CBA7833
+CBA7111 = CBA7826
+CBA7113 = CBA7827
+CBA7119 = CBA7828
+CBA7120 = CBA7829
+CBA7123 = CBA7830
+CBA7832 = CBA7131
+CNS7203 = CNS8012
+CNS7514 = CNS8011
+CNS7716 = CNS8013

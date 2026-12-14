@@ -1,0 +1,132 @@
+# Química - Bacharelado [campus Florianópolis] (curso 3), currículo 20091 — Bacharelado em Química Tecnológica
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=3
+#   (texto em files/ufsc/fontes/3_20091.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 3
+# curriculo: 20091
+# habilitacao: Bacharelado em Química Tecnológica
+# situacao: automatico
+# ch_obrigatoria_pdf: 3732
+# ch_obrigatoria_grade: 2772
+# blocos do PDF usados: Bacharelado em Química Tecnológica; Bacharelado em Química e Bacharelado em Química Tecnológica
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - FSC5113: pré-requisito FSC5101 não está na grade desta habilitação; ficou de fora
+#   - QMC5136: pré-requisito QMC5120 não está na grade desta habilitação; ficou de fora
+#   - QMC5136: pré-requisito QMC5127 não está na grade desta habilitação; ficou de fora
+#   - QMC5222: pré-requisito QMC5115 não está na grade desta habilitação; ficou de fora
+#   - QMC5302: pré-requisito QMC5127 não está na grade desta habilitação; ficou de fora
+#   - QMC5310: pré-requisito QMC5120 não está na grade desta habilitação; ficou de fora
+#   - QMC5310: pré-requisito QMC5127 não está na grade desta habilitação; ficou de fora
+#   - QMC5310: pré-requisito QMC5309 não está na grade desta habilitação; ficou de fora
+#   - QMC5404: pré-requisito QMC5402 não está na grade desta habilitação; ficou de fora
+#   - QMC5230: pré-requisito QMC5120 não está na grade desta habilitação; ficou de fora
+#   - QMC5403: pré-requisito MTM5512 não está na grade desta habilitação; ficou de fora
+#   - QMC5403: pré-requisito QMC5115 não está na grade desta habilitação; ficou de fora
+#   - QMC5414: pré-requisito QMC5402 não está na grade desta habilitação; ficou de fora
+#   - EQA5318: pré-requisito QMC5402 não está na grade desta habilitação; ficou de fora
+#   - QMC5123: pré-requisito QMC5127 não está na grade desta habilitação; ficou de fora
+#   - GCN5910: pré-requisito QMC5127 não está na grade desta habilitação; ficou de fora
+#   - QMC5415: pré-requisito QMC5402 não está na grade desta habilitação; ficou de fora
+#   - QMC5418: pré-requisito QMC5402 não está na grade desta habilitação; ficou de fora
+#   - QMC5708: pré-requisito QMC5127 não está na grade desta habilitação; ficou de fora
+
+[Fase 3]
+EPS5209 | Economia e Organização Industrial          | ha: 54
+# pre (CAGR): FSC5101
+FSC5113 | Física III                                 | ha: 72
+# pre (CAGR): QMC5120 e QMC5127
+QMC5136 | Química Inorgânica Experimental I          | ha: 72
+# pre (CAGR): QMC5115
+QMC5222 | Química Orgânica Teórica A                 | ha: 72
+# pre (CAGR): QMC5127
+QMC5302 | Equilíbrios Químicos e Métodos de Análises | ha: 72
+# pre (CAGR): QMC5120 e QMC5127 e QMC5309
+QMC5310 | Química Analítica Experimental I           | ha: 54
+# pre (CAGR): QMC5402
+QMC5404 | Soluções e Equilíbrio entre Fases          | ha: 72
+
+[Fase 4]
+FSC5121 | Física IV-B                                      | ha: 72 | pre: FSC5113
+QMC5223 | Química Orgânica Teórica B                       | ha: 72 | pre: QMC5222
+# pre (CAGR): QMC5120 e QMC5222
+QMC5230 | Química Orgânica Experimental I                  | ha: 72 | pre: QMC5222
+QMC5311 | Química Analítica Experimental II                | ha: 54 | pre: QMC5302, QMC5310
+# pre (CAGR): (MTM3102 ou MTM7137) e (MTM5512 e QMC5115)
+QMC5403 | Fundamentos de Química Quântica e Espectroscopia | ha: 72
+# pre (CAGR): (MTM3102 ou MTM7137) e QMC5402
+QMC5414 | Cinética Química e Catálise                      | ha: 72
+
+[Fase 5]
+# pre (CAGR): QMC5402
+EQA5318 | Introdução aos Processos Químicos | ha: 72
+FSC5123 | Física Experimental II            | ha: 54 | pre: FSC5113
+# pre (CAGR): QMC5127 e QMC5136 e QMC5403
+QMC5123 | Química de Coordenação            | ha: 72 | pre: QMC5136, QMC5403
+QMC5216 | Análise Orgânica Teórica          | ha: 54 | pre: QMC5223
+QMC5234 | Análise Orgânica Experimental     | ha: 36 | pre: QMC5223, QMC5230
+QMC5351 | Química Analítica Instrumental    | ha: 72 | pre: QMC5302, QMC5310
+QMC5416 | Fisico-Química Experimental A     | ha: 54 | pre: QMC5404
+
+[Fase 6]
+EQA5214 | Indústrias Químicas                    | ha: 72 | pre: EQA5318
+EQA5301 | Operações Unitárias A                  | ha: 72 | pre: EQA5318
+# pre (CAGR): QMC5127
+GCN5910 | Mineralogia                            | ha: 72
+QMC5224 | Química Orgânica Teórica C             | ha: 72 | pre: QMC5216
+QMC5236 | Métodos Sintéticos em Química Orgânica | ha: 72 | pre: QMC5216, QMC5234
+# pre (CAGR): QMC5402
+QMC5415 | Química de Superfície e Coloides       | ha: 36
+QMC5417 | Físico-Química Experimental B          | ha: 54 | pre: QMC5416
+
+[Fase 7]
+CAL5108 | Tecnologia de Fermentações              | ha: 54 | pre: QMC5224
+EQA5302 | Operações Unitárias B                   | ha: 72 | pre: EQA5301
+QMC5134 | Química Inorgânica Experimental II      | ha: 72 | pre: QMC5123, QMC5136
+QMC5217 | Química Orgânica Biológica Teórica      | ha: 54 | pre: QMC5223
+QMC5218 | Química Orgânica Biológica Experimental | ha: 54 | pre: QMC5223
+# pre (CAGR): QMC5402 e QMC5404
+QMC5418 | Introdução a Ciência dos Polímeros      | ha: 36 | pre: QMC5404
+QMC5705 | Química Ambiental                       | ha: 72 | pre: QMC5222, QMC5302
+# pre (CAGR): QMC5127 e QMC5223 e QMC5404
+QMC5708 | Química Fina e Aplicada                 | ha: 72 | pre: QMC5223, QMC5404
+
+[Fase 8]
+QMC5515 | Estágio Supervisionado | ha: 540 | pre: CAL5108, EQA5302, QMC5134, QMC5217, QMC5218, QMC5418, QMC5705, QMC5708
+
+[Optativas Profissionalizantes]
+QMC5202 | Introdução a Síntese Orgânica                                    | ha: 72
+QMC5353 | Preparo de Amostras                                              | ha: 72
+QMC5516 | História da Química Programa de intercâmbio I.                   | ha: 36
+QMC5801 | Programa de Intercâmbio I
+QMC5802 | Programa de Intercâmbio II Programa de intercâmbio III.
+QMC5804 | Programa de Intercâmbio III Programa de intercâmbio IV.
+QMC5805 | Programa de Intercâmbio IV Tópicos Especiais em Química I.
+QMC5811 | Tópicos Especiais em Química I Tópicos Especiais em Química II.  | ha: 36
+QMC5812 | Tópicos Especiais em Química II                                  | ha: 36
+QMC5813 | Tópicos Especiais em Química II Tópicos Especiais em Química IV. | ha: 54
+QMC5814 | Tópicos Especiais em Química IV Tópicos Especiais em Química V.  | ha: 54
+QMC5815 | Tópicos Especiais em Química V Tópicos Especiais em Química VI.  | ha: 72
+QMC5816 | Tópicos Especiais em Química VI                                  | ha: 72
+QMC5803 | Atividades Técnico-Científico-Culturais                          | ha: 240
+
+[Equivalências]
+QMC5139 = QMC5123
+QMC5221 = QMC5224
+QMC5238 = QMC5217
+QMC5239 = QMC5236
+QMC5240 = QMC5218
+QMC5244 = QMC5218
+QMC5329 = QMC5302
+QMC5338 = QMC5351
+QMC5423 = QMC5403
+QMC5424 = QMC5404
+QMC5425 = FSC5113
+QMC5429 = QMC5416
+QMC5430 = QMC5417
+QMC5533 = QMC5515
+QMC5903 = QMC5705

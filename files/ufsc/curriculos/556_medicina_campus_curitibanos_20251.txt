@@ -1,0 +1,101 @@
+# Medicina [campus Curitibanos] (curso 556), currículo 20251
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=556
+#   (texto em files/ufsc/fontes/556_20251.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 556
+# curriculo: 20251
+# habilitacao: Medicina
+# situacao: automatico
+# ch_obrigatoria_pdf: 8676
+# ch_obrigatoria_grade: 13824
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - BSU7911 e BSU7914 são equivalentes na mesma fase; ficou BSU7911 (BSU7914 vira equivalência)
+#   - BSU7921 e BSU7924 são equivalentes na mesma fase; ficou BSU7921 (BSU7924 vira equivalência)
+#   - BSU7931 e BSU7934 são equivalentes na mesma fase; ficou BSU7931 (BSU7934 vira equivalência)
+#   - BSU7941 e BSU7944 são equivalentes na mesma fase; ficou BSU7941 (BSU7944 vira equivalência)
+
+[Fase 1]
+BSU7911 | Sequencial I (*) Módulo Sequencial                                          | ha: 432
+BSU7912 | Habilidades e Humanidades I (EXT36h-a) (*) Módulo Habilidades e Humanidades | ha: 144
+BSU7913 | Comunidades I (EXT 36h-a) (*) Módulo Comunidades                            | ha: 72
+
+[Fase 2]
+BSU7921 | Sequencial II (*) Módulo Sequencial                                           | ha: 432 | pre: BSU7911
+BSU7922 | Habilidades e Humanidades II (EXT 36h-a) (*) Módulo Habilidades e Humanidades | ha: 144 | pre: BSU7912
+BSU7923 | Comunidades II (EXT 36h-a) (*) Módulo Comunidades                             | ha: 72 | pre: BSU7913
+
+[Fase 3]
+BSU7931 | Sequencial III (*) Módulo Sequencial                                           | ha: 432 | pre: BSU7921
+BSU7932 | Habilidades e Humanidades III (EXT 36h-a) (*) Módulo Habilidades e Humanidades | ha: 144 | pre: BSU7922
+BSU7933 | Comunidades III (EXT 72h-a) (*) Módulo Comunidades                             | ha: 144 | pre: BSU7923
+
+[Fase 4]
+BSU7941 | Sequencial IV (*) Módulo Sequencial                                           | ha: 432 | pre: BSU7931
+BSU7942 | Habilidades e Humanidades IV (EXT 36h-a) (*) Módulo Habilidades e Humanidades | ha: 144 | pre: BSU7932
+BSU7943 | Comunidades IV (EXT 36h-a) (*) Módulo Comunidades                             | ha: 72 | pre: BSU7933
+
+[Fase 5]
+BSU7951 | Sequencial V (*) Módulo Sequencial                                           | ha: 432 | pre: BSU7941
+BSU7952 | Habilidades e Humanidades V (EXT 36h-a) (*) Módulo Habilidades e Humanidades | ha: 144 | pre: BSU7942
+BSU7953 | Comunidades V (EXT 72h-a) (*) Módulo Comunidades                             | ha: 144 | pre: BSU7943
+BSU7954 | sequencial V (*) Módulo Sequencial                                           | ha: 288 | pre: BSU7941
+
+[Fase 6]
+BSU7961 | Sequencial VI (EXT 36h-a) (*) Módulo Sequencial                               | ha: 432 | pre: BSU7951
+BSU7962 | Habilidades e Humanidades VI (EXT 36h-a) (*) Módulo Habilidades e Humanidades | ha: 144 | pre: BSU7952
+BSU7963 | Comunidades VI (EXT 36h-a) (*) Módulo Comunidades                             | ha: 72 | pre: BSU7953
+BSU7964 | Sequencial VI (*) Módulo Sequencial                                           | ha: 288 | pre: BSU7954
+
+[Fase 7]
+BSU7971 | Sequencial VII (EXT 36h-a) (*) Módulo Sequencial                               | ha: 432 | pre: BSU7961
+BSU7972 | Habilidades e Humanidades VII (EXT 36h-a) (*) Módulo Habilidades e Humanidades | ha: 144 | pre: BSU7962
+BSU7973 | Comunidades VII (EXT 72h-a) (*) Módulo Comunidades                             | ha: 72 | pre: BSU7963
+BSU7974 | sequencial VII (*) Módulo Sequencial                                           | ha: 288 | pre: BSU7964
+
+[Fase 8]
+BSU7981 | Sequencial VIII (EXT 36h-a) (*) Módulo Sequencial                                                                     | ha: 432 | pre: BSU7971
+BSU7982 | Habilidades e Humanidades VIII (EXT 36h- a) (*) Módulo Habilidades e Humanidades Medicina de Família e Comunidade VI. | ha: 144 | pre: BSU7972
+BSU7983 | Comunidades VIII (EXT 72h-a) (*) Módulo Comunidades                                                                   | ha: 72 | pre: BSU7973
+BSU7984 | sequencial VIII (*) Módulo Sequencial                                                                                 | ha: 288 | pre: BSU7974
+
+[Fase 9]
+BSU7991 | Internato I                       | ha: 774 | pre: BSU7981, BSU7982, BSU7983
+BSU7995 | Internato I (*) Módulo Sequencial | ha: 1062 | pre: BSU7982, BSU7983, BSU7984
+
+[Fase 10]
+BSU7992 | Internato II                       | ha: 774 | pre: BSU7991
+BSU7996 | Internato II (*) Módulo Sequencial | ha: 1062 | pre: BSU7995
+
+[Fase 11]
+BSU7993 | Internato III                       | ha: 774 | pre: BSU7992
+BSU7997 | Internato III (*) Módulo Sequencial | ha: 1062 | pre: BSU7996
+
+[Fase 12]
+BSU7994 | Internato IV                       | ha: 774 | pre: BSU7993
+BSU7998 | Internato IV (*) Módulo Sequencial | ha: 1062 | pre: BSU7997
+OPT        | Optativas | ha: 72 | optativa
+
+[Optativas Profissionalizantes]
+BSU7900 | Medicina do Trabalho                                                 | ha: 36
+BSU7901 | Telemedicina e Telessaúde                                            | ha: 36
+BSU7902 | Tópicos Especiais em Saúde III: Saúde e Sociedade                    | ha: 36
+BSU7903 | Tópicos Especiais em Saúde IV: Das moléculas aos sistemas biológicos | ha: 72
+BSU7904 | Tópicos Especiais em Saúde V: Ciclos de Vida                         | ha: 72
+BSU7910 | Fundamentos de Química e Bioquímica Aplicados à Saúde                | ha: 36
+BSU7920 | Medicina Laboratorial Aplicada à Clínica                             | ha: 36
+BSU7930 | METODOLOGIA DA PESQUISA CIENTÍFICA                                   | ha: 36
+BSU7940 | Saúde, Bioética Crítica, Decolonialidade e Contra Colonialidade      | ha: 36
+LSB7244 | Língua Brasileira de Sinais - Libras I (PCC 18h-a)                   | ha: 72
+BSU7908 | Atividades Complementares                                            | ha: 108
+BSU7909 | Atividades de Extensão                                               | ha: 72
+
+[Equivalências]
+BSU7914 = BSU7911
+BSU7924 = BSU7921
+BSU7934 = BSU7931
+BSU7944 = BSU7941

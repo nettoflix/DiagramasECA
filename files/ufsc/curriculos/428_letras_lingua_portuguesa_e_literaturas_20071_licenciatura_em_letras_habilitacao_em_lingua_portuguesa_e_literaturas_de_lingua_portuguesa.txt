@@ -1,0 +1,104 @@
+# Letras - Língua Portuguesa e Literaturas (curso 428), currículo 20071 — Licenciatura em Letras, habilitação em Língua Portuguesa e Literaturas de Língua Portuguesa
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=428
+#   (texto em files/ufsc/fontes/428_20071.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 428
+# curriculo: 20071
+# habilitacao: Licenciatura em Letras, habilitação em Língua Portuguesa e Literaturas de Língua Portuguesa
+# situacao: automatico
+# ch_obrigatoria_pdf: 3852
+# ch_obrigatoria_grade: 2430
+# blocos do PDF usados: Licenciatura em Letras, habilitação em Língua Portuguesa e Literaturas de Língua Portuguesa
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - LLV8039: pré-requisito ilegível: (LLV7201 eh LLV7301 eh LLV7401) ou (LLV8003 eh
+#   - MEN7000: pré-requisito ilegível: (EED5187 eh LLV8000 eh LLV8001 eh LLV8006 eh LLV8007 eh LLV8009 eh LLV8011 eh LLV8012 eh LLV8014 eh LLV8016 eh LLV8017 eh LLV8018 eh LLV8021 eh LLV8022 eh MEN5604) ou (EED5187 eh LLV8000 eh LLV8001 eh LLV8006 ou LLV8007 eh LLV8009 eh LLV8011 eh LLV8012 eh LLV8014 eh LLV8016 eh LLV8017 eh LLV8018 eh
+
+[Fase 5]
+LLV8025 | Aquisição da Linguagem (PCC 8h-a)                                                        | ha: 72 | preCH: 1000
+LLV8026 | Psicolinguística (PCC 8h-a)                                                              | ha: 72 | preCH: 1000
+LLV8027 | Sociolinguística (PCC 8h-a)                                                              | ha: 72 | preCH: 1000
+LLV8028 | Dialetologia (PCC 8h-a)                                                                  | ha: 72 | preCH: 1000
+# pre (CAGR): LLV7401 ou LLV8005
+LLV8029 | Teoria Literária V                                                                       | ha: 54
+# pre (CAGR): (LLV7201 e LLV7301 e LLV7401) ou (LLV8003 e LLV8004 e LLV8005) ou (LLV7201 e LLV7301 e LLV8005) ou (LLV7301 e LLV7401 e LLV8003) ou (LLV7301 e LLV8003 e LLV8005) ou (LLV7401 e LLV8003 e LLV8004)
+LLV8030 | Estudos Literários II: Literatura, Política- Ideologia (PCC 5h-a)                        | ha: 54
+# pre (CAGR): (LLV7201 e LLV7301 e LLV7401) ou (LLV8003 e LLV8004 e LLV8005) ou (LLV7201 e LLV7301 e LLV8005) ou (((LLV7301 e LLV7401) ou LLV8003) e (LLV7301 e LLV8003 e LLV8005)) ou (LLV7401 e LLV8003 e LLV8004)
+LLV8031 | Estudos Literários II: Gênero/Identidade/EtniasRepresentação (PCC5h-a)                   | ha: 54
+LLV8032 | Estudos Literários II: Literatura, Imaginário e Construções de Nacionalidade (PCC 5h- a) | ha: 54
+LLV8033 | Literatura e Ensino (PCC 72h-a)                                                          | ha: 72
+PSI5137 | Psicologia Educacional: Desenvolvimento                                                  | ha: 72
+
+[Fase 6]
+EED5187 | Organização Escolar (PCC 18h-a)                                                          | ha: 72
+LLV8034 | História da Língua (PCC 8h-a)                                                            | ha: 72 | preCH: 1000
+LLV8035 | Política Linguística (PCC 8h-a)                                                          | ha: 72 | preCH: 1000
+# pre (CAGR): LLV7401 ou LLV8005
+LLV8036 | Estudos de Teoria Literária I: Vertentes Críticas no Século XX                           | ha: 54
+LLV8037 | Estudos Literários III - Literatura Latina: Gêneros Diversos                             | ha: 54
+# pre (CAGR): (LLV7201 e LLV7301 e LLV7401) ou (LLV8003 e LLV8004 e LLV8005) ou (LLV7201 e LLV7301 e LLV8005) ou (LLV7301 e LLV7401 e LLV8003) ou (LLV7301 e LLV8003 e LLV8005) ou (LLV7401 e LLV8003 e LLV8004)
+LLV8038 | Estudos Literários III: A Metalinguagem na Literatura de Expressão Portuguesa (PCC 6h-a) | ha: 54
+# pre (CAGR): (LLV7201 eh LLV7301 eh LLV7401) ou (LLV8003 eh
+LLV8039 | Estudos Literários III: Memória- Subjetividade (PCC 5h-a)                                | ha: 54
+LLV8131 | Linguística Aplicada: Ensino de Língua                                                   | ha: 108 | preCH: 1000
+MEN5604 | Didática D - (PCC 12 h-a)                                                                | ha: 72
+
+[Fase 7]
+LLV8040 | Análise do Discurso (PCC 8h-a)                                    | ha: 72 | preCH: 1000
+LLV8041 | Pragmática (PCC 8h-a)                                             | ha: 72 | preCH: 1000
+LLV8042 | Modelos de Análise Linguística                                    | ha: 72 | preCH: 1000
+LLV8043 | Filosofia da Linguística                                          | ha: 72 | preCH: 1000
+# pre (CAGR): LLV7401 ou LLV8005
+LLV8044 | Estudos de Teoria Literária II: Vertentes Críticas Contemporâneas | ha: 54
+LLV8045 | Estudos Literários IV - Literatura Latina: Textos Fundacionais    | ha: 54
+LLV8046 | Estudos Literários IV: Literaturas de                             | ha: 54
+# pre (CAGR): (EED5187 eh LLV8000 eh LLV8001 eh LLV8006 eh LLV8007 eh LLV8009 eh LLV8011 eh LLV8012 eh LLV8014 eh LLV8016 eh LLV8017 eh LLV8018 eh LLV8021 eh LLV8022 eh MEN5604) ou (EED5187 eh LLV8000 eh LLV8001 eh LLV8006 ou LLV8007 eh LLV8009 eh LLV8011 eh LLV8012 eh LLV8014 eh LLV8016 eh LLV8017 eh LLV8018 eh
+MEN7000 | Metodologia Ensino Língua Portuguesa e Literatura (PCC 36 h/a)    | ha: 144
+
+[Fase 8]
+LSB7244 | Língua Brasileira de Sinais - Libras I (PCC 18h-a) | ha: 72
+MEN7001 | Estágio Ensino Língua Portuguesa Literatura I      | ha: 252 | pre: LLV8033, LLV8131, MEN7000
+
+[Fase 9]
+MEN7002 | Estágio de Ensino de Língua Portuguesa e Literatura | ha: 252 | pre: MEN7001
+OPT        | Optativas | ha: 198 | optativa
+
+[Equivalências]
+EED5129 = EED5187
+LLE7881 = LSB7244
+LLV5105 = LLV8040
+LLV5106 = LLV8027
+LLV5107 = LLV8131
+LLV5108 = LLV8034
+LLV5650 = LLV8035
+LLV5935 = LLV8029
+LLV7010 = LLV8025
+LLV7011 = LLV8026
+LLV7012 = LLV8027
+LLV7013 = LLV8028
+LLV7015 = LLV8034
+LLV7016 = LLV8035
+LLV7017 = LLV8040
+LLV7018 = LLV8041
+LLV7019 = LLV8042
+LLV7020 = LLV8043
+LLV7405 = LLV8029
+LLV7406 = LLV8036
+LLV7407 = LLV8044
+LLV7504 = LLV8030
+LLV7505 = LLV8031
+LLV7507 = LLV8037
+LLV7508 = LLV8038
+LLV7509 = LLV8039
+LLV7510 = LLV8045
+LLV7511 = LLV8046
+LSB7904 = LSB7244
+MEN5131 = MEN5604
+MEN5171 = MEN7000
+MEN5237 = MEN7001
+MEN5238 = MEN7002
+PSI5107 = PSI5137

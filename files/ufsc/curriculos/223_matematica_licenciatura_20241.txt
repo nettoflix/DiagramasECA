@@ -1,0 +1,113 @@
+# Matemática - Licenciatura (curso 223), currículo 20241
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=223
+#   (texto em files/ufsc/fontes/223_20241.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 223
+# curriculo: 20241
+# habilitacao: Licenciatura em Matemática
+# situacao: automatico
+# ch_obrigatoria_pdf: 3924
+# ch_obrigatoria_grade: 3456
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+
+[Fase 1]
+EED5331 | Teorias da Educação                      | ha: 72
+EGR7101 | Desenho Geométrico                       | ha: 72
+MTM3411 | Laboratório de Matemática I (PCC 72h-a)* | ha: 72
+MTM3450 | Fundamentos de Aritmética                | ha: 108
+MTM3471 | Geometria Quantitativa I                 | ha: 108
+
+[Fase 2]
+EED5187 | Organização Escolar (PCC 18h-a)           | ha: 72
+MTM3400 | Introdução ao Cálculo                     | ha: 108 | pre: MTM3450
+MTM3472 | Geometria Quantitativa II                 | ha: 72 | pre: MTM3471
+MTM3476 | Geometria Analítica                       | ha: 108 | pre: MTM3471
+MTM3510 | Introdução à Combinatória e Probabilidade | ha: 72 | pre: MTM3411
+
+[Fase 3]
+INE5123 | Estatística Aplicada à Educação Matemática (PCC 18h-a)                                                      | ha: 72 | pre: MTM3510
+MEN7029 | Metodologia de Ensino de Matemática I (PPC 12h-a)                                                           | ha: 54 | pre: MTM3411
+MTM3401 | Cálculo I                                                                                                   | ha: 108 | pre: MTM3400
+MTM3421 | Álgebra Linear I                                                                                            | ha: 108 | pre: MTM3476
+PSI5137 | Psicologia Educacional: Desenvolvimento e Aprendizagem (PCC 12h-a) Disciplina com Carga Horária de Extensão | ha: 72
+
+[Fase 4]
+MEN5605 | Didática E (PCC 12h-a)                             | ha: 72 | pre: PSI5137
+MEN7030 | Metodologia de Ensino de Matemática II (PCC 18h-a) | ha: 54 | pre: MEN7029
+MTM3402 | Cálculo II                                         | ha: 108 | pre: MTM3401, MTM3476
+MTM3422 | Álgebra Linear II                                  | ha: 72 | pre: MTM3421
+MTM3451 | Álgebra I                                          | ha: 108 | pre: MTM3400
+
+[Fase 5]
+MEN7031 | Estágio Supervisionado I - Matemática                                                   | ha: 72 | pre: EED5187, EED5331, MEN5605, MTM3422
+MTM3403 | Cálculo III                                                                             | ha: 108 | pre: MTM3402
+MTM3412 | Laboratório de Matemática II (PCC 72h-a)                                                | ha: 72 | pre: MTM3411
+MTM3452 | Álgebra II                                                                              | ha: 72 | pre: MTM3451
+MTM3571 | Tecnologias em Educação Matemática (PCC 72h-a) Disciplina com Carga Horária de Extensão | ha: 72 | pre: MTM3422
+
+[Fase 6]
+EGC5034 | Projetos Interdisciplinares I (PCC 78h/a)          | ha: 90 | pre: MTM3412
+FSC5101 | Física I                                           | ha: 72 | pre: MTM3401
+LSB7244 | Língua Brasileira de Sinais - Libras I (PCC 18h-a) | ha: 72
+MTM3430 | Análise na Reta                                    | ha: 72 | pre: MTM3402
+MTM3501 | Equações Diferenciais Ordinárias                   | ha: 72 | pre: MTM3402
+MTM3561 | Matemática Financeira                              | ha: 72
+
+[Fase 7]
+EGC5035 | Projetos Interdisciplinares II (PCC 78h-a)                  | ha: 90 | pre: EGC5034
+FSC5002 | Física II                                                   | ha: 72 | pre: FSC5101
+MEN7032 | Estágio Supervisionado II - Matemática (Ensino Fundamental) | ha: 198 | pre: EGC5034, MEN7031
+MTM3490 | Introdução à Topologia                                      | ha: 108 | pre: MTM3430
+MTM3591 | TCC I                                                       | ha: 72 | preCH: 2100
+
+[Fase 8]
+MEN7034 | Estágio Supervisionado III - Matemática (Ensino Médio) | ha: 216 | pre: MEN7032
+MTM3521 | Métodos Numéricos                                      | ha: 72 | pre: MTM3501
+MTM3593 | TCC II Disciplina com Carga Horária de Extensão        | ha: 90 | pre: MTM3591
+OPT        | Optativas | ha: 72 | optativa
+
+[Optativas Profissionalizantes]
+ANT7001 | Cultura Brasileira                                                 | ha: 72
+ANT7017 | Cultura e Meio Ambiente                                            | ha: 72
+ANT7701 | Estudos Afro-Brasileiros - PCC 18 horas/aula                       | ha: 72
+EED7149 | Educação Especial na Educação Básica                               | ha: 72
+EGC5019 | Ambientes Virtuais de Aprendizagem                                 | ha: 72
+EGC5020 | Redes Sociais e Virtuais                                           | ha: 72
+EGC5263 | Finanças Pessoais                                                  | ha: 72
+FIL6021 | Lógica I (PCC18h-a)                                                | ha: 90
+FIL6025 | Lógica II (PCC 18h-a)                                              | ha: 90
+FIL6090 | Filosofia da Educação (PCC 18h-a)                                  | ha: 90
+FIL7017 | Filosofia da Matemática (PCC 18h-a)                                | ha: 90
+FSC5113 | Física III                                                         | ha: 72
+INE5201 | Introdução à Ciência da Computação                                 | ha: 54
+INE5407 | Ciência, Tecnologia e Sociedade                                    | ha: 54
+MEN7109 | História da Educação Matemática                                    | ha: 72
+MEN7111 | História da Educação I                                             | ha: 72
+MTM3431 | Análise I                                                          | ha: 72
+MTM3432 | Análise II                                                         | ha: 72
+MTM3435 | Variável Complexa                                                  | ha: 72
+MTM3455 | Introdução à Teoria de Galois                                      | ha: 72
+MTM3456 | Estruturas Algébricas                                              | ha: 72
+MTM3474 | Geometria Euclidiana                                               | ha: 72
+MTM3482 | Geometria Diferencial                                              | ha: 72
+MTM3491 | Topologia                                                          | ha: 108
+MTM3503 | Equações Diferenciais Parciais                                     | ha: 72
+MTM3524 | Álgebra Linear Computacional                                       | ha: 72
+MTM3533 | Programação Linear                                                 | ha: 72
+MTM3587 | Aprendizado da Máquina                                             | ha: 72
+MTM7305 | História da Matemática                                             | ha: 72
+MTM4101 | Tutoria em Matemática Anos 1-5 (EXT 72h- a)                        | ha: 72
+MTM4102 | Tutoria em Matemática Anos 6-9 (EXT 72h- a)                        | ha: 72
+MTM4103 | Tutoria em Matemática (Ensino Médio) (EXT 72h-a)                   | ha: 72
+MTM4111 | Círculo Matemático I (EXT 72h-a)                                   | ha: 72
+MTM4112 | Círculo Matemático II (EXT 72h-a)                                  | ha: 72
+MTM4113 | Círculo Matemático III (EXT 72h-a)                                 | ha: 72
+MTM4121 | Treinamento para as Olimpíadas de Matemática (Nível 1) (EXT 72h-a) | ha: 72
+MTM4122 | Treinamento para as Olimpíadas de Matemática (Nível 2) (EXT 72h-a) | ha: 72
+MTM4123 | Treinamento para as Olimpíadas de Matemática (Nível 3) (EXT 72h-a) | ha: 72
+MTM4131 | Ações de Extensão I - Cursos, Projetos e Eventos (EXT 180h-a)      | ha: 180
+MTM4132 | Ações de Extensão II - Cursos, Projetos e Eventos (EXT 108h-a)     | ha: 108
+MTM4133 | Ações de Extensão III - Cursos, Projetos e Eventos (EXT 36h-a)     | ha: 36

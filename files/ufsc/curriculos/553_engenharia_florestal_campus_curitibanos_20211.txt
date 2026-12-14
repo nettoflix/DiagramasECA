@@ -1,0 +1,212 @@
+# Engenharia Florestal [campus Curitibanos] (curso 553), currículo 20211
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=553
+#   (texto em files/ufsc/fontes/553_20211.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 553
+# curriculo: 20211
+# habilitacao: Engenharia Florestal
+# situacao: automatico
+# ch_obrigatoria_pdf: 4536
+# ch_obrigatoria_grade: 4410
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - 2 obrigatória(s) fora das fases (títulos: Ações de Extensão; comissão de professores designados pelo Coleg. do Curso de Engª. Florestal, conf. regulamento próprio.); ficaram na fase 11
+
+[Fase 1]
+ABF7010 | Introdução à Engenharia Florestal                                         | ha: 36
+ABF7102 | Zoologia Geral                                                            | ha: 54
+ABF7103 | Ecologia Geral                                                            | ha: 72
+ABF7429 | Produtos Não Madeireiros e Serviços Ambientais das Florestas (EXT 18 h-a) | ha: 36
+CBA7101 | Biologia Celular                                                          | ha: 72
+CNS7101 | Anatomia e Morfologia Vegetal Álgebra. Geometria Elementar. Funções.      | ha: 72
+CNS7112 | Pré-cálculo                                                               | ha: 36
+CNS7114 | Química Geral e Orgânica                                                  | ha: 72
+
+[Fase 2]
+ABF7303 | Anatomia e Identificação de Madeiras                  | ha: 54 | pre: CNS7101
+ABF7939 | Entomologia e Manejo de Pragas Florestais (EXT 18h-a) | ha: 72 | pre: ABF7102
+CNS7105 | Sistemática Vegetal                                   | ha: 72 | pre: CNS7101
+CNS7113 | Cálculo Diferencial e Integral                        | ha: 72 | pre: CNS7112
+CNS7115 | Metodologia da Pesquisa                               | ha: 36
+CNS7214 | Química Analítica                                     | ha: 72
+CNS7216 | Geologia e Mineralogia                                | ha: 36
+CNS7329 | Análise e Processamento de Dados                      | ha: 36
+
+[Fase 3]
+ABF7113 | Bioquímica                                          | ha: 36
+ABF7830 | Sementes Florestais                                 | ha: 54 | pre: CNS7101
+ABF7837 | Propriedades Físicas e Químicas do Solo (EXT 18h-a) | ha: 72 | pre: CNS7214, CNS7216
+ABF7848 | Dendrologia (EXT 18h-a)                             | ha: 54 | pre: CNS7105
+CNS7102 | Genética                                            | ha: 72 | pre: CBA7101
+CNS7314 | Estatística Básica                                  | ha: 72 | pre: CNS7113
+CNS7330 | Termodinâmica de Recursos Florestais                | ha: 36 | pre: CNS7112
+CNS7606 | Química da Madeira                                  | ha: 54 | pre: CNS7114
+
+[Fase 4]
+ABF7335 | Dendrometria                               | ha: 72 | pre: CNS7112
+CNS7202 | Elementos de Geodésia                      | ha: 54 | pre: CNS7112
+CNS7215 | Sociologia Rural                           | ha: 54
+CNS7306 | Microbiologia                              | ha: 72 | pre: ABF7113, CBA7101
+CNS7315 | Gênese, Morfologia e Classificação do Solo | ha: 54 | pre: ABF7837
+CNS7331 | Física                                     | ha: 36 | pre: CNS7112
+CNS7332 | Motores e Máquinas Florestais              | ha: 36
+CNS7416 | Estatística Experimental                   | ha: 54 | pre: CNS7314
+
+[Fase 5]
+ABF7101 | Meteorologia e Climatologia                         | ha: 54 | pre: CNS7331
+ABF7127 | Hidrologia                                          | ha: 36
+ABF7210 | Fitopatologia Florestal                             | ha: 72 | pre: CNS7306
+ABF7338 | Propriedades Físicas e Mecânicas da Madeira         | ha: 72 | pre: ABF7303
+ABF7409 | Mecanização e Automação de Operações Silviculturais | ha: 36 | pre: CNS7331
+ABF7832 | Viveiros Florestais                                 | ha: 54 | pre: ABF7830
+CBA7104 | Fisiologia Vegetal                                  | ha: 72 | pre: ABF7113, CBA7101
+CBA7211 | Melhoramento Florestal                              | ha: 72 | pre: CNS7102
+
+[Fase 6]
+ABF7307 | Biodeteriorização e Conservação da Madeira           | ha: 54 | pre: ABF7303, ABF7939
+ABF7333 | Fitogeografia e Fitossociologia (EXT 18 h- a)        | ha: 72 | pre: ABF7335, ABF7848
+ABF7353 | Planejamento de TCC                                  | ha: 18 | pre: CNS7115
+ABF7422 | Colheita Florestal                                   | ha: 54 | pre: ABF7335, ABF7409
+ABF7838 | Desenho Técnico (EXT18h-a)                           | ha: 54 | pre: CNS7112
+ABF7851 | Inventário Florestal (EXT 18h-a)                     | ha: 72 | pre: ABF7335
+CBA7825 | Fertilidade do Solo e Adubação Florestal (EXT 18h-a) | ha: 72 | pre: CNS7315
+CNS8012 | Topografia (EXT 18h-a)                               | ha: 72 | pre: CNS7202, CNS7314
+
+[Fase 7]
+ABF7317 | Economia Florestal                | ha: 54 | pre: ABF7335, CNS7112
+ABF7351 | Ecologia Florestal                | ha: 54 | pre: ABF7101, ABF7333
+ABF7826 | Celulose e Papel                  | ha: 36 | pre: ABF7303, CNS7606
+ABF7831 | Silvicultura Urbana (EXT 18h-a)   | ha: 54 | pre: ABF7848
+ABF7844 | Geoprocessamento (EXT 18h-a)      | ha: 72 | pre: CNS8012
+ABF7854 | Silvicultura Aplicada (EXT 18h-a) | ha: 72 | pre: CBA7211, CBA7825
+CNS7333 | Biotecnologia Florestal           | ha: 54 | pre: CBA7211
+CNS8011 | Poluição Ambiental (EXT 18h-a)    | ha: 54 | pre: CNS7214
+
+[Fase 8]
+ABF7423 | Mercado de Carbono                              | ha: 36 | pre: ABF7851, CNS7606
+ABF7822 | Serraria e Secagem de Madeira (EXT 18ha)        | ha: 54 | pre: ABF7338
+ABF7841 | Conservação e Uso da Biodiversidade (EXT 18h-a) | ha: 54 | pre: ABF7351
+ABF7843 | Construções Rurais (EXT 18h-a)                  | ha: 54 | pre: ABF7838, CNS8012
+ABF7855 | Manejo Florestal (EXT 18h-a)                    | ha: 72 | pre: ABF7851
+CBA7105 | Proteção Florestal (EXT 18h-a)                  | ha: 72 | pre: CBA7104
+CNS7413 | Legislação e Gestão Ambiental                   | ha: 54 | pre: CNS8011
+CNS7718 | Gestão dos Negócios Agroindustriais             | ha: 54 | pre: CNS7215
+
+[Fase 9]
+ABF7416 | Avaliação, Perícia e Restauração Ambiental (EXT 18h-a) | ha: 72 | pre: ABF7844, CNS7413
+ABF7417 | Certificação Florestal                                 | ha: 36 | pre: ABF7317, ABF7855
+ABF7424 | Logística e Estradas                                   | ha: 54 | pre: ABF7422, CNS8012
+ABF7834 | Sistemas Agroflorestais (EXT 18h-a)                    | ha: 54 | pre: ABF7351
+ABF7835 | Tecnologia e Utilização de Produtos Florestais         | ha: 54 | pre: ABF7338
+CNS7328 | Pesquisa Operacional                                   | ha: 36 | pre: CNS7416
+CNS7334 | Ergonomia e Segurança do Trabalho (EXT 36h-a)          | ha: 54
+CNS7335 | Extensão e Desenvolvimento Rural (EXT 18 h-a)          | ha: 54 | pre: CNS7718
+CNS7336 | Manejo de Bacias Hidrográficas                         | ha: 36 | pre: ABF7127, ABF7844
+
+[Fase 10]
+ABF7324 | Estágio Curricular Supervisionado | ha: 216 | pre: ABF7353
+ABF7325 | TCC                               | ha: 36 | pre: ABF7353
+
+[Fase 11]
+ABF7857 | Atividades Complementares                                    | ha: 36
+ABF7856 | Ações de Extensão - (Cursos, Eventos e Projetos) (Ext 54h-a) | ha: 54
+
+[Optativas Profissionalizantes]
+ABF7730 | Plantas Medicinais, Condimentares e Aromáticas                             | ha: 54
+ABF7824 | Cultivo Protegido                                                          | ha: 54
+CBA7003 | Tecnologia de Aplicação de Defensivos Agrícolas                            | ha: 36
+CNS7200 | Ética e Filosofia da Ciência                                               | ha: 36
+ABF7009 | Introdução a Etnobotânica                                                  | ha: 36
+ABF7109 | Biologia do Parasitismo                                                    | ha: 72
+ABF7115 | Intercâmbio I                                                              | ha: 18
+ABF7116 | Intercâmbio II                                                             | ha: 18
+ABF7117 | Hidráulica                                                                 | ha: 54
+ABF7126 | Irrigação e Drenagem                                                       | ha: 54
+ABF7128 | Agroecologia                                                               | ha: 54
+ABF7130 | Floricultura e Paisagismo                                                  | ha: 36
+ABF7132 | Intercâmbio III                                                            | ha: 18
+ABF7208 | Geotecnologias aplicadas à Engenharia Florestal                            | ha: 54
+ABF7326 | Tópicos Especiais em Engenharia Florestal I                                | ha: 36
+ABF7327 | Tópicos Especiais em Engenharia Florestal II                               | ha: 36
+ABF7328 | Unidade de Conservação                                                     | ha: 54
+ABF7329 | Manejo de Produtos Florestais Não Madeireiros                              | ha: 54
+ABF7331 | Manejo de Fauna Silvestre                                                  | ha: 54
+ABF7339 | Manejo de florestas nativas                                                | ha: 54
+ABF7340 | Manejo de florestas plantadas                                              | ha: 54
+ABF7343 | Dendrocronologia                                                           | ha: 54
+ABF7802 | Etologia e Bem Estar Animal                                                | ha: 36
+ABF7821 | Biologia e Ecotoxicologia do Solo                                          | ha: 36
+ABF7825 | Práticas Florestais Integradas                                             | ha: 72
+BSU7003 | Apicultura                                                                 | ha: 36
+BSU7105 | Comunicação e Relações Interpessoais                                       | ha: 36
+BSU7114 | Biologia Molecular                                                         | ha: 72
+BSU7186 | Desenvolvimento, Saúde e Qualidade de Vida no Meio Rural                   | ha: 72
+BSU7188 | Introdução a Metodologia da Pesquisa Qualitativa                           | ha: 36
+BSU7811 | Piscicultura                                                               | ha: 72
+CBA7010 | Matologia II                                                               | ha: 36
+CBA7113 | Matologia I                                                                | ha: 54
+CBA7745 | Agricultura e Silvicultura de Precisão                                     | ha: 36
+CBA7822 | Microbiologia e Qualidade do Solo                                          | ha: 54
+CBA7824 | Fruticultura                                                               | ha: 36
+CBA7829 | Manejo e Conservação do Solo e da Água (EXT 18h-a)                         | ha: 72
+CNS7000 | Agricultura Familiar                                                       | ha: 54
+CNS7001 | Análise de Regressão                                                       | ha: 54
+CNS7007 | Relações e Interações Humano-Animal: mudança de paradigma e novos desafios | ha: 36
+CNS7008 | Agricultura Biodinâmica                                                    | ha: 36
+CNS7009 | Matemática Financeira e Aplicações                                         | ha: 36
+CNS7010 | Gestão de Impactos Ambientais                                              | ha: 54
+CNS7011 | Sistemas Agroalimentares                                                   | ha: 36
+CNS7015 | Cultura Brasileira                                                         | ha: 72
+CNS7018 | Educação Ambiental nas Ciências Agrárias                                   | ha: 36
+CNS7406 | Informática Aplicada à Agropecuária                                        | ha: 36
+CNS7555 | Cooperativismo e Comercialização                                           | ha: 36
+CNS7613 | Fundamentos de Economia Rural                                              | ha: 54
+CNS7615 | Saneamento Ambiental                                                       | ha: 54
+LLE9211 | Língua Espanhola I                                                         | ha: 36
+LLE9212 | Língua Espanhola II (PCC 12 horas-aula)                                    | ha: 36
+LSB7904 | Língua Brasileira de Sinais I (PCC 18horas- aula)                          | ha: 72
+
+[Equivalências]
+ABF6106 = ABF7939
+ABF7104 = ABF7113
+ABF7105 = ABF7837
+ABF7106 = ABF7939
+ABF7107 = ABF7127
+ABF7118 = ABF7841
+ABF7201 = ABF7838
+ABF7204 = ABF7843
+ABF7205 = ABF7844
+ABF7206 = CNS7336
+ABF7301 = ABF7010
+ABF7302 = ABF7848
+ABF7305 = ABF7335
+ABF7306 = ABF7333
+ABF7308 = ABF7338
+ABF7310 = ABF7854
+ABF7311 = ABF7351
+ABF7313 = ABF7851
+ABF7314 = ABF7822
+ABF7315 = ABF7416
+ABF7319 = ABF7834
+ABF7320 = ABF7835
+ABF7321 = ABF7855
+ABF7322 = ABF7422
+ABF7323 = ABF7353
+ABF7330 = ABF7831
+ABF7332 = ABF7857
+ABF7820 = ABF7826
+ABF7833 = CBA7105
+ABF7847 = ABF7416
+ABF7852 = ABF7822
+CBA7209 = CBA7825
+CBA7220 = CBA7829
+CNS7111 = CNS7333
+CNS7203 = CNS8012
+CNS7410 = CNS7335
+CNS7412 = CNS7413
+CNS7514 = CNS8011
+CNS8010 = CNS7335

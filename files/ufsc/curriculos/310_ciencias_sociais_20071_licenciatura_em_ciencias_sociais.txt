@@ -1,0 +1,216 @@
+# Ciências Sociais (curso 310), currículo 20071 — Licenciatura em Ciências Sociais
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=310
+#   (texto em files/ufsc/fontes/310_20071.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 310
+# curriculo: 20071
+# habilitacao: Licenciatura em Ciências Sociais
+# situacao: automatico
+# ch_obrigatoria_pdf: 4536
+# ch_obrigatoria_grade: 3276
+# blocos do PDF usados: Licenciatura em Ciências Sociais
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+
+[Fase 1]
+ANT7101 | Introdução à Antropologia (PCC 36 horas- aula) | ha: 108
+LLV7801 | Produção Textual Acadêmica                     | ha: 72
+SPO7102 | Introdução à Ciência Política - PCC 36 h/a     | ha: 108
+SPO7103 | Introdução à Sociologia - PCC 36 h/a           | ha: 108
+
+[Fase 2]
+ANT7201 | Teoria Antropológica I - PCC 36h/a             | ha: 108 | pre: ANT7101
+CSO7205 | Prática de Pesquisa I - PCC 36 horas-aula      | ha: 36
+FIL7101 | Fundamentos Filosóficos de Pesquisa Cientifica | ha: 72
+SPO7202 | Teoria Política I - PCC 36 horas-aula          | ha: 108 | pre: SPO7102
+SPO7203 | Teoria Sociológica I - PCC 36 horas-aula       | ha: 108 | pre: SPO7103
+
+[Fase 3]
+ANT7301 | Teoria Antropológica II - PCC 18 horas/aula           | ha: 72 | pre: ANT7101
+CSO7304 | Epistemologia das Ciências Sociais - PCC 36horas-aula | ha: 108 | pre: ANT7101, SPO7102, SPO7103
+HST7402 | História Contemporânea I (PCC 12h-a)                  | ha: 72
+SPO7302 | Teoria Política II - PCC 18 horas-aula                | ha: 72 | pre: SPO7102
+SPO7303 | Teoria Sociológica II - PCC 18 horas-aula             | ha: 72 | pre: SPO7103
+
+[Fase 4]
+ANT7401 | Teoria Antropológica III - PCC 36 horas/aula | ha: 108 | pre: ANT7101
+EED5331 | Teorias da Educação                          | ha: 72
+SPO7402 | Teoria Política III - PCC 36 horas - aula    | ha: 108 | pre: SPO7102
+SPO7403 | Teoria Sociológica III - PCC 36 horas/aula   | ha: 108 | pre: SPO7103
+
+[Fase 5]
+CSO7504 | Pensamento Social Brasileiro                                       | ha: 108 | pre: ANT7101, SPO7102, SPO7103
+CSO7505 | Prática de Pesquisa II - PCC 36 horas-aula                         | ha: 36 | pre: ANT7101, SPO7102, SPO7103
+CSO7506 | Métodos e Técnicas de Pesquisa I - PCC36 h/a                       | ha: 108 | pre: CSO7304
+MEN5602 | Didática B (PCC 12h-a)                                             | ha: 72
+PSI5137 | Psicologia Educacional: Desenvolvimento e Aprendizagem (PCC 12h-a) | ha: 72
+
+[Fase 6]
+EED5187 | Organização Escolar (PCC 18h-a)            | ha: 72 | pre: EED5331
+MEN7015 | Metodologia de Ensino das Ciências Sociais | ha: 72 | pre: MEN5602
+SPO7603 | Sociologia da Educação (PCC18 h/a)         | ha: 72 | pre: ANT7101, SPO7102, SPO7103
+
+[Fase 7]
+ANT7701 | Estudos Afro-Brasileiros - PCC 18 horas/aula | ha: 72
+MEN7021 | Estágio Supervisionado em Ciências Sociais I | ha: 252 | pre: ANT7101, ANT7201, ANT7301, ANT7401, CSO7205, CSO7304, CSO7504, CSO7505, CSO7506, EED5187, EED5331, FIL7101, HST7402, LLV7801, MEN5602, MEN7015, PSI5137, SPO7102, SPO7103, SPO7202, SPO7203, SPO7302, SPO7303, SPO7402, SPO7403, SPO7603
+
+[Fase 8]
+CSO7917 | Seminário de Licenciatura I                   | ha: 72 | pre: MEN7021
+MEN7022 | Estágio Supervisionado em Ciências Sociais II | ha: 252 | pre: ANT7701, MEN7021
+
+[Fase 9]
+CSO7918 | Seminário de Licenciatura II (PCC 36)              | ha: 72 | pre: CSO7917
+CSO7919 | Trabalho de Conclusão de Licenciatura - TCL        | ha: 252 | pre: ANT7101, ANT7201, ANT7301, ANT7401, ANT7701, CSO7205, CSO7304, CSO7504, CSO7505, CSO7506, EED5187, EED5331, FIL7101, HST7402, LLV7801, MEN5602, MEN7015, MEN7021, MEN7022, PSI5137, SPO7102, SPO7103, SPO7202, SPO7203, SPO7302, SPO7303, SPO7402, SPO7403, SPO7603
+LSB7244 | Língua Brasileira de Sinais - Libras I (PCC 18h-a) | ha: 72
+
+[Optativas Profissionalizantes]
+ANT7001 | Cultura Brasileira                                                                                      | ha: 72
+ANT7002 | Relações de Gênero                                                                                      | ha: 72
+ANT7003 | Relações Inter-étnicas                                                                                  | ha: 72
+ANT7004 | Etnologia Indígena                                                                                      | ha: 72
+ANT7005 | Organização Social e Parentesco                                                                         | ha: 72
+ANT7006 | Antropologia Urbana                                                                                     | ha: 72
+ANT7007 | Antropologia do Mundo Rural                                                                             | ha: 72
+ANT7008 | Antropologia Visual                                                                                     | ha: 72
+ANT7009 | Antropologia da Alimentação                                                                             | ha: 72
+ANT7010 | Antropologia da Mídia                                                                                   | ha: 72
+ANT7011 | Antropologia e Esporte                                                                                  | ha: 72
+ANT7012 | Globalização Cultural                                                                                   | ha: 72
+ANT7013 | Etnomusicologia                                                                                         | ha: 72
+ANT7014 | Antropologia da Arte                                                                                    | ha: 72
+ANT7015 | Antropologia das Minorias                                                                               | ha: 72
+ANT7016 | Individuo e Sociedade                                                                                   | ha: 72
+ANT7017 | Cultura e Meio Ambiente                                                                                 | ha: 72
+ANT7018 | Antropologia e História                                                                                 | ha: 72
+ANT7019 | Antropologia da Política                                                                                | ha: 72
+ANT7020 | Família e Parentesco em Sociedades Complexas                                                            | ha: 72
+ANT7021 | Antropologia Brasileira                                                                                 | ha: 72
+ANT7022 | Antropologia da Educação                                                                                | ha: 72
+ANT7023 | Pessoa e Corporalidade                                                                                  | ha: 72
+ANT7024 | Violência e Conflitos                                                                                   | ha: 72
+ANT7025 | Leituras Etnográficas I                                                                                 | ha: 72
+ANT7026 | Leituras Etnográficas II Estudo de temas específicos na Antropologia.                                   | ha: 72
+ANT7027 | Tópicos Especiais em Antropologia I Estudo de temas específicos na Antropologia.                        | ha: 72
+ANT7028 | Tópicos Especiais em Antropologia II Estudo de temas específicos na Antropologia.                       | ha: 72
+ANT7029 | Tópicos Especiais em Antropologia III                                                                   | ha: 72
+ANT7030 | Tópicos Especiais em Antropologia IV Estudo de temas específicos na Antropologia.                       | ha: 72
+ANT7031 | Tópicos Especiais em Antropologia V Estudo de temas específicos na Antropologia.                        | ha: 72
+ANT7032 | Tópicos Especiais em Antropologia VI Estudo de temas específicos na Antropologia.                       | ha: 72
+ANT7033 | Tópicos Especiais em Antropologia VII Estudo de temas específicos na Antropologia.                      | ha: 72
+ANT7034 | Tópicos Especiais em Antropologia VIII Estudo de temas específicos na Antropologia.                     | ha: 72
+ANT7035 | Tópicos Especiais em Antropologia IX Estudo de temas específicos na Antropologia.                       | ha: 72
+ANT7036 | Tópicos Especiais em Antropologia X                                                                     | ha: 72
+ANT7037 | Debates Atuais em Antropologia (*) CARGA MÍNIMA OBRIGATÓRIA: 288 HORAS-AULA                             | ha: 72
+ANT7050 | Gênero e Sexualidade (*) CARGA MÍNIMA OBRIGATÓRIA: 288 HORAS-AULA                                       | ha: 72
+ANT7051 | Antropologia e Feminismo (*) CARGA MÍNIMA OBRIGATÓRIA: 288 HORAS-AULA                                   | ha: 72
+ANT7052 | Antropologia da Pessoa e Teorias do Sujeito (*) CARGA MÍNIMA OBRIGATÓRIA: 288 HORAS-AULA                | ha: 72
+ANT7053 | Antropologia da Religião (*) CARGA MÍNIMA OBRIGATÓRIA: 288 HORAS-AULA                                   | ha: 72
+ANT7054 | Antropologia da Ciência e da Tecnologia (*) CARGA MÍNIMA OBRIGATÓRIA: 288 HORAS-AULA                    | ha: 72
+ANT7058 | Antropologia e Linguagem                                                                                | ha: 72
+ANT7059 | Mito, Rito e Cosmologia (*) CARGA MÍNIMA OBRIGATÓRIA: 288 HORAS-AULA                                    | ha: 72
+ANT7060 | Representação e Imagem (*) CARGA MÍNIMA OBRIGATÓRIA: 288 HORAS-AULA                                     | ha: 72
+ANT7062 | Antropologia dos Objetos (*) CARGA MÍNIMA OBRIGATÓRIA: 288 HORAS-AULA                                   | ha: 72
+ANT7063 | Antropologia Simbólica (*) CARGA MÍNIMA OBRIGATÓRIA: 288 HORAS-AULA                                     | ha: 72
+ANT7065 | Introdução à Antropologia Econômica (*) CARGA MÍNIMA OBRIGATÓRIA: 288 HORAS-AULA                        | ha: 72
+ANT7066 | Antropologia da Saúde (*) CARGA MÍNIMA OBRIGATÓRIA: 288 HORAS-AULA                                      | ha: 72
+ANT7067 | Do Rito à Performance (*) CARGA MÍNIMA OBRIGATÓRIA: 288 HORAS-AULA                                      | ha: 72
+ANT7068 | Identidades e Diversidade (*) CARGA MÍNIMA OBRIGATÓRIA: 288 HORAS-AULA                                  | ha: 72
+ANT7202 | Introdução à Etnografia (*) CARGA MÍNIMA OBRIGATÓRIA: 288 HORAS-AULA                                    | ha: 72
+ANT7203 | Leituras Etnográficas I (*) CARGA MÍNIMA OBRIGATÓRIA: 288 HORAS-AULA                                    | ha: 72
+ANT7204 | Leituras Etnográficas II (*) CARGA MÍNIMA OBRIGATÓRIA: 288 HORAS-AULA                                   | ha: 72
+ANT7211 | Leituras Etnográficas III                                                                               | ha: 72
+EED7149 | Educação Especial na Educação Básica                                                                    | ha: 72
+SPO7038 | Sociologia Urbana                                                                                       | ha: 72
+SPO7039 | Sociologia Rural                                                                                        | ha: 72
+SPO7040 | Sociologia do Trabalho                                                                                  | ha: 72
+SPO7041 | Sociologia das Organizações                                                                             | ha: 72
+SPO7042 | Sociologia do Desenvolvimento                                                                           | ha: 72
+SPO7043 | Planejamento Social                                                                                     | ha: 72
+SPO7044 | Demografia                                                                                              | ha: 72
+SPO7045 | Ciências Sociais e Saúde                                                                                | ha: 72
+SPO7046 | Sociologia Econômica                                                                                    | ha: 72
+SPO7047 | Ciências Sociais e Sistema Financeiro                                                                   | ha: 72
+SPO7048 | Práticas e Intervenções Sociológicas                                                                    | ha: 72
+SPO7049 | Sociologia da Juventude                                                                                 | ha: 72
+SPO7050 | Laboratório de Observação Social                                                                        | ha: 72
+SPO7051 | Sociologia Brasileira                                                                                   | ha: 72
+SPO7052 | Teoria Social Marxista                                                                                  | ha: 72
+SPO7053 | Tópicos Especiais em Sociologia I                                                                       | ha: 72
+SPO7054 | Tópicos Especiais em Sociologia II                                                                      | ha: 72
+SPO7055 | Tópicos Especiais em Sociologia III                                                                     | ha: 72
+SPO7056 | Tópicos Especiais em Sociologia IV                                                                      | ha: 72
+SPO7057 | Tópicos Especiais em Sociologia V                                                                       | ha: 72
+SPO7058 | Tópicos Especiais em Sociologia VI                                                                      | ha: 72
+SPO7059 | Tópicos Especiais em Sociologia VII                                                                     | ha: 72
+SPO7060 | Tópicos Especiais em Sociologia VIII                                                                    | ha: 72
+SPO7061 | Tópicos Especiais em Sociologia IX                                                                      | ha: 72
+SPO7062 | Tópicos Especiais em Sociologia X                                                                       | ha: 72
+SPO7063 | Debates Atuais em Sociologia                                                                            | ha: 72
+SPO7064 | Relações Internacionais no Século XXI                                                                   | ha: 72
+SPO7065 | Instituições e Comportamento Político no Brasil                                                         | ha: 72
+SPO7066 | Pensamento Político Brasileiro                                                                          | ha: 72
+SPO7067 | Política Brasileira: Teoria e História                                                                  | ha: 72
+SPO7068 | Política e Cultura                                                                                      | ha: 72
+SPO7069 | Abordagens e Problemas Contemporâneos na Ciência Política                                               | ha: 72
+SPO7070 | Teoria e Método na História das Idéias Políticas                                                        | ha: 72
+SPO7071 | Estado e Políticas Públicas                                                                             | ha: 72
+SPO7072 | Análise e Avaliação de Políticas Públicas                                                               | ha: 72
+SPO7073 | Ecologia Política                                                                                       | ha: 72
+SPO7074 | Estados, Partidos Políticos e Movimentos Sociais Estudo de um tema específico e pertinente em Política. | ha: 72
+SPO7075 | Tópicos Especiais em Política I Estudo de um tema específico e pertinente em Política.                  | ha: 72
+SPO7076 | Tópicos Especiais em Política II Estudo de um tema específico e pertinente em Política.                 | ha: 72
+SPO7077 | Tópicos Especiais em Política III Estudo de um tema específico e pertinente em Política.                | ha: 72
+SPO7078 | Tópicos Especias em Política IV                                                                         | ha: 72
+SPO7079 | Tópicos Especiais em Política V Estudo de um tema específico e pertinente em Política.                  | ha: 72
+SPO7080 | Tópicos Especiais em Política VI Estudo de um tema específico e pertinente em Política.                 | ha: 72
+SPO7081 | Tópicos Especiais em Política VII Estudo de um tema específico e pertinente em Política.                | ha: 72
+SPO7082 | Tópicos Especiais em Política VIII Estudo de um tema específico e pertinente em Política.               | ha: 72
+SPO7083 | Tópicos Especiais em Política IX Estudo de um tema específico e pertinente em Política.                 | ha: 72
+SPO7084 | Tópicos Especiais em Política X                                                                         | ha: 72
+SPO7085 | Debates Atuais em Ciência Política                                                                      | ha: 72
+CSO7421 | Atividade Extra-Classe                                                                                  | ha: 72
+CSO7431 | Programa de Intercâmbio I
+CSO7432 | Programa de Intercâmbio II
+
+[Equivalências]
+ANT5203 = ANT7001
+ANT5312 = ANT7101
+ANT5319 = ANT7201
+ANT5320 = ANT7002
+ANT5321 = ANT7003
+ANT5322 = ANT7004
+ANT5323 = ANT7006
+ANT5332 = ANT7005
+ANT5336 = ANT7007
+ANT5337 = ANT7025
+ANT5338 = ANT7026
+ANT5343 = ANT7037
+HST5213 = HST7402
+LLV5603 = LLV7801
+LSB7904 = LSB7244
+MEN5134 = MEN5602
+SPO5121 = SPO7038
+SPO5127 = SPO7103
+SPO5132 = SPO7603
+SPO5144 = SPO7042
+SPO5152 = SPO7203
+SPO5153 = SPO7303
+SPO5156 = SPO7039
+SPO5160 = SPO7040
+SPO5161 = SPO7041
+SPO5165 = SPO7043
+SPO5168 = SPO7044
+SPO5170 = SPO7063
+SPO5208 = SPO7102
+SPO5226 = SPO7202
+SPO5227 = SPO7302
+SPO5231 = SPO7071
+SPO5232 = SPO7073
+SPO5251 = SPO7074
+SPO5413 = CSO7506
+SPO5417 = CSO7304
+SPO5421 = CSO7421
+SPO5431 = CSO7431
+SPO5432 = CSO7432

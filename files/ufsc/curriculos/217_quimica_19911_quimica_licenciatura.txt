@@ -1,0 +1,158 @@
+# Química (curso 217), currículo 19911 — Química, Licenciatura
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=217
+#   (texto em files/ufsc/fontes/217_19911.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 217
+# curriculo: 19911
+# habilitacao: Química, Licenciatura
+# situacao: automatico
+# ch_obrigatoria_pdf: 3538
+# ch_obrigatoria_grade: 3420
+# blocos do PDF usados: Quimica, Bacharelado e Licenciatura; Química, Licenciatura; Licenciatura em Química e Bacharelado em Quimica Tecnológica
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+
+[Fase 1]
+FSC5101 | Física I                             | ha: 72
+MTM5115 | Calculo I                            | ha: 108
+MTM5512 | Geometria Analítica                  | ha: 72
+QMC5111 | Química Geral I                      | ha: 72
+QMC5114 | Introdução ao Laboratório de Química | ha: 72
+
+[Fase 2]
+FSC5132 | Física Teórica A                                                   | ha: 90 | pre: FSC5101
+MTM5116 | Calculo II                                                         | ha: 108 | pre: MTM5115
+QMC5112 | Química Geral II                                                   | ha: 72 | pre: QMC5111
+QMC5116 | Química Geral Experimental                                         | ha: 72 | pre: QMC5111, QMC5114
+EGR5620 | Desenho Técnico Aplicado a Química                                 | ha: 72
+PSI5137 | Psicologia Educacional: Desenvolvimento e Aprendizagem (PCC 12h-a) | ha: 72
+
+[Fase 3]
+FSC5113 | Física III                         | ha: 72 | pre: FSC5132
+INE5201 | Introdução à Ciência da Computação | ha: 54
+MTM5117 | Calculo III                        | ha: 108 | pre: MTM5116
+QMC5130 | Química Inorgânica Teórica I       | ha: 72
+QMC5136 | Química Inorgânica Experimental I  | ha: 72 | pre: QMC5112, QMC5116
+QMC5304 | Química Analítica Teórica          | ha: 72 | pre: QMC5112, QMC5116
+EED5101 | Fundamentos da Educação            | ha: 54
+
+[Fase 4]
+FSC5123 | Física Experimental II                                 | ha: 54 | pre: FSC5113
+GCN5910 | Mineralogia                                            | ha: 72 | pre: QMC5130
+INE5102 | Estatística I                                          | ha: 54
+QMC5131 | Química Inorgânica Teórica II                          | ha: 72 | pre: QMC5130
+QMC5222 | Química Orgânica Teórica A                             | ha: 72 | pre: QMC5112
+QMC5307 | Química Analítica Experimental                         | ha: 72 | pre: QMC5304
+EED5129 | Estrutura e Funcionamento do Ensino de 1º e 2º Graus I | ha: 72
+
+[Fase 5]
+QMC5134 | Química Inorgânica Experimental II                      | ha: 72 | pre: QMC5130, QMC5136
+QMC5215 | Analise Orgânica                                        | ha: 108 | pre: QMC5222
+QMC5223 | Química Orgânica Teórica B                              | ha: 72 | pre: QMC5222
+QMC5319 | Métodos Espectrométricos e de Separações                | ha: 54 | pre: QMC5307
+QMC5320 | Laboratório de Métodos Espectrométricos e de Separações | ha: 54 | pre: QMC5307
+QMC5405 | Físico-Química Teórica A                                | ha: 90 | pre: MTM5116, QMC5112
+
+[Fase 6]
+MEN5132 | Didática Geral A                | ha: 72
+QMC5224 | Química Orgânica Teórica C      | ha: 72 | pre: QMC5223
+QMC5230 | Química Orgânica Experimental I | ha: 72 | pre: QMC5116, QMC5222
+QMC5317 | Métodos Eletroanalíticos        | ha: 54 | pre: FSC5113, QMC5307
+QMC5406 | Físico-Química Teórica B        | ha: 90 | pre: QMC5405
+QMC5407 | Físico-Química Experimental I   | ha: 72 | pre: QMC5405
+
+[Fase 7]
+MEN5385 | Metodologia de Ensino de Química        | ha: 54 | pre: MEN5132, QMC5130, QMC5223, QMC5304
+QMC5219 | Química Orgânica Biológica              | ha: 108 | pre: QMC5223
+QMC5231 | Química Orgânica Experimental II        | ha: 72 | pre: QMC5215, QMC5223, QMC5230
+QMC5318 | Laboratório de Métodos Eletroanalíticos | ha: 54 | pre: QMC5317
+QMC5408 | Físico-Química Teórica C                | ha: 72 | pre: FSC5132, MTM5512, QMC5406
+QMC5409 | Físico-Química Experimental II          | ha: 72 | pre: QMC5406, QMC5407
+QMC5705 | Química Ambiental                       | ha: 72 | pre: QMC5222, QMC5307
+
+[Fase 8]
+MEN5389 | Pratica de Ensino de Química            | ha: 108 | pre: MEN5385
+QMC5503 | Instrumentação para o Ensino de Química | ha: 72 | pre: MEN5132, QMC5130, QMC5222, QMC5304
+
+[Optativas Profissionalizantes]
+QMC5202 | Introdução a Síntese Orgânica | ha: 72
+MTM5801 | H Cálculo I                   | ha: 108
+MTM5802 | H Cálculo II                  | ha: 108
+MTM5803 | H Cálculo III                 | ha: 108
+MTM5804 | H-Cálculo IV                  | ha: 108
+MTM5811 | H-Álgebra I                   | ha: 108
+MTM5812 | H-Álgebra II                  | ha: 108
+MTM5813 | H-Álgebra III                 | ha: 108
+MTM5814 | H-Análise Linear              | ha: 108
+MTM7001 | Calculo Não Presencial A      | ha: 72
+QMC5801 | Programa de Intercâmbio I
+
+[Equivalências]
+CEC1101 = INE5201
+CEC1128 = INE5201
+CEC5201 = INE5201
+EED1101 = EED5101
+EED1129 = EED5129
+EED5187 = EED5129
+EED5331 = EED5101
+FSC1112 = FSC5132
+FSC1117 = FSC5101
+FSC1118 = FSC5132
+FSC1119 = FSC5113
+FSC5133 = FSC5113
+FSC5135 = FSC5123
+GCN1312 = GCN5910
+GCN7113 = GCN5910
+MEN1129 = MEN5132
+MEN1131 = MEN5132
+MEN1385 = MEN5385
+MEN1389 = MEN5389
+MEN5131 = MEN5132
+MEN5601 = MEN5132
+MEN5604 = MEN5132
+MEN7007 = MEN5385
+MTM1115 = MTM5115
+MTM1116 = MTM5116
+MTM1117 = MTM5117
+MTM1221 = MTM5512
+MTM5183 = MTM5115
+PSI5107 = PSI5137
+QMC1111 = QMC5111
+QMC1112 = QMC5112
+QMC1114 = QMC5114
+QMC1116 = QMC5116
+QMC1130 = QMC5130
+QMC1131 = QMC5134
+QMC1215 = QMC5215
+QMC1219 = QMC5219
+QMC1222 = QMC5222
+QMC1223 = QMC5223
+QMC1224 = QMC5224
+QMC1230 = QMC5230
+QMC1231 = QMC5231
+QMC1405 = QMC5405
+QMC1406 = QMC5406
+QMC1407 = QMC5407
+QMC1503 = QMC5503
+QMC5108 = QMC5112
+QMC5115 = QMC5111
+QMC5119 = QMC5114
+QMC5120 = QMC5116
+QMC5123 = QMC5131
+QMC5127 = QMC5130
+QMC5236 = QMC5231
+QMC5302 = QMC5304
+QMC5303 = QMC5304
+QMC5305 = QMC5307
+QMC5309 = INE5102
+QMC5310 = QMC5307
+QMC5402 = QMC5405
+QMC5403 = QMC5408
+QMC5416 = QMC5407
+QMC5417 = QMC5409
+QMC5507 = QMC5503
+QMC5704 = QMC5705
+RTS1620 = EGR5620
+RTS5620 = EGR5620

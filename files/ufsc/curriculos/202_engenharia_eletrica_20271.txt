@@ -1,0 +1,23 @@
+# Engenharia Elétrica (curso 202), currículo 20271
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=202
+#   (texto em files/ufsc/fontes/202_20271.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 202
+# curriculo: 20271
+# habilitacao: Engenharia Elétrica
+# situacao: automatico
+# ch_obrigatoria_pdf: ?
+# ch_obrigatoria_grade: 144
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+
+[Fase 1]
+EEL7011 | Laboratório de Eletricidade Básica              | ha: 36
+EEL7014 | Introdução às Engenharias Elétrica e Eletrônica | ha: 36
+FSC5101 | Física I                                        | ha: 72
+
+[Equivalências]
+EEL7010 = EEL7014
+FSC5161 = FSC5101

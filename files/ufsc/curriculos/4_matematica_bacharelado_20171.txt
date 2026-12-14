@@ -1,0 +1,22 @@
+# Matemática - Bacharelado (curso 4), currículo 20171
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=4
+#   (texto em files/ufsc/fontes/4_20171.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 4
+# curriculo: 20171
+# habilitacao: Bacharelado em Matemática
+# situacao: automatico
+# ch_obrigatoria_pdf: 329
+# ch_obrigatoria_grade: 468
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+
+[Fase 1]
+EGR7101 | Desenho Geométrico                       | ha: 72
+MTM3400 | Introdução ao Cálculo                    | ha: 108
+MTM3411 | Laboratório de Matemática I (PCC 72h-a)* | ha: 72
+MTM3450 | Fundamentos de Aritmética                | ha: 108
+MTM3471 | Geometria Quantitativa I                 | ha: 108
+OPT        | Optativas | ha: 12 | optativa

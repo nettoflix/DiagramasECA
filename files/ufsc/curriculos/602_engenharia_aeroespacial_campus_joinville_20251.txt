@@ -1,0 +1,192 @@
+# Engenharia Aeroespacial [campus Joinville] (curso 602), currículo 20251
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=602
+#   (texto em files/ufsc/fontes/602_20251.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 602
+# curriculo: 20251
+# habilitacao: Engenharia Aeroespacial
+# situacao: automatico
+# ch_obrigatoria_pdf: 4770
+# ch_obrigatoria_grade: 3942
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - 1 obrigatória(s) fora das fases (títulos: O aluno deverá cumprir 162h-a em Atividades Complementares ao longo do desenvolvimento do curso.); ficaram na fase 11
+
+[Fase 1]
+EMB5001 | Cálculo Diferencial e Integral I     | ha: 72
+EMB5005 | Geometria Analítica                  | ha: 72
+EMB5036 | Química para engenharia              | ha: 72
+EMB5055 | Representação Gráfica                | ha: 54
+EMB5063 | Ciência, Tecnologia e Sociedade      | ha: 36
+EMB5438 | Introdução à Engenharia Aeroespacial | ha: 36
+EMB5648 | Programação I                        | ha: 72
+
+[Fase 2]
+EMB5007 | Álgebra Linear                    | ha: 72 | pre: EMB5005
+EMB5012 | Desenho e Modelagem Geométrica    | ha: 54 | pre: EMB5055
+EMB5022 | Ciência dos Materiais             | ha: 72 | pre: EMB5001, EMB5036
+EMB5029 | Cálculo Diferencial e Integral II | ha: 72 | pre: EMB5001
+EMB5048 | Física I                          | ha: 72
+EMB5626 | Circuitos Digitais                | ha: 72 | pre: EMB5001, EMB5648
+
+[Fase 3]
+EMB5011 | Estática               | ha: 72 | pre: EMB5048
+EMB5016 | Cálculo Numérico       | ha: 72 | pre: EMB5001, EMB5005, EMB5648
+EMB5030 | Cálculo Vetorial       | ha: 72 | pre: EMB5005, EMB5029
+EMB5039 | Física II              | ha: 72 | pre: EMB5001, EMB5048
+EMB5057 | Estatística I          | ha: 72 | pre: EMB5001
+EMB5102 | Processo de Fabricação | ha: 72 | pre: EMB5022
+
+[Fase 4]
+EMB5009 | Termodinâmica                  | ha: 72 | pre: EMB5029, EMB5039
+EMB5014 | Séries e Equações Diferenciais | ha: 72 | pre: EMB5007, EMB5016, EMB5029
+EMB5021 | Mecânica dos Sólidos I         | ha: 72 | pre: EMB5011, EMB5022
+EMB5041 | Dinâmica                       | ha: 54 | pre: EMB5001, EMB5005, EMB5011
+EMB5043 | Física III                     | ha: 72 | pre: EMB5030, EMB5039
+EMB5061 | Metrologia                     | ha: 54 | pre: EMB5057
+EMB5107 | Manutenção e Confiabilidade    | ha: 36 | pre: EMB5057
+
+[Fase 5]
+EMB5017 | Mecânica dos Fluidos     | ha: 72 | pre: EMB5009, EMB5030
+EMB5049 | Física Experimental      | ha: 36 | pre: EMB5039
+EMB5101 | Mecanismos               | ha: 36 | pre: EMB5041
+EMB5104 | Mecânica dos Sólidos II  | ha: 72 | pre: EMB5021
+EMB5108 | Circuitos Elétricos      | ha: 72 | pre: EMB5043
+EMB5115 | Vibrações                | ha: 72 | pre: EMB5014, EMB5041
+EMB5410 | Mecânica do Vôo Espacial | ha: 72 | pre: EMB5041
+
+[Fase 6]
+EMB5065 | Sistemas Hidráulicos e Pneumáticos | ha: 72 | pre: EMB5017
+EMB5116 | Eletrônica Analógica               | ha: 72 | pre: EMB5108
+EMB5119 | Elementos de Máquinas              | ha: 72 | pre: EMB5101, EMB5104
+EMB5123 | Transferência de Calor             | ha: 72 | pre: EMB5014, EMB5017
+EMB5423 | Aerodinâmica                       | ha: 72 | pre: EMB5014, EMB5017
+EMB5436 | Escoamento Compressíveis           | ha: 72 | pre: EMB5017
+
+[Fase 7]
+EMB5059 | Metodologia de Projeto (EXT 18h-a) (*) Pré-requisito 800h-a | ha: 72 | preCH: 800
+EMB5401 | Estruturas Aeroespaciais                                    | ha: 72 | pre: EMB5104
+EMB5405 | Mecânica do Vôo                                             | ha: 72 | pre: EMB5041, EMB5423
+EMB5407 | Ambiente Espacial                                           | ha: 36 | pre: EMB5043
+EMB5412 | Propulsão Aeroespacial I                                    | ha: 72 | pre: EMB5017, EMB5436
+EMB5431 | Fundamentos de Combustão                                    | ha: 54 | pre: EMB5014, EMB5017
+EMB5433 | Transferência de Calor II                                   | ha: 54 | pre: EMB5123
+
+[Fase 8]
+EMB5411 | Mecânica dos Sólidos Computacional    | ha: 72 | pre: EMB5016, EMB5104
+EMB5413 | Mecânica dos Fluidos Computacional    | ha: 72 | pre: EMB5016, EMB5017
+EMB5414 | Propulsão Aeroespacial II             | ha: 72 | pre: EMB5431, EMB5436
+EMB5415 | Propulsão Aeroespacial III            | ha: 72 | pre: EMB5017, EMB5043
+EMB5418 | Aerotermodinâmica e Hipersônica       | ha: 72 | pre: EMB5436
+EMB5424 | Acústica para Engenharia Aeroespacial | ha: 72 | pre: EMB5017, EMB5115
+
+[Fase 9]
+EMB5044 | Planejamento do Trabalho de Conclusão de Curso (*) Pré-requisito 2592h-a | ha: 36 | preCH: 2592
+EMB5064 | Avaliação de Impactos Ambientais (*) 2592h-a                             | ha: 36 | preCH: 2592
+EMB5120 | Gestão e Organização (*) Pré-requisito 1728h-a                           | ha: 72 | preCH: 1728
+EMB5416 | Engenharia de Veículos Aeroespaciais                                     | ha: 72 | pre: EMB5401, EMB5405, EMB5412
+EMB5425 | Engenharia de Plataformas Orbitais                                       | ha: 72 | pre: EMB5108, EMB5123, EMB5407
+EMB5961 | Engenharia Econômica                                                     | ha: 54 | pre: EMB5057
+
+[Fase 10]
+EMB5045 | Trabalho de Conclusão de Curso | ha: 72 | pre: EMB5044
+
+[Fase 11]
+EMB5441 | Atividades Complementares | ha: 108
+OPT        | Optativas | ha: 180 | optativa
+
+[Optativas Profissionalizantes]
+EMB5046 | Estágio Curricular Obrigatório (*) Pré-requisito 3000h-a                    | ha: 396
+EMB5443 | Estágio Curricular Obrigatório I                                            | ha: 198
+EMB5444 | Estágio Curricular Obrigatório II                                           | ha: 198
+EMB5056 | Ergonomia e Segurança                                                       | ha: 36
+EMB5058 | Estatística II                                                              | ha: 54
+EMB5062 | Comunicação e Expressão                                                     | ha: 36
+EMB5068 | Física IV                                                                   | ha: 72
+EMB5069 | Mecânica Analítica                                                          | ha: 72
+EMB5071 | Estrutura da Matéria                                                        | ha: 72
+EMB5072 | Eletromagnetismo Aplicado                                                   | ha: 72
+EMB5106 | Máquinas de Fluxo e Propulsão                                               | ha: 72
+EMB5304 | Motores de Combustão Interna I                                              | ha: 72
+EMB5317 | Aerodinâmica Veicular                                                       | ha: 72
+EMB5320 | Empreendedorismo e Inovação                                                 | ha: 36
+EMB5335 | Motores de Combustão Interna II                                             | ha: 54
+EMB5342 | Processos de Soldagem para Engenharia Automotiva                            | ha: 72
+EMB5352 | Mecânica da Fratura                                                         | ha: 36
+EMB5353 | Manufatura Auxiliada por Computador                                         | ha: 36
+EMB5386 | Refrigeração e Condicionamento de Ar                                        | ha: 54
+EMB5408 | Teoria Cinética dos Gases                                                   | ha: 72
+EMB5426 | Materiais Eletrônicos                                                       | ha: 72
+EMB5427 | Materiais Aeroespaciais                                                     | ha: 72
+EMB5429 | Aeroacústica                                                                | ha: 72
+EMB5451 | Tópicos Especiais em Pós-Graduação I                                        | ha: 54
+EMB5452 | Tópicos Especiais em Pós-Graduação II                                       | ha: 54
+EMB5453 | Tópicos Especiais em Pós-Graduação III                                      | ha: 54
+EMB5468 | Fundamentos da Turbulência Tópicos Especiais em Pós-Graduação IV            | ha: 72
+EMB5469 | Tópicos Especiais em Pós-Graduação IV                                       | ha: 54
+EMB5470 | Simulação e Controle Moderno para Sistemas Aeroespaciais                    | ha: 72
+EMB5471 | Materiais e Processos de Construção Aeronáuticos                            | ha: 54
+EMB5472 | Métodos Computacionais para Escoamento Potencial                            | ha: 72
+EMB5473 | Biocombustíveis líquidos: fundamentos e aplicações Projetos de Aeroportos I | ha: 54
+EMB5474 | Projetos de Aeroportos I                                                    | ha: 36
+EMB5475 | Engenharia de Sistemas baseadas em Modelos                                  | ha: 54
+EMB5476 | Modelagem e Simulação da Turbulência                                        | ha: 72
+EMB5477 | Atomização e spray                                                          | ha: 18
+EMB5478 | Motor e Diagnósticos                                                        | ha: 36
+EMB5479 | Propulsão Elétrica                                                          | ha: 18
+EMB5480 | Seminários                                                                  | ha: 54
+EMB5481 | Modelagem da Turbulência Avançada                                           | ha: 18
+EMB5624 | Sistemas de Comunicação                                                     | ha: 72
+EMB5631 | Programação III                                                             | ha: 54
+EMB5634 | Redes de Comunicação de Dados                                               | ha: 72
+EMB5640 | Sinais e Sistemas                                                           | ha: 72
+EMB5642 | Microcontroladores                                                          | ha: 54
+EMB5645 | Processamento Digital de Sinais                                             | ha: 54
+EMB5649 | Programação II                                                              | ha: 54
+EMB5652 | Instrumentação                                                              | ha: 54
+EMB5653 | Conversão Eletromecânica de Energia                                         | ha: 72
+EMB5657 | Sistemas de Controle                                                        | ha: 72
+EMB5658 | Controle Digital                                                            | ha: 54
+EMB5968 | Projeto e Operação de Terminais                                             | ha: 72
+LSB7244 | Língua Brasileira de Sinais - Libras I (PCC 18h-a)                          | ha: 72
+EMB5100 | Projeto Empreender e Inovar (EXT 72h-a)                                     | ha: 72
+EMB5445 | Projeto Integrador de Extensão I (EXT 72h- a) (*) Pré-requisito 1692h-a     | ha: 72
+EMB5446 | Projeto Integrador de Extensão II (EXT 72h- a)                              | ha: 72
+EMB5447 | Projeto Integrador de Extensão III (EXT 72h-a)                              | ha: 72
+EMB9000 | Atividades de Extensão (ações em projetos, cursos e eventos) (EXT180h-a)    | ha: 180
+
+[Equivalências]
+EMB5002 = EMB5048
+EMB5003 = EMB5055
+EMB5006 = EMB5036
+EMB5010 = EMB5057
+EMB5013 = EMB5648
+EMB5026 = EMB5056
+EMB5027 = EMB5059
+EMB5032 = EMB5064
+EMB5033 = EMB5061
+EMB5034 = EMB5048
+EMB5035 = EMB5055
+EMB5038 = EMB5063
+EMB5042 = EMB5059
+EMB5047 = EMB5065
+EMB5103 = EMB5123
+EMB5105 = EMB5101
+EMB5110 = EMB5119
+EMB5111 = EMB5657
+EMB5307 = EMB5342
+EMB5325 = EMB5342
+EMB5406 = EMB5438
+EMB5600 = EMB5648
+EMB5602 = EMB5658
+EMB5604 = EMB5652
+EMB5609 = EMB5624
+EMB5627 = EMB5653
+EMB5630 = EMB5649
+EMB5641 = EMB5657
+EMB5646 = EMB5658
+EMB5923 = EMB5968

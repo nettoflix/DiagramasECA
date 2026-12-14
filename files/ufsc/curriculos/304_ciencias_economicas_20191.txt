@@ -1,0 +1,206 @@
+# Ciências Econômicas (curso 304), currículo 20191
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=304
+#   (texto em files/ufsc/fontes/304_20191.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 304
+# curriculo: 20191
+# habilitacao: Bacharelado em Ciências Econômicas
+# situacao: automatico
+# ch_obrigatoria_pdf: 3600
+# ch_obrigatoria_grade: 2448
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+
+[Fase 1]
+CNM6000 | Introdução à Macroeconomia                | ha: 72
+CNM6001 | Informática para Economistas              | ha: 36
+CNM6002 | Introdução ao Pensamento Econômico        | ha: 72
+DIR6011 | Instituições de Direito Público e Privado | ha: 36
+INE5113 | Introdução à Estatística                  | ha: 72
+MTM3561 | Matemática Financeira                     | ha: 72
+
+[Fase 2]
+CNM6003 | Introdução à Microeconomia | ha: 72
+CNM6004 | Contabilidade Social       | ha: 72 | pre: CNM6000
+MTM3101 | Cálculo 1                  | ha: 72
+MTM3111 | Geometria Analítica        | ha: 72
+SPO7890 | Sociologia                 | ha: 72
+
+[Fase 3]
+CNM6005 | Economia Política I                                                                                                                                                                                                                                                                     | ha: 72
+CNM6007 | Economia Matemática                                                                                                                                                                                                                                                                     | ha: 72 | pre: MTM3101
+CNM6008 | Macroeconomia I                                                                                                                                                                                                                                                                         | ha: 72 | pre: CNM6004
+CNM6011 | Estatística Econômica Emergência da Ciência Política como campo científico. Conceitos fundamentais da Ciência Política: Poder, Dominação, Povo, Cidadania, Liberdade, Igualdade. O Estado Moderno: soberania, governo, sociedade civil. Democracia, Representação e Partidos Políticos. | ha: 72 | pre: INE5113
+SPO7895 | Ciência Política                                                                                                                                                                                                                                                                        | ha: 72
+
+[Fase 4]
+CNM6006 | Economia Política II     | ha: 72 | pre: CNM6005
+CNM6009 | Macroeconomia II         | ha: 72 | pre: CNM6008
+CNM6012 | Microeconomia I          | ha: 72 | pre: CNM6003, CNM6007
+CNM6015 | Econometria              | ha: 72 | pre: CNM6011
+HST5147 | Historia Econômica Geral | ha: 72
+
+[Fase 5]
+CCN6118 | Contabilidade e Análise Financeira | ha: 72
+CNM6010 | Macroeconomia III                  | ha: 72 | pre: CNM6009
+CNM6013 | Microeconomia II                   | ha: 72 | pre: CNM6012
+CNM6016 | Formação Econômica do Brasil       | ha: 72
+CNM6017 | Desenvolvimento Socioeconômico     | ha: 72 | pre: CNM6009
+
+[Fase 6]
+CNM6014 | Microeconomia III                   | ha: 72 | pre: CNM6013
+CNM6019 | Economia Brasileira Contemporânea I | ha: 72 | pre: CNM6016
+
+[Fase 7]
+CNM6020 | Economia Brasileira Contemporânea II | ha: 72 | pre: CNM6019
+
+[Fase 8]
+CNM6021 | Técnicas de Pesquisa em Economia | ha: 72
+CNM6022 | Monografia I                     | ha: 72
+
+[Fase 9]
+CNM6023 | Monografia II | ha: 288 | pre: CNM6021, CNM6022
+OPT        | Optativas | ha: 300 | optativa
+
+[Optativas Profissionalizantes]
+CNM7611 | Atividades Complementares: Estágio Supervisionado I   | ha: 72
+CNM7612 | Atividades Complementares: Estágio Supervisionado II  | ha: 72
+CNM7619 | Atividades Complementares: Atividades Extraclasse I   | ha: 72
+CNM7620 | Atividades Complementares: Atividades Extraclasse II  | ha: 72
+CNM7621 | Atividades Complementares: Atividades Extraclasse III | ha: 72
+CNM7622 | Atividades Complementares: Atividades Extraclasse IV  | ha: 72
+CNM8007 | Atividades Complementares                             | ha: 576
+
+[Optativas Livres]
+CNM5360 | Economia Política Internacional                                       | ha: 60
+CNM6024 | Economia Monetária                                                    | ha: 72
+CNM6025 | Análise de Séies Temporais                                            | ha: 72
+CNM6026 | Métodos de Previsão de Séries Temporais                               | ha: 72
+CNM6027 | Teoria dos Jogos                                                      | ha: 72
+CNM6028 | Resolução de Problemas em Economia                                    | ha: 72
+CNM6029 | Economia Agroindustrial                                               | ha: 72
+CNM6030 | Economia do Agronegócio                                               | ha: 72
+CNM6031 | Tópicos Especiais em Macroeconomia                                    | ha: 72
+CNM6032 | Tópicos Especiais em Microeconomia                                    | ha: 72
+CNM6033 | Tópicos Especiais em Econometria                                      | ha: 72
+CNM6034 | Tópicos Especiais em Desenvolvimento Econômico                        | ha: 72
+CNM6035 | Tópicos Especiais em Economia Matemática -Optativa PPGECO I           | ha: 72
+CNM6036 | Optativa PPGECO I -Optativa PPGECO II                                 | ha: 72
+CNM6037 | Optativa PPGECO II -Optativa PPGECO III                               | ha: 72
+CNM6038 | Optativa PPGECO III -Optativa PPGECO IV                               | ha: 72
+CNM6039 | Optativa PPGECO IV -Optativa PPGECO V                                 | ha: 72
+CNM6040 | Optativa PPGECO V                                                     | ha: 72
+CNM7104 | Metodologia Econômica                                                 | ha: 72
+CNM7106 | Evolução do Pensamento Econômico                                      | ha: 72
+CNM7136 | Economia Internacional II                                             | ha: 72
+CNM7137 | Economia Matemática II                                                | ha: 72
+CNM7138 | Transformações Recentes do Capitalismo Contemporâneo                  | ha: 72
+CNM7163 | Custos Industriais                                                    | ha: 72
+CNM7164 | Teoria do Crescimento Econômico                                       | ha: 72
+CNM7206 | Economia Regional e Urbana                                            | ha: 72
+CNM7208 | Economia do Setor Público                                             | ha: 72
+CNM7212 | Geoagrafia Econômica Internacional                                    | ha: 72
+CNM7220 | Comércio Exterior                                                     | ha: 60
+CNM7222 | Economia de Empresas                                                  | ha: 72
+CNM7223 | Economia Internacional I                                              | ha: 72
+CNM7237 | Economia Popular e Solidária                                          | ha: 72
+CNM7238 | Economia Ecológica                                                    | ha: 72
+CNM7273 | Caio Prado e o Desenvolvimento Brasileiro                             | ha: 72
+CNM7307 | Mercado de Capitais I                                                 | ha: 72
+CNM7312 | Análise de Investimentos                                              | ha: 72
+CNM7313 | Custos e Preços nos Negócios                                          | ha: 72
+CNM7320 | Economia do Trabalho                                                  | ha: 72
+CNM7321 | Mercado de Capitais II                                                | ha: 72
+CNM7322 | Finanças Empresariais                                                 | ha: 72
+CNM7324 | Economia da Inovação e Tecnologia                                     | ha: 72
+CNM7332 | Gestão Financeira Empresarial                                         | ha: 72
+CNM7334 | Economia Comportamental                                               | ha: 72
+CNM7335 | Cooperativismo                                                        | ha: 72
+CNM7339 | Economia da Energia                                                   | ha: 72
+CNM7354 | Economia da América Latina                                            | ha: 72
+CNM7358 | Economia Catarinense                                                  | ha: 72
+CNM7360 | Gestão de Qualidade                                                   | ha: 72
+CNM7361 | Análise de Conjuntura Internacional                                   | ha: 72
+CNM7413 | Elaboração e Análise de Projetos                                      | ha: 72
+CNM7414 | Avaliação Econômica de Políticas Públicas                             | ha: 72
+CNM7418 | Economia Política III                                                 | ha: 72
+CNM7425 | Econofísica                                                           | ha: 72
+CNM7702 | Programa de Intercâmbio em Ciências Econômicas II                     | ha: 72
+CNM7801 | Tópicos Especiais - Área de Desenvolvimento                           | ha: 72
+CNM7802 | Tópicos Especiais - Área de Empresas e Finanças                       | ha: 72
+CNM7803 | Tópicos Especiais - Integração e Desenvolvimento                      | ha: 72
+CNM7804 | Tópicos Especiais - Área de Relações Internacionais                   | ha: 36
+CNM7805 | Teoria Econômica - Pós-Keynesiana                                     | ha: 72
+CNM7806 | Tópicos Especiais em Meio Ambiente                                    | ha: 72
+CNM7810 | Análise de Insumo Produto e de Equilíbrio                             | ha: 72
+CNM7812 | Dinheiro e Magia                                                      | ha: 72
+CNM7815 | Ética e Economia                                                      | ha: 72
+CNM7818 | Liberalismo Econômico                                                 | ha: 72
+CNM8003 | Economia Feminista                                                    | ha: 72
+CNM8004 | Desenvolvimento, Desigualdade e Pobreza                               | ha: 72
+CNM8005 | Pensamento Social Brasileiro                                          | ha: 72
+CNM8006 | Tópicos Especiais em Economia Monetária                               | ha: 72
+CNM8010 | Economia e Filosofia                                                  | ha: 72
+CNM8011 | História do Pensamento Econômico e Mulheres                           | ha: 72
+CNM8012 | Ciência de Dados para Economista                                      | ha: 72
+CNM8013 | Economia Informal e Subdesenvolvimento                                | ha: 72
+CNM8014 | Problemas Contemporâneos da Economia Brasileira                       | ha: 72
+CNM8015 | Análise de Conjuntura Econômica                                       | ha: 72
+CNM8016 | Economia da Educação                                                  | ha: 72
+CNM8017 | Inovação, Economia e Sociedade                                        | ha: 72
+CNM8018 | Gênero e Políticas Públicas                                           | ha: 72
+CNM8019 | Análise de Eficiência                                                 | ha: 72
+CNM8020 | Estatística Multivariada para Economia                                | ha: 72
+CNM8021 | Políticas Industriais, de Inovação e de Comércio Exterior             | ha: 72
+CNM8022 | Diagnóstico Socioeconômico Municipal e Desenvolvimento Regional       | ha: 72
+CAD7131 | Administração Financeira I                                            | ha: 72
+DIR5933 | Direitos Humanos                                                      | ha: 36
+DIR5950 | Análise Econômica do Direito                                          | ha: 36
+DIR7105 | Direito Econômico NADE -Práticas Educativas e Relações Étnico-Raciais | ha: 36
+EED7173 | NADE -Práticas Educativas e Relações Étnico-Raciais                   | ha: 54
+EGC5013 | Gestão do Conhecimento nas Organizações                               | ha: 72
+EGC5017 | Comércio Eletrônico                                                   | ha: 72
+EGC5018 | Introdução a Gestão da Inovação                                       | ha: 72
+EGC5019 | Ambientes Virtuais de Aprendizagem                                    | ha: 72
+EGC5020 | Redes Sociais e Virtuais                                              | ha: 72
+EGC5028 | Habitats de Inovação                                                  | ha: 72
+EGC5263 | Finanças Pessoais                                                     | ha: 72
+HST7202 | História da África ( PCC 12h-a)                                       | ha: 72
+HST7304 | História Indígena (PCC 12h-a)                                         | ha: 72
+LSB7904 | Língua Brasileira de Sinais I (PCC 18horas- aula)                     | ha: 72
+LSB7910 | Língua Brasileira de Sinais II (PCC 18 horas-aula)                    | ha: 72
+MTM5150 | Matemática Financeira                                                 | ha: 72
+PSI7610 | Psicologia e Relações Étnico-Raciais                                  | ha: 72
+
+[Equivalências]
+CCN5190 = CCN6118
+CNM7103 = CNM6002
+CNM7107 = CNM6023
+CNM7115 = CNM6005
+CNM7119 = CNM6016
+CNM7120 = CNM6019
+CNM7126 = CNM6005
+CNM7135 = CNM6007
+CNM7148 = CNM6004
+CNM7149 = CNM6008
+CNM7150 = CNM6009
+CNM7154 = CNM6010
+CNM7160 = CNM6012
+CNM7161 = CNM6013
+CNM7162 = CNM6014
+CNM7211 = CNM6002
+CNM7240 = CNM6016
+CNM7241 = CNM6015
+CNM7251 = CNM6019
+CNM7263 = CNM6020
+CNM7331 = CNM6011
+CNM7338 = CNM6017
+CNM7353 = CNM6020
+CNM7417 = CNM6006
+DIR7103 = DIR6011
+INE5111 = INE5113
+MTM5512 = MTM3111
+SPO5111 = SPO7890
+SPO5234 = SPO7895

@@ -1,0 +1,219 @@
+# Psicologia (curso 319), currículo 20101 — Licenciatura em Psicologia
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=319
+#   (texto em files/ufsc/fontes/319_20101.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 319
+# curriculo: 20101
+# habilitacao: Licenciatura em Psicologia
+# situacao: automatico
+# ch_obrigatoria_pdf: 4896
+# ch_obrigatoria_grade: 4104
+# blocos do PDF usados: Licenciatura em Psicologia; Psicólogo e Licenciatura em Psicologia
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - 2 obrigatória(s) fora das fases (títulos: Deverão ser cursadas no mínimo 450 horas-aula somente para Formação Psicólogo.); ficaram na fase 11
+
+[Fase 1]
+ANT7101 | Introdução à Antropologia (PCC 36 horas- aula)                  | ha: 108
+FIL5791 | Epistemologia Das Ciências Humanas (PCC 18 horas-aula)          | ha: 72
+MOR7104 | Processos Biopsicológicos I: Neuroanatomia e Sistemas Orgânicos | ha: 72
+PSI7101 | Psicologia: Ciência e Profissão (PCC 18horas-aula)              | ha: 54
+PSI7102 | História da Psicologia (PCC 18 horas-aula)                      | ha: 72
+PSI7103 | Prática e Pesquisa Orientada I (PCC 10 horas-aula)              | ha: 72
+PSI7202 | Processos Psicológicos Básicos                                  | ha: 54
+
+[Fase 2]
+CFS7106 | Processos Biopsicológicos II: Fisiologia Humana           | ha: 72
+PSI7201 | Desenvolvimento Humano e Aprendizagem (PCC 18 horas-aula) | ha: 72 | pre: PSI7101, PSI7102
+PSI7203 | Prática e pesquisa Orientada II (PCC 10 horas-aula)       | ha: 72
+PSI7204 | Psicologia e Atenção à Saúde I                            | ha: 36
+PSI7205 | NeuroPsicologia                                           | ha: 54
+PSI7305 | Psicologia Comportamental                                 | ha: 72 | pre: PSI7102
+SPO5129 | Sociologia Geral B                                        | ha: 72
+
+[Fase 3]
+BEG7105 | Processos Biopsicológicos III : Genética Humana                              | ha: 36
+PSI7301 | Processos Psicológicos na Infância (PCC 18 horas-aula)                       | ha: 54 | pre: PSI7201
+PSI7302 | Psicanálise                                                                  | ha: 72 | pre: PSI7102
+PSI7303 | Prática e Pesquisa Orientada III: Pesquisa em Psicologia (PCC 10 horas-aula) | ha: 72 | pre: PSI7203
+PSI7304 | Psicologia e Atenção à Saúde II                                              | ha: 36 | pre: PSI7204
+PSI7306 | Políticas Públicas, Direitos Humanos e Práticas Psicossociais                | ha: 72
+PSI7606 | Psicologia e Pessoas com Deficiência (PCC 18 horas-aula)                     | ha: 72
+PSI7706 | Ética e Legislação Profissional em Psicologia                                | ha: 54 | pre: PSI7102
+
+[Fase 4]
+PSI7401 | Processos Psicológicos na Adolescência e Juventude (PCC 18 horas-aula)      | ha: 54 | pre: PSI7301
+PSI7402 | Psicometria                                                                 | ha: 72 | pre: PSI7103, PSI7203
+PSI7403 | Prática e Pesquisa Orientada IV: Pesquisa em Psicologia (PCC 10 horas-aula) | ha: 72 | pre: PSI7303
+PSI7404 | Psicologia de Base Fenomenológica                                           | ha: 72 | pre: PSI7102
+PSI7405 | Psicologia Social I                                                         | ha: 72
+PSI7406 | Psicologia Histórico-Cultural (PCC 18 horas-aula)                           | ha: 72 | pre: PSI7102
+PSI7407 | Estatística Aplicada à Psicologia                                           | ha: 36
+
+[Fase 5]
+PSI7502 | Avaliação Psicológica                                                       | ha: 72 | pre: PSI7402
+PSI7503 | Prática e Pesquisa orientada V : Pesquisa me Psicologia (PCC 10 horas-aula) | ha: 72 | pre: PSI7403
+PSI7504 | Psicologia do trabalho (PCC 18 horas-aula)                                  | ha: 72
+PSI7505 | Psicologia Social II                                                        | ha: 72 | pre: PSI7405
+PSI7506 | Psicologia e Pensamento Sistêmico                                           | ha: 72 | pre: PSI7102
+PSI7507 | Psicopatologia I                                                            | ha: 72 | pre: PSI7304
+
+[Fase 6]
+PSI7601 | Psicologia e Processos Educacionais (PCC 36 horas-aula)      | ha: 72 | pre: PSI7401
+PSI7602 | Método Clínico                                               | ha: 54 | pre: PSI7304
+PSI7603 | Prática e Pesquisa Orientada VI : Prática Clínica e de Saúde | ha: 72 | pre: PSI7503
+PSI7604 | Psicologia das Organizações                                  | ha: 72 | pre: PSI7504
+PSI7605 | Teoria e Técnica dos Processos Grupais (PCC 18 horas-aula)   | ha: 54
+PSI7607 | Psicopatologia II                                            | ha: 54 | pre: PSI7507
+PSI7610 | Psicologia e Relações Étnico-Raciais                         | ha: 72
+
+[Fase 7]
+PSI7508 | Processos de Ensinar e Aprender                                    | ha: 72
+PSI7709 | Intervenções em Urgências Psicológicas                             | ha: 36
+PSI7710 | Psicologia Institucional                                           | ha: 36
+PSI7707 | Seminários Integrados I: Introdução ao Campo (1ª ênfase escolhida) | ha: 72 | pre: PSI7601, PSI7602, PSI7603, PSI7604, PSI7605, PSI7606, PSI7607
+
+[Fase 8]
+PSI7609 | Educação, Sociedade e Processos de Escolarização | ha: 72
+PSI7807 | Siminários Integrados II: Sistematização do      | ha: 72 | pre: PSI7707
+EED5331 | Teorias da Educação                              | ha: 72
+MEN5602 | Didática B (PCC 12h-a)                           | ha: 72
+
+[Fase 9]
+PSI7910 | Gênero, Corpos e Sexualidades                                      | ha: 54
+PSI7917 | Seminários Integrados I: Introdução ao campo (2ª ênfase escolhido) | ha: 72 | pre: PSI7601, PSI7602, PSI7603, PSI7604, PSI7605, PSI7606, PSI7607
+LSB7904 | Língua Brasileira de Sinais I (PCC 18horas- aula)                  | ha: 72
+MEN5421 | Estágio de Docência em Psicologia I                                | ha: 216 | pre: MEN5602
+
+[Fase 10]
+PSI7017 | Seminários Integrados II: Sistematização do Campo (2ª ênfase escolhido) | ha: 72 | pre: PSI7917
+MEN5422 | Estágio de Docência em Psicologia II                                    | ha: 216 | pre: MEN5421
+
+[Fase 11]
+PSI7146 | Estudos sobre Deficiência | ha: 72
+ANT7003 | Relações Inter-étnicas    | ha: 72
+OPT        | Optativas | ha: 792 | optativa
+
+[Optativas Profissionalizantes]
+PSI7163 | Avaliação e Intervenção em Neuropsicologia                                       | ha: 72
+PSI7164 | Psicologia Positiva nas Organizações, no Trabalho e em outras Dimensões de Vida  | ha: 72
+PSI7165 | Técnicas de Autorregulação: respiração, meditação, mindfulness                   | ha: 72
+PSI7259 | Psicologia do Luto                                                               | ha: 54
+PSI5630 | Psicologia Jurídica                                                              | ha: 72
+LSB7244 | Língua Brasileira de Sinais - Libras I (PCC 18h-a)                               | ha: 72
+PSI7157 | Equipes de Trabalho                                                              | ha: 72
+PSI5915 | Psicologia Cognitiva-Comportamental                                              | ha: 72
+PSI7160 | Avaliação de Intervenções em Psicologia:                                         | ha: 72
+PSI7161 | Clínicas do Trabalho                                                             | ha: 36
+ANT7001 | Cultura Brasileira                                                               | ha: 72
+ANT7002 | Relações de Gênero                                                               | ha: 72
+ANT7006 | Antropologia Urbana                                                              | ha: 72
+ANT7010 | Antropologia da Mídia                                                            | ha: 72
+ANT7012 | Globalização Cultural                                                            | ha: 72
+ANT7015 | Antropologia das Minorias                                                        | ha: 72
+ANT7016 | Individuo e Sociedade                                                            | ha: 72
+ANT7020 | Família e Parentesco em Sociedades Complexas                                     | ha: 72
+ANT7022 | Antropologia da Educação                                                         | ha: 72
+ANT7023 | Pessoa e Corporalidade                                                           | ha: 72
+ANT7038 | Antropologia da Saúde                                                            | ha: 72
+ANT7039 | Antropologia da Pessoa e teorias do Sujeito                                      | ha: 72
+ARQ5212 | Arquitetura e Sociedade                                                          | ha: 54
+ARQ5685 | Planejamento Ambiental e Urbano                                                  | ha: 54
+BEG7102 | Processos Biopsicológicos I: Desenvolvimento Humano Pré-Natal                    | ha: 36
+BQA7015 | Introdução à Neurociência                                                        | ha: 54
+CAD9121 | Administração de Recursos Humanos I                                              | ha: 60
+DIR5303 | Direito Individual do Trabalho                                                   | ha: 72
+DIR5304 | Direito Coletivo do Trabalho                                                     | ha: 72
+DIR5956 | Trabalho, Fraternidade e Legislação Social                                       | ha: 36
+EED8007 | Organização Escolar (PCC 18h-a) Tópicos Especiais de Antropologia Filosófica     | ha: 90
+FIL5142 | Antropologia Filosófica I                                                        | ha: 72
+FIL5162 | Fenomenologia e Existencialismo                                                  | ha: 72
+FIL5715 | Ética e Ciência                                                                  | ha: 72
+FIL5779 | Filosofia da Psicanálise                                                         | ha: 72
+FIL5785 | Filosofia da Psicologia                                                          | ha: 72
+FMC5220 | Psicofarmacologia                                                                | ha: 36
+HST5112 | História Geral da Arte                                                           | ha: 72
+INE5109 | Estatística Aplicada a Ciências Humanas                                          | ha: 72
+LLE5105 | Inglês Instrumental I-B                                                          | ha: 72
+LLE5205 | Francês Instrumental I-B                                                         | ha: 72
+LLE5305 | Espanhol Instrumental I-B                                                        | ha: 72
+LLV7003 | Produção Textual Acadêmica I (PCC 8 h/a)                                         | ha: 60
+MEN5109 | Educação e Mídias                                                                | ha: 72
+MOR7103 | Processos Biopsicológicos II : Histologia                                        | ha: 54
+PSI5153 | Introdução ao Estudo do Empreendedorismo                                         | ha: 54
+PSI5159 | Psicologia Clínica Critica - A Esquizoanálise de Gilles Deleuze e Felix Guattari | ha: 72
+PSI5232 | Etologia                                                                         | ha: 54
+PSI5413 | Programa do Ensino e Aprendizagem de Comportamentos Complexos                    | ha: 72
+PSI5414 | Psicologia-Esporte-Exercício Físico                                              | ha: 72
+PSI5607 | Habilidades Interpessoais                                                        | ha: 72
+PSI5611 | Psicologia Ergonômica                                                            | ha: 54
+PSI5625 | Jacques Lacan                                                                    | ha: 54
+PSI5627 | Psicologia Ambiental                                                             | ha: 72
+PSI5628 | Psicologia Jurídica                                                              | ha: 54
+PSI5632 | Técnicas Projetivas I                                                            | ha: 72
+PSI5640 | Testes Psicológicos I Gestalt terapia aplicada à área da saúde.                  | ha: 72
+PSI5651 | Gestalt-terapia e Saúde                                                          | ha: 72
+PSI5901 | Temas em Psicologia I                                                            | ha: 36
+PSI5902 | Temas em Psicologia II                                                           | ha: 54
+PSI5903 | Temas em Psicologia III                                                          | ha: 72
+PSI5910 | Temas em psicologia: Orientação e Planejamento de Carreira                       | ha: 36
+PSI5914 | Psicologia da Família                                                            | ha: 72
+PSI7111 | Teoria e Técnica Psicodramática                                                  | ha: 72
+PSI7112 | Psicologia Existencialista                                                       | ha: 72
+PSI7113 | Psicologia e uso de Drogas                                                       | ha: 72
+PSI7114 | Psicologia e Relações de Gênero                                                  | ha: 54
+PSI7115 | Relações Estéticas e Processos de Criação                                        | ha: 54
+PSI7116 | Subjetividade, Poder e Ética                                                     | ha: 54
+PSI7117 | Sociedade e Loucura                                                              | ha: 54
+PSI7120 | Avaliação Psicológica II                                                         | ha: 72
+PSI7123 | Técnicas de Dinâmica de Grupo                                                    | ha: 54
+PSI7132 | Contemporaneidade, Trabalho e Identidade                                         | ha: 54
+PSI7162 | Ensino Remoto Emergencial                                                        | ha: 72
+PSI7501 | Processos Psicológicos na Idade Adulta e Velhice                                 | ha: 54
+PSI7608 | Orientação Profissional e de Carreira (PCC 10 horas-aula)                        | ha: 36
+SPB5135 | Saúde Mental e Atenção Psicossocial                                              | ha: 36
+SPO7041 | Sociologia das Organizações                                                      | ha: 72
+SPO7042 | Sociologia do Desenvolvimento                                                    | ha: 72
+ANT7052 | Antropologia da Pessoa e Teorias do Sujeito                                      | ha: 72
+DIR5556 | Direito da Criança e do Adolescente                                              | ha: 36
+EED5116 | Economia da Educação                                                             | ha: 54
+EED5220 | Educação Popular                                                                 | ha: 72
+EED5221 | Estudos da Juventude Contemporânea                                               | ha: 54
+EED5303 | Educação e Sociedade                                                             | ha: 72
+EED7149 | Educação Especial na Educação Básica                                             | ha: 72
+FIL5680 | Filosofia da Educação (PCC - 54 horas/aula)                                      | ha: 108
+MEN5141 | Tecnologia Educacional                                                           | ha: 72
+
+[Equivalências]
+ANT5309 = ANT7101
+BEG5702 = BEG7102
+BEG5703 = BEG7105
+FIL5140 = FIL5142
+LLE7881 = LSB7244
+LSB8201 = LSB7244
+LSB9904 = LSB7244
+MOR5117 = MOR7103
+MOR5207 = MOR7104
+PSI5126 = PSI7102
+PSI5127 = PSI7101
+PSI5130 = PSI7405
+PSI5131 = PSI7505
+PSI5146 = PSI7301
+PSI5149 = PSI7305
+PSI5151 = PSI7404
+PSI5152 = PSI7302
+PSI5155 = PSI7202
+PSI5321 = PSI7601
+PSI5330 = PSI7504
+PSI5331 = PSI7604
+PSI5411 = PSI7608
+PSI5503 = PSI7507
+PSI5504 = PSI7607
+PSI5510 = PSI7606
+PSI5610 = PSI7402
+PSI5911 = PSI7602
+PSI7136 = PSI7710

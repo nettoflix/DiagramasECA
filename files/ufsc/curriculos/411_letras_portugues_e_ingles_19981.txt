@@ -1,0 +1,67 @@
+# Letras - Português e Inglês (curso 411), currículo 19981
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=411
+#   (texto em files/ufsc/fontes/411_19981.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 411
+# curriculo: 19981
+# habilitacao: Licenciatura em Letras, habilitação em Língua Portuguesa e Literaturas de Língua Portuguesa e em Língua
+# situacao: automatico
+# ch_obrigatoria_pdf: 3276
+# ch_obrigatoria_grade: 1230
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+
+[Fase 1]
+LLE5011 | Compreensão e Produção Escrita em Língua Inglesa I                                  | ha: 60
+LLE5021 | Expressão Oral e Gramática em Língua Inglesa I                                      | ha: 90
+LLV5101 | Introdução aos Estudos Gramaticais História de Roma. Panorama da literatura latina. | ha: 60
+LLV5801 | Língua e Cultura Latina I                                                           | ha: 30
+LLV5931 | Teoria da Literatura I                                                              | ha: 60
+
+[Fase 2]
+LLE5012 | Compreensão e Produção Escrita em Língua Inglesa II | ha: 60 | pre: LLE5011, LLE5021
+LLE5022 | Expressão Oral e Gramática em Língua Inglesa II     | ha: 90 | pre: LLE5011, LLE5021
+LLV5102 | Semântica                                           | ha: 60 | pre: LLV5101
+LLV5240 | Introdução ao Estudo da Literatura Brasileira       | ha: 60
+LLV5802 | Língua e Cultura Latina II                          | ha: 30 | pre: LLV5801
+
+[Fase 3]
+LLE5013 | Compreensão e Produção Escrita em Língua Inglesa III                | ha: 60 | pre: LLE5012, LLE5022
+LLE5023 | Expressão Oral e Gramática em Língua Inglesa III                    | ha: 90 | pre: LLE5012, LLE5022
+LLE5031 | Tópico Especial de Língua Inglesa: Laboratório de Leitura           | ha: 30 | pre: LLE5012
+LLE5032 | Tópico Especial de Língua Inglesa: Laboratório de Pronúncia         | ha: 30 | pre: LLE5022
+LLE5033 | Tópico Especial de Língua Inglesa: Laboratório de Escrita           | ha: 30 | pre: LLE5022
+LLE5034 | Tópico Especial de Língua Inglesa: Laboratório Estratégia de Estudo | ha: 30 | pre: LLE5012, LLE5022
+LLE5050 | Introdução a Literatura da Língua Inglesa                           | ha: 60 | pre: LLE5012, LLE5022, LLV5931
+LLV5260 | Introdução ao Estudo da Literatura Portuguesa                       | ha: 60
+
+[Fase 4]
+LLE5014 | Compreensão e Produção Escrita em Língua Inglesa IV | ha: 60 | pre: LLE5013, LLE5023
+LLE5024 | Expressão Oral e Gramática em Língua Inglesa IV     | ha: 60 | pre: LLE5013, LLE5023
+LLE5040 | Fonética e Fono da Língua Inglesa                   | ha: 60 | pre: LLE5013, LLE5023
+LLE5055 | Literatura Norte Americana I                        | ha: 60 | pre: LLE5050
+OPT        | Optativas | ha: 306 | optativa
+
+[Optativas Profissionalizantes]
+LLE5065 | Ensino de Leitura Criação e desenvolvimento de narrativas curtas: O Conto. | ha: 60
+LLV5357 | Experiências de Criação Literárias II - O Conto                            | ha: 45
+
+[Equivalências]
+LLE5111 = LLE5011
+LLE5112 = LLE5012
+LLE5113 = LLE5013
+LLE5114 = LLE5014
+LLE5121 = LLE5021
+LLE5122 = LLE5022
+LLE5123 = LLE5023
+LLE5124 = LLE5024
+LLE5150 = LLE5050
+LLE5151 = LLE5055
+LLV5241 = LLV5240
+LLV5256 = LLV5102
+LLV5651 = LLV5101
+LLV5851 = LLV5802
+LLV5852 = LLV5802
+LLV5853 = LLV5802
