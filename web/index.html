@@ -2748,8 +2748,9 @@ function iniciar(DADOS, extra) {
     const elLista = document.getElementById('enf-lista');
     let enfases = null;
     // aba: ênfase expandida na gaveta (-1: nenhuma); aberto: gaveta aberta
-    let vis = { aba: 0, aberto: false };
+    let vis = { aba: -1, aberto: false };
     try { vis = Object.assign(vis, JSON.parse(localStorage.getItem(CHAVE_ENF_ABA) || '{}')); } catch (e) {}
+    vis.aba = -1;   // ao carregar a página, todas as ênfases começam fechadas
     const salvarVis = () => { try { localStorage.setItem(CHAVE_ENF_ABA, JSON.stringify(vis)); } catch (e) {} };
 
     // códigos cursados: a lista de optativas e as caixas marcadas do fluxograma
@@ -2975,7 +2976,7 @@ function iniciar(DADOS, extra) {
         li.className = 'curso-item' + (o.grupo ? '' : ' extra');
         li.id = 'curso-op-' + i;
         li.setAttribute('role', 'option');
-        li.setAttribute('aria-selected', String(o.valor === escolha.value));
+        li.setAttribute('aria-selected', String(!naJanela() && o.valor === escolha.value));  // na 1ª visita nada vem marcado
         li.append(Object.assign(document.createElement('span'), { className: 'marca', textContent: '✓' }), o.nome);
         li.addEventListener('click', () => escolher(o));
         li.addEventListener('mousemove', () => marcar(i, false));
@@ -2983,7 +2984,7 @@ function iniciar(DADOS, extra) {
       });
       if (!visiveis.some(o => o.grupo))
         ul.prepend(Object.assign(document.createElement('li'), { className: 'curso-vazio', textContent: 'Nenhum curso encontrado', role: 'presentation' }));
-      marcar(termos.length ? visiveis.findIndex(o => o.grupo) : visiveis.findIndex(o => o.valor === escolha.value), true);
+      marcar(termos.length ? visiveis.findIndex(o => o.grupo) : naJanela() ? -1 : visiveis.findIndex(o => o.valor === escolha.value), true);
     }
     function marcar(i, rolar) {
       ul.querySelectorAll('.curso-item.ativo').forEach(li => li.classList.remove('ativo'));
