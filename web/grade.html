@@ -2080,8 +2080,9 @@ async function imagemDaGrade(c) {
   const corDa = cod => cores[cod] || { f: K.vazio, t: K.texto };
   const ocup = ocupacao(c), risc = new Set(estado.riscados), H = Grade.HORARIOS;
   const dias = DIAS.filter(d => d !== 7 || H.some((_, i) => ocup[Grade.casa(7, i)]));
-  const usadas = H.map((_, i) => i).filter(i => dias.some(d => ocup[Grade.casa(d, i)]));
-  const h0 = usadas.length ? usadas[0] : 0, h1 = usadas.length ? usadas[usadas.length - 1] : -1;
+  // manhã, tarde e noite sempre inteiras, mesmo vazias: a imagem fica igual à grade da tela
+  const temAula = H.some((_, i) => dias.some(d => ocup[Grade.casa(d, i)]));
+  const h0 = 0, h1 = temAula ? H.length - 1 : -1;
   const PAD = 20, TOPO = 30, HORA = 44, COL = 116, LIN = 34, GAP = 2, CAB = 20, QUEBRA = 8;
   const W = Math.max(PAD * 2 + HORA + dias.length * (COL + GAP), 620);
 
