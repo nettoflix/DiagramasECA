@@ -120,7 +120,17 @@ h2 { margin: 0 0 6px; font-size: 12px; font-weight: 600; color: var(--suave); te
 #janela-rest[open] { display: flex; flex-direction: column; }
 #janela-rest .jr-rodape { display: flex; justify-content: flex-end; padding-top: 10px; margin-top: 8px; border-top: 1px solid var(--borda); }
 #janela-rest #restricoes { flex: 1; min-height: 0; overflow-y: auto; }
-#jr-profs:not([hidden]), #profs-corpo { display: flex; flex-direction: column; flex: 1; min-height: 0; }
+#jr-profs:not([hidden]), #profs-corpo, #jr-turmas:not([hidden]), #turmas-corpo { display: flex; flex-direction: column; flex: 1; min-height: 0; }
+#turmas-corpo .tu-li { display: flex; align-items: flex-start; gap: 4px; }
+#turmas-corpo li label { align-items: flex-start; flex: 1; min-width: 0; }
+#turmas-corpo .tu-aviso { flex: none; min-height: 26px; min-width: 26px; padding: 0 6px; margin-top: 2px; border-radius: 5px; font-size: 13px; background: transparent; }
+#turmas-corpo .tu-aviso.choca, #turmas-corpo .tu-aviso.nao { color: var(--erro); }
+#turmas-corpo .tu-aviso[aria-expanded="true"] { background: var(--vazio); }
+#turmas-corpo li input { margin-top: 3px; }
+#turmas-corpo .tu-op { display: flex; flex-direction: column; gap: 1px; min-width: 0; }
+#turmas-corpo .tu-op .op-st { font-size: 12px; font-weight: 600; }
+#turmas-corpo .tu-op .op-turmas { color: var(--suave); font-size: 12px; }
+#turmas-corpo .acoes button[aria-pressed="true"] { border-color: var(--foco); color: var(--foco); font-weight: 600; }
 #janela-rest li label { display: flex; align-items: center; gap: 8px; padding: 4px 4px; border-radius: 5px; font-size: 13.5px; cursor: pointer; }
 #janela-rest li label:hover { background: var(--vazio); }
 #janela-rest li .q { margin-left: auto; color: var(--suave); font-size: 12px; white-space: nowrap; }
@@ -195,6 +205,9 @@ h2 { margin: 0 0 6px; font-size: 12px; font-weight: 600; color: var(--suave); te
 .rest-topo .liga { display: inline-flex; align-items: center; gap: 5px; font-size: 13px; color: var(--suave); cursor: pointer; white-space: nowrap; }
 .rest-topo .liga input { margin: 0; accent-color: var(--foco); }
 .rest-topo.ligadas .liga { color: var(--tinta); }
+/* largura da palavra maior: trocar ligadas/desligadas não mexe no topo */
+#rest-ligar-txt { display: inline-grid; }
+#rest-ligar-txt::after { content: attr(data-maior); visibility: hidden; height: 0; overflow: hidden; }
 .rest { display: flex; flex-direction: column; gap: 10px; font-size: 13.5px; }
 .rest label { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
 .rest .linha { display: flex; align-items: center; gap: 4px; flex-wrap: wrap; }
@@ -484,7 +497,7 @@ details.mais > div { display: flex; flex-direction: column; gap: 7px; }
   </div>
   <div class="rest-topo">
     <button id="rest-abrir" class="bt">Restrições</button>
-    <label class="liga"><input type="checkbox" id="rest-ligar" role="switch" aria-label="Restrições ligadas"> <span id="rest-ligar-txt">ligadas</span></label>
+    <label class="liga"><input type="checkbox" id="rest-ligar" role="switch" aria-label="Restrições ligadas"> <span id="rest-ligar-txt" data-maior="desligadas">ligadas</span></label>
   </div>
   <div class="menu-ancora">
     <button class="bt-icone" type="button" data-menu="menu-tema" aria-expanded="false" aria-haspopup="menu" aria-label="Tema" title="Tema">
@@ -550,6 +563,7 @@ details.mais > div { display: flex; flex-direction: column; gap: 7px; }
   <div class="abas-top" role="tablist" aria-label="Tipo de restrição">
     <button role="tab" id="jr-aba-gerais" aria-controls="restricoes" aria-selected="true">Gerais</button>
     <button role="tab" id="jr-aba-profs" aria-controls="jr-profs" aria-selected="false">Professores</button>
+    <button role="tab" id="jr-aba-turmas" aria-controls="jr-turmas" aria-selected="false">Turmas</button>
   </div>
   <section id="restricoes" role="tabpanel" aria-labelledby="jr-aba-gerais">
     <p class="expl" id="jr-aviso-gerar"></p>
@@ -577,6 +591,10 @@ details.mais > div { display: flex; flex-direction: column; gap: 7px; }
   <section id="jr-profs" role="tabpanel" aria-labelledby="jr-aba-profs" hidden>
     <p class="expl">Marque os professores que você aceita em cada matéria. Só as turmas deles entram nas grades.</p>
     <div id="profs-corpo"></div>
+  </section>
+  <section id="jr-turmas" role="tabpanel" aria-labelledby="jr-aba-turmas" hidden>
+    <p class="expl">Marque os horários que você aceita em cada matéria: um só fixa a turma; dois ou mais deixam a grade escolher entre eles. Vale mesmo com as restrições desligadas.</p>
+    <div id="turmas-corpo"></div>
   </section>
   <div class="jr-rodape">
     <button id="jr-padrao" title="Volta créditos, turnos, dias, aulas por dia, mais opções e professores ao padrão e apaga os horários riscados. As matérias escolhidas ficam. O botão Desfazer volta como estava.">Restaurar padrão</button>
@@ -732,7 +750,7 @@ function restaurarVista() {
   const no = c => typeof c === 'string' && plano().disciplinas.some(p => p.codigo === c);
   abertas = new Set((Array.isArray(v.abertas) ? v.abertas : []).filter(no));
   detalhe = typeof v.detalhe === 'string' && turmas.disciplinas[v.detalhe] ? v.detalhe : null;
-  abaRest = v.abaRest === 'profs' ? 'profs' : 'gerais';
+  abaRest = ['profs', 'turmas'].includes(v.abaRest) ? v.abaRest : 'gerais';
   abaProf = typeof v.abaProf === 'string' ? v.abaProf : null;
   $('busca').value = typeof v.busca === 'string' ? v.busca : '';
 }
@@ -1219,21 +1237,84 @@ function contarRestricoes() {
   const r = estado.restricoes;
   const gerais = [r.cmin || r.cmax, r.turnos.length && r.turnos.length < 3, r.diasLivres.length,
     r.maxDia, r.soComVaga, r.soMeuCurso, r.evitar.trim()].filter(Boolean).length;
-  return gerais + plano().disciplinas.filter(p => p.professores).length;
+  const fixas = plano().disciplinas.filter(p => turmas.disciplinas[p.codigo] && fixada(p, turmas.disciplinas[p.codigo])).length;
+  return gerais + plano().disciplinas.filter(p => p.professores).length + fixas;
 }
 function desenharJanelaRest() {
-  const g = abaRest !== 'profs';
+  const g = abaRest === 'gerais', pr = abaRest === 'profs', tu = abaRest === 'turmas';
   $('jr-aba-gerais').setAttribute('aria-selected', String(g));
-  $('jr-aba-profs').setAttribute('aria-selected', String(!g));
+  $('jr-aba-profs').setAttribute('aria-selected', String(pr));
+  $('jr-aba-turmas').setAttribute('aria-selected', String(tu));
   $('restricoes').hidden = !g;
-  $('jr-profs').hidden = g;
+  $('jr-profs').hidden = !pr;
+  $('jr-turmas').hidden = !tu;
   const aviso = $('jr-aviso-gerar');
   aviso.replaceChildren();
-  if (!ligadas()) aviso.append('As restrições estão desligadas: as grades não seguem nada desta janela.',
+  if (!ligadas() && !tu) aviso.append('As restrições estão desligadas: as grades não seguem nada desta janela.',
     el('button', { onclick: () => ligarRestricoes(true) }, 'Ligar'));
-  $('jr-profs').prepend(aviso);
-  if (g) $('restricoes').prepend(aviso);
-  if (!g) desenharProfessores();
+  $(g ? 'restricoes' : pr ? 'jr-profs' : 'jr-turmas').prepend(aviso);
+  if (pr) desenharProfessores();
+  if (tu) desenharTurmasRest();
+}
+// aba Turmas: os horários (grupos de turmas) de cada matéria; marcar um fixa a turma,
+// marcar mais deixa a grade escolher entre eles; nenhum = qualquer horário
+let abaTurma = null;   // matéria aberta na aba Turmas
+let motivoAberto = null;   // horário da aba Turmas com o motivo do ⚠ aberto
+const fixada = (p, d) => !!p.turmas && p.turmas.length < d.turmas.length;
+function desenharTurmasRest() {
+  const corpo = $('turmas-corpo');
+  corpo.innerHTML = '';
+  const lista = plano().disciplinas.map(p => ({ p, d: turmas.disciplinas[p.codigo] })).filter(x => x.d && !x.d.propria);
+  if (!lista.length) { corpo.append(el('p', { class: 'vazio-prof' }, 'Escolha matérias primeiro: elas aparecem aqui, uma aba por matéria.')); return; }
+  if (!lista.some(x => x.p.codigo === abaTurma)) abaTurma = lista[0].p.codigo;
+  const marcadoEm = (p, g) => !!p.turmas && g.turmas.every(t => p.turmas.includes(t.codigo));
+  const abas = el('div', { class: 'abas', role: 'tablist', 'aria-label': 'Matérias' });
+  lista.forEach(({ p, d }) => {
+    const gs = Grade.grupos(d.turmas), f = fixada(p, d);
+    const n = f ? gs.filter(g => marcadoEm(p, g)).length : gs.length;
+    abas.append(el('button', { class: 'aba' + (f ? ' filtrada' : ''), role: 'tab', 'aria-selected': String(p.codigo === abaTurma),
+      style: `border-top-color:${corDe(p).t}`, title: d.nome,
+      onclick: () => { abaTurma = p.codigo; desenharTurmasRest(); } },
+      el('span', {}, d.codigo), el('span', { class: 'n' }, `${n}/${gs.length}`)));
+  });
+  corpo.append(abas);
+  const { p, d } = lista.find(x => x.p.codigo === abaTurma);
+  const gs = Grade.grupos(d.turmas), c = atual(), op = ativo().op || {};
+  const usado = c && c.escolha.find(e => e.codigo === d.codigo);
+  const qualquer = !fixada(p, d);
+  corpo.append(el('div', { class: 'acoes' },
+    el('b', {}, d.nome),
+    el('button', { 'aria-pressed': String(qualquer), title: 'A grade escolhe a turma que encaixa', onclick: () => usarTurmas(d.codigo, null) },
+      qualquer ? '✓ Qualquer horário' : 'Qualquer horário'),
+    el('span', { class: 'suave' }, `${gs.length} ${gs.length === 1 ? 'opção' : 'opções'} de horário`)));
+  const ul = el('ul', { role: 'tabpanel', 'aria-label': 'Horários de ' + d.codigo });
+  gs.forEach((g, i) => {
+    const on = !qualquer && marcadoEm(p, g);
+    const parcial = !qualquer && !on && g.turmas.some(t => p.turmas.includes(t.codigo));
+    const cb = el('input', { type: 'checkbox', checked: on, 'aria-label': `Aceitar a opção ${i + 1} de ${d.codigo}` });
+    cb.indeterminate = parcial;
+    cb.addEventListener('change', () => {
+      const cods = g.turmas.map(t => t.codigo);
+      const cur = qualquer ? [] : p.turmas.filter(x => !cods.includes(x));
+      usarTurmas(d.codigo, cb.checked ? cur.concat(cods) : cur);
+    });
+    // problema (não passa nas restrições ou choca): só o ícone; o motivo abre ao clicar nele
+    const motivos = g.turmas.map(t => Grade.turmaServe(t, op));
+    const ch = choquesDoGrupo(g, c, d.codigo);
+    const [cls, icone, motivo] = motivos.every(Boolean) ? ['nao', '✕', motivos[0]]
+      : ch ? ['choca', '⚠', textoChoqueCom(ch)] : [null, null, null];
+    const chave = d.codigo + ':' + g.chaves.join('.'), aberto = motivo && motivoAberto === chave;
+    const profs = [...new Set(g.turmas.flatMap(t => t.professores))].join(', ') || 'professor a definir';
+    const mostrar = () => { previa = { codigo: d.codigo, casas: g.casas }; desenharSemana(); }, esconder = () => { previa = null; desenharSemana(); };
+    ul.append(el('li', { class: 'tu-li', onmouseenter: mostrar, onmouseleave: esconder },
+      el('label', {}, cb, el('span', { class: 'tu-op' },
+        el('span', {}, el('b', {}, g.horarios.length ? g.horarios.map(textoHorario).join(' · ') : 'sem horário')),
+        el('span', { class: 'op-turmas' }, `${g.turmas.map(t => t.codigo).join(', ')} · ${profs}`),
+        aberto ? el('span', { class: 'op-st ' + cls }, motivo) : null)),
+      motivo ? el('button', { class: 'tu-aviso ' + cls, 'aria-expanded': String(!!aberto), title: 'Ver o problema', 'aria-label': 'Ver o problema deste horário',
+        onclick: () => { motivoAberto = aberto ? null : chave; desenharTurmasRest(); } }, icone) : null));
+  });
+  corpo.append(ul);
 }
 function professoresDe(d) {
   const conta = {};
@@ -1300,14 +1381,16 @@ function textoHorario(h) {
   return `${Grade.DIAS[h.dia]} ${hhmm(min(ini))}–${hhmm(min(fim) + 50)}${h.bimestre ? ` (${h.bimestre}º bim)` : ''}`;
 }
 // fixa a disciplina num grupo de turmas (g null = qualquer horário), mantendo o resto da grade como está
-function usarHorario(cod, g) {
+function usarHorario(cod, g) { usarTurmas(cod, g ? g.turmas.map(t => t.codigo) : null); }
+// as turmas aceitas da disciplina (null ou vazio = qualquer uma), mantendo o resto da grade como está
+function usarTurmas(cod, lista) {
   const d = turmas.disciplinas[cod], c = atual();
   const sig = e => e.codigo + ':' + e.grupo.chaves.join('.');
   const manter = c ? c.escolha.filter(e => e.codigo !== cod).map(sig) : [];
   guardarDesfazer();
   let p = plano().disciplinas.find(x => x.codigo === cod);
   if (!p) { p = { codigo: cod, cor: proximaCor(), turmas: null }; plano().disciplinas.push(p); }
-  p.turmas = g && g.turmas.length < d.turmas.length ? g.turmas.map(t => t.codigo) : null;
+  p.turmas = lista && lista.length && lista.length < d.turmas.length ? lista : null;
   p.professores = null;  // horário escolhido à mão: vale mais que o filtro de professor
   recombinar();
   const i = combos.combinacoes.findIndex(x => x.escolha.some(e => e.codigo === cod) && manter.every(s => x.escolha.some(e => sig(e) === s)));
@@ -1330,11 +1413,11 @@ function desenharDetalhe() {
       d.propria ? el('button', { class: 'mini', onclick: () => abrirPropria(d.codigo) }, 'Editar') : null,
       p ? el('button', { class: 'mini', onclick: () => tirar(d.codigo) }, 'Tirar da grade') : null),
     el('h3', { class: 'det-titulo', 'data-disc': d.codigo }, el('span', { class: 'cod' }, d.codigo), ' ', d.nome, tagPos(d)),
-    el('p', { class: 'det-sub' }, `${d.creditos} créditos · ${gs.length} ${gs.length === 1 ? 'opção' : 'opções'} de horário · ${d.turmas.length} turma${d.turmas.length === 1 ? '' : 's'}`),
+    el('p', { class: 'det-sub' }, `${d.creditos} créditos · ${gs.length} ${gs.length === 1 ? 'opção' : 'opções'} de horário · ${d.turmas.length} turma${d.turmas.length === 1 ? '' : 's'}${gs.length > 1 ? ' · Ctrl+clique escolhe mais de um' : ''}`),
     el('button', { class: 'opcao qualquer', 'aria-pressed': String(!!p && !p.turmas), onclick: () => usarHorario(d.codigo, null) },
       el('b', {}, p && !p.turmas ? '✓ Qualquer horário' : 'Qualquer horário'), el('span', { class: 'suave' }, 'a grade escolhe a turma que encaixa')));
   gs.forEach((g, i) => {
-    const escolhido = !!p && !!p.turmas && p.turmas.length === g.turmas.length && g.turmas.every(t => p.turmas.includes(t.codigo));
+    const escolhido = !!p && !!p.turmas && g.turmas.every(t => p.turmas.includes(t.codigo));
     const agora = !!usado && usado.grupo.chaves.join('.') === g.chaves.join('.');
     const motivos = g.turmas.map(t => Grade.turmaServe(t, op));
     const ch = choquesDoGrupo(g, c, d.codigo);
@@ -1343,9 +1426,16 @@ function desenharDetalhe() {
     const vagas = t => t.propria ? (t.horarios[0] && t.horarios[0].sala || 'matéria própria') : t.pos ? 'vagas: CAPG' : t.vagas ? `${t.saldo}/${t.vagas} vagas` : 'sem vagas';
     const mostrar = () => { previa = { codigo: d.codigo, casas: g.casas }; desenharSemana(); }, esconder = () => { previa = null; desenharSemana(); };
     box.append(el('button', { class: 'opcao', 'aria-pressed': String(escolhido),
-      title: 'Usar este horário' + (g.horarios.length ? '\n' + g.horarios.map(h => textoHorario(h) + ' ' + h.sala).join('\n') : ''),
+      title: 'Usar este horário (Ctrl+clique soma ou tira, para aceitar mais de um)' + (g.horarios.length ? '\n' + g.horarios.map(h => textoHorario(h) + ' ' + h.sala).join('\n') : ''),
       onmouseenter: mostrar, onmouseleave: esconder, onfocus: mostrar, onblur: esconder,
-      onclick: () => { previa = null; usarHorario(d.codigo, g); } },
+      onclick: ev => {
+        previa = null;
+        if (!(ev.ctrlKey || ev.metaKey)) { usarHorario(d.codigo, g); return; }
+        // Ctrl+clique: soma este horário aos já escolhidos (ou tira, se já estava)
+        const cods = g.turmas.map(t => t.codigo);
+        const cur = p && p.turmas ? p.turmas.filter(x => !cods.includes(x)) : [];
+        usarTurmas(d.codigo, escolhido ? cur : cur.concat(cods));
+      } },
       el('span', { class: 'op-cab' }, el('b', {}, `Opção ${i + 1}`),
         escolhido ? el('span', { class: 'tag-esc' }, 'escolhida') : null,
         agora ? el('span', { class: 'tag-agora' }, 'na grade agora') : null),
@@ -1900,6 +1990,7 @@ $('rest-abrir').addEventListener('click', () => { preencherRestricoes(); desenha
 $('jr-fechar').addEventListener('click', () => $('janela-rest').close());
 $('jr-aba-gerais').addEventListener('click', () => { abaRest = 'gerais'; salvar(); desenharJanelaRest(); });
 $('jr-aba-profs').addEventListener('click', () => { abaRest = 'profs'; salvar(); desenharJanelaRest(); });
+$('jr-aba-turmas').addEventListener('click', () => { abaRest = 'turmas'; salvar(); desenharJanelaRest(); });
 $('janela-rest').addEventListener('click', ev => { if (ev.target === $('janela-rest')) $('janela-rest').close(); });
 $('ajuda-fechar').addEventListener('click', () => $('ajuda').close());
 $('ajuda').addEventListener('click', ev => { if (ev.target === $('ajuda')) $('ajuda').close(); });
