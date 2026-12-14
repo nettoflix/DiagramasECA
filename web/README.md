@@ -1,4 +1,4 @@
-# Fluxograma de Currículos — versão web
+# bodeflow — versão web
 
 Feito por **Nettoflix**, com contribuições de **Alison Tristão** (lista de
 optativas, ênfases e importação do histórico) —

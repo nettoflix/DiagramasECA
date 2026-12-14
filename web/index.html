@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Fluxograma</title>
+<title>bodeflow</title>
 <script src="tema.js"></script>
 <meta name="author" content="Nettoflix">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -735,7 +735,7 @@ dialog.importacao::backdrop { background: rgb(0 0 0 / 0.45); }
   <button id="lateral-alternar" class="bt-icone" type="button" aria-expanded="true" aria-controls="lateral" aria-label="Painel lateral" title="Painel lateral">
     <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><rect x="2.5" y="3.5" width="15" height="13" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M7.5 3.5v13" stroke="currentColor" stroke-width="1.5"/></svg>
   </button>
-  <h1>Fluxograma</h1>
+  <h1>bodeflow</h1>
   <span class="resumo-topo" title="Total do curso"><span class="trilho" aria-hidden="true"><span id="barra-topo"></span></span><strong id="pct-topo">0%</strong></span>
   <span class="topo-espaco"></span>
   <div class="menu-ancora">
@@ -3061,7 +3061,7 @@ function iniciar(DADOS, extra) {
     }
     document.addEventListener('pointerdown', ev => { if (!pop.hidden && !pop.contains(ev.target) && !bt.contains(ev.target)) fechar(false); });
   }
-  document.title = `Fluxograma · ${extra.rotulo}`;
+  document.title = `bodeflow · ${extra.rotulo}`;
   if (extra.carregado) {
     const aviso = document.getElementById('aviso-curriculo');
     aviso.textContent = `Carregado de ${extra.nomeArquivo} · não oficial`;

@@ -1,4 +1,4 @@
-# Fluxograma de Currículos
+# bodeflow
 
 Fluxograma interativo dos currículos de graduação da UFSC: marque o que já
 cursou e veja o que está liberado, o que falta e por quê. O padrão é
