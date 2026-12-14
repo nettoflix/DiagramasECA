@@ -530,17 +530,17 @@ details.mais > div { display: flex; flex-direction: column; gap: 7px; }
     <dt><span class="tag-pos">pós</span></dt><dd>Disciplina da pós. Bimestrais de bimestres diferentes não chocam.</dd>
     <dt>Destrava</dt><dd>Quantas outras dependem dela.</dd>
     <dt>Optativas</dt><dd>Filtre por ênfase (só as que faltam nela), por tipo ou só as que cabem na grade.</dd>
-    <dt>Matéria própria</dt><dd>Horário fora das turmas (estágio, outro curso). Escolha se conta como optativa prof., livre ou não conta.</dd>
+    <dt>Adicionar matéria</dt><dd>Horário fora das turmas (estágio, outro curso). Escolha se conta como optativa prof., livre ou não conta.</dd>
   </dl>
   <p class="rodape-ajuda" id="ajuda-dados"></p>
 </dialog>
 <dialog id="janela-propria" aria-labelledby="mp-titulo">
   <button class="leve fechar" id="mp-fechar" aria-label="Fechar">×</button>
-  <h2 id="mp-titulo">Matéria própria</h2>
-  <p class="expl">Para o que não está nas turmas da UFSC: outro curso ou campus, estágio, monitoria, trabalho. Entra na grade como horário fixo. Fica salva só neste semestre e neste navegador.</p>
+  <h2 id="mp-titulo">Adicionar matéria</h2>
   <div class="campos">
     <label for="mp-nome">Nome</label><input id="mp-nome" maxlength="60" placeholder="Ex.: Estágio, Inglês">
     <label for="mp-local">Local</label><input id="mp-local" maxlength="30" placeholder="opcional">
+    <label for="mp-prof">Professor</label><input id="mp-prof" maxlength="80" placeholder="opcional">
     <label for="mp-tipo">Conta como</label><select id="mp-tipo">
       <option value="">não conta (só ocupa o horário)</option>
       <option value="prof">optativa profissionalizante</option>
@@ -609,7 +609,7 @@ details.mais > div { display: flex; flex-direction: column; gap: 7px; }
                role="combobox" aria-expanded="false" aria-controls="resultados" aria-label="Buscar disciplina">
         <ul id="resultados" class="resultados" role="listbox" hidden></ul>
       </div>
-      <button id="propria-abrir" class="bt-propria" type="button" title="Um horário que não está nas turmas da UFSC: outro curso ou campus, estágio, monitoria, trabalho">+ Matéria própria</button>
+      <button id="propria-abrir" class="bt-propria" type="button" title="Um horário que não está nas turmas da UFSC: outro curso ou campus, estágio, monitoria, trabalho">+ Adicionar matéria</button>
     </section>
     <div class="abas-col" role="tablist" aria-label="Disciplinas">
       <button role="tab" id="aba-pegar" aria-controls="sugestoes" aria-selected="true">Disponíveis<span class="n" id="n-pegar">0</span></button>
@@ -1606,7 +1606,7 @@ function aplicarProprias() {
   estado.proprias.forEach(m => {
     const local = (m.local || '').replace(/\//g, '-');
     const bruto = [[m.codigo, Grade.semAcento(m.nome), m.nome,
-      [['própria', (m.creditos || 0) * Grade.HA_CREDITO, 0, 0, 0, 0, 0, horariosDeCasas(m.casas, local), [], '']]]];
+      [['própria', (m.creditos || 0) * Grade.HA_CREDITO, 0, 0, 0, 0, 0, horariosDeCasas(m.casas, local), m.professor ? [m.professor] : [], '']]]];
     const d = Grade.lerTurmas({ X: bruto }, 'X').lista[0];
     d.propria = true;
     d.tipoPropria = m.tipo === 'prof' || m.tipo === 'livre' ? m.tipo : '';
@@ -1624,6 +1624,7 @@ function abrirPropria(codigo) {
   mpCodigo = m ? m.codigo : null;
   $('mp-nome').value = m ? m.nome : '';
   $('mp-local').value = m ? m.local || '' : '';
+  $('mp-prof').value = m ? m.professor || '' : '';
   $('mp-tipo').value = m && m.tipo ? m.tipo : '';
   $('mp-cred').value = m && m.creditos ? m.creditos : '';
   ajustarCredPropria();
@@ -1700,7 +1701,7 @@ function salvarPropria() {
     m = { codigo: 'MP' + n };
     estado.proprias.push(m);
   }
-  Object.assign(m, { nome, local: $('mp-local').value.trim(), tipo, creditos: tipo ? Math.min(30, cred) : 0,
+  Object.assign(m, { nome, local: $('mp-local').value.trim(), professor: $('mp-prof').value.trim(), tipo, creditos: tipo ? Math.min(30, cred) : 0,
     casas: [...mpCasas].sort((a, b) => a - b) });
   aplicarProprias();
   $('janela-propria').close();
