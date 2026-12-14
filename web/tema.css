@@ -240,7 +240,6 @@ dialog.ajuda::backdrop, dialog.janela::backdrop { background: var(--veu-modal); 
 }
 .janela select, .janela input { height: var(--controle); padding-block: 0; }
 .janela textarea { min-height: 96px; resize: vertical; }
-.janela select:focus-visible, .janela input:focus-visible, .janela textarea:focus-visible { outline: 2px solid var(--cor-foco); outline-offset: 1px; }
 .janela .janela-nota { margin: var(--esp-1) 0 0; font-size: var(--fonte-1); }
 .janela .janela-nota.erro { color: var(--cor-perigo); }
 .janela .janela-acoes { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: var(--esp-2); margin-top: var(--esp-4); }
@@ -262,6 +261,9 @@ dialog.ajuda::backdrop, dialog.janela::backdrop { background: var(--veu-modal); 
 /* textos de ajuda: teclado e mouse no computador, toque no celular.
    Celular = sem mouse (hover: none e dedo). Janela estreita no PC ou notebook
    com tela de toque continuam com os textos de mouse. */
+/* campos (texto, seleção, caixa de texto) sem o anel de foco azul, em todas as páginas;
+   botões, caixas de marcar e a régua continuam com ele */
+input:not([type=checkbox]):not([type=radio]):not([type=range]):focus, select:focus, textarea:focus { outline: none !important; }
 .so-toque { display: none !important; }
 @media (hover: none) and (pointer: coarse) {
   .so-mouse { display: none !important; }

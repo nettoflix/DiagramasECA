@@ -61,7 +61,6 @@ h1 {
   cursor: pointer;
 }
 .escolha select:hover { background: var(--cor-superficie-2); }
-.escolha select:focus-visible { outline: 2px solid var(--cor-foco); outline-offset: 2px; }
 .lateral .escolha, .lateral .escolha select, .menu-curso .escolha, .menu-curso .escolha select { width: 100%; }
 /* seletor de currículo com busca */
 .curso-escolha { position: relative; display: flex; flex-direction: column; align-items: stretch; }
@@ -415,7 +414,7 @@ button.ativa { border-color: var(--cor-acento); color: var(--cor-acento); box-sh
   border: 1px solid var(--borda);
   border-radius: 6px;
 }
-.po-linha input:focus-visible, #po-faixa:focus-visible { outline: 2px solid var(--foco); outline-offset: 1px; }
+#po-faixa:focus-visible { outline: 2px solid var(--foco); outline-offset: 1px; }
 #po-faixa { display: block; width: 100%; margin: 10px 0 4px; accent-color: var(--opt); }
 .po-equiv { margin: 0 0 10px; color: var(--suave); font-size: 12px; font-variant-numeric: tabular-nums; }
 .po-equiv.excede { color: var(--destaque); }
