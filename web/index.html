@@ -680,52 +680,42 @@ button.ativa { border-color: var(--cor-acento); color: var(--cor-acento); box-sh
 /* ---------- importar do PDF ---------- */
 button.discreto { border-color: transparent; background: none; color: var(--suave); font-size: 13px; padding-inline: 6px; }
 button.discreto:hover { border-color: var(--borda); color: var(--tinta); }
-dialog.importacao {
-  width: min(760px, calc(100vw - 24px));
-  max-height: calc(100vh - 32px);
-  box-sizing: border-box;
-  padding: 0;
-  color: var(--tinta);
-  background: var(--superficie);
-  border: 1px solid var(--borda);
-  border-radius: 10px;
-  box-shadow: 0 12px 40px rgb(0 0 0 / 0.3);
+dialog.janela.importacao { width: min(560px, calc(100vw - 24px)); max-height: calc(100vh - 32px); }
+.importacao form { display: flex; flex-direction: column; max-height: calc(100vh - 32px - 2 * var(--esp-5) - 2px); margin: 0; }
+.importacao .janela-sub { margin-bottom: var(--esp-3); }
+.imp-corpo { overflow-y: auto; min-height: 0; margin-inline: calc(-1 * var(--esp-2)); padding-inline: var(--esp-2); border-bottom: 1px solid var(--cor-divisor); }
+.imp-curriculo { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--esp-2);
+  margin: 0 0 var(--esp-2); padding: var(--esp-2) var(--esp-3); font-size: var(--fonte-2);
+  background: var(--cor-superficie-2); border-radius: var(--raio-m); }
+.importacao .imp-avisos { margin: 0 0 var(--esp-2); padding-inline-start: var(--esp-4); font-size: var(--fonte-1); color: var(--cor-texto-2); }
+.imp-secao { border-top: 1px solid var(--cor-divisor); }
+.imp-secao summary { display: flex; align-items: center; gap: var(--esp-2); min-height: var(--controle); cursor: pointer; font: 600 var(--fonte-2)/var(--altura-2) var(--fonte-ui); }
+.imp-n { font: 500 var(--fonte-1) var(--fonte-mono); color: var(--cor-texto-2); }
+.imp-tab { width: 100%; margin-bottom: var(--esp-2); border-collapse: collapse; font-size: var(--fonte-2); line-height: var(--altura-2); }
+.imp-tab td { padding: 3px var(--esp-1); vertical-align: middle; }
+.imp-tab tr + tr td { border-top: 1px solid var(--cor-divisor); }
+.imp-tab .marca { width: 20px; padding-inline-start: 0; }
+.imp-tab .marca input { margin: 0; display: block; }
+.imp-tab .cod { width: 1%; font: 500 var(--fonte-1) var(--fonte-mono); color: var(--cor-texto-2); white-space: nowrap; }
+.imp-tab .seta { width: 1%; color: var(--cor-texto-2); text-align: center; }
+.imp-tab .num, .imp-tab .est { width: 1%; white-space: nowrap; text-align: right; font-size: var(--fonte-1); color: var(--cor-texto-2); }
+.imp-tab .num { font-family: var(--fonte-mono); }
+.imp-tab .est.aviso { color: var(--cor-aviso); }
+.imp-tab td.tipo { width: 1%; padding-inline-end: 0; }
+.importacao .imp-tab select { width: 200px; max-width: none; }
+.importacao .imp-tab .marca input { width: 16px; height: 16px; }
+.importacao .imp-tab select.pendente { border-color: var(--cor-aviso); box-shadow: inset 0 0 0 1px var(--cor-aviso); }
+.imp-vazio { margin: var(--esp-3) 0; font-size: var(--fonte-2); color: var(--cor-texto-2); }
+.imp-falta:empty { display: none; }
+.imp-falta { display: flex; align-items: center; justify-content: space-between; gap: var(--esp-2); margin-top: var(--esp-3);
+  font: 600 var(--fonte-2)/var(--altura-2) var(--fonte-ui); color: var(--cor-aviso); }
+.importacao .janela-acoes { align-items: center; margin-top: var(--esp-3); }
+.imp-subst { display: inline-flex; align-items: center; gap: var(--esp-2); margin-inline-end: auto; font-size: var(--fonte-2); color: var(--cor-texto-2); cursor: pointer; }
+.importacao .imp-subst input { width: auto; height: auto; margin: 0; }
+.importacao .bt-principal[aria-disabled="true"] { opacity: 0.5; }
+@media (max-width: 640px) {
+  .importacao .imp-tab select { width: 150px; }
 }
-dialog.importacao::backdrop { background: rgb(0 0 0 / 0.45); }
-.importacao form { display: flex; flex-direction: column; max-height: calc(100vh - 34px); margin: 0; }
-.imp-topo { padding: 14px 18px 8px; border-bottom: 1px solid var(--borda); }
-.imp-topo h2 { margin: 0; font-size: 18px; }
-.imp-aviso {
-  margin: 8px 0 6px; padding: 6px 10px; border-radius: 6px; font-weight: 600;
-  background: color-mix(in srgb, var(--destaque) 16%, transparent); border: 1px solid var(--destaque);
-}
-.imp-origem { margin: 0; color: var(--suave); font-size: 12.5px; }
-.imp-numeros { display: flex; flex-wrap: wrap; gap: 4px 18px; margin-top: 6px; font-size: 13px; }
-.imp-numeros strong { font-family: "IBM Plex Mono", ui-monospace, monospace; }
-.imp-corpo { overflow-y: auto; padding: 8px 18px; }
-.imp-avisos { margin: 4px 0 8px; padding-inline-start: 18px; color: var(--suave); font-size: 13px; }
-.imp-avisos li { margin-block: 2px; }
-.imp-secao { margin-block: 6px; }
-.imp-secao summary { cursor: pointer; font-weight: 700; padding-block: 4px; }
-.imp-n { font: 500 12px "IBM Plex Mono", ui-monospace, monospace; color: var(--suave); }
-.imp-lista { list-style: none; margin: 2px 0 6px; padding: 0; display: flex; flex-direction: column; gap: 2px; font-size: 13px; }
-.imp-lista label { display: flex; gap: 8px; align-items: baseline; cursor: pointer; }
-.imp-lista .imp-marca { flex: none; margin: 0; translate: 0 2px; }
-.imp-cod { font: 500 12px "IBM Plex Mono", ui-monospace, monospace; color: var(--suave); }
-.imp-meta { color: var(--suave); }
-.imp-tag { margin-inline-start: 6px; padding: 0 5px; border: 1px solid var(--borda); border-radius: 4px; font-size: 11px; color: var(--suave); white-space: nowrap; }
-.imp-tag.imp-quebra { border-color: var(--destaque); color: var(--destaque); }
-.imp-decidir { display: flex; flex-wrap: wrap; gap: 6px 12px; align-items: center; justify-content: space-between; padding-block: 2px; }
-.imp-escolha { font: inherit; color: var(--tinta); background: var(--superficie); border: 1px solid var(--borda); border-radius: 6px; padding: 3px 6px; }
-.imp-info { color: var(--suave); }
-.imp-nota { margin: 2px 0 6px; color: var(--suave); font-size: 12.5px; }
-.imp-acoes { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; padding: 10px 18px 14px; border-top: 1px solid var(--borda); }
-.imp-acoes label { font-size: 13px; color: var(--suave); display: inline-flex; gap: 6px; align-items: center; }
-.imp-falta { color: var(--destaque); font-size: 13px; }
-.imp-acoes .imp-espaco { flex: 1; }
-.imp-acoes button[value="aplicar"], .imp-acoes button[value="aplicar"]:hover { border-color: var(--cor-acento); background: var(--cor-acento); color: var(--cor-sobre-acento); font-weight: 700; }
-.imp-acoes button[value="aplicar"]:hover { filter: brightness(1.08); }
-.imp-acoes button:disabled { opacity: 0.5; cursor: not-allowed; }
 </style>
 </head>
 <body>
@@ -1026,21 +1016,16 @@ dialog.importacao::backdrop { background: rgb(0 0 0 / 0.45); }
   </form>
 </dialog>
 
-<dialog class="importacao" id="imp" aria-labelledby="imp-titulo">
+<dialog class="janela importacao" id="imp" aria-labelledby="imp-titulo">
   <form method="dialog">
-    <div class="imp-topo">
-      <h2 id="imp-titulo">Importar do PDF</h2>
-      <p class="imp-aviso" role="note">⚠ A leitura do PDF pode cometer erros. Confira antes de aplicar.</p>
-      <p class="imp-origem" id="imp-origem"></p>
-      <div class="imp-numeros" id="imp-numeros"></div>
-    </div>
+    <h2 id="imp-titulo">Importar histórico</h2>
+    <p class="janela-sub"><span id="imp-origem"></span><br>Leitura automática: conferir antes de aplicar.</p>
     <div class="imp-corpo" id="imp-corpo"></div>
-    <div class="imp-acoes">
-      <label title="Apaga o progresso atual deste currículo antes de aplicar"><input type="checkbox" id="imp-substituir"> Substituir o progresso atual</label>
-      <span class="imp-falta" id="imp-falta" aria-live="polite"></span>
-      <span class="imp-espaco"></span>
-      <button value="cancelar" formnovalidate>Cancelar</button>
-      <button value="aplicar" id="imp-aplicar">Aplicar</button>
+    <div class="imp-falta" id="imp-falta" aria-live="polite"></div>
+    <div class="janela-acoes">
+      <label class="imp-subst" title="Apaga o progresso atual"><input type="checkbox" id="imp-substituir"> Substituir progresso</label>
+      <button class="bt-discreto" value="cancelar" formnovalidate>Cancelar</button>
+      <button class="bt-principal" value="aplicar" id="imp-aplicar">Aplicar</button>
     </div>
   </form>
 </dialog>
@@ -2293,15 +2278,23 @@ function iniciar(DADOS, extra) {
 
     function secao(titulo, n, aberta, ...conteudo) {
       const d = el('details', { className: 'imp-secao', open: aberta });
-      d.append(el('summary', {}, `${titulo} `, el('span', { className: 'imp-n' }, String(n))), ...conteudo);
+      d.append(el('summary', {}, titulo, el('span', { className: 'imp-n' }, String(n))), ...conteudo);
       return d;
     }
-    function linha(codigo, marcado, desabilitado, ...texto) {
-      const cb = el('input', { type: 'checkbox', checked: marcado, disabled: !!desabilitado });
+    const td = (classe, ...filhos) => el('td', classe ? { className: classe } : {}, ...filhos);
+    const tabela = linhas => el('table', { className: 'imp-tab' }, el('tbody', {}, ...linhas));
+    function marca(codigo, desabilitado) {
+      const cb = el('input', { type: 'checkbox', checked: true, disabled: !!desabilitado });
       cb.className = 'imp-marca';
       cb.dataset.codigo = codigo;
-      return el('li', {}, el('label', {}, cb, el('span', { className: 'imp-txt' }, ...texto)));
+      cb.setAttribute('aria-label', codigo);
+      return td('marca', cb);
     }
+    // código do histórico; com equivalência, "histórico → currículo"
+    const codigos = (doHistorico, noCurriculo) => noCurriculo && noCurriculo !== doHistorico
+      ? [td('cod', doHistorico), td('seta', '→'), td('cod', noCurriculo)]
+      : [el('td', { className: 'cod', colSpan: 3 }, doHistorico)];
+    const semestre = s => s ? s.replace(/^(\d{4})\/?(\d)$/, '$1/$2') : '';
 
     function mostrar(p, curriculo, nomes) {
       elCorpo.replaceChildren();
@@ -2312,92 +2305,109 @@ function iniciar(DADOS, extra) {
       const quebra = new Set(previa.quebras);
       const ja = new Set(previa.jaMarcadas);
       const naLista = new Set(listaOpt.map(o => o.codigo));
+      const fmtCur = c => `${c.slice(0, 4)}/${c.slice(4)}`;
 
-      document.getElementById('imp-origem').textContent = `Lido de ${nomes.join(' e ')}`
-        + (p.curriculoDoHistorico ? ` · currículo do histórico: ${p.curriculoDoHistorico.slice(0, 4)}/${p.curriculoDoHistorico.slice(4)}` : '');
-      const horasOpt = p.optativas.reduce((t, o) => t + (o.ha || 0), 0);
-      const ignoradas = p.ignoradas.length;
-      document.getElementById('imp-numeros').replaceChildren(
-        el('span', {}, el('strong', {}, String(p.caixas.length)), ' na grade'),
-        el('span', {}, el('strong', {}, String(p.optativas.length)), ` optativas (${fmt(horasOpt)} h/a)`),
-        el('span', {}, el('strong', {}, String(p.naoReconhecidas.length)), ' para decidir'),
-        el('span', {}, el('strong', {}, String(ignoradas)), ' não contam'));
+      document.getElementById('imp-origem').textContent = nomes.join(', ');
 
-      // avisos, com o botão de trocar de currículo quando for o caso
-      const avisos = el('ul', { className: 'imp-avisos' });
-      p.avisos.forEach(a => avisos.append(el('li', {}, a)));
-      const outro = p.curriculoDoHistorico && extra.lista
-        && extra.lista.find(c => c.arquivo.endsWith('_' + p.curriculoDoHistorico + '.txt'));
-      if (outro && extra.nomeArquivo !== outro.arquivo) {
-        const bt = el('button', { type: 'button', textContent: `Abrir ${outro.nome}` });
-        bt.title = 'Trocar para o currículo do histórico (a página recarrega; depois importe o PDF de novo)';
-        bt.addEventListener('click', () => {
-          dlg.close();
-          const sel = document.getElementById('curriculo');
-          sel.value = 'lista:' + outro.arquivo;
-          sel.dispatchEvent(new Event('change', { bubbles: true }));
-        });
-        avisos.append(el('li', {}, 'Para usar o currículo do histórico: ', bt));
+      // currículo do histórico diferente do aberto: uma linha, com o botão de trocar
+      const m = /_(\d{5})\.txt$/i.exec(extra.nomeArquivo || '');
+      const doHist = p.curriculoDoHistorico;
+      const outroCur = doHist && m && m[1] !== doHist;
+      if (outroCur) {
+        const caixa = el('div', { className: 'imp-curriculo' },
+          el('span', {}, 'Currículo do histórico: ', el('span', { className: 'mono' }, fmtCur(doHist)),
+            ' · aberto: ', el('span', { className: 'mono' }, fmtCur(m[1]))));
+        const outro = extra.lista && extra.lista.find(c => c.arquivo.endsWith('_' + doHist + '.txt'));
+        if (outro) {
+          const bt = el('button', { type: 'button', className: 'bt', textContent: `Abrir ${fmtCur(doHist)}` });
+          bt.title = 'Recarrega a página';
+          bt.addEventListener('click', () => {
+            dlg.close();
+            const sel = document.getElementById('curriculo');
+            sel.value = 'lista:' + outro.arquivo;
+            sel.dispatchEvent(new Event('change', { bubbles: true }));
+          });
+          caixa.append(bt);
+        }
+        elCorpo.append(caixa);
       }
-      if (avisos.children.length) elCorpo.append(avisos);
+      const avisos = p.avisos.filter(a => !(outroCur && a.startsWith('O histórico é do currículo')));
+      if (avisos.length) elCorpo.append(el('ul', { className: 'imp-avisos' }, ...avisos.map(a => el('li', {}, a))));
 
-      if (p.caixas.length) {
-        const ul = el('ul', { className: 'imp-lista' });
-        p.caixas.forEach(c => {
-          const equiv = c.via === 'equivalencia' || c.via === 'composta' ? `${codCaixa(c.id)} ← ${c.codigo}` : c.codigo;
-          ul.append(linha(c.codigo, true, ja.has(c.id),
-            el('span', { className: 'imp-cod' }, equiv), ` ${nomeCaixa(c.id)}`,
-            el('span', { className: 'imp-meta' }, ` · ${c.semestre}`),
-            ja.has(c.id) ? el('span', { className: 'imp-tag' }, 'já marcada') : null,
-            quebra.has(c.id) ? el('span', { className: 'imp-tag imp-quebra', title: 'Aprovada sem o pré-requisito (ou o Pré CH) marcado: entra como pré-requisito quebrado' }, '⚠ pré-requisito quebrado') : null));
-        });
-        elCorpo.append(secao('Marcar no fluxograma', p.caixas.length, true, ul));
-      }
-      if (p.optativas.length) {
-        const ul = el('ul', { className: 'imp-lista' });
-        p.optativas.forEach(o => ul.append(linha(o.codigo, true, naLista.has(o.codigo),
-          el('span', { className: 'imp-cod' }, o.equivalente ? `${o.equivalente} ← ${o.codigo}` : o.codigo), ` ${o.nome}`,
-          el('span', { className: 'imp-meta' }, ` · ${o.tipo === 'prof' ? 'profissionalizante' : 'livre'} · ${fmtH(o.ha)} · ${o.motivo} · ${o.semestre}`),
-          o.origem === 'pos' ? el('span', { className: 'imp-tag' }, 'pós') : null,
-          naLista.has(o.codigo) ? el('span', { className: 'imp-tag' }, 'já na lista') : null)));
-        elCorpo.append(secao('Optativas encontradas', p.optativas.length, true, ul,
-          el('p', { className: 'imp-nota' }, 'Vão para a lista de optativas cursadas: somam nas caixas de optativa (as da pós também) '
-            + 'e aparecem na gaveta de ênfases.')));
-      }
+      // sem tipo: as únicas que pedem uma decisão, por isso abertas e primeiro
       if (p.naoReconhecidas.length) {
-        const ul = el('ul', { className: 'imp-lista' });
-        p.naoReconhecidas.forEach(n => {
+        const linhas = p.naoReconhecidas.map(n => {
           const sel = el('select', { className: 'imp-escolha' });
           sel.dataset.codigo = n.codigo;
-          sel.append(el('option', { value: '', textContent: 'Escolha…' }),
-                     el('option', { value: 'livre', textContent: 'Optativa livre' + (n.sugestao === 'livre' ? ' (sugestão)' : '') }),
-                     el('option', { value: 'prof', textContent: 'Optativa profissionalizante' + (n.sugestao === 'prof' ? ' (sugestão)' : '') }),
+          sel.setAttribute('aria-label', `Tipo de ${n.codigo}`);
+          sel.append(el('option', { value: '', textContent: 'Tipo' }),
+                     el('option', { value: 'livre', textContent: 'Optativa livre' + (n.sugestao === 'livre' ? ' (sugerida)' : '') }),
+                     el('option', { value: 'prof', textContent: 'Optativa profissionalizante' + (n.sugestao === 'prof' ? ' (sugerida)' : '') }),
                      el('option', { value: 'nao', textContent: 'Não conta' }));
           sel.addEventListener('change', conferir);
-          ul.append(el('li', { className: 'imp-decidir' },
-            el('span', { className: 'imp-txt' }, el('span', { className: 'imp-cod' }, n.codigo), ` ${n.nome}`,
-              el('span', { className: 'imp-meta' }, ` · ${fmtH(n.ha)} · ${n.semestre} · ${n.porque}`)), sel));
+          const tr = el('tr', {}, td('cod', n.codigo), td('', n.nome), td('num', fmtH(n.ha)), td('tipo', sel));
+          tr.title = n.porque;
+          return tr;
         });
-        elCorpo.append(secao('Não reconhecidas: escolha o que são', p.naoReconhecidas.length, true, ul));
+        elCorpo.append(secao('Sem tipo', p.naoReconhecidas.length, true, tabela(linhas)));
+      }
+      if (p.caixas.length) {
+        const linhas = p.caixas.map(c => {
+          const eq = c.via === 'equivalencia' || c.via === 'composta';
+          const estado = ja.has(c.id) ? td('est', 'marcada')
+            : quebra.has(c.id) ? el('td', { className: 'est aviso', title: 'Pré-requisito quebrado' }, '⚠ pré-req.')
+            : td('est', semestre(c.semestre));
+          return el('tr', {}, marca(c.codigo, ja.has(c.id)), ...codigos(c.codigo, eq ? codCaixa(c.id) : null),
+            td('', nomeCaixa(c.id)), estado);
+        });
+        elCorpo.append(secao('Fluxograma', p.caixas.length, false, tabela(linhas)));
+      }
+      if (p.optativas.length) {
+        const linhas = p.optativas.map(o => el('tr', {}, marca(o.codigo, naLista.has(o.codigo)),
+          ...codigos(o.codigo, o.equivalente),
+          td('', o.nome),
+          td('est', naLista.has(o.codigo) ? 'na lista' : (o.tipo === 'prof' ? 'prof.' : 'livre') + (o.origem === 'pos' ? ' · pós' : '')),
+          td('num', fmtH(o.ha))));
+        elCorpo.append(secao('Optativas', p.optativas.length, false, tabela(linhas)));
       }
       if (p.emCurso.length)
-        elCorpo.append(secao('Em curso (não marca nada)', p.emCurso.length, false,
-          el('ul', { className: 'imp-lista imp-info' }, ...p.emCurso.map(x => el('li', {}, el('span', { className: 'imp-cod' }, x.codigo), ` ${x.nome} · ${x.semestre}`)))));
-      if (ignoradas)
-        elCorpo.append(secao('Não contam (reprovações, FI, ENADE)', ignoradas, false,
-          el('ul', { className: 'imp-lista imp-info' }, ...p.ignoradas.map(x => el('li', {}, el('span', { className: 'imp-cod' }, x.codigo), ` ${x.nome} · ${x.semestre} · ${x.motivo}`)))));
+        elCorpo.append(secao('Em curso', p.emCurso.length, false,
+          tabela(p.emCurso.map(x => el('tr', {}, td('cod', x.codigo), td('', x.nome), td('est', semestre(x.semestre)))))));
+      if (p.ignoradas.length)
+        elCorpo.append(secao('Não contam', p.ignoradas.length, false,
+          tabela(p.ignoradas.map(x => el('tr', {}, td('cod', x.codigo), td('', x.nome), td('est', x.motivo))))));
       if (!p.caixas.length && !p.optativas.length && !p.naoReconhecidas.length)
-        elCorpo.append(el('p', {}, 'Nenhuma disciplina aprovada foi encontrada.'));
+        elCorpo.append(el('p', { className: 'imp-vazio' }, 'Nenhuma disciplina aprovada no arquivo.'));
       conferir();
       dlg.showModal();
     }
 
-    // Aplicar só depois de decidir todas as não reconhecidas
+    // Aplicar só depois de dar tipo a todas
+    const pendentes = () => [...elCorpo.querySelectorAll('.imp-escolha')].filter(s => !s.value);
     function conferir() {
-      const faltam = [...elCorpo.querySelectorAll('.imp-escolha')].filter(s => !s.value).length;
-      btAplicar.disabled = faltam > 0;
-      elFalta.textContent = faltam ? `Falta decidir ${faltam} disciplina${faltam === 1 ? '' : 's'}.` : '';
+      const lista = pendentes();
+      elCorpo.querySelectorAll('.imp-escolha').forEach(s => s.classList.toggle('pendente', !s.value));
+      btAplicar.setAttribute('aria-disabled', lista.length ? 'true' : 'false');
+      btAplicar.title = lista.length ? 'Falta definir o tipo' : '';
+      if (!lista.length) { elFalta.replaceChildren(); return; }
+      const ir = el('button', { type: 'button', className: 'bt-discreto', textContent: 'Mostrar' });
+      ir.addEventListener('click', irParaPendente);
+      const n = lista.length;
+      elFalta.replaceChildren(el('span', {}, `⚠ ${n} disciplina${n === 1 ? '' : 's'} sem tipo`), ir);
     }
+    function irParaPendente() {
+      const s = pendentes()[0];
+      if (!s) return;
+      const sec = s.closest('details');
+      if (sec) sec.open = true;
+      s.scrollIntoView({ block: 'center', behavior: 'smooth' });
+      s.focus({ preventScroll: true });
+      if (typeof s.showPicker === 'function') { try { s.showPicker(); } catch (_) { /* só com gesto do usuário */ } }
+    }
+    // com pendência, o Aplicar leva até ela em vez de fechar a janela
+    dlg.querySelector('form').addEventListener('submit', e => {
+      if (e.submitter === btAplicar && pendentes().length) { e.preventDefault(); irParaPendente(); }
+    });
 
     dlg.addEventListener('close', () => {
       if (dlg.returnValue !== 'aplicar' || !atual) { atual = null; return; }
