@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Obrigado! Edite as ênfases no [editor de ênfases](https://nettoflix.github.io/DiagramasECA/web/enfases.html) (no fluxograma: gaveta **Ênfases** → **Editar**) e use **Enviar…**: ele baixa os arquivos e abre esta página com o curso preenchido.
+        Obrigado! Edite as ênfases no [editor de ênfases](https://nettoflix.github.io/bodeflow/web/enfases.html) (no fluxograma: gaveta **Ênfases** → **Editar**) e use **Enviar…**: ele baixa os arquivos e abre esta página com o curso preenchido.
   - type: input
     id: curso
     attributes:

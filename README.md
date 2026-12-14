@@ -4,7 +4,7 @@ Fluxograma interativo dos currículos de graduação da UFSC: marque o que já
 cursou e veja o que está liberado, o que falta e por quê. O padrão é
 **Engenharia de Controle e Automação** (currículo 20241).
 
-**Acesse:** <https://nettoflix.github.io/DiagramasECA/web/>
+**Acesse:** <https://nettoflix.github.io/bodeflow/web/>
 
 ![Fluxograma no modo Situação: concluídas em verde, disponíveis em azul, bloqueadas em cinza](docs/prints/situacao.png)
 

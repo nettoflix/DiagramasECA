@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Obrigado por mandar o currículo! Monte o arquivo no [editor](https://nettoflix.github.io/DiagramasECA/web/editor.html) (no fluxograma: lista **Currículo** → **+ Meu curso não está na lista…**) e use **Enviar para a lista…**: ele baixa o `.txt` e abre esta página com o curso e o currículo preenchidos.
+        Obrigado por mandar o currículo! Monte o arquivo no [editor](https://nettoflix.github.io/bodeflow/web/editor.html) (no fluxograma: lista **Currículo** → **+ Meu curso não está na lista…**) e use **Enviar para a lista…**: ele baixa o `.txt` e abre esta página com o curso e o currículo preenchidos.
   - type: input
     id: curso
     attributes:

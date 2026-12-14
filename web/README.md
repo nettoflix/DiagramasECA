@@ -2,7 +2,7 @@
 
 Feito por **Nettoflix**, com contribuições de **Alison Tristão** (lista de
 optativas, ênfases e importação do histórico) —
-<https://nettoflix.github.io/DiagramasECA/web/>
+<https://nettoflix.github.io/bodeflow/web/>
 
 `index.html` é a versão web do app. A lista **Currículo**, no topo, mostra
 os currículos de `../files/curriculos/lista.txt`, e o padrão é Engenharia de
