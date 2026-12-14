@@ -4,11 +4,14 @@
 301_administracao_20231.txt | Administração (2023) | Florianópolis
 316_administracao_noturno_20231.txt | Administração (Noturno) (2023) | Florianópolis
 501_agronomia_20251.txt | Agronomia (2025) | Florianópolis
+455_animacao_bacharelado_20161.txt | Animação - Bacharelado (2016) | Florianópolis
 455_animacao_bacharelado_20271.txt | Animação - Bacharelado (2027) | Florianópolis
 337_antropologia_20271.txt | Antropologia (2027) | Florianópolis
 207_arquitetura_e_urbanismo_20261.txt | Arquitetura e Urbanismo (2026) | Florianópolis
+335_arquivologia_20161.txt | Arquivologia (2016) | Florianópolis
 335_arquivologia_20261.txt | Arquivologia (2026) | Florianópolis
 324_biblioteconomia_noturno_20161.txt | Biblioteconomia (Noturno) (2016) | Florianópolis
+342_ciencia_da_informacao_20161.txt | Ciência da Informação (2016) | Florianópolis
 342_ciencia_da_informacao_20261.txt | Ciência da Informação (2026) | Florianópolis
 349_ciencia_de_dados_20261.txt | Ciência de Dados (2026) | Florianópolis
 503_ciencia_e_tecnologia_de_alimentos_20241.txt | Ciência e Tecnologia de Alimentos (2024) | Florianópolis
@@ -19,9 +22,12 @@
 318_ciencias_economicas_noturno_20191.txt | Ciências Econômicas (Noturno) (2019) | Florianópolis
 450_cinema_20151.txt | Cinema (2015) | Florianópolis
 454_design_20221.txt | Design (2022) | Florianópolis
+452_design_habilitacao_em_design_de_produto_20171.txt | Design - Habilitação em Design de Produto (2017) | Florianópolis
+452_design_habilitacao_em_design_de_produto_20191.txt | Design - Habilitação em Design de Produto (2019) | Florianópolis
 452_design_habilitacao_em_design_de_produto_20271.txt | Design - Habilitação em Design de Produto (2027) | Florianópolis
 303_direito_20231.txt | Direito (2023) | Florianópolis
 5_direito_noturno_20231.txt | Direito (Noturno) (2023) | Florianópolis
+334_educacao_do_campo_licenciatura_20251.txt | Educação do Campo - Licenciatura (2025) | Florianópolis
 334_educacao_do_campo_licenciatura_20261.txt | Educação do Campo - Licenciatura (2026) | Florianópolis
 101_enfermagem_20221.txt | Enfermagem (2022) | Florianópolis
 201_engenharia_civil_20201.txt | Engenharia Civil (2020) | Florianópolis
@@ -37,6 +43,8 @@
 307_filosofia_licenciatura_20191.txt | Filosofia - Licenciatura (2019) | Florianópolis
 2_fisica_bacharelado_20241.txt | Física - Bacharelado (2024) | Florianópolis
 225_fisica_licenciatura_noturno_20231.txt | Física - Licenciatura (Noturno) (2023) | Florianópolis
+109_fonoaudiologia_20161.txt | Fonoaudiologia (2016) | Florianópolis
+109_fonoaudiologia_20181.txt | Fonoaudiologia (2018) | Florianópolis
 109_fonoaudiologia_20242.txt | Fonoaudiologia (2024/2) | Florianópolis
 336_geologia_20181.txt | Geologia (2018) | Florianópolis
 344_historia_bacharelado_matutino_20231.txt | História - Bacharelado - Matutino (2023) | Florianópolis
@@ -45,7 +53,9 @@
 346_historia_ciclo_basico_area_basica_de_ingresso_abi_noturno_20231.txt | História - Ciclo Básico - Área Básica de Ingresso (ABI) - Noturno (2023) | Florianópolis
 345_historia_licenciatura_matutino_20231.txt | História - Licenciatura - Matutino (2023) | Florianópolis
 348_historia_licenciatura_noturno_20231.txt | História - Licenciatura - Noturno (2023) | Florianópolis
+341_intercultural_indigena_do_sul_da_mata_atlantica_licenciatura_20161.txt | Intercultural Indigena do Sul da Mata Atlântica - Licenciatura (2016) | Florianópolis
 341_intercultural_indigena_do_sul_da_mata_atlantica_licenciatura_20221.txt | Intercultural Indigena do Sul da Mata Atlântica - Licenciatura (2022) | Florianópolis
+415_jornalismo_20161.txt | Jornalismo (2016) | Florianópolis
 415_jornalismo_20201.txt | Jornalismo (2020) | Florianópolis
 461_letras_alemao_bacharelado_20191.txt | Letras Alemão - Bacharelado (2019) | Florianópolis
 460_letras_alemao_ciclo_basico_area_basica_de_ingresso_abi_20191.txt | Letras Alemão - Ciclo Básico - Área Básica de Ingresso (ABI) (2019) | Florianópolis
@@ -62,8 +72,10 @@
 473_letras_italiano_bacharelado_20191.txt | Letras Italiano - Bacharelado (2019) | Florianópolis
 472_letras_italiano_ciclo_basico_area_basica_de_ingresso_abi_20191.txt | Letras Italiano - Ciclo Básico - Área Básica de Ingresso (ABI) (2019) | Florianópolis
 474_letras_italiano_licenciatura_20191.txt | Letras Italiano - Licenciatura (2019) | Florianópolis
+222_matematica_bacharelado_20171.txt | Matemática - Bacharelado (2017) | Florianópolis
 4_matematica_bacharelado_20171.txt | Matemática - Bacharelado (2017) | Florianópolis
 222_matematica_bacharelado_20241.txt | Matemática - Bacharelado (2024) | Florianópolis
+223_matematica_licenciatura_20171.txt | Matemática - Licenciatura (2017) | Florianópolis
 223_matematica_licenciatura_20241.txt | Matemática - Licenciatura (2024) | Florianópolis
 103_medicina_20241.txt | Medicina (2024) | Florianópolis
 230_meteorologia_20261.txt | Meteorologia (2026) | Florianópolis
@@ -74,28 +86,44 @@
 227_quimica_tecnologica_bacharelado_20211.txt | Química Tecnológica - Bacharelado (2021) | Florianópolis
 502_zootecnia_20241.txt | Zootecnia (2024) | Florianópolis
 655_engenharia_de_computacao_campus_ararangua_20201.txt | Engenharia de Computação – Araranguá (2020) | Araranguá
+653_engenharia_de_energia_campus_ararangua_20181.txt | Engenharia de Energia – Araranguá (2018) | Araranguá
 653_engenharia_de_energia_campus_ararangua_20251.txt | Engenharia de Energia – Araranguá (2025) | Araranguá
 654_fisioterapia_campus_ararangua_20161.txt | Fisioterapia – Araranguá (2016) | Araranguá
+656_medicina_campus_ararangua_20182.txt | Medicina – Araranguá (2018/2) | Araranguá
 656_medicina_campus_ararangua_20251.txt | Medicina – Araranguá (2025) | Araranguá
 652_tecnologias_da_informacao_e_comunicacao_noturno_campus_ararangua_20171.txt | Tecnologias da Informação e Comunicação (Noturno) – Araranguá (2017) | Araranguá
 754_engenharia_de_controle_e_automacao_campus_blumenau_20232.txt | Engenharia de Controle e Automação – Blumenau (2023/2) | Blumenau
+753_engenharia_de_materiais_campus_blumenau_20171.txt | Engenharia de Materiais – Blumenau (2017) | Blumenau
 753_engenharia_de_materiais_campus_blumenau_20231.txt | Engenharia de Materiais – Blumenau (2023) | Blumenau
 755_engenharia_textil_campus_blumenau_20211.txt | Engenharia Têxtil – Blumenau (2021) | Blumenau
+751_matematica_licenciatura_noturno_campus_blumenau_20171.txt | Matemática - Licenciatura (Noturno) – Blumenau (2017) | Blumenau
 751_matematica_licenciatura_noturno_campus_blumenau_20231.txt | Matemática - Licenciatura (Noturno) – Blumenau (2023) | Blumenau
+756_matematica_licenciatura_campus_blumenau_20161.txt | Matemática - Licenciatura – Blumenau (2016) | Blumenau
+756_matematica_licenciatura_campus_blumenau_20171.txt | Matemática - Licenciatura – Blumenau (2017) | Blumenau
 756_matematica_licenciatura_campus_blumenau_20231.txt | Matemática - Licenciatura – Blumenau (2023) | Blumenau
+752_quimica_licenciatura_noturno_campus_blumenau_20171.txt | Química - Licenciatura (Noturno) – Blumenau (2017) | Blumenau
 752_quimica_licenciatura_noturno_campus_blumenau_20231.txt | Química - Licenciatura (Noturno) – Blumenau (2023) | Blumenau
+757_quimica_bacharelado_campus_blumenau_20192.txt | Química Bacharelado – Blumenau (2019/2) | Blumenau
 757_quimica_bacharelado_campus_blumenau_20241.txt | Química Bacharelado – Blumenau (2024) | Blumenau
 555_agronomia_campus_curitibanos_20212.txt | Agronomia – Curitibanos (2021/2) | Curitibanos
 553_engenharia_florestal_campus_curitibanos_20211.txt | Engenharia Florestal – Curitibanos (2021) | Curitibanos
 552_medicina_veterinaria_campus_curitibanos_20231.txt | Medicina Veterinária – Curitibanos (2023) | Curitibanos
 556_medicina_campus_curitibanos_20251.txt | Medicina – Curitibanos (2025) | Curitibanos
+601_ciencia_e_tecnologia_campus_de_joinville_20161.txt | Ciência e Tecnologia – Joinville (2016) | Joinville
 601_ciencia_e_tecnologia_campus_de_joinville_20251.txt | Ciência e Tecnologia – Joinville (2025) | Joinville
+602_engenharia_aeroespacial_campus_joinville_20161.txt | Engenharia Aeroespacial – Joinville (2016) | Joinville
 602_engenharia_aeroespacial_campus_joinville_20251.txt | Engenharia Aeroespacial – Joinville (2025) | Joinville
+603_engenharia_automotiva_campus_joinville_20161.txt | Engenharia Automotiva – Joinville (2016) | Joinville
 603_engenharia_automotiva_campus_joinville_20251.txt | Engenharia Automotiva – Joinville (2025) | Joinville
+607_engenharia_civil_de_infraestrutura_campus_joinville_20161.txt | Engenharia Civil de Infraestrutura – Joinville (2016) | Joinville
 607_engenharia_civil_de_infraestrutura_campus_joinville_20251.txt | Engenharia Civil de Infraestrutura – Joinville (2025) | Joinville
+608_engenharia_de_transportes_e_logistica_campus_joinville_20161.txt | Engenharia de Transportes e Logística – Joinville (2016) | Joinville
 608_engenharia_de_transportes_e_logistica_campus_joinville_20251.txt | Engenharia de Transportes e Logística – Joinville (2025) | Joinville
+604_engenharia_ferroviaria_e_metroviaria_campus_joinville_20161.txt | Engenharia Ferroviária e Metroviária – Joinville (2016) | Joinville
 604_engenharia_ferroviaria_e_metroviaria_campus_joinville_20251.txt | Engenharia Ferroviária e Metroviária – Joinville (2025) | Joinville
+605_engenharia_mecatronica_campus_joinville_20161.txt | Engenharia Mecatrônica – Joinville (2016) | Joinville
 605_engenharia_mecatronica_campus_joinville_20251.txt | Engenharia Mecatrônica – Joinville (2025) | Joinville
+606_engenharia_naval_campus_joinville_20161.txt | Engenharia Naval – Joinville (2016) | Joinville
 606_engenharia_naval_campus_joinville_20251.txt | Engenharia Naval – Joinville (2025) | Joinville
 713_ead_uab_administracao_publica_20171.txt | Administração Pública – EaD (2017) | EaD
 714_ead_uab_administracao_20171.txt | Administração – EaD (2017) | EaD
@@ -103,42 +131,84 @@
 709_ead_uab_filosofia_20171.txt | Filosofia – EaD (2017) | EaD
 703_ead_fisica_licenciatura_20171.txt | Física - Licenciatura – EaD (2017) | EaD
 716_ead_uab_historia_20251.txt | História – EaD (2025) | EaD
+710_ead_uab_letras_licenciatura_em_lingua_portuguesa_20152.txt | Letras - Licenciatura em Língua Portuguesa – EaD (2015/2) | EaD
 710_ead_uab_letras_licenciatura_em_lingua_portuguesa_20171.txt | Letras - Licenciatura em Língua Portuguesa – EaD (2017) | EaD
 715_ead_libras_lingua_brasileira_de_sinais_bacharelado_20202.txt | Libras - Língua Brasileira de Sinais - Bacharelado – EaD (2020/2) | EaD
 705_ead_libras_lingua_brasileira_de_sinais_licenciatura_20202.txt | Libras - Língua Brasileira de Sinais - Licenciatura – EaD (2020/2) | EaD
 717_ead_licenciatura_em_educacao_quilombola_20251.txt | Licenciatura em Educação Quilombola – EaD (2025) | EaD
+702_ead_matematica_licenciatura_20171.txt | Matemática - Licenciatura – EaD (2017) | EaD
+702_ead_matematica_licenciatura_20242.txt | Matemática - Licenciatura – EaD (2024/2) | EaD
 702_ead_matematica_licenciatura_20252.txt | Matemática - Licenciatura – EaD (2025/2) | EaD
+301_administracao_20081.txt | Administração (2008) | Currículos antigos
+316_administracao_noturno_20081.txt | Administração (Noturno) (2008) | Currículos antigos
+713_ead_uab_administracao_publica_20132.txt | Administração Pública – EaD (2013/2) | Currículos antigos
 704_ead_administracao_20072.txt | Administração – EaD (2007/2) | Currículos antigos
+714_ead_uab_administracao_20142.txt | Administração – EaD (2014/2) | Currículos antigos
+501_agronomia_20101.txt | Agronomia (2010) | Currículos antigos
+555_agronomia_campus_curitibanos_20141.txt | Agronomia – Curitibanos (2014) | Currículos antigos
+337_antropologia_20101.txt | Antropologia (2010) | Currículos antigos
+207_arquitetura_e_urbanismo_19961.txt | Arquitetura e Urbanismo (1996) | Currículos antigos
 451_artes_cenicas_20131.txt | Artes Cênicas (2013) | Currículos antigos
+503_ciencia_e_tecnologia_de_alimentos_20091.txt | Ciência e Tecnologia de Alimentos (2009) | Currículos antigos
 110_ciencias_biologicas_licenciatura_noturno_20101.txt | Ciências Biológicas - Licenciatura (Noturno) (2010) | Currículos antigos
 108_ciencias_biologicas_20061_bacharelado_em_ciencias_biologicas.txt | Ciências Biológicas – Bacharelado (2006) | Currículos antigos
+708_ead_uab_ciencias_biologicas_20132.txt | Ciências Biológicas – EaD (2013/2) | Currículos antigos
 108_ciencias_biologicas_20061_licenciatura_em_ciencias_biologicas.txt | Ciências Biológicas – Licenciatura (2006) | Currículos antigos
+302_ciencias_contabeis_20061.txt | Ciências Contábeis (2006) | Currículos antigos
+317_ciencias_contabeis_noturno_20061.txt | Ciências Contábeis (Noturno) (2006) | Currículos antigos
 707_ead_uab_ciencias_contabeis_20132.txt | Ciências Contábeis – EaD (2013/2) | Currículos antigos
+208_ciencias_da_computacao_20071.txt | Ciências da Computação (2007) | Currículos antigos
+304_ciencias_economicas_20092.txt | Ciências Econômicas (2009/2) | Currículos antigos
+318_ciencias_economicas_noturno_20092.txt | Ciências Econômicas (Noturno) (2009/2) | Currículos antigos
 706_ead_uab_ciencias_economicas_20132.txt | Ciências Econômicas – EaD (2013/2) | Currículos antigos
 551_ciencias_rurais_campus_curitibanos_20111.txt | Ciências Rurais – Curitibanos (2011) | Currículos antigos
 320_ciencias_sociais_noturno_20071_bacharelado_em_ciencias_sociais.txt | Ciências Sociais (Noturno) – Bacharelado (2007) | Currículos antigos
 320_ciencias_sociais_noturno_20071_licenciatura_em_ciencias_sociais.txt | Ciências Sociais (Noturno) – Licenciatura (2007) | Currículos antigos
 310_ciencias_sociais_20071_bacharelado_em_ciencias_sociais.txt | Ciências Sociais – Bacharelado (2007) | Currículos antigos
 310_ciencias_sociais_20071_licenciatura_em_ciencias_sociais.txt | Ciências Sociais – Licenciatura (2007) | Currículos antigos
+454_design_20121.txt | Design (2012) | Currículos antigos
 453_design_habilitacao_em_design_de_animacao_20091.txt | Design - Habilitação em Design de Animação (2009) | Currículos antigos
 420_design_habilitacao_em_design_grafico_20091.txt | Design - Habilitação em Design Gráfico (2009) | Currículos antigos
+303_direito_20101.txt | Direito (2010) | Currículos antigos
+5_direito_noturno_20101.txt | Direito (Noturno) (2010) | Currículos antigos
+334_educacao_do_campo_licenciatura_20092.txt | Educação do Campo - Licenciatura (2009/2) | Currículos antigos
 444_educacao_fisica_bacharelado_20061.txt | Educação Física - Bacharelado (2006) | Currículos antigos
 404_educacao_fisica_licenciatura_20061.txt | Educação Física - Licenciatura (2006) | Currículos antigos
 12_educacao_fisica_curricular_efc_coordenacao_20051.txt | Educação Física Curricular - EFC - (Coordenação) (2005) | Currículos antigos
+101_enfermagem_20111.txt | Enfermagem (2011) | Currículos antigos
+201_engenharia_civil_19911.txt | Engenharia Civil (1991) | Currículos antigos
 215_engenharia_de_alimentos_19911.txt | Engenharia de Alimentos (1991) | Currículos antigos
+234_engenharia_de_aquicultura_20101.txt | Engenharia de Aquicultura (2010) | Currículos antigos
+655_engenharia_de_computacao_campus_ararangua_20131.txt | Engenharia de Computação – Araranguá (2013) | Currículos antigos
+220_engenharia_de_controle_e_automacao_19911.txt | Engenharia de Controle e Automação (1991) | Currículos antigos
+754_engenharia_de_controle_e_automacao_campus_blumenau_20141.txt | Engenharia de Controle e Automação – Blumenau (2014) | Currículos antigos
+653_engenharia_de_energia_campus_ararangua_20111.txt | Engenharia de Energia – Araranguá (2011) | Currículos antigos
 233_engenharia_de_materiais_20011.txt | Engenharia de Materiais (2001) | Currículos antigos
+753_engenharia_de_materiais_campus_blumenau_20141.txt | Engenharia de Materiais – Blumenau (2014) | Currículos antigos
 212_engenharia_de_producao_civil_20071.txt | Engenharia de Produção Civil (2007) | Currículos antigos
 213_engenharia_de_producao_eletrica_20071.txt | Engenharia de Produção Elétrica (2007) | Currículos antigos
 214_engenharia_de_producao_mecanica_20071.txt | Engenharia de Produção Mecânica (2007) | Currículos antigos
 235_engenharia_eletronica_20092.txt | Engenharia Eletrônica (2009/2) | Currículos antigos
+553_engenharia_florestal_campus_curitibanos_20141.txt | Engenharia Florestal – Curitibanos (2014) | Currículos antigos
+203_engenharia_mecanica_20061.txt | Engenharia Mecânica (2006) | Currículos antigos
+216_engenharia_quimica_19911.txt | Engenharia Química (1991) | Currículos antigos
+755_engenharia_textil_campus_blumenau_20141.txt | Engenharia Têxtil – Blumenau (2014) | Currículos antigos
+102_farmacia_20111.txt | Farmácia (2011) | Currículos antigos
 106_farmacia_analises_clinicas_19911.txt | Farmácia - Analises Clínicas (1991) | Currículos antigos
 107_farmacia_tecnologia_de_alimentos_19911.txt | Farmácia - Tecnologia de Alimentos (1991) | Currículos antigos
+329_filosofia_noturno_20061_bacharelado_em_filosofia.txt | Filosofia (Noturno) – Bacharelado (2006) | Currículos antigos
+329_filosofia_noturno_20061_licenciatura_em_filosofia.txt | Filosofia (Noturno) – Licenciatura (2006) | Currículos antigos
 328_filosofia_20061_bacharelado_em_filosofia.txt | Filosofia – Bacharelado (2006) | Currículos antigos
+709_ead_uab_filosofia_20072.txt | Filosofia – EaD (2007/2) | Currículos antigos
 328_filosofia_20061_licenciatura_em_filosofia.txt | Filosofia – Licenciatura (2006) | Currículos antigos
+2_fisica_bacharelado_20091.txt | Física - Bacharelado (2009) | Currículos antigos
+225_fisica_licenciatura_noturno_20091.txt | Física - Licenciatura (Noturno) (2009) | Currículos antigos
+703_ead_fisica_licenciatura_20111.txt | Física - Licenciatura – EaD (2011) | Currículos antigos
 332_geografia_noturno_20071_bacharelado_em_geografia.txt | Geografia (Noturno) – Bacharelado (2007) | Currículos antigos
 332_geografia_noturno_20071_licenciatura_em_geografia.txt | Geografia (Noturno) – Licenciatura (2007) | Currículos antigos
 331_geografia_20071_bacharelado_em_geografia.txt | Geografia – Bacharelado (2007) | Currículos antigos
 331_geografia_20071_licenciatura_em_geografia.txt | Geografia – Licenciatura (2007) | Currículos antigos
+336_geologia_20101.txt | Geologia (2010) | Currículos antigos
 326_historia_20071.txt | História (2007) | Currículos antigos
 327_historia_noturno_20071.txt | História (Noturno) (2007) | Currículos antigos
 711_ead_uab_letras_licenciatura_em_lingua_espanhola_20111.txt | Letras - Licenciatura em Língua Espanhola – EaD (2011) | Currículos antigos
@@ -171,19 +241,31 @@
 427_letras_italiano_20071_licenciatura_em_letras_italiano.txt | Letras Italiano – Licenciatura (2007) | Currículos antigos
 441_letras_libras_lingua_brasileira_de_sinais_bacharelado_20121.txt | Letras Libras - Língua Brasileira de Sinais - Bacharelado (2012) | Currículos antigos
 440_letras_libras_lingua_brasileira_de_sinais_licenciatura_20121.txt | Letras Libras - Língua Brasileira de Sinais - Licenciatura (2012) | Currículos antigos
+715_ead_libras_lingua_brasileira_de_sinais_bacharelado_20082.txt | Libras - Língua Brasileira de Sinais - Bacharelado – EaD (2008/2) | Currículos antigos
+705_ead_libras_lingua_brasileira_de_sinais_licenciatura_20062.txt | Libras - Língua Brasileira de Sinais - Licenciatura – EaD (2006/2) | Currículos antigos
 970_magister_ciencias_naturais_e_matematica_de_1_grau_sao_bento_do_sul_20001.txt | Magister - Ciências Naturais e Matemática de 1º Grau (2000) | Currículos antigos
 971_magister_ciencias_naturais_e_matematica_de_1_grau_sao_francisco_do_sul_20001.txt | Magister - Ciências Naturais e Matemática de 1º Grau (2000) | Currículos antigos
 972_magister_ciencias_naturais_e_matematica_de_1_grau_indaial_20001.txt | Magister - Ciências Naturais e Matemática de 1º Grau (2000) | Currículos antigos
 973_magister_ciencias_naturais_e_matematica_de_1_grau_imbituba_20001.txt | Magister - Ciências Naturais e Matemática de 1º Grau (2000) | Currículos antigos
 974_magister_ciencias_naturais_e_matematica_de_1_grau_sao_miguel_do_oeste_20001.txt | Magister - Ciências Naturais e Matemática de 1º Grau (2000) | Currículos antigos
 976_magister_fisica_licenciatura_plena_bahia_20001.txt | Magister - Física - Licenciatura Plena (2000) | Currículos antigos
+222_matematica_bacharelado_20011.txt | Matemática - Bacharelado (2001) | Currículos antigos
+223_matematica_licenciatura_20081.txt | Matemática - Licenciatura (2008) | Currículos antigos
 224_matematica_licenciatura_noturno_20081.txt | Matemática - Licenciatura (Noturno) (2008) | Currículos antigos
+751_matematica_licenciatura_noturno_campus_blumenau_20141.txt | Matemática - Licenciatura (Noturno) – Blumenau (2014) | Currículos antigos
 701_ead_matematica_licenciatura_maranhao_20092.txt | Matemática - Licenciatura – EaD (2009/2) | Currículos antigos
+702_ead_matematica_licenciatura_20092.txt | Matemática - Licenciatura – EaD (2009/2) | Currículos antigos
+103_medicina_20031.txt | Medicina (2003) | Currículos antigos
+552_medicina_veterinaria_campus_curitibanos_20122.txt | Medicina Veterinária – Curitibanos (2012/2) | Currículos antigos
+230_meteorologia_20121.txt | Meteorologia (2012) | Currículos antigos
+9_nutricao_20091.txt | Nutrição (2009) | Currículos antigos
 333_oceanografia_20081.txt | Oceanografia (2008) | Currículos antigos
 104_odontologia_20071.txt | Odontologia (2007) | Currículos antigos
 308_pedagogia_20091.txt | Pedagogia (2009) | Currículos antigos
 3_quimica_bacharelado_campus_florianopolis_20091_bacharelado_em_quimica.txt | Química - Bacharelado – Bacharelado (2009) | Currículos antigos
 3_quimica_bacharelado_campus_florianopolis_20091_bacharelado_em_quimica_tecnologica.txt | Química - Bacharelado – Bacharelado (2009) | Currículos antigos
+205_quimica_licenciatura_20091.txt | Química - Licenciatura (2009) | Currículos antigos
+752_quimica_licenciatura_noturno_campus_blumenau_20141.txt | Química - Licenciatura (Noturno) – Blumenau (2014) | Currículos antigos
 217_quimica_19911_bacharelado_em_quimica_tecnologica.txt | Química – Bacharelado (1991) | Currículos antigos
 217_quimica_19911_quimica_bacharelado.txt | Química – Bacharelado (1991) | Currículos antigos
 217_quimica_19911_quimica_licenciatura.txt | Química – Licenciatura (1991) | Currículos antigos
@@ -193,4 +275,6 @@
 309_servico_social_20132.txt | Serviço Social (2013/2) | Currículos antigos
 339_servico_social_noturno_20132.txt | Serviço Social (Noturno) (2013/2) | Currículos antigos
 238_sistemas_de_informacao_noturno_20111.txt | Sistemas de Informação (Noturno) (2011) | Currículos antigos
+652_tecnologias_da_informacao_e_comunicacao_noturno_campus_ararangua_20111.txt | Tecnologias da Informação e Comunicação (Noturno) – Araranguá (2011) | Currículos antigos
 651_tecnologias_da_informacao_e_comunicacao_campus_ararangua_20111.txt | Tecnologias da Informação e Comunicação – Araranguá (2011) | Currículos antigos
+502_zootecnia_20081.txt | Zootecnia (2008) | Currículos antigos

@@ -1,0 +1,220 @@
+# Engenharia Química (curso 216), currículo 19911
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=216&curriculo=19911
+#   (texto em files/ufsc/fontes/216_19911.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 216
+# curriculo: 19911
+# habilitacao: Engenharia Química
+# situacao: automatico
+# ch_obrigatoria_pdf: 4374
+# ch_obrigatoria_grade: 4158
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+
+[Fase 1]
+EQA5103 | Introdução à Engenharia Química                        | ha: 36
+FSC5101 | Física I                                               | ha: 72
+GMT5617 | Desenho Técnico para Engenharia Química e de Alimentos | ha: 72
+INE5201 | Introdução à Ciência da Computação                     | ha: 54
+MTM3110 | Cálculo 1                                              | ha: 72
+QMC5152 | Química Geral e Inorgânica I                           | ha: 72
+
+[Fase 2]
+FSC5002 | Física II                    | ha: 72 | pre: FSC5101 | preCH: 90
+FSC5122 | Física Experimental I        | ha: 54 | pre: FSC5101
+MTM3120 | Cálculo 2                    | ha: 72 | pre: MTM3110
+MTM3121 | Álgebra Linear               | ha: 72
+QMC5125 | Química Geral Experimental A | ha: 36 | pre: QMC5152
+QMC5222 | Química Orgânica Teórica A   | ha: 72 | pre: QMC5152
+
+[Fase 3]
+EMC5131 | Estática e Introdução à Mecânica dos Sólidos                    | ha: 72 | pre: FSC5002
+FSC5113 | Física III                                                      | ha: 72 | pre: FSC5002
+MTM3103 | Cálculo 3                                                       | ha: 72 | pre: MTM3120
+MTM3131 | Equações Diferenciais Ordinárias                                | ha: 72 | pre: MTM3120, MTM3121
+QMC5229 | Química Orgânica Cinética química e noções de dinâmica química. | ha: 72 | pre: QMC5222
+QMC5450 | Fundamentos da Cinética Química                                 | ha: 36 | pre: MTM3120, QMC5152
+
+[Fase 4]
+EQA5318 | Introdução aos Processos Químicos | ha: 72 | pre: FSC5002, QMC5152
+FSC5114 | Física IV                         | ha: 72 | pre: FSC5113
+FSC5123 | Física Experimental II            | ha: 54 | pre: FSC5113
+MTM3104 | Cálculo 4                         | ha: 72 | pre: MTM3131
+QMC5230 | Química Orgânica Experimental I   | ha: 72 | pre: QMC5222
+QMC5350 | Fundamentos da Química Analítica  | ha: 36 | pre: QMC5152
+
+[Fase 5]
+DIR5996 | Noções Gerais de Direito                         | ha: 54
+EQA5201 | Materiais e Corrosão                             | ha: 54 | pre: QMC5450
+EQA5341 | Termodinâmica para Engenharia Química I          | ha: 72 | pre: EQA5318, MTM3120
+EQA5415 | Fenômenos de Transferência I                     | ha: 72 | pre: EQA5318, MTM3120
+INE5108 | Estatística e Probabilidade para Ciências Exatas | ha: 54 | pre: MTM3120
+INE5202 | Cálculo Numérico em Computadores                 | ha: 72 | pre: INE5201, MTM3103
+QMC5351 | Química Analítica Instrumental                   | ha: 72 | pre: QMC5350
+
+[Fase 6]
+BQA5126 | Introdução à Engenharia Bioquímica                              | ha: 72 | pre: QMC5230
+EQA5313 | Operações Unitárias de Transferência de Quantidade de Movimento | ha: 72 | pre: EQA5415
+EQA5342 | Termodinâmica para Engenharia Química II                        | ha: 72 | pre: EQA5341
+EQA5408 | Cálculo de Reatores I                                           | ha: 72 | pre: EQA5318
+EQA5416 | Fenômenos de Transferência II                                   | ha: 72 | pre: EQA5415
+
+[Fase 7]
+EPS5211 | Programação Econômica e Financeira              | ha: 54 | preCH: 2000
+EQA5316 | Engenharia Bioquímica                           | ha: 72 | pre: BQA5126, EQA5318
+EQA5331 | Operações Unitárias de Transferência de Calor I | ha: 72 | pre: EQA5416
+EQA5345 | Fenômenos de Superfície                         | ha: 72 | pre: EQA5342
+EQA5409 | Cálculo de Reatores II                          | ha: 72 | pre: EQA5408
+EQA5417 | Fenômenos de Transferência III                  | ha: 72 | pre: EQA5415
+
+[Fase 8]
+EQA5214 | Indústrias Químicas                                               | ha: 72 | pre: EQA5318
+EQA5312 | Análise e Simulação de Processos                                  | ha: 72 | pre: EQA5416, INE5202
+EQA5333 | Operações Unitárias de Transferência de Calor e Massa             | ha: 72 | pre: EQA5416
+EQA5506 | Projetos I                                                        | ha: 72 | preCH: 2520
+EQA5531 | Laboratório de Fenômenos de Transferência e Operações Unitárias I | ha: 72 | pre: EQA5313, EQA5416
+
+[Fase 9]
+EQA5309 | Engenharia Ambiental                                               | ha: 72 | pre: EQA5313
+EQA5508 | Projeto de Conclusão de Curso                                      | ha: 54 | pre: EQA5506
+EQA5517 | Laboratório para Engenharia Química                                | ha: 54 | pre: EQA5342, EQA5409
+EQA5521 | Controle de Processos I                                            | ha: 72 | pre: EQA5417, MTM3104
+EQA5532 | Laboratório de Fenômenos de Transferência e Operações Unitárias II | ha: 72 | pre: EQA5331, EQA5417
+
+[Fase 10]
+EQA5615 | Estágio Supervisionado | ha: 720 | pre: EQA5333, QMC5450 | preCH: 3474
+OPT        | Optativas | ha: 216 | optativa
+
+[Optativas Profissionalizantes]
+EGC5013 | Gestão do Conhecimento nas Organizações                                         | ha: 72
+EQA5219 | Indústrias de Óleos, Gorduras e Bebidas                                         | ha: 54
+EQA5226 | Fermentações Industriais                                                        | ha: 54
+EQA5230 | Segurança em Indústria                                                          | ha: 54
+EQA5235 | Tecnologia Têxtil                                                               | ha: 54
+EQA5236 | Tecnologia Cerâmica                                                             | ha: 54
+EQA5237 | Petroquímica                                                                    | ha: 54
+EQA5238 | Análise e Controle de Processos da Indústria de Petróleo e Gás                  | ha: 54
+EQA5239 | Fundamentos da Engenharia de Petróleo                                           | ha: 54
+EQA5413 | Catálise Heterogênea                                                            | ha: 54
+EQA5425 | Tópicos Especiais em Fenômenos de Transferência e Operações Unitárias           | ha: 54
+EQA5426 | Tópicos Especiais em Engenharia Química I                                       | ha: 54
+EQA5427 | Tópicos Especiais em Engenharia de Alimentos                                    | ha: 54
+EQA5429 | Tópicos Especiais em Engenharia Química II                                      | ha: 54
+EQA5430 | Tópicos Especiais em Engenaria Química III _                                    | ha: 54
+EQA5501 | Estágio Curricular Optativo I _                                                 | ha: 54
+EQA5502 | Iniciação Científica                                                            | ha: 54
+EQA5512 | Estágio Curricular Optativo II
+EQA5550 | Tecnologia de Celulose e Papel                                                  | ha: 54
+EQA5560 | Introdução à Engenharia de Sistemas Poliméricos                                 | ha: 54
+EQA5561 | Introdução à Engenharia Genômica                                                | ha: 54
+EQA5562 | Aplicação de Ferramentas Computacionais na Solução de Problemas de Eng. Química | ha: 54
+EQA5563 | Atividades de Gestão e Empreendedorismo                                         | ha: 54
+EQA5622 | Pós-Graduação - Controle de Processos da Indústria de Petróleo e Gás            | ha: 54
+EQA5623 | Pós- Graduação - Simulação Numérica de Fenômenos de Transporte                  | ha: 54
+EQA5624 | Pós-Graduação Conversão Térmica de Biomassa                                     | ha: 54
+EQA5625 | Pós-Graduação - Tecnologia de Biorreatores                                      | ha: 54
+EQA5626 | Pós-Graduação - Fundamentos em Processos de Separação                           | ha: 54
+EQA5627 | Pós-Graduação - Tecnologias de Produção de Biocombustíveis                      | ha: 54
+EQA5801 | Programa de Intercâmbio I _
+EQA5802 | Programa de Intercâmbio II
+EQA5803 | Programa de Intercâmbio III
+LSB7244 | Língua Brasileira de Sinais - Libras I (PCC 18h-a)                              | ha: 72
+MTM5801 | H Cálculo I                                                                     | ha: 108
+MTM5802 | H Cálculo II                                                                    | ha: 108
+MTM5803 | H Cálculo III                                                                   | ha: 108
+MTM5804 | H-Cálculo IV                                                                    | ha: 108
+MTM5812 | H-Álgebra II                                                                    | ha: 108
+MTM5813 | H-Álgebra III                                                                   | ha: 108
+MTM5814 | H-Análise Linear                                                                | ha: 108
+
+[Equivalências]
+CEC1103 = INE5202
+CEC1128 = INE5201
+CEC1221 = INE5108
+CEC5108 = INE5108
+CEC5201 = INE5201
+CEC5202 = INE5202
+DPS1140 = DIR5996
+DPS5140 = DIR5996
+EGR5617 = GMT5617
+ENQ1103 = EQA5103
+ENQ1201 = EQA5201
+ENQ1235 = EQA5235
+ENQ1236 = EQA5236
+ENQ1237 = EQA5237
+ENQ1309 = EQA5309
+ENQ1312 = EQA5312
+ENQ1316 = EQA5316
+ENQ1321 = EQA5318
+ENQ1331 = EQA5331
+ENQ1333 = EQA5333
+ENQ1341 = EQA5341
+ENQ1342 = EQA5342
+ENQ1408 = EQA5408
+ENQ1409 = EQA5409
+ENQ1413 = EQA5413
+ENQ1415 = EQA5415
+ENQ1416 = EQA5416
+ENQ1417 = EQA5417
+ENQ1425 = EQA5425
+ENQ1505 = EQA5506
+ENQ1521 = EQA5521
+ENQ1531 = EQA5531
+ENQ1532 = EQA5532
+ENQ1615 = EQA5615
+ENQ5201 = EQA5201
+ENQ5214 = EQA5214
+ENQ5230 = EQA5230
+ENQ5235 = EQA5235
+ENQ5236 = EQA5236
+ENQ5237 = EQA5237
+ENQ5309 = EQA5309
+ENQ5312 = EQA5312
+ENQ5313 = EQA5313
+ENQ5316 = EQA5316
+ENQ5318 = EQA5318
+ENQ5331 = EQA5331
+ENQ5333 = EQA5333
+ENQ5341 = EQA5341
+ENQ5342 = EQA5342
+ENQ5408 = EQA5408
+ENQ5409 = EQA5409
+ENQ5413 = EQA5413
+ENQ5415 = EQA5415
+ENQ5416 = EQA5416
+ENQ5417 = EQA5417
+ENQ5501 = EQA5501
+ENQ5502 = EQA5502
+ENQ5506 = EQA5506
+ENQ5517 = EQA5517
+ENQ5521 = EQA5521
+ENQ5531 = EQA5531
+ENQ5532 = EQA5532
+ENQ5615 = EQA5615
+EPS1211 = EPS5211
+EQA5507 = EQA5508
+FSC1101 = FSC5101
+FSC1122 = FSC5122
+FSC5112 = FSC5002
+FSC5120 = FSC5114
+FSC5125 = FSC5123
+FSC5132 = FSC5002
+FSC5133 = FSC5113
+LSB7904 = LSB7244
+MTM1163 = MTM3103
+MTM3101 = MTM3110
+MTM3112 = MTM3121
+MTM5115 = MTM3110
+MTM5117 = MTM3131
+MTM5162 = MTM5802
+MTM5247 = MTM3121
+QMC1125 = QMC5125
+QMC1222 = QMC5222
+QMC1229 = QMC5229
+QMC1230 = QMC5230
+QMC5150 = QMC5152
+QMC5312 = QMC5350
+QMC5314 = QMC5351
+QMC5412 = QMC5450

@@ -1,0 +1,100 @@
+# Design - Habilitação em Design de Produto (curso 452), currículo 20171
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=452&curriculo=20171
+#   (texto em files/ufsc/fontes/452_20171.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 452
+# curriculo: 20171
+# habilitacao: Bacharelado em Design, habilitação em Design de Produto
+# situacao: automatico
+# ch_obrigatoria_pdf: 2880
+# ch_obrigatoria_grade: 3401
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+
+[Fase 1]
+EGR7104 | Criatividade          | ha: 72
+EGR7105 | Desenho de Observação | ha: 72
+EGR7106 | Representação Gráfica | ha: 72
+EGR7107 | História da Arte      | ha: 54
+EGR7109 | Teoria da Cor         | ha: 54
+EGR7110 | Plástica              | ha: 54
+EGR7111 | Oficina de Portfólio  | ha: 36
+EGR7118 | Design e Cultura      | ha: 36
+
+[Fase 2]
+EGR5056 | Composição                                    | ha: 54
+EGR5101 | Semiótica                                     | ha: 54
+EGR7112 | Metodologia de Projeto                        | ha: 54
+EGR7115 | História e Evolução do Design                 | ha: 54
+EGR7116 | Teoria da Forma                               | ha: 54
+EGR7155 | Desenho Técnico CAD                           | ha: 72 | pre: EGR7106
+EGR7184 | Resistência dos Materiais                     | ha: 36
+EGR7236 | Seminários: Design Social, Economia e Cultura | ha: 54
+
+[Fase 3]
+# conjunto (CAGR): EGR7256 EGR7257 EGR7258
+EGR7151 | Materiais e Processos                                 | ha: 72
+# conjunto (CAGR): EGR7151 EGR7257 EGR7258
+EGR7256 | Projeto de Produto 21 - Produto de Baixa Complexidade | ha: 72 | pre: EGR7112, EGR7155
+# conjunto (CAGR): EGR7151 EGR7256 EGR7258
+EGR7257 | Ergonomia do Produto I                                | ha: 72
+# conjunto (CAGR): EGR7151 EGR7256 EGR7257
+EGR7258 | Oficina de Modelos e Protótipos                       | ha: 72
+EGR7291 | Fotografia e Tratamento de Imagem                     | ha: 72
+EGR7292 | Sketch e Redering                                     | ha: 54
+
+[Fase 4]
+EGR7114 | Comportamento do Consumidor e Economia                                   | ha: 36
+# conjunto (CAGR): EGR7260 EGR7261 EGR7262
+EGR7153 | Materiais e Processos II                                                 | ha: 72
+EGR7185 | InfoDesign                                                               | ha: 36
+# conjunto (CAGR): EGR7153 EGR7261 EGR7262
+EGR7260 | Projeto 22 - Produtos de Média Complexidade                              | ha: 72 | pre: EGR7256
+# conjunto (CAGR): EGR7153 EGR7260 EGR7262
+EGR7261 | Ergonomia do Produto II                                                  | ha: 72
+# conjunto (CAGR): EGR7153 EGR7260 EGR7261
+EGR7262 | Oficina de Modelos e Protótipos II                                       | ha: 72
+EGR7280 | Gestão de Projetos Validação de um módulo de projeto a escolha do aluno. | ha: 72
+EGR7293 | Projeto Suplementar                                                      | ha: 288
+
+[Fase 5]
+EGR7186 | Design e Sustentabilidade                  | ha: 54
+EGR7191 | Marketing                                  | ha: 54
+EGR7193 | Pesquisa em Design                         | ha: 36
+# conjunto (CAGR): EGR7265 EGR7266 EGR7267
+EGR7264 | Projeto 23 - Produtos de Alta Compelxidade | ha: 72 | pre: EGR7260
+# conjunto (CAGR): EGR7264 EGR7266 EGR7267
+EGR7265 | Prototipagem                               | ha: 72
+# conjunto (CAGR): EGR7264 EGR7265 EGR7267
+EGR7266 | Modelagem 3D Avançada                      | ha: 72
+# conjunto (CAGR): EGR7264 EGR7265 EGR7266
+EGR7267 | Design e Inovação                          | ha: 72
+
+[Fase 6]
+EGR7294 | Normatização e Design | ha: 53
+
+[Fase 7]
+EGR7196 | PCC 1   | ha: 90
+EGR7198 | Estágio | ha: 360
+
+[Fase 8]
+EGR7197 | PCC 2 | ha: 450
+OPT        | Optativas | ha: 108 | optativa
+
+[Optativas Profissionalizantes]
+EGR5009 | Técnicas Expressivas                              | ha: 54
+EGR5027 | Experimentos em Cerâmica I                        | ha: 72
+EGR5028 | Experimentos em Cerâmica II                       | ha: 72
+EGR7205 | Design de Superfície                              | ha: 54
+EGR7207 | Fotografia Avançada                               | ha: 72
+EGR7224 | Caricatura e Charge Animada                       | ha: 54
+EGR7226 | Aquarela I                                        | ha: 72
+LSB7904 | Língua Brasileira de Sinais I (PCC 18horas- aula) | ha: 72
+
+[Equivalências]
+EGR7195 = EGR7294
+EGR7800 = EGR7112
+EGR7801 = EGR7236
+LSB7244 = LSB7904

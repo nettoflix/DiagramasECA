@@ -1,0 +1,168 @@
+# Ciências Contábeis (curso 302), currículo 20061
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=302&curriculo=20061
+#   (texto em files/ufsc/fontes/302_20061.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 302
+# curriculo: 20061
+# habilitacao: Bacharelado em Ciências Contábeis
+# situacao: automatico
+# ch_obrigatoria_pdf: 3612
+# ch_obrigatoria_grade: 3504
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - 1 obrigatória(s) fora das fases (títulos: Complementares conforme as normatizações estabelecidas pelo Colegiado do curso.); ficaram na fase 10
+
+[Fase 1]
+CAD5103 | Administração I                   | ha: 72
+CCN5115 | Contabilidade I                   | ha: 72
+DIR5966 | Legislação Comercial e Societária | ha: 72
+LLV5603 | Produção Textual Acadêmica I      | ha: 60
+MTM5134 | Matemática I                      | ha: 72
+
+[Fase 2]
+CCN5116 | Contabilidade II                                                                                                                                                                                                                                                                                                                          | ha: 72 | pre: CCN5115
+CNM5145 | Teoria Econômica 1. Noções gerais sobre o Direito do trabalho. 2. Empregado. 3. Empregador. 4. Contrato do trabalho e relações de trabalho. 5. Salário e remuneração. 6. Estabilidade e garantias de emprego. 7. Extinção do contrato de trabalho. 8. Acidente de trabalho. 9. Direito processual do trabalho. 10. Direito Previdenciário | ha: 72
+DIR5972 | Legislação Social e Previdenciária                                                                                                                                                                                                                                                                                                        | ha: 72
+INE5125 | Métodos Estatísticos I                                                                                                                                                                                                                                                                                                                    | ha: 72
+MTM5151 | Matemática Financeira I                                                                                                                                                                                                                                                                                                                   | ha: 72
+
+[Fase 3]
+CCN5117 | Contabilidade III               | ha: 72 | pre: CCN5116
+CCN5124 | Laboratório de Prática Contábil | ha: 72 | pre: CCN5116
+FIL5109 | Ética e Filosofia Política      | ha: 72
+INE5126 | Métodos Estatísticos II         | ha: 72 | pre: INE5125
+MTM5152 | Matemática Financeira II        | ha: 72 | pre: MTM5151
+
+[Fase 4]
+CCN5119 | Contabilidade Superior  | ha: 72 | pre: CCN5117
+CCN5120 | Contabilometria         | ha: 72 | pre: INE5125
+CCN5137 | Contabilidade de Custos | ha: 72 | pre: CCN5117
+DIR5991 | Legislação Tributária   | ha: 72
+
+[Fase 5]
+CCN5139 | Análise de Custos                   | ha: 72 | pre: CCN5137
+CCN5171 | Contabilidade Pública I             | ha: 72
+CCN5303 | Análise das Demonstrações Contábeis | ha: 72 | pre: CCN5119
+CCN5321 | Contabilidade Tributária I          | ha: 72 | pre: DIR5991
+CNM5305 | Mercado de Capitais                 | ha: 72 | pre: MTM5152
+
+[Fase 6]
+CCN5140 | Contabilidade Gerencial               | ha: 72 | pre: CCN5139
+CCN5141 | Técnicas de Pesquisa em Contabilidade | ha: 72 | pre: CCN5119
+CCN5172 | Contabilidade Pública II              | ha: 72 | pre: CCN5171
+CCN5180 | Contabilidade e Finanças              | ha: 72 | pre: MTM5152
+CCN5322 | Contabilidade Tributária II           | ha: 72 | pre: DIR5991
+
+[Fase 7]
+CCN5181 | Simulação Gerencial I           | ha: 36 | pre: CCN5140
+CCN5183 | Contabilidade Atuarial          | ha: 36 | pre: CCN5180
+CCN5184 | Contabilidade Avançada          | ha: 72 | pre: CCN5119
+CCN5185 | Sistemas de Informação Contábil | ha: 72 | pre: CCN5124
+CCN5186 | Teoria da Contabilidade         | ha: 72 | pre: CCN5119
+CCN5318 | Auditoria Contábil I            | ha: 72 | pre: CCN5303
+
+[Fase 8]
+CCN5147 | Perícia Contábil        | ha: 72 | pre: CCN5318
+CCN5182 | Simulação Gerencial II  | ha: 36 | pre: CCN5181
+CCN5320 | Auditoria Contábil II   | ha: 72 | pre: CCN5318
+CCN5323 | Planejamento Tributário | ha: 72 | pre: CCN5321, CCN5322
+CCN5325 | Controladoria           | ha: 72 | pre: CCN5140
+
+[Fase 9]
+CCN5404 | Trabalho de Conclusão do Curso - TCC        | ha: 180 | pre: CCN5141
+CCN5405 | Trabalho de Conclusão de Curso - TCC/Artigo | ha: 180 | pre: CCN5141
+
+[Fase 10]
+CCN5301 | Atividades Complementares | ha: 384
+OPT        | Optativas | ha: 288 | optativa
+
+[Optativas Profissionalizantes]
+CCN5166 | Contabilidade Rural                                                          | ha: 72
+CCN5167 | Contabilidade Hotelaria Turismo                                              | ha: 36
+CCN5231 | Tópicos Especiais de Contabilidade I                                         | ha: 36
+CCN5232 | Tópicos Especiais de Contabilidade II                                        | ha: 36
+CCN5233 | Tópicos Especiais de Contabilidade III                                       | ha: 72
+CCN5234 | Top. Esp. de Contabilidade III - Simulação de Empresas do Sistema Financeiro | ha: 72
+CCN5235 | Controles Internos                                                           | ha: 36
+CCN5236 | Tópicos Especiais da Pesquisa em Contabilidade                               | ha: 36
+CCN5241 | Tópicos Especiais de Contabilidade Gerencial I                               | ha: 36
+CCN5242 | Tópicos Especiais de Contabilidade Gerencial II                              | ha: 36
+CCN5243 | Tópicos Especiais de Contabilidade Gerencial III                             | ha: 72
+CCN5245 | Tópicos Especiais da Contabilidade do Terceiro Setor                         | ha: 36
+CCN5246 | Tópicos Especiais de Contabilidade Societária                                | ha: 36
+CCN5247 | Contabilidade e Responsabilidade Social                                      | ha: 72
+CCN5248 | Controle Interno na Administração Pública                                    | ha: 72
+CCN5249 | Contabilidade de Ativos Intangíveis                                          | ha: 72
+CCN5250 | Contabilidade e Avaliação Multicriterial                                     | ha: 72
+CCN5251 | Tópicos Especiais de Contabilidade Pública I                                 | ha: 36
+CCN5252 | Tópicos Especiais de Contabilidade Pública II                                | ha: 36
+CCN5253 | Tópicos Especiais de Contabilidade Pública III                               | ha: 72
+CCN5254 | Sistemas de Informações Gerenciais                                           | ha: 72
+CCN5255 | Perícia Societária                                                           | ha: 36
+CCN5257 | Contabilidade de Instituições Financeiras                                    | ha: 72
+CCN5259 | Normas Internacionais de Contabilidade                                       | ha: 72
+CCN5261 | Contabilidade de Empresas Imobiliárias                                       | ha: 36
+CCN5262 | Contabilidade de Cooperativas                                                | ha: 36
+CCN5264 | Obrigações Acessórias- Declarações                                           | ha: 72
+CCN5265 | Investigação Científica em Contabilidade                                     | ha: 36
+CCN5266 | Aspectos Tributários - Imposto de renda Pessoa Física                        | ha: 36
+CCN9501 | Governança nas Organizações                                                  | ha: 36
+EGC5028 | Habitats de Inovação                                                         | ha: 72
+EGC5029 | Gestão da Sustentabilidade                                                   | ha: 36
+EGC5263 | Finanças Pessoais                                                            | ha: 72
+LSB7904 | Língua Brasileira de Sinais I (PCC 18horas-                                  | ha: 72
+
+[Equivalências]
+CAD5133 = CCN5180
+CAD5147 = CCN5180
+CAD5151 = CAD5103
+CAD7001 = CAD5103
+CCN5118 = CCN5184
+CCN5121 = CCN5124
+CCN5144 = CCN5171
+CCN6000 = CCN5115
+CCN6001 = CCN5116
+CCN6002 = CCN5117
+CCN6003 = CCN5119
+CCN6004 = MTM5152
+CCN6005 = CCN5120
+CCN6006 = CCN5137
+CCN6007 = CCN5186
+CCN6010 = CCN5180
+CCN6011 = CCN5139
+CCN6012 = CCN5322
+CCN6013 = CCN5303
+CCN6015 = CCN5184
+CCN6016 = CCN5140
+CCN6017 = CCN5124
+CCN6018 = CCN5171
+CCN6019 = CCN5172
+CCN6021 = CCN5318
+CCN6022 = CCN5320
+CCN6023 = CCN5181
+CCN6024 = CCN5182
+CCN6025 = CCN5185
+CCN6027 = CCN5323
+CCN6028 = CCN5325
+CCN6029 = CCN5147
+CCN6105 = CCN5183
+CNM7102 = CNM5305
+CNM7307 = CNM5305
+DIR6010 = DIR5966
+EPS5119 = CCN5120
+INE6010 = INE5126
+INE7001 = INE5125
+INE7004 = INE5125
+INE7013 = INE5125
+LLE7881 = LSB7904
+LLV7801 = LLV5603
+MTM3100 = MTM5134
+MTM3561 = MTM5151
+MTM5126 = MTM5134
+MTM5150 = MTM5151
+MTM5182 = MTM5134
+MTM9134 = MTM5134

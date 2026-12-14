@@ -1,0 +1,233 @@
+# Direito (curso 303), currículo 20101
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=303&curriculo=20101
+#   (texto em files/ufsc/fontes/303_20101.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 303
+# curriculo: 20101
+# habilitacao: Bacharelado em Direito
+# situacao: automatico
+# ch_obrigatoria_pdf: 4440
+# ch_obrigatoria_grade: 3900
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - DIR5021 (Atividade de Ensino) sem h/a no PDF; ficou de fora
+#   - DIR5022 (Atividades de Pesquisa) sem h/a no PDF; ficou de fora
+#   - DIR5023 (Atividades de Extensão) sem h/a no PDF; ficou de fora
+#   - DIR5024 (Estudos de Caso) sem h/a no PDF; ficou de fora
+#   - DIR5025 (Oficinas de Cidadania) sem h/a no PDF; ficou de fora
+#   - DIR5026 (Outras Atividades) sem h/a no PDF; ficou de fora
+#   - DIR5027 (Estágios) sem h/a no PDF; ficou de fora
+#   - DIR5028 (Eventos) sem h/a no PDF; ficou de fora
+#   - DIR5029 (Representação Estudantil) sem h/a no PDF; ficou de fora
+#   - DIR5404 e DIR5410 são equivalentes na mesma fase; ficou DIR5404 (DIR5410 vira equivalência)
+#   - 1 obrigatória(s) fora das fases (títulos: TRABALHO DE CONCLUSÃO DO CURSO); ficaram na fase 11
+
+[Fase 1]
+CNM5122 | Economia Política                  | ha: 72
+DIR5012 | Metodologia da Pesquisa em Direito | ha: 36
+DIR5102 | Teoria do Direito I                | ha: 72
+DIR5106 | História do Direito                | ha: 72
+DIR5116 | Teoria Política                    | ha: 72
+DIR5118 | Antropologia Jurídica              | ha: 36
+
+[Fase 2]
+DIR5103 | Teoria do Direito II               | ha: 36 | pre: DIR5102
+DIR5121 | Teoria Constitucional              | ha: 72 | pre: DIR5116
+DIR5126 | Sociologia do Direito              | ha: 72 | pre: DIR5118
+DIR5146 | Teoria das Relações Internacionais | ha: 36 | pre: DIR5116
+DIR5218 | Direito Civil - Parte Geral I      | ha: 72 | pre: DIR5106
+DIR5605 | Direito Penal I                    | ha: 72 | pre: DIR5106
+
+[Fase 3]
+DIR5131 | Criminologia e Política Criminal | ha: 72 | pre: DIR5118
+DIR5219 | Direito Civil - Parte Geral II   | ha: 72 | pre: DIR5218
+DIR5503 | Direito Constitucional I         | ha: 72 | pre: DIR5121
+DIR5543 | Direito Internacional            | ha: 72 | pre: DIR5146
+DIR5606 | Direito Penal II                 | ha: 72 | pre: DIR5605
+
+[Fase 4]
+DIR5112 | Teoria do Processo         | ha: 72 | pre: DIR5121
+DIR5137 | Filosofia do Direito       | ha: 72 | pre: DIR5103
+DIR5212 | Direito Civil - Obrigações | ha: 72 | pre: DIR5219
+DIR5504 | Direito Constitucional II  | ha: 72 | pre: DIR5503
+DIR5607 | Direito Penal III          | ha: 72 | pre: DIR5606
+
+[Fase 5]
+DIR5104 | Hermenêutica Jurídica     | ha: 36 | pre: DIR5103
+DIR5213 | Direito Civil - Contratos | ha: 72 | pre: DIR5212
+DIR5221 | Direito Civil - Família   | ha: 72 | pre: DIR5219
+DIR5608 | Direito Penal IV          | ha: 72 | pre: DIR5606
+DIR5709 | Processo Civil I          | ha: 72 | pre: DIR5112
+PSI5629 | Psicologia Jurídica       | ha: 36 | pre: DIR5118
+
+[Fase 6]
+DIR5141 | Ética Profissional          | ha: 36 | pre: DIR5137
+DIR5176 | Negociação e Mediação       | ha: 36 | pre: DIR5112
+DIR5215 | Direito Civil - Coisas      | ha: 72 | pre: DIR5219
+DIR5305 | Direito do Trabalho I       | ha: 72 | pre: DIR5503
+DIR5706 | Processo Civil II (DIR5706) | ha: 72
+DIR5710 | Processo Civil II (DIR5710) | ha: 72 | pre: DIR5709
+DIR5724 | Processo Penal I            | ha: 72 | pre: DIR5112
+
+[Fase 7]
+DIR5217 | Direito Civil - Sucessões              | ha: 36 | pre: DIR5221
+DIR5220 | Direito Civil - Responsabilidade Civil | ha: 72 | pre: DIR5212
+DIR5306 | Direito do Trabalho II                 | ha: 72 | pre: DIR5305
+# pre (CAGR): DIR5706 ou DIR5710
+DIR5711 | Processo Civil III                     | ha: 72
+DIR5725 | Processo Penal II                      | ha: 72 | pre: DIR5724
+# pre (CAGR): DIR5706 ou DIR5710
+DIR5859 | Prática Jurídica I                     | ha: 90 | preCH: 1800
+DIR5901 | Projetos de Pesquisa em Direito        | ha: 36 | pre: DIR5012 | preCH: 1800
+
+[Fase 8]
+DIR5404 | Direito Empresarial I       | ha: 72 | pre: DIR5219
+DIR5523 | Direito Administrativo I    | ha: 72 | pre: DIR5504 | preCH: 2000
+DIR5558 | Direito Ambiental           | ha: 36 | pre: DIR5504
+DIR5708 | Processo Civil IV (DIR5708) | ha: 72 | pre: DIR5706
+DIR5712 | Processo Civil IV (DIR5712) | ha: 72 | pre: DIR5711
+# pre (CAGR): DIR5706 ou DIR5710
+DIR5732 | Processo do Trabalho        | ha: 72
+DIR5860 | Prática Jurídica II         | ha: 90 | pre: DIR5859
+
+[Fase 9]
+# pre (CAGR): DIR5404 ou DIR5410
+DIR5405 | Direito Empresarial II    | ha: 72 | pre: DIR5404
+DIR5524 | Direito Administrativo II | ha: 72 | pre: DIR5523
+DIR5533 | Direito Tributário I      | ha: 72 | pre: DIR5504
+DIR5861 | Prática Jurídica III      | ha: 90 | pre: DIR5860
+
+[Fase 10]
+DIR5408 | Direito Empresarial III | ha: 72 | pre: DIR5405
+DIR5534 | Direito Tributário II   | ha: 72 | pre: DIR5533
+# pre (CAGR): DIR5706 ou DIR5710
+DIR5742 | Processo Administrativo | ha: 36
+# pre (CAGR): DIR5706 ou DIR5710
+DIR5746 | Processo Constitucional | ha: 36
+DIR5862 | Prática Jurídica IV     | ha: 90 | pre: DIR5861
+
+[Fase 11]
+DIR5911 | Trabalho de Conclusão de Curso (TCC) | ha: 120 | pre: DIR5901 | preCH: 2520
+OPT        | Optativas | ha: 324 | optativa
+
+[Optativas Profissionalizantes]
+DIR5610 | Direito Penal Internacional                                   | ha: 36
+DIR5611 | Direito e Política na União Européia                          | ha: 36
+DIR5887 | Prática Jurídica Simulada I                                   | ha: 36
+DIR5888 | Prática Jurídica Simulada II                                  | ha: 36
+DIR5889 | Prática Jurídica Simulada III                                 | ha: 36
+DIR5890 | Prática Jurídica Simulada IV                                  | ha: 36
+DIR5916 | Arbitragem                                                    | ha: 36
+DIR5917 | Biodireito                                                    | ha: 36
+DIR5918 | Direito da Criança e do Adolescente                           | ha: 36
+DIR5919 | Direito da Informática                                        | ha: 36
+DIR5920 | Direito da Integração                                         | ha: 36
+DIR5921 | Direito da Propriedade Intelectual                            | ha: 36
+DIR5922 | Direito da Seguridade Social                                  | ha: 36
+DIR5923 | Direito do Comércio Internacional                             | ha: 36
+DIR5924 | Direito do Consumidor                                         | ha: 36
+DIR5925 | Direito Econômico                                             | ha: 36
+DIR5926 | Direito Educacional                                           | ha: 36
+DIR5927 | Direito Eleitoral e Partidário                                | ha: 36
+DIR5929 | Direito Internacional Privado                                 | ha: 36
+DIR5931 | Direito Penitenciário                                         | ha: 36
+DIR5932 | Direito Romano                                                | ha: 36
+DIR5933 | Direitos Humanos                                              | ha: 36
+DIR5934 | Informática Jurídica                                          | ha: 36
+DIR5935 | Linguagem e Argumentação Jurídica                             | ha: 36
+DIR5936 | Processo e Técnicas Legislativas                              | ha: 36
+DIR5937 | Processo nos Juizados Especiais                               | ha: 36
+DIR5947 | Liberdade de Expressão                                        | ha: 36
+DIR5948 | Epistemologia Jurídica                                        | ha: 36
+DIR5949 | Direito, Cultura e meio Ambiente                              | ha: 36
+DIR5950 | Análise Econômica do Direito                                  | ha: 36
+DIR5955 | Judiciário do Futuro                                          | ha: 36
+DIR5956 | Trabalho, Fraternidade e Legislação Social                    | ha: 36
+DIR5959 | Direito Aquaviário                                            | ha: 36
+DIR5960 | Direito Marítimo                                              | ha: 36
+DIR5974 | Acesso à Justiça e Processo                                   | ha: 36
+DIR5975 | Fundamentos da Educação Jurídica                              | ha: 36
+DIR5976 | Direito Desportivo                                            | ha: 36
+DIR5977 | Garantismo Jurídico                                           | ha: 36
+DIR5978 | Sistema de Justiça Penal e Operadores do Direito              | ha: 36
+DIR5979 | História do Direito Penal                                     | ha: 36
+DIR5980 | Licitação e Contratos Administrativos                         | ha: 36
+DIR5982 | Direito Internacional: Democracia, Soberania, Violência e Paz | ha: 36
+DIR5983 | O Novo Processo Civil: Diretrizes e Inovação Legislativa      | ha: 36
+DIR5984 | Direito Internacional Avançado                                | ha: 36
+DIR5985 | Licenciamento Ambiental                                       | ha: 36
+DIR5987 | Direito Internacional Econômico                               | ha: 36
+DIR5988 | Direitos Animais                                              | ha: 36
+DIR5989 | Direito Internacional dos Investimentos                       | ha: 36
+DIR5990 | Tópicos Especiais de Processo Civil II                        | ha: 36
+DIR6000 | Prática Jurídica Simulada                                     | ha: 36
+DIR6001 | Direito e Feminismos                                          | ha: 36
+DIR6002 | Constitucionalismo e Democracia                               | ha: 36
+DIR6003 | Direito Urbanístico                                           | ha: 36
+DIR6005 | Direito e Sistemas                                            | ha: 36
+DIR7120 | Direito, Trabalho e Questões Sociais                          | ha: 36
+DIR8010 | Justiça Restaurativa                                          | ha: 36
+DIR9993 | Análise e Prática da Decisão Judicial                         | ha: 36
+LSB7904 | Língua Brasileira de Sinais I (PCC 18horas- aula)             | ha: 72
+PTL5307 | Medicina Legal                                                | ha: 36
+
+[Equivalências]
+CNM5115 = CNM5122
+DIR5105 = DIR5106
+DIR5110 = DIR5112
+DIR5111 = DIR5112
+DIR5115 = DIR5116
+DIR5120 = DIR5121
+DIR5125 = DIR5126
+DIR5130 = DIR5131
+DIR5140 = DIR5141
+DIR5152 = DIR5932
+DIR5158 = DIR5933
+DIR5160 = DIR5917
+DIR5162 = DIR5934
+DIR5204 = DIR5212
+DIR5205 = DIR5213
+DIR5206 = DIR5221
+DIR5207 = DIR5217
+DIR5210 = DIR5215
+DIR5216 = DIR5221
+DIR5251 = DIR5924
+DIR5256 = DIR5921
+DIR5311 = DIR5922
+DIR5401 = DIR5404
+DIR5402 = DIR5405
+DIR5410 = DIR5404
+DIR5451 = DIR5923
+DIR5501 = DIR5504
+DIR5502 = DIR5503
+DIR5521 = DIR5523
+DIR5522 = DIR5524
+DIR5531 = DIR5533
+DIR5532 = DIR5534
+DIR5541 = DIR5543
+DIR5553 = DIR5920
+DIR5555 = DIR5558
+DIR5556 = DIR5918
+DIR5601 = DIR5605
+DIR5602 = DIR5606
+DIR5603 = DIR5607
+DIR5604 = DIR5608
+DIR5701 = DIR5709
+DIR5703 = DIR5711
+DIR5705 = DIR5709
+DIR5707 = DIR5711
+DIR5721 = DIR5724
+DIR5722 = DIR5725
+DIR5731 = DIR5732
+DIR5741 = DIR5742
+DIR5753 = DIR5746
+DIR5758 = DIR5916
+DIR5853 = DIR5861
+DIR5857 = DIR5861
+DIR5900 = DIR5901
+DIR5910 = DIR5911
+DIR9992 = DIR8010

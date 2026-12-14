@@ -1,0 +1,129 @@
+# Matemática - Bacharelado (curso 222), currículo 20011
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=222&curriculo=20011
+#   (texto em files/ufsc/fontes/222_20011.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 222
+# curriculo: 20011
+# habilitacao: Bacharelado em Matemática
+# situacao: automatico
+# ch_obrigatoria_pdf: 3168
+# ch_obrigatoria_grade: 2610
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+
+[Fase 1]
+MTM5005 | Conjuntos Numéricos                       | ha: 90
+MTM5506 | Geometria                                 | ha: 108
+MTM5513 | Geometria Analítica                       | ha: 108
+MTM5723 | Laboratório de Matemática Computacional I | ha: 54
+MTM5860 | Pré-Cálculo                               | ha: 90
+
+[Fase 2]
+FSC5101 | Física I                                   | ha: 72
+MTM5724 | Laboratório de Matemática Computacional II | ha: 54 | pre: MTM5723
+MTM5861 | B-Calculo I                                | ha: 144 | pre: MTM5506, MTM5860
+MTM5871 | B-Álgebra Linear I                         | ha: 144 | pre: MTM5513
+
+[Fase 3]
+FSC5002 | Física II           | ha: 72 | pre: FSC5101, MTM5861
+MTM5261 | Álgebra I           | ha: 108 | pre: MTM5005
+MTM5862 | B-Calculo II        | ha: 108 | pre: MTM5861
+MTM5872 | B-Álgebra Linear II | ha: 108 | pre: MTM5871
+
+[Fase 4]
+MTM5262 | Álgebra II                      | ha: 108 | pre: MTM5261
+MTM5531 | Iniciação Computação Científica | ha: 72 | pre: MTM5724, MTM5862, MTM5871
+MTM5701 | Matemática Finita               | ha: 108 | pre: MTM5862
+MTM5863 | B-Calculo III                   | ha: 108 | pre: MTM5862, MTM5871
+
+[Fase 5]
+MTM5316 | Analise I         | ha: 108 | pre: MTM5863
+MTM5327 | Variável Complexa | ha: 90 | pre: MTM5863
+MTM5864 | B-Calculo IV      | ha: 108 | pre: MTM5863
+
+[Fase 6]
+MTM5317 | Analise II            | ha: 108 | pre: MTM5316, MTM5872
+MTM5517 | Geometria Diferencial | ha: 108 | pre: MTM5863
+
+[Fase 7]
+MTM5603 | Trabalho de Conclusão de Curso I (TCC) | ha: 108
+MTM5628 | Equações Diferenciais Ordinarias       | ha: 108 | pre: MTM5316, MTM5864
+
+[Fase 8]
+MTM5604 | Trabalho de Conclusão de Curso II (TCC) | ha: 108 | pre: MTM5603
+MTM5629 | Equações Diferenciais Parciais          | ha: 108 | pre: MTM5628
+OPT        | Optativas | ha: 540 | optativa
+
+[Optativas Profissionalizantes]
+FIL5631 | Lógica I (PCC - 18 horas/aula)                                                      | ha: 72
+FIL5632 | Lógica II (PCC - 18 horas/aula) Introdução aos fundamentos da teoria dos conjuntos. | ha: 72
+FIL5705 | Teoria dos Conjuntos                                                                | ha: 72
+FSC5113 | Física III                                                                          | ha: 72
+FSC5114 | Física IV                                                                           | ha: 72
+FSC5218 | Mecânica Geral                                                                      | ha: 72
+FSC5219 | Mecânica Analítica                                                                  | ha: 108
+LSB7904 | Língua Brasileira de Sinais I (PCC 18horas- aula)                                   | ha: 72
+MTM3474 | Geometria Euclidiana                                                                | ha: 72
+MTM3561 | Matemática Financeira                                                               | ha: 72
+MTM3582 | Seminários II (PCC 18h-a)                                                           | ha: 72
+MTM5263 | Introdução a Teoria de Galois                                                       | ha: 108
+MTM5264 | Estruturas Algébricas                                                               | ha: 108
+MTM5318 | Topologia                                                                           | ha: 108
+MTM5533 | Álgebra Linear Computacional                                                        | ha: 108
+MTM5865 | Calculo Variacional                                                                 | ha: 108
+MTM5875 | Programação Linear                                                                  | ha: 108
+MTM5876 | Programação Não Linear                                                              | ha: 108
+FSC5511 | Mecânica Quântica I                                                                 | ha: 72
+MTM5630 | Mecânica Clássica                                                                   | ha: 108
+MTM5532 | Computação Científica                                                               | ha: 108
+MTM5877 | Pesquisa Operacional                                                                | ha: 108
+
+[Equivalências]
+FSC5104 = FSC5002
+FSC5112 = FSC5002
+FSC5132 = FSC5002
+LLE7881 = LSB7904
+MTM3400 = MTM5860
+MTM3401 = MTM5861
+MTM3421 = MTM5871
+MTM3422 = MTM5872
+MTM3436 = MTM5327
+MTM3450 = MTM5005
+MTM3451 = MTM5261
+MTM3452 = MTM5262
+MTM3453 = MTM5263
+MTM3454 = MTM5264
+MTM3471 = MTM5506
+MTM3476 = MTM5513
+MTM3481 = MTM5517
+MTM3491 = MTM5318
+MTM3501 = MTM5628
+MTM3506 = MTM5629
+MTM3510 = MTM5701
+MTM3521 = MTM5531
+MTM3523 = MTM5533
+MTM3525 = MTM5532
+MTM3531 = MTM5875
+MTM3532 = MTM5876
+MTM3541 = MTM5865
+MTM3595 = MTM5603
+MTM3596 = MTM5604
+MTM5109 = MTM5860
+MTM5325 = MTM5327
+MTM5516 = MTM5513
+MTM5801 = MTM5861
+MTM5802 = MTM5862
+MTM5803 = MTM5863
+MTM5804 = MTM5864
+MTM5812 = MTM5871
+MTM5813 = MTM5872
+MTM5820 = MTM5871
+MTM7004 = MTM3561
+MTM7102 = MTM5701
+MTM7111 = MTM5506
+MTM7113 = MTM3474
+MTM7124 = MTM3582
+MTM7143 = MTM5603
+MTM7144 = MTM5604

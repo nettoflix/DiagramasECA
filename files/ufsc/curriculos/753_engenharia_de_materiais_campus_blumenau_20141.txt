@@ -1,0 +1,100 @@
+# Engenharia de Materiais [campus Blumenau] (curso 753), currículo 20141
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=753&curriculo=20141
+#   (texto em files/ufsc/fontes/753_20141.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 753
+# curriculo: 20141
+# habilitacao: Engenharia de Materiais
+# situacao: automatico
+# ch_obrigatoria_pdf: 4500
+# ch_obrigatoria_grade: 4122
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+
+[Fase 1]
+BLU2100 | Introdução à Engenharia de Materais | ha: 72
+BLU2101 | Projeto de Materiais I              | ha: 72
+BLU6000 | Introdução à Ciência da Computação  | ha: 72
+BLU6001 | Cálculo I                           | ha: 108
+BLU6002 | Desenho Técnico para Engenharia     | ha: 72
+BLU6003 | Química Geral e Inorgânica          | ha: 72
+
+[Fase 2]
+BLU2202 | Projeto de Materiais II | ha: 72
+BLU6004 | Cálculo II              | ha: 108 | pre: BLU6001
+BLU6005 | Álgebra Linear          | ha: 72
+BLU6006 | Física I (BLU6006)      | ha: 108 | pre: BLU6001
+BLU6009 | Física II (BLU6009)     | ha: 108 | pre: BLU6001
+BLU6106 | Física I (BLU6106)      | ha: 72 | pre: BLU6001
+BLU6109 | Física II (BLU6109)     | ha: 72 | pre: BLU6001
+BLU6206 | Física Experimental I   | ha: 36 | pre: BLU6001
+BLU6209 | Física Experimental II  | ha: 36 | pre: BLU6001
+
+[Fase 3]
+BLU2301 | Fundamentos de Estruturas e Microestrutura dos Materiais | ha: 90
+BLU2302 | Termodinâmica p/ Eng. de Materais                        | ha: 72
+BLU2303 | Projeto de Materiais III                                 | ha: 54
+BLU6008 | Cálculo III                                              | ha: 72 | pre: BLU6004
+BLU6010 | Física III (BLU6010)                                     | ha: 108 | pre: BLU6004
+# pre (CAGR): (BLU6004 e BLU6005 e BLU6006) ou (BLU6004 ou BLU6005 ou BLU6106 ou BLU6206)
+BLU6011 | Mecânica dos Sólidos                                     | ha: 72
+BLU6110 | Física III (BLU6110)                                     | ha: 72 | pre: BLU6004
+BLU6210 | Física Experimental III                                  | ha: 36 | pre: BLU6004
+
+[Fase 4]
+BLU2400 | Química Orgânica                                  | ha: 72 | pre: BLU6003
+BLU2401 | Reciclagem de Materiais e Valorização de Resídios | ha: 72
+BLU2402 | Ensaio de Materiais                               | ha: 72 | pre: BLU2100
+BLU2403 | Propriedades e Aplicações de Materais             | ha: 108 | pre: BLU2301
+BLU2404 | Projeto de Materiais IV                           | ha: 72
+BLU6013 | Estatística                                       | ha: 72 | pre: BLU6000
+
+[Fase 5]
+# pre (CAGR): (BLU6008 e BLU6010) ou (BLU6008 ou BLU6110 ou BLU6210)
+BLU2500 | Fisica IV                                       | ha: 72
+BLU2501 | Síntese e Química de Polímeros                  | ha: 54 | pre: BLU2400
+BLU2502 | Processamento de Materiais                      | ha: 108 | pre: BLU2403
+BLU2503 | Laboratório de Materiais: Propriedades Térmicas | ha: 54
+BLU6014 | Fenômenos de Transporte                         | ha: 72 | pre: BLU2302
+BLU7000 | Ciência-Tecnologia-Sociedade                    | ha: 72
+
+[Fase 6]
+BLU2001 | Estágio Supervisionado I | ha: 198
+BLU2605 | Projeto de Materiais V   | ha: 72 | pre: BLU2404
+
+[Fase 7]
+BLU2701 | Adminsitração e Economia                          | ha: 72
+BLU2702 | Engenharia de Superfícies                         | ha: 72 | pre: BLU2302
+BLU2703 | Eletroquímica e Corrosão                          | ha: 72
+BLU2706 | Projeto de Materiais VI                           | ha: 72 | pre: BLU2605
+BLU7001 | Tecnologia, Inovação, Desenvolvimento e Sociedade | ha: 72
+
+[Fase 8]
+BLU2002 | Estágio Supervisionado II | ha: 306
+
+[Fase 9]
+BLU2901 | Tópicos Avançados em Materiais | ha: 72 | pre: BLU2500
+BLU7002 | Língua Brasileira de Sinais.   | ha: 36
+
+[Fase 10]
+BLU2003 | Estágio Supervisionado III | ha: 198
+BLU2004 | TCC                        | ha: 252 | pre: BLU2605
+
+[Optativas Profissionalizantes]
+BLU2010 | Estrutura e Propriedades de Polímeros                    | ha: 72
+BLU2011 | Processamento de Materiais Poliméricos                   | ha: 72
+BLU2012 | Blendas e Compósitos Poliméricos                         | ha: 72
+BLU2013 | Aditivação de Polímeros                                  | ha: 72
+BLU2014 | Materiais Metálicos e suas Aplicações                    | ha: 72
+BLU2015 | Materiais Cerâmicos e suas Aplicações                    | ha: 72
+BLU2016 | Metalúrgica do Pó e Materiais Conjugados                 | ha: 72
+BLU2017 | Materiais Vítreos                                        | ha: 72
+BLU2018 | Processamento e Caracterização de Materiais Particulados | ha: 72
+BLU2019 | Técnicas de União e Usinagem de Materiais                | ha: 72
+BLU2020 | Processamento de Materiais Metálicos                     | ha: 72
+BLU2005 | Atividades-Acadêmico-Científico-Culturais                | ha: 198
+BLU7003 | Teoria do Conhecimento para Engenharia                   | ha: 72
+BLU7004 | Tecnologias para o Desenvolvimento Inclusivo             | ha: 72
+BLU7005 | Sociedade, Tecnologia e História                         | ha: 72

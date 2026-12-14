@@ -1,0 +1,99 @@
+# Fonoaudiologia (curso 109), currículo 20161
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=109&curriculo=20161
+#   (texto em files/ufsc/fontes/109_20161.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 109
+# curriculo: 20161
+# habilitacao: Fonoaudiologia
+# situacao: automatico
+# ch_obrigatoria_pdf: 4014
+# ch_obrigatoria_grade: 3906
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - LSB7244 e LSB7904 são equivalentes na mesma fase; ficou LSB7244 (LSB7904 vira equivalência)
+#   - 1 obrigatória(s) fora das fases (títulos: Carga mínima obrigatória: 72 hoas-aula (60horas), conforme regulamento do Colegiado do Curso.); ficaram na fase 9
+
+[Fase 1]
+FON7101 | Módulo I: Caracterização do Ser Humano Saudável I   | ha: 180
+FON7102 | Módulo II: Introdução ao Estudo da Fonoaudiologia I | ha: 90
+FON7103 | Contexto Social e Saúde Coletiva I                  | ha: 36
+FON7104 | Habilidades Auditiva, Vocal e Articulatória         | ha: 36
+FON7203 | Métodos e Técnica de Pesquisa I                     | ha: 36
+LSB7244 | Língua Brasileira de Sinais - Libras I (PCC 18h-a)  | ha: 72
+
+[Fase 2]
+FON7201 | Módulo III: Ser Humano Saudável I                   | ha: 180 | pre: FON7101, FON7102
+FON7202 | Contexto Social e Saúde Coletiva II                 | ha: 36 | pre: FON7103
+FON7205 | Módulo IV: Caracterização do Ser Humano Saudável II | ha: 126 | pre: FON7101
+FON7206 | Módulo V: Introdução ao Estudo da Fonoaudiologia II | ha: 72 | pre: FON7102
+FON7604 | Seminários Interdisciplinares                       | ha: 36
+NFR7004 | Biossegurança                                       | ha: 36
+
+[Fase 3]
+FON7301 | Módulo VI: Ser Humano e as Alterações em Fonoaudiologia I | ha: 144 | pre: FON7201, FON7205
+FON7302 | Contexto Social e Saúde Coletiva III                      | ha: 36 | pre: FON7202
+FON7304 | Módulo VII: Ser Humano Saudável II                        | ha: 126 | pre: FON7205
+FON7305 | Investigação em Audiologia                                | ha: 108 | pre: FON7201, FON7205, FON7206
+FON7306 | Ética em Saúde                                            | ha: 36 | pre: FON7102
+
+[Fase 4]
+FON7303 | Métodos e Técnicas de Pesquisa II                                       | ha: 36 | pre: FON7202
+FON7401 | Módulo VIII: Ser Humano e as Alterações                                 | ha: 216 | pre: FON7304
+FON7402 | Módulo IX: O Processo de Investigação Diag. Aplicado a Fonoaudiologia I | ha: 216 | pre: FON7301, FON7305
+FON7403 | Contexto Social e Saúde Coletiva IV                                     | ha: 36 | pre: FON7302, FON7305
+
+[Fase 5]
+FON7404 | Projeto de Pesquisa I                                                   | ha: 36 | pre: FON7303
+FON7501 | Módulo X: O Processo de Investigação Diag. Aplicado a Fonoaudiologia II | ha: 198 | pre: FON7401
+FON7502 | Módulo XI: O processo Terapêutico                                       | ha: 216 | pre: FON7402
+FON7606 | Atuação Fonoaudiológica na Comunidade I                                 | ha: 72 | pre: FON7306, FON7401, FON7402, FON7403
+
+[Fase 6]
+FON7405 | Reunião Clinica I Elaboração do Trabalho de Conclusão de Curso. | ha: 36 | pre: FON7501, FON7502
+FON7505 | Trabalho de Conclusão de Curso I (TCC)                          | ha: 36 | pre: FON7404, FON7501, FON7502, FON7606
+FON7601 | Módulo XII: O Processo Terapêutico II                           | ha: 216 | pre: FON7501
+FON7608 | Atuação Fonoaudiológica em Comunidade II                        | ha: 36 | pre: FON7306, FON7403, FON7501, FON7502
+FON7610 | Estágio em Fonoaudiologia Ambulatorial                          | ha: 126 | pre: FON7306, FON7402, FON7501, FON7502
+
+[Fase 7]
+FON7503 | Reunião Clinica II Desenvolvimento da pesquisa científica. | ha: 36 | pre: FON7405
+FON7607 | Projeto de Pesquisa II                                     | ha: 18 | pre: FON7505
+FON7701 | Estágio Hospitalar                                         | ha: 72 | pre: FON7306, FON7502, FON7601
+FON7702 | Estágio Infantil I                                         | ha: 144 | pre: FON7601, FON7610
+FON7704 | Estágio Adulto I                                           | ha: 126 | pre: FON7601, FON7610
+FON7708 | Otoneurologia                                              | ha: 72 | pre: FON7402
+FON7710 | Estágio em Saúde Coletiva I                                | ha: 36 | pre: FON7606, FON7608
+
+[Fase 8]
+FON7603 | Reunião Clinica III                                                              | ha: 36 | pre: FON7503
+FON7703 | Estágio em Saúde Coletiva II Finalização da pesquisa científica. Defesa do TCC.. | ha: 72 | pre: FON7502, FON7601, FON7608, FON7710
+FON7707 | Trabalho de Conclusão de Curso II                                                | ha: 36 | pre: FON7607
+FON7801 | Estágio Infantil II                                                              | ha: 144 | pre: FON7702
+FON7802 | Estágio Adulto II Planejamento e gestão na carreira fonoaudiológica.             | ha: 144 | pre: FON7704
+FON7804 | Gestão Profissional em Fonoaudiologia                                            | ha: 36 | pre: FON7306
+
+[Fase 9]
+FON7901 | Atividades Complementares | ha: 72
+
+[Optativas Profissionalizantes]
+FON7409 | Atuação Fonaudiológica com Cantores: Clínica e Assessoria                                               | ha: 36
+FON7813 | Atuação nas Práticas Profissionais                                                                      | ha: 36
+FON7814 | Fonoaudiologia e Saúde Mental                                                                           | ha: 36
+FON7910 | Habilidades Auditiva, Vocal e Articulatória II Não há ementa, por se tratar de disciplina complementar. | ha: 36
+FON7911 | Programa de Intercâmbio I Não há ementa, por se tratar de disciplina complementar.
+FON7912 | Programa de Intercâmbio II Não há ementa, por se tratar de disciplina complementar.
+FON7913 | Programa de Intercâmbio III
+LSB7269 | Língua Brasileira de Sinais - Libras II (PCC 18h-a)                                                     | ha: 72
+NFR5128 | Enfermagem em Primeiros Socorros                                                                        | ha: 36
+
+[Equivalências]
+FON7200 = FON7201
+FON7208 = FON7206
+FON7300 = FON7301
+FON7506 = FON7502
+LSB7904 = LSB7244
+LSB7910 = LSB7269

@@ -1,0 +1,234 @@
+# Tecnologias da Informação e Comunicação (Noturno) [campus Araranguá] (curso 652), currículo 20111
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=652&curriculo=20111
+#   (texto em files/ufsc/fontes/652_20111.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 652
+# curriculo: 20111
+# habilitacao: Tecnologias da Informação e Comunicação
+# situacao: automatico
+# ch_obrigatoria_pdf: 2880
+# ch_obrigatoria_grade: 2520
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - 1 obrigatória(s) fora das fases (títulos: Carga mínima obrigatória: 144 horas-aula (120 horas), conforme regulamento do Colegiado do Curso.); ficaram na fase 7
+#   - DEC7133: pré-requisito ilegível: (ARA7121 eh ARA7125 ou DEC7121 eh DEC7125) ou (ARA7121 eh DEC7125) ou (ARA7125 eh DEC7121) ou (ARA7121 eh ARA7584) ou (ARA7121 eh CIT7584 ou
+
+[Fase 1]
+CIT7122 | Elaboração de Trabalhos Acadêmicos                    | ha: 36
+CIT7140 | Programação em Computadores I                         | ha: 72
+CIT7201 | Inovação e Criatividade na Era do Conhecimento        | ha: 72
+CIT7202 | Introdução à Economia                                 | ha: 72
+CIT7243 | Introdução às Tecnologias da Informação e Comunicação | ha: 72
+DEC7121 | Fundamentos Matemáticos para Computação               | ha: 72
+
+[Fase 2]
+# pre (CAGR): ARA7140 ou ARA7143 ou CIT7580 ou DEC7143
+CIT7141 | Programação em Computadores II | ha: 72
+CIT7203 | Informática na Educação I      | ha: 72
+CIT7204 | Introdução à Administração     | ha: 72
+CIT7205 | Princípios de Marketing        | ha: 36
+CIT7206 | Sistemas Multimídia I          | ha: 72
+CIT7244 | Estruturas de Computadores     | ha: 72 | pre: CIT7243
+
+[Fase 3]
+CIT7207 | Educação à Distância I                | ha: 72 | pre: CIT7203
+CIT7208 | Princípios e Ferramentas da Qualidade | ha: 72
+DEC7124 | Engenharia de Software I              | ha: 72 | pre: CIT7141
+DEC7125 | Estruturas de Dados I                 | ha: 72 | pre: CIT7141
+DEC7126 | Redes de Computadores I               | ha: 72 | pre: DEC7121
+DEC7127 | Programação Orientada a Objetos       | ha: 72 | pre: CIT7141
+
+[Fase 4]
+CIT7209 | Sistemas Multimídia II    | ha: 72 | pre: CIT7206
+CIT7210 | Gestão de Projetos        | ha: 72
+DEC7128 | Redes de Computadores II  | ha: 72 | pre: DEC7126
+DEC7129 | Banco de Dados I          | ha: 72 | pre: DEC7125
+DEC7130 | Engenharia de Software II | ha: 72 | pre: DEC7124
+DEC7131 | Sistemas Operacionais     | ha: 72 | pre: CIT7244, DEC7125
+
+[Fase 5]
+CIT7132 | Computação Distribuída                                          | ha: 72 | pre: DEC7128, DEC7131
+CIT7211 | Ambientes Virtuais de Aprendizagem                              | ha: 72 | pre: CIT7207
+CIT7212 | Empreendedorismo                                                | ha: 72
+CIT7213 | Interface Humano-Computador                                     | ha: 72 | pre: DEC7124
+CIT7245 | Estágio Obrigatório                                             | ha: 180 | preCH: 1224
+CIT7246 | Projeto Integrador em Tecnologias de Informação e Comunicação I | ha: 36 | pre: CIT7210 | preCH: 1224
+# pre (CAGR): (ARA7121 eh ARA7125 ou DEC7121 eh DEC7125) ou (ARA7121 eh DEC7125) ou (ARA7125 eh DEC7121) ou (ARA7121 eh ARA7584) ou (ARA7121 eh CIT7584 ou
+DEC7133 | Inteligência Artificial                                         | ha: 72
+DEC7134 | Banco de Dados II                                               | ha: 72 | pre: DEC7129
+
+[Fase 6]
+CIT7247 | Projeto Integrador em Tecnologias de Informação e Comunicação II | ha: 72 | pre: CIT7246 | preCH: 1692
+
+[Fase 7]
+CIT7006 | Atividade Complementares: TIC | ha: 144
+
+[Optativas Profissionalizantes]
+CIT7215 | Estágio Obrigatório II                                       | ha: 108
+CIT7034 | Relações Interétnicas                                        | ha: 54
+CIT7227 | Gestão de Pessoas em Negócios Digitais                       | ha: 72
+CIT7590 | Ciências, Tecnologia e Sociedade                             | ha: 72
+CIT7600 | Disciplina Extracurricular de Estágio                        | ha: 72
+CIT7601 | Disciplina Extracurricular de Monitoria                      | ha: 72
+CIT7602 | Disciplina Extracurricular de Pesquisa                       | ha: 72
+CIT7603 | Disciplina Extracurricular de Extensão                       | ha: 72
+LSB7244 | Língua Brasileira de Sinais - Libras I (PCC 18h-a)           | ha: 72
+CIT7216 | Desenvolvimento de Sistemas para WEB                         | ha: 72
+CIT7217 | Segurança da Informação e de Sistemas                        | ha: 72
+CIT7218 | Web Semântica                                                | ha: 72
+CIT7219 | Tópicos Especiais em Tecnlogias Digitais                     | ha: 72
+CIT7231 | Tópicos Especiais em Tecnologias Digitais II                 | ha: 72
+CIT7232 | Tecnologias de Informação e Comunicação e suas Evoluções     | ha: 72
+CIT7233 | Tópicos Especiais em Tecnologias Digitais IV                 | ha: 72
+CIT7234 | Tópicos Especiais em Tecnologias Digitais V                  | ha: 72
+CIT7220 | Educação à Distância II                                      | ha: 72
+CIT7224 | Gestão do Conhecimento                                       | ha: 72
+CIT7225 | Introdução ao Direito Digital                                | ha: 72
+CIT7226 | Plano de Negócios                                            | ha: 72
+CIT7235 | Sistema de Financiamento para Ciência, Tecnologia e Inovação | ha: 72
+CIT7236 | Gestão de Tecnologia                                         | ha: 72
+CIT7237 | Tópicos Especiais em Negócios Digitais IV                    | ha: 72
+CIT7238 | Tópicos Especiais em Negócios Digitais V                     | ha: 72
+CIT7221 | Informática na Educação II                                   | ha: 72
+CIT7222 | Redes Sociais e Virtuais                                     | ha: 72
+CIT7223 | Tópicos Especiais em Educação e Cultura Digital I            | ha: 72
+CIT7239 | Tópicos Especiais em Educação e Cultura Digital II           | ha: 72
+CIT7240 | Tópicos Especiais em Educação e Cultura Digital III          | ha: 72
+CIT7241 | Tópicos Especiais em Educação e Cultura Digital IV           | ha: 72
+CIT7242 | Tópicos Especiais em Educação e Cultura Digital V            | ha: 72
+CIT7001 | Programa de Intercâmbio I
+CIT7002 | Programa de Intercâmbio II
+CIT7007 | Programa de Intercâmbio III
+
+[Equivalências]
+ARA7001 = CIT7001
+ARA7002 = CIT7002
+ARA7006 = CIT7006
+ARA7007 = CIT7007
+ARA7034 = CIT7034
+ARA7120 = CIT7243
+ARA7121 = DEC7121
+ARA7122 = CIT7122
+ARA7123 = CIT7244
+ARA7124 = DEC7124
+ARA7125 = DEC7125
+ARA7126 = DEC7126
+ARA7127 = DEC7127
+ARA7128 = DEC7128
+ARA7129 = DEC7129
+ARA7130 = DEC7130
+ARA7131 = DEC7131
+ARA7132 = CIT7132
+ARA7133 = DEC7133
+ARA7134 = DEC7134
+ARA7136 = CIT7122
+ARA7138 = DEC7124
+ARA7139 = DEC7127
+ARA7140 = CIT7140
+ARA7141 = CIT7141
+ARA7143 = CIT7140
+ARA7201 = CIT7201
+ARA7202 = CIT7202
+ARA7203 = CIT7203
+ARA7204 = CIT7204
+ARA7205 = CIT7205
+ARA7206 = CIT7206
+ARA7207 = CIT7207
+ARA7208 = CIT7208
+ARA7209 = CIT7209
+ARA7210 = CIT7210
+ARA7211 = CIT7211
+ARA7212 = CIT7212
+ARA7213 = CIT7213
+ARA7215 = CIT7215
+ARA7216 = CIT7216
+ARA7217 = CIT7217
+ARA7218 = CIT7218
+ARA7219 = CIT7219
+ARA7220 = CIT7220
+ARA7221 = CIT7221
+ARA7222 = CIT7222
+ARA7223 = CIT7223
+ARA7224 = CIT7224
+ARA7225 = CIT7225
+ARA7226 = CIT7226
+ARA7227 = CIT7227
+ARA7230 = CIT7247
+ARA7231 = CIT7231
+ARA7232 = CIT7232
+ARA7233 = CIT7233
+ARA7234 = CIT7234
+ARA7235 = CIT7235
+ARA7236 = CIT7236
+ARA7237 = CIT7237
+ARA7238 = CIT7238
+ARA7239 = CIT7239
+ARA7240 = CIT7240
+ARA7241 = CIT7241
+ARA7242 = CIT7242
+ARA7243 = CIT7243
+ARA7244 = CIT7244
+ARA7245 = CIT7245
+ARA7246 = CIT7246
+ARA7247 = CIT7247
+ARA7530 = CIT7243
+ARA7531 = CIT7141
+ARA7556 = DEC7131
+ARA7557 = DEC7126
+ARA7558 = CIT7132
+ARA7580 = CIT7140
+ARA7582 = CIT7205
+ARA7584 = DEC7125
+ARA7585 = CIT7202
+ARA7586 = CIT7210
+ARA7587 = CIT7209
+ARA7588 = DEC7129
+ARA7595 = CIT7207
+ARA7596 = CIT7206
+ARA7597 = CIT7211
+CIT7139 = DEC7127
+CIT7580 = CIT7140
+CIT7582 = CIT7205
+CIT7584 = DEC7125
+CIT7585 = CIT7202
+CIT7586 = CIT7210
+CIT7587 = CIT7209
+CIT7595 = CIT7207
+CIT7596 = CIT7206
+CIT7597 = CIT7211
+DEC7123 = CIT7244
+DEC7138 = DEC7124
+DEC7143 = CIT7140
+DEC7530 = CIT7243
+DEC7531 = CIT7141
+DEC7556 = DEC7131
+DEC7557 = DEC7126
+DEC7558 = CIT7132
+DEC7588 = DEC7129
+LSB7904 = LSB7244
+TIC7101 = CIT7244
+TIC7102 = CIT7206
+TIC7201 = DEC7126
+TIC7237 = CIT7122
+TIC7325 = CIT7205
+TIC7326 = CIT7212
+TIC7412 = DEC7130
+TIC7413 = DEC7134
+TIC7436 = CIT7222
+TIC7501 = CIT7213
+TIC7512 = CIT7216
+TIC7513 = DEC7128
+TIC7524 = CIT7224
+TIC7525 = CIT7225
+TIC7537 = CIT7203
+TIC7612 = CIT7217
+TIC7613 = CIT7219
+TIC7625 = CIT7227
+TIC7636 = CIT7222
+TIC7637 = CIT7221
+TIC7638 = CIT7223
+TIC7659 = CIT7215

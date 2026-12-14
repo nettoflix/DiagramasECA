@@ -1,0 +1,133 @@
+# Educação do Campo - Licenciatura (curso 334), currículo 20251
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=334&curriculo=20251
+#   (texto em files/ufsc/fontes/334_20251.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 334
+# curriculo: 20251
+# habilitacao: Licenciatura em Educação do Campo em Ciências Humanas e Sociais
+# situacao: automatico
+# ch_obrigatoria_pdf: 3906
+# ch_obrigatoria_grade: 3420
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+
+[Fase 1]
+EDC1403 | Estado e Políticas de Educação do Campo I                | ha: 36
+EDC1420 | Infância e Juventude no e do campo I                     | ha: 36
+EDC1429 | Introdução aos Processos de Pesquisa                     | ha: 36
+EDC1442 | Sujeitos do Campo                                        | ha: 36
+EDC1455 | Vivência compartilhada I (PCC 72h-a)                     | ha: 72
+EDC1463 | Instrumentos Pedagogia da Alternância I (PCC 36h-a)      | ha: 36
+EDC1501 | Ciências Humanas e Sociais: descaminhos civilizatórios   | ha: 72
+EDC1570 | Extensão na Educação do Campo - o Território (EXT 36h-a) | ha: 36
+
+[Fase 2]
+EDC1404 | Estado e Políticas de Educação do Campo II                                            | ha: 36
+EDC1421 | Infância e juventude no e do campo II                                                 | ha: 36
+EDC1456 | Vivência Compartilhada II (PCC 72h-a)                                                 | ha: 72
+EDC1502 | Ciências Humanas e Sociais: reconexão com a natureza                                  | ha: 72
+EDC1562 | Instrumentos Pedagogia da Alternância II (PCC 54h-a)                                  | ha: 54
+EDC1571 | Extensão na Educação do Campo e Seminários de Socialização - o Território (EXT 54h-a) | ha: 54
+EXR1551 | Introdução à Agroecologia                                                             | ha: 36
+
+[Fase 3]
+EDC1402 | Cultura escolar e organização coletiva                                     | ha: 54
+EDC1430 | Pesquisa I                                                                 | ha: 36
+EDC1449 | Teoria da Educação I                                                       | ha: 54
+EDC1457 | Vivência Compartilhada III (PCC 72h-a)                                     | ha: 72
+EDC1503 | Fundamentos das Ciências Humanas e Sociais (História e Geografia)          | ha: 72
+EDC1504 | Antropologia da Educação                                                   | ha: 54
+EDC1520 | Saberes e fazeres didáticos-pedagógicos nas Ciências Humanas e Sociais - I | ha: 54
+EDC1563 | Instrumentos Pedagogia da Alternância III (PCC 54h-a)                      | ha: 54
+EDC1572 | Extensão na Educação do Campo - Espaço escolar e entorno (EXT 36h-a)       | ha: 36
+EXR1552 | Manejo de agroecossistemas I                                               | ha: 36
+
+[Fase 4]
+EDC1431 | Pesquisa II                                                                                                                | ha: 36
+EDC1439 | Organização dos Processos Educativos I                                                                                     | ha: 54
+EDC1458 | Vivência Compartilhada IV (PCC 72h-a)                                                                                      | ha: 72
+EDC1505 | Geografia e História na Educação Básica                                                                                    | ha: 72
+EDC1549 | Teoria da Educação II (EXT 18h-a)                                                                                          | ha: 54
+EDC1564 | Instrumentos Pedagogia da Alternância IV (PCC 54h-a)                                                                       | ha: 54
+EDC1565 | Aprofundamento temático I - Educação para as relações étnico-raciais (ATPA) (*) A disciplina EDC1565 contém 36h-a de ATPA. | ha: 36
+EDC1573 | Extensão na Educação do Campo e                                                                                            | ha: 36
+EXR1553 | Manejo de agroecossistemas II                                                                                              | ha: 36
+
+[Fase 5]
+EDC1440 | Organização dos Processos Educativos II                                                                                                                  | ha: 54
+EDC1510 | Tecnologias Digitais na Educação (EXT 36h-a)                                                                                                             | ha: 36
+EDC1521 | Saberes e fazeres didáticos-pedagógicos nas Ciências Humanas e Sociais II                                                                                | ha: 54
+EDC1530 | Ensino de Geografia e História nos anos finais do Ensino Fundamental - I                                                                                 | ha: 72
+EDC1540 | História e geografia: reflexões da prática docente nos anos finais do Ensino Fundamental - I                                                             | ha: 54
+EDC1550 | Estágio Docência na área de Ciências Humanas e Sociais, com ênfase em Geografia e História, nos anos finais do Ensino Fundamental nas escolas do campo I | ha: 108 | pre: EDC1458, EDC1505, EDC1549
+EDC1566 | Aprofundamento temático II - Educação para as relações sociais de gênero (ATPA) (*) A disciplina EDC1566 contém 36h-a de ATPA.                           | ha: 36
+EXR1554 | Manejo de agroecossistemas III                                                                                                                           | ha: 36
+
+[Fase 6]
+EDC1515 | Projeto de Conclusão de Curso                                                                                                                             | ha: 36
+EDC1531 | Ensino de Geografia e História nos anos finais do Ensino Fundamental - II                                                                                 | ha: 72
+EDC1541 | História e geografia: reflexões da prática docente nos anos finais do Ensino Fundamental - II (EXT 18h-a)                                                 | ha: 54
+EDC1551 | Estágio Docência na área de Ciências Humanas e Sociais, com ênfase em Geografia e História, nos anos finais do Ensino Fundamental nas escolas do campo II | ha: 108 | pre: EDC1530, EDC1550
+EDC1560 | Seminário de Socialização de Estágio do Ensino Fundamental                                                                                                | ha: 36 | pre: EDC1530, EDC1550
+EDC1567 | Aprofundamento temático III Educação Especial (ATPA) (*) A disciplina EDC1567 contém 36h-a de ATPA.                                                       | ha: 36
+EDC1574 | Extensão na Educação do Campo e Seminários de Socialização - Escola e área de formação (EXT 18h-a)                                                        | ha: 18
+EXR1555 | Manejo de agroecossistemas IV                                                                                                                             | ha: 36
+LSB7244 | Língua Brasileira de Sinais - Libras I (PCC 18h-a)                                                                                                        | ha: 72
+
+[Fase 7]
+EDC1516 | Trabalho de Conclusão do Curso - desenvolvimento                                                                                   | ha: 36 | pre: EDC1515
+EDC1522 | Saberes e fazeres didáticos-pedagógicos nas Ciências Humanas e Sociais - III                                                       | ha: 54
+EDC1532 | Ensino de Geografia e História no Ensino Médio I                                                                                   | ha: 72
+EDC1542 | História e geografia: reflexões da prática docente no Ensino Médio - I                                                             | ha: 36
+EDC1548 | Metodologias participativas de trabalho em desenvolvimento de territórios rurais (EXT 54h-a)                                       | ha: 54
+EDC1552 | Estágio Docência na área de Ciências Humanas e Sociais, com ênfase em Geografia e História, no Ensino Médio nas escolas do campo I | ha: 108 | pre: EDC1531, EDC1551
+EDC1568 | Aprofundamento temático IV: Educação para as relações étnico raciais (ATPA) (*) A disciplina EDC1568 contém 36h-a de ATPA.         | ha: 36
+
+[Fase 8]
+EDC1514 | Participação em Eventos Científicos e/ou Ações de Pesquisa (*) A disciplina EDC1514 contém 72h-a de ATPA.                           | ha: 72
+EDC1517 | Trabalho de Conclusão do Curso - conclusão                                                                                          | ha: 54 | pre: EDC1516
+EDC1533 | Ensino de Geografia e História no Ensino Médio II                                                                                   | ha: 72
+EDC1543 | História e geografia: reflexões da prática docente no Ensino Médio - II                                                             | ha: 36
+EDC1553 | Estágio Docência na área de Ciências Humanas e Sociais, com ênfase em Geografia e História, no Ensino Médio nas escolas do campo II | ha: 90 | pre: EDC1532, EDC1552
+EDC1561 | Seminário de Socialização de Estágio: Ensino Médio                                                                                  | ha: 36 | pre: EDC1532, EDC1552
+EDC1569 | Aprofundamento temático V: Educação para as relações sociais de gênero (ATPA) (*) A disciplina EDC1569 contém 36h-a de ATPA.        | ha: 36
+EDC1575 | Extensão na Educação do Campo e Seminários de Socialização: Escola do campo e Agroecologia (EXT 18h-a)                              | ha: 18
+OPT        | Optativas | ha: 414 | optativa
+
+[Optativas Profissionalizantes]
+EDC1401 | Campo e processos migratórios                                                      | ha: 36
+EDC1441 | Questões Ambientais e Desenvolvimento Sustentável                                  | ha: 36
+EDC1476 | Introdução a Permacultura                                                          | ha: 72
+EDC1506 | Desenvolvimento Sustentável e Territórios Rurais                                   | ha: 36
+EDC1511 | História socioambiental dos sistemas agrários                                      | ha: 36
+EDC1523 | Movimento Sertanejo do Contestado: Território, Sujeitos e Produção de Conhecimento | ha: 72
+EDC1524 | Tópicos Especiais em Ciências da Natureza                                          | ha: 36
+EDC1525 | Tópicos Especiais em Matemática                                                    | ha: 36
+EDC1526 | Santa Catarina: história, povos e culturas                                         | ha: 72
+EDC1527 | Tópicos Especiais em Ciências Humanas e Sociais                                    | ha: 72
+EDC1528 | Territórios, territorialidades e cartografia social                                | ha: 72
+EDC1529 | História do Brasil Afrocentrado: territórios e identidades                         | ha: 72
+EDC1536 | Turismo de Base Comunitária                                                        | ha: 36
+EDC1537 | Questão Agrária e Lutas Sociais no Campo                                           | ha: 72
+EDC1538 | A produção socioespacial do rural e do urbano no Brasil                            | ha: 54
+EDC7295 | Tópicos Especiais: questões da pandemia da COVID-19 e a educação                   | ha: 36
+EDC1577 | Atividades de Extensão (ações em projetos, cursos e eventos)                       | ha: 72
+
+[Equivalências]
+EDC1450 = EDC1549
+EDC1452 = EDC1515
+EDC1453 = EDC1516
+EDC1454 = EDC1517
+EDC1467 = EDC1565
+EDC1468 = EDC1566
+EDC1469 = EDC1567
+EDC1470 = EDC1568
+EDC1471 = EDC1569
+EXR1434 = EXR1552
+EXR1435 = EXR1553
+EXR1436 = EXR1554
+EXR1437 = EXR1555
+EXR1438 = EXR1551
+LSB7904 = LSB7244

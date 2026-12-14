@@ -1,0 +1,279 @@
+# Arquitetura e Urbanismo (curso 207), currículo 19961
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=207&curriculo=19961
+#   (texto em files/ufsc/fontes/207_19961.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 207
+# curriculo: 19961
+# habilitacao: Arquiteto e Urbanista
+# situacao: automatico
+# ch_obrigatoria_pdf: 4680
+# ch_obrigatoria_grade: 4464
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+
+[Fase 1]
+ARQ5621 | História da Arte, Arquitetura e Urbanismo I         | ha: 72
+ARQ5631 | Introdução ao Projeto de Arquitetura e do Urbanismo | ha: 144
+ARQ5641 | Experimentação I                                    | ha: 72
+EGR5605 | Geometria Descritiva                                | ha: 72
+EGR5611 | Oficina do Desenho I                                | ha: 108
+
+[Fase 2]
+ARQ5622 | Historia da Arte, Arquitetura e Urbanismo II | ha: 72 | pre: ARQ5621
+ARQ5633 | Projeto Arquitetônico e Paisagismo I         | ha: 144 | pre: ARQ5631
+ARQ5640 | Introdução a Análise de Estruturas           | ha: 90
+ARQ5642 | Experimentação II                            | ha: 54 | pre: ARQ5641
+ECV5631 | Topografia Aplicada                          | ha: 72 | pre: ARQ5631
+EGR5612 | Oficina de Desenho II                        | ha: 108 | pre: EGR5611
+
+[Fase 3]
+ARQ5614 | Teoria Urbana I                               | ha: 54 | pre: ARQ5621
+ARQ5634 | Projeto Arquitetônico e Programação Visual II | ha: 180 | pre: ARQ5633
+ARQ5654 | Introdução a Física do Ambiente Construído    | ha: 36
+ARQ5661 | Tecnologia da Edificação I                    | ha: 72 | pre: ARQ5642
+ECV5645 | Resistência dos Sólidos                       | ha: 90 | pre: ARQ5640
+EGR5607 | Introdução ao CAAD                            | ha: 72
+
+[Fase 4]
+ARQ5602 | Urbanismo I                                   | ha: 108 | pre: ARQ5614, ECV5631
+ARQ5623 | História da Arte, Arquitetura e Urbanismo III | ha: 72 | pre: ARQ5622
+ARQ5635 | Projeto Arquitetônico III                     | ha: 144 | pre: ARQ5634, EGR5605, EGR5612
+ARQ5655 | Conforto Ambiental - Térmico                  | ha: 72 | pre: ARQ5654
+ARQ5662 | Tecnologia da Edificação II                   | ha: 72 | pre: ARQ5661
+ECV5643 | Instalações Prediais I                        | ha: 72
+
+[Fase 5]
+ARQ5603 | Urbanismo e Paisagismo II         | ha: 108 | pre: ARQ5602
+ARQ5624 | Arquitetura Brasileira I          | ha: 72 | pre: ARQ5623
+ARQ5636 | Projeto Arquitetônico IV          | ha: 144 | pre: ARQ5635
+ARQ5656 | Conforto Ambiental - Iluminação   | ha: 54 | pre: ARQ5654
+ARQ5663 | Tecnologia da Edificação III      | ha: 72 | pre: ARQ5662
+ECV5644 | Instalações Prediais II           | ha: 54
+ECV5647 | Estática e Sistemas Estruturais I | ha: 72 | pre: ECV5645
+
+[Fase 6]
+ARQ5605 | Urbanismo e Paisagismo III                              | ha: 108 | pre: ARQ5603
+ARQ5610 | Sistemas Urbanos                                        | ha: 54
+ARQ5612 | Teoria e Estética do Projeto                            | ha: 36 | pre: ARQ5623
+ARQ5617 | Historia da Cidade I                                    | ha: 54 | pre: ARQ5623
+ARQ5625 | Arquitetura Brasileira II                               | ha: 72 | pre: ARQ5624
+ARQ5658 | Eficiência Energética e Sustentabilidade em Edificações | ha: 72 | pre: ARQ5655, ARQ5656
+ARQ5664 | Tecnologia da Edificação IV                             | ha: 72 | pre: ARQ5663, ECV5643, ECV5644
+ECV5648 | Estruturas de Concreto                                  | ha: 90 | pre: ECV5647
+
+[Fase 7]
+ARQ5606 | Urbanismo e Paisagismo IV         | ha: 108 | pre: ARQ5605, ARQ5610, ARQ5636
+ARQ5615 | Teoria Urbana II                  | ha: 36 | pre: ARQ5614
+ARQ5618 | Historia da Cidade II             | ha: 54 | pre: ARQ5617
+ARQ5637 | Projeto Arquitetônico V           | ha: 144 | pre: ARQ5605, ARQ5636
+ARQ5657 | Conforto Ambiental - Acústica     | ha: 54 | pre: ARQ5654
+ARQ5668 | Estágio Curricular Supervisionado | ha: 72 | pre: ARQ5633, ARQ5642
+ECV5649 | Estruturas de Aço                 | ha: 36 | pre: ECV5647
+
+[Fase 8]
+ARQ5607 | Urbanismo V                                    | ha: 108 | pre: ARQ5606
+ARQ5616 | Teoria Urbana III                              | ha: 36 | pre: ARQ5615
+ARQ5626 | Arquitetura Latino Americana                   | ha: 54 | pre: ARQ5625
+ARQ5627 | Patrimônio Histórico e Técnicas Retrospectivas | ha: 72 | pre: ARQ5625
+ARQ5638 | Projeto Arquitetônico VI                       | ha: 144 | pre: ARQ5637, EGR5612
+ECV5650 | Estruturas de Madeira                          | ha: 36 | pre: ECV5647
+
+[Fase 9]
+ARQ5639 | Projeto Arquitetônico VII          | ha: 144 | pre: ARQ5638
+ARQ5680 | Introdução ao Projeto de Graduação | ha: 72 | pre: ARQ5606
+
+[Fase 10]
+ARQ5692 | Trabalho de Conclusão de Curso (TCC) | ha: 108 | pre: ARQ5607, ARQ5612, ARQ5616, ARQ5618, ARQ5626, ARQ5639, ARQ5655, ARQ5657, ARQ5664, ARQ5668, ARQ5680, ECV5648, ECV5649, ECV5650, EGR5607
+
+[Optativas Profissionalizantes]
+ARQ2001 | TÓPICOS ESPECIAIS EM PRÁTICAS CONSTRUTIVAS I                                           | ha: 36
+ARQ2002 | TÓPICOS ESPECIAIS EM PRÁTICAS CONSTRUTIVAS II                                          | ha: 54
+ARQ2003 | TÓPICOS ESPECIAIS EM PRÁTICAS CONSTRUTIVAS III                                         | ha: 72
+ARQ2004 | TÓPICOS ESPECIAIS EM ARQUITETURA E URBANISMO I (EXT 36h-a)                             | ha: 36
+ARQ2005 | TÓPICOS ESPECIAIS EM ARQUITETURA E URBANISMO II (EXT 54h-a)                            | ha: 54
+ARQ2006 | TÓPICOS ESPECIAIS EM ARQUITETURA E URBANISMO III (EXT 72h-a)                           | ha: 72
+ARQ2007 | ATELIÊ LIVRE DE ARQUITETURA E URBANISMO I                                              | ha: 36
+ARQ2008 | ATELIÊ LIVRE DE ARQUITETURA E URBANISMO II                                             | ha: 54
+ARQ2010 | RESTAURAÇÃO ARQUITETÔNICA E INTERVENÇÕES CONTEMPORÂNEAS                                | ha: 72
+ARQ2011 | PSICOLOGIA AMBIENTAL                                                                   | ha: 54
+ARQ2012 | PROJETO REGENERATIVO                                                                   | ha: 72
+ARQ2013 | PROJETO DE INTERIORES                                                                  | ha: 72
+ARQ2014 | PROCESSOS ARTÍSTICOS CONTEMPORÂNEOS NA EXPERIÊNCIA CORPORAL DA ARQUITETURA E DA CIDADE | ha: 72
+ARQ2015 | MAQUETES PARA ARQUITETURA E URBANISMO                                                  | ha: 72
+ARQ2016 | ESBOÇOS PELA CIDADE                                                                    | ha: 72
+ARQ2017 | COMPUTAÇÃO CRIATIVA                                                                    | ha: 54
+ARQ2019 | PLANEJAMENTO AMBIENTAL URBANO II (EXT 18h-a)                                           | ha: 72
+ARQ2020 | PESQUISA APLICADA AO PLANEJAMENTO URBANO                                               | ha: 54
+ARQ2021 | PAISAGISMO                                                                             | ha: 54
+ARQ2022 | INTRODUÇÃO À PERMACULTURA                                                              | ha: 72
+ARQ2023 | CIDADE E CINEMA                                                                        | ha: 54
+ARQ2024 | VIDROS NA CONSTRUÇÃO CIVIL                                                             | ha: 54
+ARQ2025 | SUSTENTABILIDADE E INOVAÇÃO NA CONSTRUÇÃO CIVIL                                        | ha: 54
+ARQ2026 | PROJETOS INTEGRADOS EM BIM                                                             | ha: 54
+ARQ2029 | TÓPICOS ESPECIAIS EM TEORIA E HISTÓRIA DA ARTE                                         | ha: 72
+ARQ2030 | TÓPICOS ESPECIAIS EM TEORIA E HISTÓRIA DA ARQUITETURA                                  | ha: 72
+ARQ2031 | MODOS DE MORAR                                                                         | ha: 72
+ARQ2032 | METODOLOGIA CIENTÍFICA EM CIÊNCIAS SOCIAIS                                             | ha: 72
+ARQ2033 | HORIZONTES UTÓPICOS E PRÁTICAS EXPERIMENTAIS                                           | ha: 72
+ARQ2034 | HISTÓRIA DA ARTE                                                                       | ha: 72
+ARQ2035 | HISTÓRIA URBANA DE FLORIANÓPOLIS                                                       | ha: 72
+ARQ2036 | ESTÉTICA E POLÍTICA: DAS VANGUARDAS AO CONTEMPORÂNEO                                   | ha: 72
+ARQ2037 | ARQUITETURA CONTEMPORÂNEA NO BRASIL                                                    | ha: 72
+ARQ2038 | ARQUITETURA E CIDADE CONTEMPORÂNEAS                                                    | ha: 72
+ARQ2039 | ARQUITETURA CATARINENSE                                                                | ha: 72
+ARQ5209 | Arquitetura Analítica                                                                  | ha: 54
+ARQ5210 | Arquitetura e Sociedade                                                                | ha: 54
+ARQ5217 | Programação Visual                                                                     | ha: 54
+ARQ5224 | Arquitetura Catarinense                                                                | ha: 54
+ARQ5231 | Urbanização Brasileira                                                                 | ha: 72
+ARQ5322 | Projeto de construção industrial                                                       | ha: 108
+ARQ5323 | Projetos Especiais                                                                     | ha: 108
+ARQ5324 | Projetos Arquitetônicos para o Futuro                                                  | ha: 108
+ARQ5411 | Economia do Edifício                                                                   | ha: 54
+ARQ5416 | Historia da Técnica                                                                    | ha: 54
+ARQ5436 | Materiais e Técnicas Construtivas V-A                                                  | ha: 54
+ARQ5437 | Materiais e Técnicas Construtivas VI-A                                                 | ha: 54
+ARQ5504 | Paisagismo II Urbanismo.                                                               | ha: 54
+ARQ5509 | Urbanismo IV                                                                           | ha: 108
+ARQ5611 | Introdução ao Design                                                                   | ha: 54
+ARQ5645 | Oficina de Habitação                                                                   | ha: 54
+ARQ5665 | Estagio Profissionalizante                                                             | ha: 72
+ARQ5666 | Tecnologia do Restauro I                                                               | ha: 54
+ARQ5667 | Tecnologia do Restauro II                                                              | ha: 36
+ARQ5675 | Tecnologia V                                                                           | ha: 72
+ARQ5676 | Projeto Executivo                                                                      | ha: 72
+ARQ5677 | Pratica na Construção de Edifícios                                                     | ha: 72
+ARQ5682 | Ateliê Livre                                                                           | ha: 54
+ARQ5683 | Trabalho Supervisionado                                                                | ha: 36
+ARQ5684 | Espaços Públicos: Teoria e Desenho                                                     | ha: 72
+ARQ5685 | Planejamento Ambiental e Urbano                                                        | ha: 54
+ARQ5686 | O Projeto na Auto Construção                                                           | ha: 54
+ARQ5687 | Detalhamento de Projeto arquitetônico                                                  | ha: 72
+ARQ5688 | Projeto de Interiores                                                                  | ha: 72
+ARQ5689 | Estudos Especiais em Desenho Urbano                                                    | ha: 72
+ARQ5690 | Parcelamento do solo e tipologias arquitetônicas                                       | ha: 72
+ARQ5691 | Projeto Arquitetônico e Patrimônio                                                     | ha: 72
+ARQ5693 | Assentamentos Urbanos de Baixa Renda I                                                 | ha: 72
+ARQ5694 | Assentamentos Urbanos de Baixa Renda II                                                | ha: 72
+ARQ5695 | Atividades Complementares                                                              | ha: 144
+ARQ5701 | Programa de Intercâmbio I
+ARQ5702 | Programa de Intercâmbio II
+ARQ5703 | Programa de Intercâmbio Escala Estudantil - América Latina
+ARQ5704 | Programa Andifes de Mobilidade Estudantil I- Nacional
+ARQ5705 | Programa Andifes de Mobilidade Estudantil II - Nacional
+ARQ5706 | Programa de Intercâmbio Nacional de Mobilidade Estudantil
+ARQ5707 | Programa de Intercâmbio Nacional de Mobilidade Estudantil I
+ARQ5708 | Programa de Intercâmbio III
+ARQ5709 | Programa de Intercâmbio IV
+ARQ5720 | Disciplina de Intercâmbio 1
+ARQ5721 | Disciplina de Intercâmbio 2
+ARQ5722 | Disciplina de Intercâmbio 3
+ARQ5723 | Disciplina de Intercâmbio 4
+ARQ5724 | Disciplina de Intercâmbio 5
+ARQ5725 | Disciplina de Intercâmbio 6
+ARQ5726 | Disciplina de Intercâmbio 7
+ARQ5727 | Disciplina de Intercâmbio 8
+ARQ5728 | Disciplina de Intercâmbio 9
+ARQ5729 | Disciplina de Intercâmbio 10
+EGC5027 | Criatividade e Inovação                                                                | ha: 72
+EGR5060 | Desenho em Perspectiva                                                                 | ha: 54
+EGR5613 | Desenho de Observação II                                                               | ha: 72
+EGR5644 | Comunicação Visual II                                                                  | ha: 72
+EGR5646 | CAAD e Criatividade                                                                    | ha: 54
+GMT5643 | Comunicação Visual I                                                                   | ha: 72
+LSB7244 | Língua Brasileira de Sinais - Libras I (PCC 18h-a)                                     | ha: 72
+LSB7904 | Língua Brasileira de Sinais I (PCC 18horas- aula)                                      | ha: 72
+
+[Equivalências]
+ARQ2018 = ARQ5610
+ARQ2027 = ARQ5658
+ARQ2028 = ARQ5618
+ARQ2100 = ARQ5692
+ARQ2101 = ARQ5631
+ARQ2102 = ARQ5621
+ARQ2104 = ARQ5641
+ARQ2201 = ARQ5633
+ARQ2204 = ARQ5642
+ARQ2205 = ARQ5640
+ARQ2302 = ARQ5624
+ARQ2304 = ARQ5661
+ARQ2404 = ARQ5662
+ARQ2406 = ARQ5654
+ARQ2504 = ARQ5663
+ARQ2506 = ARQ5655
+ARQ2602 = ARQ5623
+ARQ2606 = ARQ5656
+ARQ2701 = ARQ5638
+ARQ2703 = ARQ5627
+ARQ2706 = ARQ5657
+ARQ2804 = ARQ5664
+ARQ2805 = ARQ5668
+ARQ2911 = ARQ5680
+ARQ5121 = ARQ5618
+ARQ5211 = ARQ5209
+ARQ5212 = ARQ5210
+ARQ5214 = ARQ5217
+ARQ5216 = ARQ5611
+ARQ5219 = ARQ5615
+ARQ5220 = ARQ5616
+ARQ5225 = ARQ5624
+ARQ5226 = ARQ5625
+ARQ5228 = ARQ5622
+ARQ5230 = ARQ5231
+ARQ5325 = ARQ5322
+ARQ5326 = ARQ5323
+ARQ5327 = ARQ5324
+ARQ5328 = ARQ5686
+ARQ5331 = ARQ5631
+ARQ5332 = ARQ5633
+ARQ5334 = ARQ5635
+ARQ5335 = ARQ5635
+ARQ5337 = ARQ5638
+ARQ5338 = ARQ5639
+ARQ5339 = ARQ5680
+ARQ5340 = ARQ5692
+ARQ5341 = ARQ5687
+ARQ5342 = ARQ5688
+ARQ5405 = ARQ5655
+ARQ5406 = ARQ5657
+ARQ5410 = ARQ5411
+ARQ5415 = ARQ5416
+ARQ5434 = ARQ5436
+ARQ5435 = ARQ5437
+ARQ5440 = ARQ5661
+ARQ5441 = ARQ5662
+ARQ5442 = ARQ5663
+ARQ5443 = ARQ5664
+ARQ5503 = ARQ5504
+ARQ5508 = ARQ5509
+ARQ5520 = ARQ5627
+ARQ5530 = ARQ5684
+ARQ5531 = ARQ5685
+ARQ5604 = ARQ5665
+ARQ5681 = ARQ5692
+ECV3305 = ECV5645
+ECV3405 = ECV5650
+ECV3505 = ECV5648
+ECV3604 = ECV5643
+ECV3605 = ECV5649
+ECV3704 = ECV5644
+ECV5131 = ECV5631
+ECV5220 = ECV5648
+ECV5223 = ECV5649
+ECV5224 = ECV5650
+ECV5245 = ECV5645
+ECV5247 = ECV5647
+ECV5323 = ECV5643
+ECV7131 = ECV5631
+EGR2105 = EGR5605
+EGR2206 = EGR5612
+EGR2306 = EGR5607
+EGR5203 = EGR5605
+EGR5643 = GMT5643
+EGR5670 = EGR5607
+FIL5106 = ARQ5612
+FSC5616 = ARQ5654
+HST5145 = ARQ5623
+LLE7881 = LSB7904

@@ -1,63 +1,93 @@
 # Catálogo dos currículos gerados por ferramentas/baixar_curriculos.py.
 # curso | nome | currículo | habilitação | arquivo | fases | obrigatórias | h/a obrigatórias (grade/PDF) | avisos
+2 | Física - Bacharelado | 20091 | Bacharelado em Física | 2_fisica_bacharelado_20091.txt | 9 | 37 | 2976/3264 | 4
 2 | Física - Bacharelado | 20241 | Bacharelado em Física | 2_fisica_bacharelado_20241.txt | 8 | 36 | 2682/3222 | 2
 3 | Química - Bacharelado [campus Florianópolis] | 20091 | Bacharelado em Química | 3_quimica_bacharelado_campus_florianopolis_20091_bacharelado_em_quimica.txt | 8 | 49 | 3312/3732 | 0
 3 | Química - Bacharelado [campus Florianópolis] | 20091 | Bacharelado em Química Tecnológica | 3_quimica_bacharelado_campus_florianopolis_20091_bacharelado_em_quimica_tecnologica.txt | 6 | 36 | 2772/3732 | 19
 4 | Matemática - Bacharelado | 20171 | Bacharelado em Matemática | 4_matematica_bacharelado_20171.txt | 1 | 5 | 468/329 | 0
+5 | Direito (Noturno) | 20101 | Bacharelado em Direito | 5_direito_noturno_20101.txt | 11 | 58 | 3828/4440 | 12
 5 | Direito (Noturno) | 20231 | Bacharelado em Direito | 5_direito_noturno_20231.txt | 10 | 65 | 4170/4464 | 0
+9 | Nutrição | 20091 | Nutricionista | 9_nutricao_20091.txt | 10 | 54 | 4302/4302 | 1
 9 | Nutrição | 20251 | Nutricionista | 9_nutricao_20251.txt | 10 | 54 | 4302/4302 | 4
 12 | Educação Física Curricular - Efc - (Coordenação) | 20051 | Licenciatura em Educação Física, Técnico em Desportos | 12_educacao_fisica_curricular_efc_coordenacao_20051.txt | 1 | 2 | 144/3114 | 1
+101 | Enfermagem | 20111 | Enfermagem | 101_enfermagem_20111.txt | 11 | 36 | 4908/4980 | 3
 101 | Enfermagem | 20221 | Enfermagem | 101_enfermagem_20221.txt | 10 | 35 | 4788/4980 | 3
+102 | Farmácia | 20111 | Farmácia | 102_farmacia_20111.txt | 10 | 62 | 4428/4896 | 0
 102 | Farmácia | 20221 | Farmácia | 102_farmacia_20221.txt | 11 | 75 | 5112/5220 | 1
+103 | Medicina | 20031 | Medicina | 103_medicina_20031.txt | 12 | 48 | 9204/7670 | 0
 103 | Medicina | 20241 | Medicina | 103_medicina_20241.txt | 12 | 48 | 9204/8640 | 0
 104 | Odontologia | 20071 | Odontologia | 104_odontologia_20071.txt | 10 | 66 | 5076/5274 | 0
 106 | Farmácia - Analises Clínicas | 19911 | Farmácia - Bioquímica, opção Análises Clínicas | 106_farmacia_analises_clinicas_19911.txt | 10 | 47 | 4662/4698 | 0
 107 | Farmácia - Tecnologia de Alimentos | 19911 | Farmácia - Bioquímica, opção em Tecnologia de Alimentos | 107_farmacia_tecnologia_de_alimentos_19911.txt | 10 | 52 | 4608/4788 | 1
 108 | Ciências Biológicas | 20061 | Licenciatura em Ciências Biológicas | 108_ciencias_biologicas_20061_licenciatura_em_ciencias_biologicas.txt | 11 | 63 | 5213/4806 | 3
 108 | Ciências Biológicas | 20061 | Bacharelado em Ciências Biológicas | 108_ciencias_biologicas_20061_bacharelado_em_ciencias_biologicas.txt | 10 | 58 | 4347/4806 | 1
+109 | Fonoaudiologia | 20161 | Fonoaudiologia | 109_fonoaudiologia_20161.txt | 9 | 44 | 3906/4014 | 2
+109 | Fonoaudiologia | 20181 | Fonoaudiologia | 109_fonoaudiologia_20181.txt | 9 | 47 | 3942/3978 | 1
 109 | Fonoaudiologia | 20242 | Fonoaudiologia | 109_fonoaudiologia_20242.txt | 8 | 43 | 3798/3978 | 0
 110 | Ciências Biológicas - Licenciatura (Noturno) | 20101 | Licenciatura em Ciências Biológicas | 110_ciencias_biologicas_licenciatura_noturno_20101.txt | 10 | 48 | 3654/4666 | 2
+201 | Engenharia Civil | 19911 | Engenharia Civil | 201_engenharia_civil_19911.txt | 10 | 63 | 4356/4590 | 0
 201 | Engenharia Civil | 20201 | Engenharia Civil | 201_engenharia_civil_20201.txt | 10 | 62 | 4086/4518 | 0
+202 | Engenharia Elétrica | 20051 | Engenharia Elétrica | 202_engenharia_eletrica_20051.txt | 11 | 92 | 7182/4446 | 2
 202 | Engenharia Elétrica | 20271 | Engenharia Elétrica | 202_engenharia_eletrica_20271.txt | 1 | 3 | 144/? | 0
+203 | Engenharia Mecânica | 20061 | Engenharia Mecânica | 203_engenharia_mecanica_20061.txt | 10 | 49 | 3798/4374 | 0
 203 | Engenharia Mecânica | 20251 | Engenharia Mecânica | 203_engenharia_mecanica_20251.txt | 10 | 58 | 3888/4608 | 0
+205 | Química - Licenciatura | 20091 | Licenciatura em Química | 205_quimica_licenciatura_20091.txt | 9 | 53 | 3660/3876 | 1
 205 | Química - Licenciatura | 20211 | Licenciatura em Química | 205_quimica_licenciatura_20211.txt | 8 | 57 | 3672/3960 | 0
+207 | Arquitetura e Urbanismo | 19961 | Arquiteto e Urbanista | 207_arquitetura_e_urbanismo_19961.txt | 10 | 54 | 4464/4680 | 0
 207 | Arquitetura e Urbanismo | 20261 | Arquiteto e Urbanista | 207_arquitetura_e_urbanismo_20261.txt | 10 | 50 | 4500/4572 | 0
+208 | Ciências da Computação | 20071 | Bacharelado em Ciências da Computação | 208_ciencias_da_computacao_20071.txt | 9 | 41 | 3204/3840 | 1
 208 | Ciências da Computação | 20271 | Bacharelado em Ciências da Computação | 208_ciencias_da_computacao_20271.txt | 9 | 39 | 3132/? | 0
 211 | Engenharia Sanitária e Ambiental | 20151 | Engenharia Sanitária e Ambiental | 211_engenharia_sanitaria_e_ambiental_20151.txt | 10 | 65 | 4356/4518 | 1
 212 | Engenharia de Produção Civil | 20071 | Engenharia de Produção Civil | 212_engenharia_de_producao_civil_20071.txt | 10 | 63 | 4230/4338 | 0
 213 | Engenharia de Produção Elétrica | 20071 | Engenharia de Produção Elétrica | 213_engenharia_de_producao_eletrica_20071.txt | 10 | 60 | 4140/4338 | 1
 214 | Engenharia de Produção Mecânica | 20071 | Engenharia de Produção Mecânica | 214_engenharia_de_producao_mecanica_20071.txt | 10 | 64 | 4212/4338 | 0
 215 | Engenharia de Alimentos | 19911 | Engenharia de Alimentos | 215_engenharia_de_alimentos_19911.txt | 11 | 63 | 4350/4368 | 2
+216 | Engenharia Química | 19911 | Engenharia Química | 216_engenharia_quimica_19911.txt | 10 | 53 | 4158/4374 | 0
 216 | Engenharia Química | 20271 | Engenharia Química | 216_engenharia_quimica_20271.txt | 8 | 29 | 1872/4320 | 0
 217 | Química | 19911 | Quimica, Bacharelado | 217_quimica_19911_quimica_bacharelado.txt | 8 | 42 | 3348/3538 | 0
 217 | Química | 19911 | Química, Licenciatura | 217_quimica_19911_quimica_licenciatura.txt | 8 | 46 | 3420/3538 | 0
 217 | Química | 19911 | Bacharelado em Química Tecnológica | 217_quimica_19911_bacharelado_em_quimica_tecnologica.txt | 8 | 45 | 3312/3538 | 0
 218 | Matemática | 19911 | Licenciatura em Matemática | - | - | - | - | nenhuma disciplina obrigatória
+220 | Engenharia de Controle e Automação | 19911 | Engenharia de Controle e Automação | 220_engenharia_de_controle_e_automacao_19911.txt | 9 | 46 | 3834/4338 | 3
 220 | Engenharia de Controle e Automação | 20241 | Engenharia de Controle e Automação | 220_engenharia_de_controle_e_automacao_20241.txt | 10 | 48 | 3996/4464 | 3
+222 | Matemática - Bacharelado | 20011 | Bacharelado em Matemática | 222_matematica_bacharelado_20011.txt | 8 | 26 | 2610/3168 | 0
+222 | Matemática - Bacharelado | 20171 | Bacharelado em Matemática | 222_matematica_bacharelado_20171.txt | 8 | 31 | 2790/3294 | 0
 222 | Matemática - Bacharelado | 20241 | Bacharelado em Matemática | 222_matematica_bacharelado_20241.txt | 8 | 29 | 2304/2970 | 0
+223 | Matemática - Licenciatura | 20081 | Licenciatura em Matemática | 223_matematica_licenciatura_20081.txt | 8 | 38 | 3552/3702 | 0
+223 | Matemática - Licenciatura | 20171 | Licenciatura em Matemática | 223_matematica_licenciatura_20171.txt | 8 | 41 | 3708/3924 | 0
 223 | Matemática - Licenciatura | 20241 | Licenciatura em Matemática | 223_matematica_licenciatura_20241.txt | 8 | 39 | 3456/3924 | 0
 224 | Matemática - Licenciatura (Noturno) | 20081 | Licenciatura em Matemática | 224_matematica_licenciatura_noturno_20081.txt | 10 | 38 | 3552/3702 | 0
+225 | Física - Licenciatura (Noturno) | 20091 | Licenciatura em Física | 225_fisica_licenciatura_noturno_20091.txt | 10 | 46 | 3786/3840 | 1
 225 | Física - Licenciatura (Noturno) | 20231 | Licenciatura em Física | 225_fisica_licenciatura_noturno_20231.txt | 11 | 52 | 3996/3996 | 1
 226 | Química - Bacharelado | 20211 | Bacharel em Química | 226_quimica_bacharelado_20211.txt | 8 | 51 | 3348/3780 | 2
 227 | Química Tecnológica - Bacharelado | 20211 | Bacharelado em Química Tecnológica | 227_quimica_tecnologica_bacharelado_20211.txt | 9 | 47 | 3582/3984 | 2
+230 | Meteorologia | 20121 | Bacharelado em Meteorologia | 230_meteorologia_20121.txt | 9 | 45 | 3320/3608 | 4
 230 | Meteorologia | 20261 | Bacharelado em Meteorologia | 230_meteorologia_20261.txt | 9 | 45 | 3132/3600 | 1
 233 | Engenharia de Materiais | 20011 | Engenharia de Materiais | 233_engenharia_de_materiais_20011.txt | 15 | 49 | 4174/4344 | 0
+234 | Engenharia de Aquicultura | 20101 | Bacharelado em Engenharia de Aquicultura | 234_engenharia_de_aquicultura_20101.txt | 10 | 92 | 4806/4410 | 0
 234 | Engenharia de Aquicultura | 20241 | Bacharelado em Engenharia de Aquicultura | 234_engenharia_de_aquicultura_20241.txt | 10 | 64 | 4068/4410 | 0
 235 | Engenharia Eletrônica | 20092 | Engenharia Eletrônica | 235_engenharia_eletronica_20092.txt | 10 | 55 | 4014/4644 | 1
 236 | Engenharia de Materiais [semestral] | 20181 | Engenharia de Materiais | 236_engenharia_de_materiais_semestral_20181.txt | 11 | 52 | 3846/4320 | 1
 237 | Engenharia de Produção - Bacharelado | 20231 | Engenharia de Produção | 237_engenharia_de_producao_bacharelado_20231.txt | 11 | 59 | 3888/4320 | 1
 238 | Sistemas de Informação (Noturno) | 20111 | Sistemas de Informação | 238_sistemas_de_informacao_noturno_20111.txt | 10 | 41 | 3024/3600 | 6
+301 | Administração | 20081 | Bacharelado em Administração | 301_administracao_20081.txt | 9 | 47 | 3168/3600 | 0
 301 | Administração | 20231 | Bacharelado em Administração | 301_administracao_20231.txt | 9 | 38 | 3168/3600 | 1
+302 | Ciências Contábeis | 20061 | Bacharelado em Ciências Contábeis | 302_ciencias_contabeis_20061.txt | 10 | 43 | 3504/3612 | 1
 302 | Ciências Contábeis | 20191 | Bacharelado em Ciências Contábeis | 302_ciencias_contabeis_20191.txt | 9 | 43 | 3264/3624 | 1
+303 | Direito | 20101 | Bacharelado em Direito | 303_direito_20101.txt | 11 | 59 | 3900/4440 | 11
 303 | Direito | 20231 | Bacharelado em Direito | 303_direito_20231.txt | 10 | 65 | 4170/4464 | 0
+304 | Ciências Econômicas | 20092 | Bacharelado em Ciências Econômicas | 304_ciencias_economicas_20092.txt | 9 | 36 | 2736/3600 | 0
 304 | Ciências Econômicas | 20191 | Bacharelado em Ciências Econômicas | 304_ciencias_economicas_20191.txt | 9 | 32 | 2448/3600 | 0
 307 | Filosofia - Licenciatura | 20191 | Licenciatura em Filosofia | 307_filosofia_licenciatura_20191.txt | 10 | 36 | 3642/3894 | 1
 308 | Pedagogia | 20091 | Licenciatura em Pedagogia | 308_pedagogia_20091.txt | 10 | 82 | 5778/4128 | 3
 309 | Serviço Social | 20132 | Serviço Social | 309_servico_social_20132.txt | 10 | 40 | 3312/3600 | 1
 310 | Ciências Sociais | 20071 | Licenciatura em Ciências Sociais | 310_ciencias_sociais_20071_licenciatura_em_ciencias_sociais.txt | 9 | 33 | 3276/4536 | 0
 310 | Ciências Sociais | 20071 | Bacharelado em Ciências Sociais | 310_ciencias_sociais_20071_bacharelado_em_ciencias_sociais.txt | 8 | 30 | 2988/4536 | 1
+316 | Administração (Noturno) | 20081 | Bacharelado em Administração | 316_administracao_noturno_20081.txt | 9 | 47 | 3168/3600 | 0
 316 | Administração (Noturno) | 20231 | Bacharelado em Administração | 316_administracao_noturno_20231.txt | 8 | 37 | 2808/3600 | 0
+317 | Ciências Contábeis (Noturno) | 20061 | Bacharelado em Ciências Contábeis | 317_ciencias_contabeis_noturno_20061.txt | 10 | 43 | 3504/3612 | 1
 317 | Ciências Contábeis (Noturno) | 20191 | Bacharelado em Ciências Contábeis | 317_ciencias_contabeis_noturno_20191.txt | 9 | 43 | 3264/3624 | 1
+318 | Ciências Econômicas (Noturno) | 20092 | Bacharelado em Ciências Econômicas | 318_ciencias_economicas_noturno_20092.txt | 9 | 36 | 2736/3600 | 0
 318 | Ciências Econômicas (Noturno) | 20191 | Bacharelado em Ciências Econômicas | 318_ciencias_economicas_noturno_20191.txt | 9 | 32 | 2448/3600 | 0
 319 | Psicologia | 20101 | Licenciatura em Psicologia | 319_psicologia_20101_licenciatura_em_psicologia.txt | 11 | 58 | 4104/4896 | 1
 319 | Psicologia | 20101 | Bacharelado em Psicologia | 319_psicologia_20101_bacharelado_em_psicologia.txt | 4 | 36 | 4770/4896 | 60
@@ -70,20 +100,29 @@
 327 | História (Noturno) | 20071 | Bacharelado e Licenciatura em História | 327_historia_noturno_20071.txt | 9 | 30 | 2664/3384 | 1
 328 | Filosofia | 20061 | Licenciatura em Filosofia | 328_filosofia_20061_licenciatura_em_filosofia.txt | 8 | 26 | 2544/2940 | 0
 328 | Filosofia | 20061 | Bacharelado em Filosofia | 328_filosofia_20061_bacharelado_em_filosofia.txt | 8 | 21 | 2040/2940 | 0
+329 | Filosofia (Noturno) | 20061 | Licenciatura em Filosofia | 329_filosofia_noturno_20061_licenciatura_em_filosofia.txt | 8 | 26 | 2544/2940 | 1
+329 | Filosofia (Noturno) | 20061 | Bacharelado em Filosofia | 329_filosofia_noturno_20061_bacharelado_em_filosofia.txt | 8 | 21 | 2040/2940 | 0
 329 | Filosofia (Noturno) | 20191 | Bacharelado em Filosofia | 329_filosofia_noturno_20191.txt | 1 | 4 | 360/2886 | 0
 331 | Geografia | 20071 | Licenciatura em Geografia | 331_geografia_20071_licenciatura_em_geografia.txt | 10 | 36 | 3980/4448 | 1
 331 | Geografia | 20071 | Bacharelado em Geografia | 331_geografia_20071_bacharelado_em_geografia.txt | 9 | 35 | 4682/4448 | 1
 332 | Geografia (Noturno) | 20071 | Licenciatura em Geografia | 332_geografia_noturno_20071_licenciatura_em_geografia.txt | 10 | 36 | 3980/4322 | 1
 332 | Geografia (Noturno) | 20071 | Bacharelado em Geografia | 332_geografia_noturno_20071_bacharelado_em_geografia.txt | 9 | 36 | 4754/4322 | 1
 333 | Oceanografia | 20081 | Oceanografia | 333_oceanografia_20081.txt | 11 | 54 | 3750/3966 | 2
+334 | Educação do Campo - Licenciatura | 20092 | Licenciatura em Educação do Campo | 334_educacao_do_campo_licenciatura_20092.txt | 8 | 72 | 3762/3906 | 0
+334 | Educação do Campo - Licenciatura | 20251 | Licenciatura em Educação do Campo em Ciências Humanas e Sociais | 334_educacao_do_campo_licenciatura_20251.txt | 8 | 66 | 3420/3906 | 0
 334 | Educação do Campo - Licenciatura | 20261 | Licenciatura em Educação do Campo em Ciências da Natureza e Matemática - Hab 2 | 334_educacao_do_campo_licenciatura_20261.txt | 8 | 71 | 3708/3906 | 0
+335 | Arquivologia | 20161 | Bacharelado em Arquivologia | 335_arquivologia_20161.txt | 9 | 49 | 2736/2880 | 1
 335 | Arquivologia | 20261 | Bacharelado em Arquivologia | 335_arquivologia_20261.txt | 8 | 45 | 2556/2880 | 0
+336 | Geologia | 20101 | Bacharelado em Geologia | 336_geologia_20101.txt | 11 | 51 | 4302/4752 | 1
 336 | Geologia | 20181 | Bacharelado em Geologia | 336_geologia_20181.txt | 11 | 64 | 4806/4752 | 40
+337 | Antropologia | 20101 | Bacharelado em Antropologia | 337_antropologia_20101.txt | 8 | 15 | 1836/3060 | 0
 337 | Antropologia | 20271 | Bacharelado em Antropologia | 337_antropologia_20271.txt | 9 | 23 | 2376/2880 | 1
 338 | Museologia | 20161 | Bacharelado em Museologia | 338_museologia_20161.txt | 8 | 31 | 2628/3060 | 3
 339 | Serviço Social (Noturno) | 20132 | Serviço Social | 339_servico_social_noturno_20132.txt | 9 | 39 | 3204/3600 | 0
 340 | Relações Internacionais | 20091 | Bacharelado em Relações Internacionais | 340_relacoes_internacionais_20091.txt | 8 | 31 | 1926/3000 | 0
+341 | Intercultural Indigena do Sul da Mata Atlântica - Licenciatura | 20161 | Licenciatura Intercultural Indígena do Sul da Mata Atlântica | 341_intercultural_indigena_do_sul_da_mata_atlantica_licenciatura_20161.txt | 8 | 61 | 5796/3852 | 0
 341 | Intercultural Indigena do Sul da Mata Atlântica - Licenciatura | 20221 | Licenciatura Intercultural Indígena do Sul da Mata Atlântica | 341_intercultural_indigena_do_sul_da_mata_atlantica_licenciatura_20221.txt | 9 | 64 | 6102/3870 | 1
+342 | Ciência da Informação | 20161 | Bacharelado em Ciência da Informação | 342_ciencia_da_informacao_20161.txt | 6 | 45 | 2340/2880 | 1
 342 | Ciência da Informação | 20261 | Bacharelado em Ciência da Informação | 342_ciencia_da_informacao_20261.txt | 6 | 40 | 2196/2880 | 1
 343 | História - Ciclo Básico - Área Básica de Ingresso (Abi) - Matutino | 20231 | Ciclo Básico - Área Básica de Ingresso | 343_historia_ciclo_basico_area_basica_de_ingresso_abi_matutino_20231.txt | 5 | 21 | 1512/1728 | 0
 344 | História - Bacharelado - Matutino | 20231 | Bacharel em História | 344_historia_bacharelado_matutino_20231.txt | 9 | 28 | 2286/2934 | 1
@@ -98,6 +137,7 @@
 411 | Letras - Português e Inglês | 19981 | Licenciatura em Letras, habilitação em Língua Portuguesa e Literaturas de Língua Portuguesa e em Língua | 411_letras_portugues_e_ingles_19981.txt | 4 | 22 | 1230/3276 | 0
 412 | Letras - Português e Italiano | 19981 | Licenciatura em Letras, habilitação em Língua Portuguesa e Literaturas de Língua Portuguesa e em Língua | 412_letras_portugues_e_italiano_19981.txt | 4 | 13 | 1080/3654 | 0
 414 | Letras - Português e Francês | 19981 | Licenciatura em Letras, habilitação em Língua Portuguesa e Literaturas de Língua Portuguesa e em Língua | 414_letras_portugues_e_frances_19981.txt | 4 | 16 | 1020/3276 | 0
+415 | Jornalismo | 20161 | Bacharelado em Jornalismo | 415_jornalismo_20161.txt | 9 | 42 | 3384/3600 | 1
 415 | Jornalismo | 20201 | Bacharelado em Jornalismo | 415_jornalismo_20201.txt | 9 | 38 | 3168/3600 | 1
 416 | Letras - Língua Alemã e Literatura Alemã | 19981 | Licenciatura em Letras, habilitação em Língua Alemã e Literaturas de Língua Alemã | 416_letras_lingua_alema_e_literatura_alema_19981.txt | 4 | 15 | 1050/3276 | 0
 417 | Letras - Português e Alemão (Noturno) | 19981 | Bacharelado em Letras, habilitação em Língua Portuguesa e Língua Alemã - Secretário Executivo Bilingüe | 417_letras_portugues_e_alemao_noturno_19981.txt | 4 | 15 | 1050/3600 | 0
@@ -128,9 +168,14 @@
 444 | Educação Física - Bacharelado | 20061 | Bacharelado em Educação Física | 444_educacao_fisica_bacharelado_20061.txt | 9 | 52 | 3912/3840 | 1
 450 | Cinema | 20151 | Bacharelado em Cinema | 450_cinema_20151.txt | 9 | 31 | 2808/3384 | 1
 451 | Artes Cênicas | 20131 | Bacharelado em Artes Cênicas | 451_artes_cenicas_20131.txt | 10 | 40 | 4356/3348 | 2
+452 | Design - Habilitação em Design de Produto | 20101 | Bacharelado em Design, habilitação em Design de Produto | - | - | - | - | nenhuma disciplina obrigatória
+452 | Design - Habilitação em Design de Produto | 20171 | Bacharelado em Design, habilitação em Design de Produto | 452_design_habilitacao_em_design_de_produto_20171.txt | 8 | 41 | 3401/2880 | 0
+452 | Design - Habilitação em Design de Produto | 20191 | Bacharelado em Design, habilitação em Design de Produto | 452_design_habilitacao_em_design_de_produto_20191.txt | 9 | 49 | 3894/3456 | 1
 452 | Design - Habilitação em Design de Produto | 20271 | Bacharelado em Design, habilitação em Design de Produto | 452_design_habilitacao_em_design_de_produto_20271.txt | 9 | 45 | 2826/2880 | 1
 453 | Design - Habilitação em Design de Animação | 20091 | Bacharelado em Design, habilitação em Design de Animação | 453_design_habilitacao_em_design_de_animacao_20091.txt | 8 | 40 | 3302/2880 | 1
+454 | Design | 20121 | Design | 454_design_20121.txt | 5 | 79 | 8118/3510 | 16
 454 | Design | 20221 | Design | 454_design_20221.txt | 9 | 55 | 3042/2880 | 1
+455 | Animação - Bacharelado | 20161 | Animação Bacharelado | 455_animacao_bacharelado_20161.txt | 8 | 33 | 2970/3348 | 1
 455 | Animação - Bacharelado | 20271 | Animação Bacharelado | 455_animacao_bacharelado_20271.txt | 9 | 32 | 2772/2880 | 1
 460 | Letras Alemão - Ciclo Básico - Área Básica de Ingresso (Abi) | 20191 | Ciclo Básico - Área Básica de Ingresso | 460_letras_alemao_ciclo_basico_area_basica_de_ingresso_abi_20191.txt | 4 | 42 | 2952/1584 | 10
 461 | Letras Alemão - Bacharelado | 20191 | Bacharel em Letras - Alemão | 461_letras_alemao_bacharelado_20191.txt | 9 | 53 | 3912/3048 | 3
@@ -147,51 +192,92 @@
 472 | Letras Italiano - Ciclo Básico - Área Básica de Ingresso (Abi) | 20191 | Ciclo Básico - Área Básica de Ingresso | 472_letras_italiano_ciclo_basico_area_basica_de_ingresso_abi_20191.txt | 4 | 49 | 3492/1584 | 5
 473 | Letras Italiano - Bacharelado | 20191 | Bacharelado em Letras - Italiano | 473_letras_italiano_bacharelado_20191.txt | 10 | 36 | 2760/3048 | 12
 474 | Letras Italiano - Licenciatura | 20191 | Licenciatura em Letras Italiano | 474_letras_italiano_licenciatura_20191.txt | 9 | 67 | 5352/3876 | 13
+501 | Agronomia | 20101 | Engenheiro Agrônomo | 501_agronomia_20101.txt | 11 | 71 | 4680/4788 | 3
 501 | Agronomia | 20251 | Engenheiro Agrônomo | 501_agronomia_20251.txt | 11 | 68 | 4284/4788 | 3
+502 | Zootecnia | 20081 | Bacharelado em Zootecnia | 502_zootecnia_20081.txt | 10 | 68 | 3798/4338 | 0
 502 | Zootecnia | 20241 | Bacharelado em Zootecnia | 502_zootecnia_20241.txt | 11 | 68 | 3942/4338 | 1
+503 | Ciência e Tecnologia de Alimentos | 20091 | Ciência e Tecnologia de Alimentos | 503_ciencia_e_tecnologia_de_alimentos_20091.txt | 9 | 46 | 3690/3996 | 0
 503 | Ciência e Tecnologia de Alimentos | 20241 | Ciência e Tecnologia de Alimentos | 503_ciencia_e_tecnologia_de_alimentos_20241.txt | 10 | 49 | 3456/3852 | 14
 551 | Ciências Rurais [campus Curitibanos] | 20111 | Bacharelado em Ciências Rurais | 551_ciencias_rurais_campus_curitibanos_20111.txt | 1 | 46 | 2754/2898 | 36
+552 | Medicina Veterinária [campus Curitibanos] | 20122 | Bacharelado em Medicina Veterinária | 552_medicina_veterinaria_campus_curitibanos_20122.txt | 11 | 69 | 5220/5292 | 2
 552 | Medicina Veterinária [campus Curitibanos] | 20231 | Bacharelado em Medicina Veterinária | 552_medicina_veterinaria_campus_curitibanos_20231.txt | 11 | 56 | 5436/5490 | 4
+553 | Engenharia Florestal [campus Curitibanos] | 20141 | Engenharia Florestal | 553_engenharia_florestal_campus_curitibanos_20141.txt | 11 | 73 | 4392/4536 | 6
 553 | Engenharia Florestal [campus Curitibanos] | 20211 | Engenharia Florestal | 553_engenharia_florestal_campus_curitibanos_20211.txt | 11 | 77 | 4410/4536 | 1
+555 | Agronomia [campus Curitibanos] | 20141 | Bacharelado em Agronomia | 555_agronomia_campus_curitibanos_20141.txt | 11 | 73 | 4320/4410 | 6
 555 | Agronomia [campus Curitibanos] | 20212 | Bacharelado em Agronomia | 555_agronomia_campus_curitibanos_20212.txt | 11 | 83 | 4734/4464 | 10
 556 | Medicina [campus Curitibanos] | 20251 | Medicina | 556_medicina_campus_curitibanos_20251.txt | 12 | 36 | 13824/8676 | 4
+601 | Ciência e Tecnologia [campus de Joinville] | 20161 | Bacharelado em Ciência e Tecnologia | 601_ciencia_e_tecnologia_campus_de_joinville_20161.txt | 5 | 31 | 2304/2880 | 2
 601 | Ciência e Tecnologia [campus de Joinville] | 20251 | Bacharelado em Ciência e Tecnologia | 601_ciencia_e_tecnologia_campus_de_joinville_20251.txt | 6 | 33 | 2232/2880 | 3
+602 | Engenharia Aeroespacial [campus Joinville] | 20161 | Engenharia Aeroespacial | 602_engenharia_aeroespacial_campus_joinville_20161.txt | 11 | 55 | 4248/4320 | 1
 602 | Engenharia Aeroespacial [campus Joinville] | 20251 | Engenharia Aeroespacial | 602_engenharia_aeroespacial_campus_joinville_20251.txt | 11 | 60 | 3942/4770 | 1
+603 | Engenharia Automotiva [campus Joinville] | 20161 | Engenharia Automotiva | 603_engenharia_automotiva_campus_joinville_20161.txt | 10 | 60 | 4104/4320 | 0
 603 | Engenharia Automotiva [campus Joinville] | 20251 | Engenharia Automotiva | 603_engenharia_automotiva_campus_joinville_20251.txt | 11 | 65 | 4320/4410 | 1
+604 | Engenharia Ferroviária e Metroviária [campus Joinville] | 20161 | Engenharia Ferroviária e Metroviária | 604_engenharia_ferroviaria_e_metroviaria_campus_joinville_20161.txt | 11 | 57 | 4140/4320 | 1
 604 | Engenharia Ferroviária e Metroviária [campus Joinville] | 20251 | Engenharia Ferroviária e Metroviária | 604_engenharia_ferroviaria_e_metroviaria_campus_joinville_20251.txt | 11 | 63 | 4266/4392 | 1
+605 | Engenharia Mecatrônica [campus Joinville] | 20161 | Engenharia Mecatrônica | 605_engenharia_mecatronica_campus_joinville_20161.txt | 11 | 58 | 4212/4320 | 1
 605 | Engenharia Mecatrônica [campus Joinville] | 20251 | Engenharia Mecatrônica | 605_engenharia_mecatronica_campus_joinville_20251.txt | 11 | 61 | 3978/4392 | 1
+606 | Engenharia Naval [campus Joinville] | 20161 | Engenharia Naval | 606_engenharia_naval_campus_joinville_20161.txt | 11 | 56 | 4464/4356 | 2
 606 | Engenharia Naval [campus Joinville] | 20251 | Engenharia Naval | 606_engenharia_naval_campus_joinville_20251.txt | 10 | 53 | 4176/4464 | 1
+607 | Engenharia Civil de Infraestrutura [campus Joinville] | 20161 | Engenharia Civil de Infraestrutura | 607_engenharia_civil_de_infraestrutura_campus_joinville_20161.txt | 11 | 63 | 4320/4392 | 1
 607 | Engenharia Civil de Infraestrutura [campus Joinville] | 20251 | Engenharia Civil de Infraestrutura | 607_engenharia_civil_de_infraestrutura_campus_joinville_20251.txt | 11 | 63 | 4050/4464 | 1
+608 | Engenharia de Transportes e Logística [campus Joinville] | 20161 | Engenharia de Transportes e Logística | 608_engenharia_de_transportes_e_logistica_campus_joinville_20161.txt | 10 | 59 | 4194/4320 | 0
 608 | Engenharia de Transportes e Logística [campus Joinville] | 20251 | Engenharia de Transportes e Logística | 608_engenharia_de_transportes_e_logistica_campus_joinville_20251.txt | 11 | 61 | 3978/4320 | 1
 651 | Tecnologias da Informação e Comunicação [campus Araranguá] | 20111 | Tecnologias da Informação e Comunicação | 651_tecnologias_da_informacao_e_comunicacao_campus_ararangua_20111.txt | 7 | 34 | 2520/2880 | 1
+652 | Tecnologias da Informação e Comunicação (Noturno) [campus Araranguá] | 20111 | Tecnologias da Informação e Comunicação | 652_tecnologias_da_informacao_e_comunicacao_noturno_campus_ararangua_20111.txt | 7 | 34 | 2520/2880 | 2
 652 | Tecnologias da Informação e Comunicação (Noturno) [campus Araranguá] | 20171 | Tecnologias da Informação e Comunicação | 652_tecnologias_da_informacao_e_comunicacao_noturno_campus_ararangua_20171.txt | 7 | 36 | 2700/2916 | 2
+653 | Engenharia de Energia [campus Araranguá] | 20111 | Engenharia de Energia | 653_engenharia_de_energia_campus_ararangua_20111.txt | 11 | 54 | 3816/4320 | 2
+653 | Engenharia de Energia [campus Araranguá] | 20181 | Engenharia de Energia | 653_engenharia_de_energia_campus_ararangua_20181.txt | 11 | 58 | 4104/4320 | 1
 653 | Engenharia de Energia [campus Araranguá] | 20251 | Engenharia de Energia | 653_engenharia_de_energia_campus_ararangua_20251.txt | 11 | 60 | 4212/4320 | 1
 654 | Fisioterapia [campus Araranguá] | 20161 | Fisioterapia | 654_fisioterapia_campus_ararangua_20161.txt | 10 | 58 | 4428/4824 | 4
+655 | Engenharia de Computação [campus Araranguá] | 20131 | Engenharia de Computação | 655_engenharia_de_computacao_campus_ararangua_20131.txt | 10 | 66 | 5022/5094 | 0
 655 | Engenharia de Computação [campus Araranguá] | 20201 | Engenharia de Computação | 655_engenharia_de_computacao_campus_ararangua_20201.txt | 10 | 54 | 4248/4320 | 0
+656 | Medicina [campus Araranguá] | 20182 | Medicina | 656_medicina_campus_ararangua_20182.txt | 12 | 31 | 8910/9144 | 0
 656 | Medicina [campus Araranguá] | 20251 | Medicina | 656_medicina_campus_ararangua_20251.txt | 12 | 31 | 8910/9144 | 0
 701 | Ead - Matemática - Licenciatura [maranhão] | 20092 | Licenciatura em Matemática | 701_ead_matematica_licenciatura_maranhao_20092.txt | 2 | 5 | 412/2790 | 0
+702 | Ead Matemática - Licenciatura | 20092 | Licenciatura em Matemática | 702_ead_matematica_licenciatura_20092.txt | 9 | 34 | 3462/3462 | 0
+702 | Ead Matemática - Licenciatura | 20171 | Licenciatura em Matemática | 702_ead_matematica_licenciatura_20171.txt | 9 | 34 | 3462/3462 | 0
+702 | Ead Matemática - Licenciatura | 20242 | Licenciatura em Matemática | 702_ead_matematica_licenciatura_20242.txt | 9 | 36 | 3438/3924 | 0
 702 | Ead Matemática - Licenciatura | 20252 | Licenciatura em Matemática | 702_ead_matematica_licenciatura_20252.txt | 10 | 41 | 3924/3924 | 0
+703 | Ead Física - Licenciatura | 20111 | Licenciatura em Física | 703_ead_fisica_licenciatura_20111.txt | 10 | 37 | 2832/3270 | 0
 703 | Ead Física - Licenciatura | 20171 | Licenciatura em Física | 703_ead_fisica_licenciatura_20171.txt | 11 | 45 | 3182/3600 | 2
 704 | Ead - Administração | 20072 | Bacharelado em Administração | 704_ead_administracao_20072.txt | 10 | 54 | 2889/3024 | 1
+705 | Ead Libras - Língua Brasileira de Sinais - Licenciatura | 20062 | Licenciatura em Letras, habilitação em Língua Brasileira de Sinais - LIBRAS | 705_ead_libras_lingua_brasileira_de_sinais_licenciatura_20062.txt | 9 | 40 | 3522/3816 | 1
 705 | Ead Libras - Língua Brasileira de Sinais - Licenciatura | 20202 | Licenciatura em Letras, habilitação em Língua Brasileira de Sinais - LIBRAS | 705_ead_libras_lingua_brasileira_de_sinais_licenciatura_20202.txt | 9 | 37 | 4104/4344 | 1
 706 | Ead_uab - Ciências Econômicas | 20132 | Bacharelado em Ciências Econômicas | 706_ead_uab_ciencias_economicas_20132.txt | 1 | 49 | 2880/3000 | 1
 707 | Ead_uab Ciências Contábeis | 20132 | Bacharelado em Ciências Contábeis | 707_ead_uab_ciencias_contabeis_20132.txt | 10 | 47 | 3672/3672 | 1
+708 | Ead_uab Ciências Biológicas | 20132 | Licenciatura em Ciências Biológicas | 708_ead_uab_ciencias_biologicas_20132.txt | 9 | 68 | 3137/3137 | 0
 708 | Ead_uab Ciências Biológicas | 20171 | Licenciatura em Ciências Biológicas | 708_ead_uab_ciencias_biologicas_20171.txt | 9 | 68 | 3137/3137 | 0
+709 | Ead_uab Filosofia | 20072 | Licenciatura em Filosofia | 709_ead_uab_filosofia_20072.txt | 9 | 34 | 3072/2800 | 1
 709 | Ead_uab Filosofia | 20171 | Licenciatura em Filosofia | 709_ead_uab_filosofia_20171.txt | 9 | 34 | 3072/2800 | 3
+710 | Ead_uab Letras - Licenciatura em Língua Portuguesa | 20152 | Licenciatura em Língua Portuguesa e Literaturas de Língua Portuguesa | 710_ead_uab_letras_licenciatura_em_lingua_portuguesa_20152.txt | 10 | 45 | 3534/3354 | 1
 710 | Ead_uab Letras - Licenciatura em Língua Portuguesa | 20171 | Licenciatura em Língua Portuguesa e Literaturas de Língua Portuguesa | 710_ead_uab_letras_licenciatura_em_lingua_portuguesa_20171.txt | 10 | 45 | 3534/3354 | 1
 711 | Ead_uab Letras - Licenciatura em Língua Espanhola | 20111 | Licenciatura em Língua Espanhola e Literaturas de Língua Espanhola | 711_ead_uab_letras_licenciatura_em_lingua_espanhola_20111.txt | 9 | 41 | 3350/3104 | 0
 712 | Ead_uab - Letras - Licenciatura em Língua Inglesa | 20092 | Licenciatura em Língua Inglesa e Literaturas de Língua Inglesa | 712_ead_uab_letras_licenciatura_em_lingua_inglesa_20092.txt | 9 | 60 | 3930/3104 | 1
+713 | Ead_uab Administração Pública | 20132 | Bacharelado em Administração Pública | 713_ead_uab_administracao_publica_20132.txt | 1 | 53 | 2940/3000 | 2
 713 | Ead_uab Administração Pública | 20171 | Bacharelado em Administração Pública | 713_ead_uab_administracao_publica_20171.txt | 1 | 53 | 2940/3000 | 1
+714 | Ead_uab Administração | 20142 | Bacharelado em Administração | 714_ead_uab_administracao_20142.txt | 10 | 55 | 3070/3070 | 1
 714 | Ead_uab Administração | 20171 | Bacharelado em Administração | 714_ead_uab_administracao_20171.txt | 10 | 54 | 3045/3045 | 1
+715 | Ead Libras - Língua Brasileira de Sinais - Bacharelado | 20082 | Bacharelado em Letras, habilitação em Língua Brasileira de Sinais - LIBRAS | 715_ead_libras_lingua_brasileira_de_sinais_bacharelado_20082.txt | 9 | 40 | 3378/3420 | 1
 715 | Ead Libras - Língua Brasileira de Sinais - Bacharelado | 20202 | Bacharelado em Letras, habilitação em Língua Brasileira de Sinais - LIBRAS | 715_ead_libras_lingua_brasileira_de_sinais_bacharelado_20202.txt | 9 | 40 | 3444/3444 | 1
 716 | Ead_uab História | 20251 | Licenciatura | 716_ead_uab_historia_20251.txt | 9 | 39 | 3645/3945 | 0
 717 | Ead - Licenciatura em Educação Quilombola | 20251 | Licenciatura | 717_ead_licenciatura_em_educacao_quilombola_20251.txt | 9 | 47 | 3906/4266 | 1
+751 | Matemática - Licenciatura (Noturno) [campus Blumenau] | 20141 | Licenciatura em Matemática | 751_matematica_licenciatura_noturno_campus_blumenau_20141.txt | 9 | 34 | 3180/3144 | 1
+751 | Matemática - Licenciatura (Noturno) [campus Blumenau] | 20171 | Licenciatura em Matemática | 751_matematica_licenciatura_noturno_campus_blumenau_20171.txt | 10 | 43 | 3780/3924 | 36
 751 | Matemática - Licenciatura (Noturno) [campus Blumenau] | 20231 | Licenciatura em Matemática | 751_matematica_licenciatura_noturno_campus_blumenau_20231.txt | 9 | 39 | 3726/3870 | 1
+752 | Química - Licenciatura (Noturno) [campus Blumenau] | 20141 | Licenciatura em Química | 752_quimica_licenciatura_noturno_campus_blumenau_20141.txt | 10 | 52 | 4092/3606 | 2
+752 | Química - Licenciatura (Noturno) [campus Blumenau] | 20171 | Licenciatura em Química | 752_quimica_licenciatura_noturno_campus_blumenau_20171.txt | 10 | 63 | 4920/3906 | 52
 752 | Química - Licenciatura (Noturno) [campus Blumenau] | 20231 | Licenciatura em Química | 752_quimica_licenciatura_noturno_campus_blumenau_20231.txt | 10 | 53 | 3708/3852 | 2
+753 | Engenharia de Materiais [campus Blumenau] | 20141 | Engenharia de Materiais | 753_engenharia_de_materiais_campus_blumenau_20141.txt | 10 | 47 | 4122/4500 | 0
+753 | Engenharia de Materiais [campus Blumenau] | 20171 | Engenharia de Materiais | 753_engenharia_de_materiais_campus_blumenau_20171.txt | 11 | 70 | 5274/4320 | 8
 753 | Engenharia de Materiais [campus Blumenau] | 20231 | Engenharia de Materiais | 753_engenharia_de_materiais_campus_blumenau_20231.txt | 10 | 61 | 3816/4320 | 3
+754 | Engenharia de Controle e Automação [campus Blumenau] | 20141 | Engenharia de Controle e Automação | 754_engenharia_de_controle_e_automacao_campus_blumenau_20141.txt | 11 | 48 | 3960/4680 | 1
 754 | Engenharia de Controle e Automação [campus Blumenau] | 20232 | Engenharia de Controle e Automação | 754_engenharia_de_controle_e_automacao_campus_blumenau_20232.txt | 10 | 48 | 3708/4680 | 2
+755 | Engenharia Têxtil [campus Blumenau] | 20141 | Engenharia Têxtil | 755_engenharia_textil_campus_blumenau_20141.txt | 11 | 78 | 5598/4932 | 49
 755 | Engenharia Têxtil [campus Blumenau] | 20211 | Engenharia Têxtil | 755_engenharia_textil_campus_blumenau_20211.txt | 11 | 65 | 4446/4518 | 3
+756 | Matemática - Licenciatura [campus Blumenau] | 20161 | Licenciatura em Matemática | 756_matematica_licenciatura_campus_blumenau_20161.txt | 9 | 34 | 3180/3144 | 1
+756 | Matemática - Licenciatura [campus Blumenau] | 20171 | Licenciatura em Matemática | 756_matematica_licenciatura_campus_blumenau_20171.txt | 10 | 46 | 4032/3924 | 35
 756 | Matemática - Licenciatura [campus Blumenau] | 20231 | Licenciatura em Matemática | 756_matematica_licenciatura_campus_blumenau_20231.txt | 9 | 39 | 3726/3870 | 1
+757 | Química Bacharelado[campus Blumenau] | 20192 | Bacharelado em Química | 757_quimica_bacharelado_campus_blumenau_20192.txt | 9 | 47 | 3420/3636 | 1
 757 | Química Bacharelado[campus Blumenau] | 20241 | Bacharelado em Química | 757_quimica_bacharelado_campus_blumenau_20241.txt | 9 | 48 | 3456/3492 | 4
 970 | Magister - Ciências Naturais e Matemática de 1º Grau [são Bento do Sul] | 20001 | Licenciatura Plena em Ciências Naturais e Matemática de Primeiro Grau | 970_magister_ciencias_naturais_e_matematica_de_1_grau_sao_bento_do_sul_20001.txt | 8 | 48 | 2850/2880 | 0
 971 | Magister - Ciências Naturais e Matemática de 1º Grau [são Francisco do Sul] | 20001 | Licenciatura Plena em Ciências Naturais e Matemática de Primeiro Grau | 971_magister_ciencias_naturais_e_matematica_de_1_grau_sao_francisco_do_sul_20001.txt | 8 | 49 | 2895/2880 | 0

@@ -1,0 +1,115 @@
+# Fonoaudiologia (curso 109), currículo 20181
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=109&curriculo=20181
+#   (texto em files/ufsc/fontes/109_20181.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 109
+# curriculo: 20181
+# habilitacao: Fonoaudiologia
+# situacao: automatico
+# ch_obrigatoria_pdf: 3978
+# ch_obrigatoria_grade: 3942
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - 3 obrigatória(s) fora das fases (títulos: Carga mínima obrigatória: 72 hoas-aula (60horas), conforme regulamento do Colegiado do Curso.; integralização curricular as disciplinas FON7405 - Reunião Clínica I e FON7603 - Reunião Clínica III.); ficaram na fase 9
+
+[Fase 1]
+FON7100 | Módulo I: Caracterização do Ser Humano Saudável I       | ha: 144
+FON7102 | Módulo II: Introdução ao Estudo da Fonoaudiologia I     | ha: 90
+FON7103 | Contexto Social e Saúde Coletiva I                      | ha: 36
+FON7104 | Habilidades Auditiva, Vocal e Articulatória             | ha: 36
+FON7115 | Módulo III: Aspectos Morfofuncionais do Sistema Nervoso | ha: 108
+FON7203 | Métodos e Técnica de Pesquisa I                         | ha: 36
+LSB7244 | Língua Brasileira de Sinais - Libras I (PCC 18h-a)      | ha: 72
+
+[Fase 2]
+FON7200 | Módulo IV: ser Humano Saudável I                     | ha: 180 | pre: FON7100, FON7102
+FON7202 | Contexto Social e Saúde Coletiva II                  | ha: 36
+FON7208 | Módulo VI: Introdução ao Estudo da Fonoaudiologia II | ha: 72
+FON7604 | Seminários Interdisciplinares                        | ha: 36
+FON7807 | Módulo V: Caracterização do Ser Humano Saudável II   | ha: 126 | pre: FON7115
+
+[Fase 3]
+FON7300 | Módulo VII: O Ser Humano e as Alterações em Fonoaudiologia I | ha: 144 | pre: FON7807
+FON7302 | Contexto Social e Saúde Coletiva III                         | ha: 36 | pre: FON7103
+FON7305 | Investigação em Audiologia                                   | ha: 108 | pre: FON7115, FON7208
+FON7306 | Ética em Saúde                                               | ha: 36
+FON7307 | Módulo VIII: Ser Humano Saudável II                          | ha: 108 | pre: FON7100
+FON7808 | Biossegurança para Fonoaudiologia                            | ha: 36
+
+[Fase 4]
+FON7303 | Métodos e Técnicas de Pesquisa II                                            | ha: 36 | pre: FON7202
+FON7400 | Módulo IX: O Ser Humano e as Alterações em Fonoaudiologia II                 | ha: 198 | pre: FON7307, FON7808
+FON7403 | Contexto Social e Saúde Coletiva IV                                          | ha: 36 | pre: FON7103
+FON7406 | Módulo X: O Processo de Investigação Diagnóstica Aplicada a Fonoaudiologia I | ha: 198 | pre: FON7200, FON7300, FON7305, FON7808
+
+[Fase 5]
+FON7404 | Projeto de Pesquisa I                                                          | ha: 36 | pre: FON7303, FON7400, FON7406
+FON7500 | Módulo XI: O Processo de Investigação Diagnóstica Aplicada a Fonoaudiologia II | ha: 180 | pre: FON7307, FON7808
+FON7507 | Módulo XII: O processo Terapêutico I                                           | ha: 252 | pre: FON7406
+FON7606 | Atuação Fonoaudiológica na Comunidade I                                        | ha: 72 | pre: FON7300, FON7307
+
+[Fase 6]
+FON7505 | Trabalho de Conclusão de Curso I (TCC)                                            | ha: 36 | pre: FON7404, FON7500
+FON7600 | Módulo XIII: O Processo Terapêutico II                                            | ha: 180 | pre: FON7400, FON7500
+FON7608 | Atuação Fonoaudiológica em Comunidade II Avaliação e Diagnóstico Fonoaudiológico. | ha: 36 | pre: FON7300, FON7400, FON7808
+FON7614 | Estágio em Fonoaudiologia Ambulatorial I                                          | ha: 126 | pre: FON7305, FON7306, FON7406, FON7500
+FON7619 | Otoneurologia Planejamento e gestão na carreira fonoaudiológica.                  | ha: 54 | pre: FON7305
+FON7804 | Gestão Profissional em Fonoaudiologia                                             | ha: 36
+
+[Fase 7]
+FON7503 | Reunião Clinica II Desenvolvimento da pesquisa científica.                          | ha: 36 | pre: FON7507, FON7600
+FON7607 | Projeto de Pesquisa II                                                              | ha: 18 | pre: FON7505
+FON7709 | Estágio Hospitalar I                                                                | ha: 36 | pre: FON7306, FON7507, FON7600
+FON7710 | Estágio em Saúde Coletiva I                                                         | ha: 36 | pre: FON7608
+FON7711 | Estágio em Intervenção Fonoaudiológica I Diagnóstico e intervenção fonoaudiológica. | ha: 144 | pre: FON7507, FON7600, FON7614
+FON7713 | Estágio em Fonoaudiologia Ambulatorial II                                           | ha: 72 | pre: FON7507, FON7600, FON7614
+FON7718 | Estágio em Procedimentos Audiológicos I                                             | ha: 144 | pre: FON7507, FON7614
+
+[Fase 8]
+FON7707 | Trabalho de Conclusão de Curso II         | ha: 36 | pre: FON7607
+FON7809 | Estágio Hospitalar II                     | ha: 36 | pre: FON7709
+FON7810 | Estágio em Saúde Coletiva II              | ha: 36 | pre: FON7608, FON7710
+FON7811 | Estágio em Intervenção Fonoaudiológica II | ha: 144 | pre: FON7711, FON7713
+FON7818 | Estágio em Procedimentos Audiológicos II  | ha: 144 | pre: FON7718
+
+[Fase 9]
+FON7901 | Atividades Complementares | ha: 72
+FON7405 | Reunião Clinica I         | ha: 36 | pre: FON7500, FON7507
+FON7603 | Reunião Clinica III       | ha: 36 | pre: FON7503
+
+[Optativas Profissionalizantes]
+FON7409 | Atuação Fonaudiológica com Cantores: Clínica e Assessoria                                               | ha: 36
+FON7813 | Atuação nas Práticas Profissionais                                                                      | ha: 36
+FON7814 | Fonoaudiologia e Saúde Mental                                                                           | ha: 36
+FON7910 | Habilidades Auditiva, Vocal e Articulatória II Não há ementa, por se tratar de disciplina complementar. | ha: 36
+FON7911 | Programa de Intercâmbio I Não há ementa, por se tratar de disciplina complementar.
+FON7912 | Programa de Intercâmbio II Não há ementa, por se tratar de disciplina complementar.
+FON7913 | Programa de Intercâmbio III
+FON7915 | Gerontologia e Saúde Pública                                                                            | ha: 72
+LSB7269 | Língua Brasileira de Sinais - Libras II (PCC 18h-a)                                                     | ha: 72
+NFR5128 | Enfermagem em Primeiros Socorros                                                                        | ha: 36
+PTL7006 | Patologia Geral Aplicada à Fonoaudiologia                                                               | ha: 54
+
+[Equivalências]
+FON7101 = FON7100
+FON7201 = FON7200
+FON7205 = FON7807
+FON7206 = FON7208
+FON7207 = FON7807
+FON7301 = FON7300
+FON7304 = FON7307
+FON7308 = FON7808
+FON7401 = FON7400
+FON7402 = FON7406
+FON7501 = FON7500
+FON7601 = FON7600
+FON7703 = FON7810
+FON7712 = FON7718
+FON7812 = FON7818
+LSB7904 = LSB7244
+LSB7910 = LSB7269
+NFR7004 = FON7808

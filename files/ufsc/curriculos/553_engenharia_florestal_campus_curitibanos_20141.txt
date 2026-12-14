@@ -1,0 +1,373 @@
+# Engenharia Florestal [campus Curitibanos] (curso 553), currículo 20141
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=553&curriculo=20141
+#   (texto em files/ufsc/fontes/553_20141.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 553
+# curriculo: 20141
+# habilitacao: Engenharia Florestal
+# situacao: automatico
+# ch_obrigatoria_pdf: 4536
+# ch_obrigatoria_grade: 4392
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - ABF7127 e ABF7107 são equivalentes na mesma fase; ficou ABF7127 (ABF7107 vira equivalência)
+#   - CNS7410 e CNS7409 são equivalentes na mesma fase; ficou CNS7410 (CNS7409 vira equivalência)
+#   - 1 obrigatória(s) fora das fases (títulos: comissão de professores designados pelo Coleg. do Curso de Engª. Florestal, conf. regulamento próprio.); ficaram na fase 11
+#   - CNS7306: pré-requisito AGC7101 não está na grade desta habilitação; ficou de fora
+#   - CNS7306: pré-requisito CBV7104 não está na grade desta habilitação; ficou de fora
+#   - ABF7127: pré-requisito CRC7317 não está na grade desta habilitação; ficou de fora
+
+[Fase 1]
+ABF7102 | Zoologia Geral                                                       | ha: 54
+ABF7103 | Ecologia Geral                                                       | ha: 72
+ABF7301 | Introdução à Engenharia Florestal                                    | ha: 36
+CBA7101 | Biologia Celular                                                     | ha: 72
+CNS7101 | Anatomia e Morfologia Vegetal Álgebra. Geometria Elementar. Funções. | ha: 72
+CNS7112 | Pré-cálculo                                                          | ha: 36
+CNS7114 | Química Geral e Orgânica                                             | ha: 72
+CNS7200 | Ética e Filosofia da Ciência                                         | ha: 36
+
+[Fase 2]
+ABF7104 | Bioquímica                              | ha: 72
+# pre (CAGR): CNS7214 ou CNS7216
+ABF7105 | Propriedades Físicas e Químicas do Solo | ha: 72
+ABF7106 | Entomologia Florestal                   | ha: 72 | pre: ABF7102
+CNS7105 | Sistemática Vegetal                     | ha: 72 | pre: CNS7101
+CNS7113 | Cálculo Diferencial e Integral          | ha: 72 | pre: CNS7112
+CNS7214 | Química Analítica                       | ha: 72
+CNS7215 | Sociologia Rural                        | ha: 54
+CNS7216 | Geologia e Mineralogia                  | ha: 36
+
+[Fase 3]
+ABF7201 | Desenho Técnico         | ha: 54 | pre: CNS7112
+ABF7302 | Dendrologia             | ha: 54 | pre: CNS7105
+CNS7102 | Genética                | ha: 72 | pre: CBA7101
+CNS7115 | Metodologia da Pesquisa | ha: 36
+CNS7211 | Física                  | ha: 72 | pre: CNS7112
+CNS7314 | Estatística Básica      | ha: 72 | pre: CNS7113
+
+[Fase 4]
+ABF7303 | Anatomia e Identificação de Madeiras       | ha: 54 | pre: CNS7105
+CBA7104 | Fisiologia Vegetal                         | ha: 72 | pre: ABF7104
+CNS7202 | Elementos de Geodésia                      | ha: 54 | pre: CNS7314
+# pre (CAGR): AGC7101 e CBV7104
+CNS7306 | Microbiologia                              | ha: 72
+CNS7315 | Gênese, Morfologia e Classificação do Solo | ha: 54 | pre: ABF7105
+CNS7412 | Legislação e Gestão Ambiental              | ha: 54 | pre: ABF7103, CNS7214
+CNS7416 | Estatística Experimental                   | ha: 54 | pre: CNS7314
+CNS7613 | Fundamentos de Economia Rural              | ha: 54 | pre: CNS7215
+
+[Fase 5]
+# pre (CAGR): CRC7317
+ABF7127 | Hidrologia                  | ha: 36
+CNS7410 | Desenvolvimento Rural       | ha: 54 | pre: CNS7613
+ABF7101 | Meteorologia e Climatologia | ha: 54 | pre: CNS7211
+ABF7210 | Fitopatologia Florestal     | ha: 72 | pre: CNS7306
+ABF7304 | Sementes e Viveiros         | ha: 72 | pre: CNS7101
+ABF7305 | Dendrometria                | ha: 54 | pre: CNS7314
+CBA7211 | Melhoramento Florestal      | ha: 72 | pre: CNS7102, CNS7416
+CNS7108 | Biogeografia                | ha: 54 | pre: ABF7103
+
+[Fase 6]
+ABF7118 | Conservação e Uso da Biodiversidade         | ha: 54 | pre: CNS7412
+ABF7306 | Fitossociologia                             | ha: 72 | pre: ABF7302, ABF7305, CNS7108
+ABF7307 | Biodeteriorização e Conservação da Madeira  | ha: 54 | pre: ABF7106, ABF7303
+ABF7308 | Propriedades Físicas e Mecânicas da Madeira | ha: 72 | pre: ABF7303
+ABF7323 | Planejamento de TCC                         | ha: 18 | pre: CNS7115
+CNS7203 | Topografia                                  | ha: 72 | pre: CNS7202
+CNS7606 | Química da Madeira                          | ha: 54 | pre: CNS7114
+
+[Fase 7]
+CNS7514 | Poluição Ambiental                              | ha: 54 | pre: CNS7214
+ABF7204 | Construções Rurais                              | ha: 54 | pre: ABF7201, CNS7203
+ABF7205 | Geoprocessamento                                | ha: 72 | pre: CNS7203
+ABF7221 | Manejo Integrado de Pragas e Doenças Florestais | ha: 54 | pre: ABF7106, ABF7210
+ABF7311 | Ecologia Florestal                              | ha: 54 | pre: ABF7101, ABF7306
+ABF7312 | Mecanização Florestal                           | ha: 54 | pre: CNS7211
+ABF7313 | Inventário Florestal                            | ha: 72 | pre: ABF7305
+CBA7132 | Bioenergia                                      | ha: 36 | pre: CNS7606
+CBA7209 | Fertilidade do Solo e Adubação Florestal        | ha: 72 | pre: CNS7315
+
+[Fase 8]
+ABF7128 | Agroecologia                                 | ha: 54 | pre: ABF7118
+ABF7310 | Silvicultura Aplicada                        | ha: 72 | pre: CBA7209, CBA7211
+ABF7314 | Serraria e Secagem de Madeira                | ha: 54 | pre: ABF7308
+ABF7315 | Restauração Ambiental                        | ha: 36 | pre: CNS7315
+ABF7316 | Prevenção e Controle de Incêndios Florestais | ha: 54 | pre: ABF7311
+ABF7317 | Economia Florestal                           | ha: 54 | pre: CNS7613
+CBA7220 | Manejo e Conservação do Solo e da Água       | ha: 72 | pre: CBA7209
+CNS7718 | Gestão dos Negócios Agroindustriais          | ha: 54 | pre: CNS7410
+
+[Fase 9]
+ABF7206 | Manejo de Bacias Hidrográficas                 | ha: 36 | pre: ABF7127, ABF7205, CBA7220
+ABF7318 | Avaliação e Perícia                            | ha: 54 | pre: ABF7205, CNS7412
+ABF7319 | Sistemas Agroflorestais                        | ha: 36 | pre: ABF7310
+ABF7320 | Tecnologia e Utilização de Produtos Florestais | ha: 72 | pre: ABF7314, CNS7606
+ABF7321 | Manejo Florestal                               | ha: 72 | pre: ABF7310, ABF7313, ABF7317
+ABF7322 | Colheita e Transporte Florestal                | ha: 54 | pre: ABF7312, ABF7313
+CNS7111 | Biotecnologia Vegetal                          | ha: 54 | pre: CBA7211
+CNS8010 | Extensão Rural                                 | ha: 54
+
+[Fase 10]
+ABF7324 | Estágio Curricular Supervisionado | ha: 216 | pre: ABF7323
+ABF7325 | TCC                               | ha: 36 | pre: ABF7323
+
+[Fase 11]
+ABF7332 | Atividades Complementares | ha: 72
+
+[Optativas Profissionalizantes]
+ABF7730 | Plantas Medicinais, Condimentares e Aromáticas                             | ha: 54
+ABF7824 | Cultivo Protegido                                                          | ha: 54
+CBA7003 | Tecnologia de Aplicação de Defensivos Agrícolas                            | ha: 36
+ABF7009 | Introdução a Etnobotânica                                                  | ha: 36
+ABF7109 | Biologia do Parasitismo                                                    | ha: 72
+ABF7115 | Intercâmbio I                                                              | ha: 18
+ABF7116 | Intercâmbio II                                                             | ha: 18
+ABF7117 | Hidráulica                                                                 | ha: 54
+ABF7126 | Irrigação e Drenagem                                                       | ha: 54
+ABF7130 | Floricultura e Paisagismo                                                  | ha: 36
+ABF7132 | Intercâmbio III                                                            | ha: 18
+ABF7207 | Ergonomia e Segurança no Trabalho                                          | ha: 36
+ABF7326 | Tópicos Especiais em Engenharia Florestal I                                | ha: 36
+ABF7327 | Tópicos Especiais em Engenharia Florestal II                               | ha: 36
+ABF7328 | Unidade de Conservação                                                     | ha: 54
+ABF7329 | Manejo de Produtos Florestais Não Madeireiros                              | ha: 54
+ABF7330 | Parques e Arborização Urbana                                               | ha: 54
+ABF7331 | Manejo de Fauna Silvestre                                                  | ha: 54
+ABF7802 | Etologia e Bem Estar Animal                                                | ha: 36
+ABF7819 | Biologia e Ecotoxicologia do Solo                                          | ha: 36
+ABF7823 | Cultivo Protegido                                                          | ha: 36
+ABF7825 | Práticas Florestais Integradas                                             | ha: 72
+BSU7105 | Comunicação e Relações Interpessoais                                       | ha: 36
+BSU7114 | Biologia Molecular                                                         | ha: 72
+BSU7186 | Desenvolvimento, Saúde e Qualidade de Vida no Meio Rural                   | ha: 72
+BSU7188 | Introdução a Metodologia da Pesquisa Qualitativa                           | ha: 36
+BSU7811 | Piscicultura                                                               | ha: 72
+CBA7010 | Matologia II                                                               | ha: 36
+CBA7113 | Matologia I                                                                | ha: 54
+CBA7745 | Agricultura e Silvicultura de Precisão                                     | ha: 36
+CBA7822 | Microbiologia e Qualidade do Solo                                          | ha: 54
+CBA7824 | Fruticultura                                                               | ha: 36
+CNS7000 | Agricultura Familiar                                                       | ha: 54
+CNS7001 | Análise de Regressão                                                       | ha: 54
+CNS7007 | Relações e Interações Humano-Animal: mudança de paradigma e novos desafios | ha: 36
+CNS7008 | Agricultura Biodinâmica                                                    | ha: 36
+CNS7009 | Matemática Financeira e Aplicações                                         | ha: 36
+CNS7010 | Gestão de Impactos Ambientais                                              | ha: 54
+CNS7015 | Cultura Brasileira                                                         | ha: 72
+CNS7018 | Educação Ambiental nas Ciências Agrárias                                   | ha: 36
+CNS7021 | Sistemas Agroalimentares                                                   | ha: 36
+CNS7406 | Informática Aplicada à Agropecuária                                        | ha: 36
+CNS7555 | Cooperativismo e Comercialização                                           | ha: 36
+CNS7615 | Saneamento Ambiental                                                       | ha: 54
+LLE9112 | Escrita de Sinais II                                                       | ha: 72
+LLE9211 | Língua Espanhola I                                                         | ha: 36
+LLE9212 | Língua Espanhola II (PCC 12 horas-aula)                                    | ha: 36
+LSB7904 | Língua Brasileira de Sinais I (PCC 18horas- aula)                          | ha: 72
+CNS7328 | Pesquisa Operacional                                                       | ha: 36
+
+[Equivalências]
+ABF6106 = ABF7106
+ABF7010 = ABF7301
+ABF7107 = ABF7127
+ABF7113 = ABF7104
+ABF7335 = ABF7305
+ABF7338 = ABF7308
+ABF7351 = ABF7311
+ABF7353 = ABF7323
+ABF7422 = ABF7322
+ABF7822 = ABF7314
+ABF7833 = ABF7316
+ABF7834 = ABF7319
+ABF7835 = ABF7320
+ABF7837 = ABF7105
+ABF7838 = ABF7201
+ABF7841 = ABF7118
+ABF7843 = ABF7204
+ABF7844 = ABF7205
+ABF7846 = ABF7128
+ABF7848 = ABF7302
+ABF7849 = ABF7306
+ABF7851 = ABF7313
+ABF7852 = ABF7314
+ABF7853 = ABF7315
+ABF7854 = ABF7310
+ABF7855 = ABF7321
+ABF7857 = ABF7332
+AGC7101 = CBA7101
+AGC7102 = CNS7102
+AGC7104 = CBA7104
+AGC7105 = ABF7105
+AGC7112 = CNS7111
+AGC7118 = ABF7118
+AGC7126 = ABF7126
+AGC7128 = ABF7128
+AGC7130 = ABF7130
+AGC7132 = CBA7132
+AGC7209 = CBA7209
+AGC7210 = ABF7210
+AGC7211 = CBA7211
+AGC7221 = ABF7221
+AGC7306 = CNS7306
+AGC7706 = CBA7211
+AGC7707 = ABF7130
+AGC7711 = ABF7126
+AGC7718 = CNS7718
+CBA7105 = ABF7316
+CBA7120 = CBA7220
+CBA7825 = CBA7209
+CBA7829 = CBA7220
+CBV7101 = CNS7101
+CBV7102 = ABF7102
+CBV7103 = ABF7103
+CBV7104 = ABF7104
+CBV7105 = CNS7105
+CBV7106 = ABF7106
+CBV7108 = CNS7108
+CBV7109 = ABF7109
+CBV7115 = ABF7115
+CBV7116 = ABF7116
+CBV7201 = ABF7201
+CBV7202 = CNS7202
+CBV7203 = CNS7203
+CBV7204 = ABF7204
+CBV7205 = ABF7205
+CBV7206 = ABF7206
+CBV7207 = ABF7207
+CBV7301 = ABF7301
+CBV7302 = ABF7302
+CBV7303 = ABF7303
+CBV7305 = ABF7305
+CBV7306 = ABF7306
+CBV7307 = ABF7307
+CBV7308 = ABF7308
+CBV7310 = ABF7310
+CBV7311 = ABF7311
+CBV7312 = ABF7312
+CBV7313 = ABF7313
+CBV7314 = ABF7314
+CBV7315 = ABF7315
+CBV7316 = ABF7316
+CBV7317 = ABF7317
+CBV7318 = ABF7318
+CBV7319 = ABF7319
+CBV7320 = ABF7320
+CBV7321 = ABF7321
+CBV7322 = ABF7322
+CBV7323 = ABF7323
+CBV7324 = ABF7324
+CBV7325 = ABF7325
+CBV7326 = ABF7326
+CBV7327 = ABF7327
+CBV7328 = ABF7328
+CBV7329 = ABF7329
+CBV7330 = ABF7330
+CBV7331 = ABF7331
+CBV7332 = ABF7332
+CBV7802 = ABF7802
+CBV7821 = ABF7819
+CBV7823 = ABF7823
+CBV7825 = ABF7825
+CNS7330 = CBA7132
+CNS7333 = CNS7111
+CNS7336 = ABF7206
+CNS7409 = CNS7410
+CNS7413 = CNS7412
+CNS7716 = CNS8010
+CNS8011 = CNS7514
+CNS8012 = CNS7203
+CRC7000 = CNS7000
+CRC7001 = ABF7311
+CRC7009 = ABF7109
+CRC7100 = ABF7301
+CRC7101 = ABF7103
+CRC7102 = ABF7201
+CRC7104 = CNS7114
+CRC7105 = CNS7115
+CRC7106 = ABF7102
+CRC7110 = ABF7301
+CRC7111 = ABF7103
+CRC7114 = CNS7114
+CRC7115 = CNS7115
+CRC7116 = ABF7102
+CRC7200 = CNS7200
+CRC7201 = CNS7211
+CRC7204 = CNS7214
+CRC7205 = CNS7215
+CRC7209 = CBA7101
+CRC7211 = CNS7211
+CRC7212 = CNS7105
+CRC7213 = ABF7104
+CRC7214 = CNS7214
+CRC7215 = CNS7215
+CRC7216 = CNS7216
+CRC7220 = ABF7128
+CRC7222 = ABF7311
+CRC7224 = CNS7000
+CRC7300 = CBA7101
+CRC7301 = ABF7104
+CRC7302 = CNS7613
+CRC7303 = ABF7101
+CRC7304 = CNS7314
+CRC7311 = CNS7102
+CRC7312 = ABF7201
+CRC7314 = CNS7314
+CRC7315 = CNS7315
+CRC7317 = ABF7101
+CRC7400 = CNS7613
+CRC7401 = CNS7306
+CRC7402 = CNS7412
+CRC7411 = CNS7306
+CRC7412 = CNS7412
+CRC7414 = CBA7104
+CRC7415 = ABF7106
+CRC7416 = CNS7416
+CRC7417 = ABF7105
+CRC7501 = ABF7310
+CRC7503 = CNS7203
+CRC7509 = ABF7128
+CRC7511 = ABF7310
+CRC7512 = ABF7118
+CRC7513 = CNS7203
+CRC7514 = CNS7514
+CRC7516 = CBA7209
+CRC7517 = ABF7210
+CRC7603 = CNS7102
+CRC7611 = CNS7111
+CRC7612 = ABF7204
+CRC7613 = CNS7613
+CRC7614 = ABF7315
+CRC7616 = CNS7615
+EFL7601 = ABF7303
+EFL7602 = ABF7302
+EFL7603 = ABF7304
+EFL7604 = ABF7305
+EFL7605 = CNS7108
+EFL7606 = CNS7606
+EFL7607 = ABF7205
+EFL7608 = ABF7306
+EFL7609 = ABF7307
+EFL7610 = ABF7308
+EFL7611 = ABF7313
+EFL7612 = ABF7317
+EFL7613 = ABF7318
+EFL7614 = ABF7316
+EFL7615 = ABF7206
+EFL7616 = ABF7319
+EFL7617 = ABF7320
+EFL7618 = ABF7331
+EFL7619 = ABF7321
+EFL7620 = ABF7314
+EFL7622 = ABF7312
+EFL7623 = ABF7323
+EFL7624 = ABF7324
+EFL7625 = ABF7325
+EFL7628 = ABF7207
+EFL7629 = ABF7326
+EFL7635 = ABF7115
+EFL7636 = ABF7116
+MVC7311 = BSU7114

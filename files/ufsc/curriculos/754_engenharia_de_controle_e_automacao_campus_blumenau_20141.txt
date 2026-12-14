@@ -1,0 +1,223 @@
+# Engenharia de Controle e Automação [campus Blumenau] (curso 754), currículo 20141
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=754&curriculo=20141
+#   (texto em files/ufsc/fontes/754_20141.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 754
+# curriculo: 20141
+# habilitacao: Engenharia de Controle e Automação
+# situacao: automatico
+# ch_obrigatoria_pdf: 4680
+# ch_obrigatoria_grade: 3960
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - 1 obrigatória(s) fora das fases (títulos: Atividades Acadêmico-Científico-Culturais); ficaram na fase 11
+
+[Fase 1]
+BLU3100 | Introdução à Engenharia de Controle e Automação | ha: 72
+BLU3101 | Introdução à Informática para Automação         | ha: 72
+BLU6001 | Cálculo I                                       | ha: 108
+BLU6002 | Desenho Técnico para Engenharia                 | ha: 72
+BLU6905 | Geometria Analítica e Álgebra Linear            | ha: 108
+
+[Fase 2]
+BLU3201 | Sistemas Digitais                | ha: 72
+BLU3202 | Algoritmos e Estruturas de Dados | ha: 72 | pre: BLU3101
+BLU6004 | Cálculo II                       | ha: 108 | pre: BLU6001
+BLU6106 | Física I                         | ha: 72 | pre: BLU6001
+BLU6109 | Física II                        | ha: 72 | pre: BLU6001
+BLU6206 | Física Experimental I            | ha: 36 | pre: BLU6001
+BLU6209 | Física Experimental II           | ha: 36 | pre: BLU6001
+
+[Fase 3]
+BLU3301 | Química Tecnológica          | ha: 72
+BLU3302 | Microprocessadores           | ha: 72 | pre: BLU3101, BLU3201
+BLU6008 | Cálculo III                  | ha: 72 | pre: BLU6004
+BLU6011 | Mecânica dos Sólidos         | ha: 72 | pre: BLU6004, BLU6106, BLU6206
+BLU6110 | Física III                   | ha: 72 | pre: BLU6109, BLU6209
+BLU6210 | Física Experimental III      | ha: 36 | pre: BLU6109, BLU6209
+BLU7000 | Ciência-Tecnologia-Sociedade | ha: 72
+
+[Fase 4]
+BLU3401 | Sinais e Sistemas Lineares                 | ha: 108 | pre: BLU6008, BLU6905
+BLU3402 | Circuitos Elétricos p/Controle e Automação | ha: 108 | pre: BLU6008, BLU6110, BLU6210
+BLU3403 | Sistemas de Automação                      | ha: 90 | pre: BLU3302
+BLU6013 | Estatística                                | ha: 72 | pre: BLU6001
+BLU6014 | Fenômenos de Transporte                    | ha: 72 | pre: BLU6004, BLU6109, BLU6209
+
+[Fase 5]
+BLU3501 | Modelagem e Simulação de Processos                                      | ha: 108 | pre: BLU3101, BLU3401, BLU3402
+BLU3502 | Eletricidade Industrial                                                 | ha: 72 | pre: BLU3402
+BLU3503 | Eletrônica Aplicada                                                     | ha: 108 | pre: BLU3402
+BLU3504 | Modelagem, análise e avaliação de Desempenho de Sistemas Automatizados. | ha: 90 | pre: BLU6013
+BLU3505 | Redes Industriais                                                       | ha: 72 | pre: BLU3403
+CAC3506 | Redes de Computadores para Automação                                    | ha: 72
+
+[Fase 6]
+BLU3602 | Sistemas de Controle                              | ha: 108 | pre: BLU3501
+BLU3603 | Acionamentos Hidráulicos e Pneumáticos            | ha: 72 | pre: BLU3403, BLU6014
+BLU3604 | Acionamentos Elétricos                            | ha: 72 | pre: BLU3502, BLU3503
+BLU7001 | Tecnologia, Inovação, Desenvolvimento e Sociedade | ha: 72
+BLU7006 | Fundamentos da Metodologia Científica             | ha: 36
+BLU8000 | Administração                                     | ha: 36
+DET1814 | Economia                                          | ha: 36
+
+[Fase 7]
+BLU3700 | Metrologia e Instrumentação para Automação | ha: 90 | pre: BLU3602
+BLU3702 | Projeto Integrador                         | ha: 72 | preCH: 2340
+BLU3704 | Introdução à Robótica Industrial           | ha: 72 | pre: BLU3202, BLU3401, BLU3403, BLU6106, BLU6206
+BLU3705 | Automação da Manufatura                    | ha: 72 | pre: BLU3603
+BLU3706 | Gestão de Projetos                         | ha: 72
+
+[Fase 8]
+BLU3800 | Gestão Ambiental | ha: 54 | preCH: 720
+
+[Fase 9]
+BLU3900 | Projeto Especializado | ha: 108 | pre: BLU3702 | preCH: 144
+DET1525 | Segurança do Trabalho | ha: 36 | preCH: 720
+
+[Fase 10]
+BLU7210 | Projeto Fim de Curso - TCC                            | ha: 72 | pre: BLU3900
+BLU7215 | Projeto Fim de Curso - Estágio Curricular Obrigatório | ha: 396 | preCH: 3276
+
+[Fase 11]
+BLU3001 | Atividades Acadêmico-Científico-Culturais | ha: 144
+
+[Optativas Profissionalizantes]
+BLU3034 | Programa de Intercâmbio I
+BLU3035 | Programa de Intercâmbio II
+BLU3002 | Identificação e Controle Adaptativo de Sistemas                                                                   | ha: 72
+BLU3003 | Controle no Espaço de Estados                                                                                     | ha: 72
+BLU3004 | Introdução ao Controle Preditivo                                                                                  | ha: 36
+BLU3008 | Processos Industriais                                                                                             | ha: 72
+CAC3043 | Sistemas Não-Lineares                                                                                             | ha: 72
+CAC3049 | Tópicos Especiais em Controle de Processos I                                                                      | ha: 72
+CAC3057 | Tópicos Especiais em Controle de Processos II                                                                     | ha: 36
+CAC3058 | Tópicos Especiais em Controle de Processos III                                                                    | ha: 54
+CAC3062 | Modelagem e Controle de Sistemas Robóticos                                                                        | ha: 72
+BLU3013 | Mecanismos                                                                                                        | ha: 72
+BLU3014 | Eletrônica de Potência                                                                                            | ha: 108
+BLU3015 | Processamento Digital de Sinais                                                                                   | ha: 72
+CAC3040 | Visão Computacional em Robótica                                                                                   | ha: 72
+CAC3041 | Robótica Móvel                                                                                                    | ha: 72
+CAC3042 | Eletrônica Avançada                                                                                               | ha: 72
+CAC3048 | Tópicos Especiais em Mecatrônica I                                                                                | ha: 72
+CAC3051 | Filtros Analógicos                                                                                                | ha: 36
+CAC3052 | Eletrônica Avançada                                                                                               | ha: 54
+CAC3055 | CAC3055 - Tópicos Especiais em Mecatrônica II Ementa variável abordando conteúdo avançado na área de mecatrônica. | ha: 36
+CAC3056 | Tópicos Especiais em Mecatrônica III                                                                              | ha: 54
+CAC3059 | Sistemas de comunicação móvel de nova geração                                                                     | ha: 72
+CAC3060 | Robótica Móvel: Planejamento e Navegação                                                                          | ha: 72
+CAC3061 | Robótica Móvel: Percepção, Localização e Mapeamento                                                               | ha: 72
+CAC3063 | Robótica Inteligente: Aplicações avançadas em Robótica                                                            | ha: 72
+CAC3064 | Instrumentação Biomédica                                                                                          | ha: 72
+BLU3020 | Sistemas Computacionais para Controle e Automação                                                                 | ha: 72
+BLU3023 | Programação Orientada a Objetos                                                                                   | ha: 72
+BLU3024 | Integração de Sistemas para Automação                                                                             | ha: 108
+CAC3033 | Introdução à Otimização                                                                                           | ha: 72
+CAC3044 | Tópicos Avançados em Redes de Telecomunicações                                                                    | ha: 72
+CAC3045 | Engenharia de Software                                                                                            | ha: 72
+CAC3046 | Sistemas Embarcados                                                                                               | ha: 72
+CAC3047 | Tópicos Especiais em Sistemas Computacionais I                                                                    | ha: 72
+CAC3050 | Sistemas Digitais II                                                                                              | ha: 72
+CAC3053 | Tópicos Especiais em Sistemas Computacionais II                                                                   | ha: 36
+CAC3054 | Tópicos Especiais em Sistemas Computacionais III                                                                  | ha: 54
+CAC8002 | Inteligência Artificial                                                                                           | ha: 72
+DET1803 | Planejamento e Controle da Produção                                                                               | ha: 54
+BLU7003 | Teoria do Conhecimento para Engenharia                                                                            | ha: 72
+BLU7004 | Tecnologias para o Desenvolvimento Inclusivo                                                                      | ha: 72
+BLU7005 | Sociedade, Tecnologia e História                                                                                  | ha: 72
+BLU7991 | Língua Brasileira de Sinais I                                                                                     | ha: 36
+BLU7992 | Língua Brasileira de Sinais II                                                                                    | ha: 36
+BLU7995 | Introdução aos Sistemas de Controle                                                                               | ha: 36
+CEE6310 | Ótica                                                                                                             | ha: 36
+DET1813 | Microeconomia                                                                                                     | ha: 36
+MAT4741 | Métodos Numéricos                                                                                                 | ha: 72
+BLU3031 | Planejamento, Programação e Controle da Produção                                                                  | ha: 72
+DET7000 | Engenharia da Qualidade                                                                                           | ha: 72
+
+[Equivalências]
+BLU1026 = BLU3706
+BLU1811 = BLU8000
+BLU1813 = DET1813
+BLU2300 = BLU3706
+BLU2505 = BLU7006
+BLU2701 = BLU8000
+BLU3033 = CAC3033
+BLU3040 = CAC3040
+BLU3041 = CAC3041
+BLU3043 = CAC3043
+BLU3044 = CAC3044
+BLU3045 = CAC3045
+BLU3046 = CAC3046
+BLU3047 = CAC3047
+BLU3048 = CAC3048
+BLU3049 = CAC3049
+BLU3600 = BLU8000
+BLU3701 = BLU3700
+BLU3703 = BLU3706
+BLU3801 = BLU3800
+BLU3901 = DET1525
+BLU6000 = BLU3101
+BLU6005 = BLU6905
+BLU6007 = BLU6013
+BLU7025 = DET1525
+BLU8002 = CAC8002
+CAC2505 = BLU7006
+CAC3002 = BLU3002
+CAC3003 = BLU3003
+CAC3004 = BLU3004
+CAC3008 = BLU3008
+CAC3013 = BLU3013
+CAC3014 = BLU3014
+CAC3015 = BLU3015
+CAC3020 = BLU3020
+CAC3023 = BLU3023
+CAC3024 = BLU3024
+CAC3100 = BLU3100
+CAC3101 = BLU3101
+CAC3201 = BLU3201
+CAC3202 = BLU3202
+CAC3302 = BLU3302
+CAC3401 = BLU3401
+CAC3402 = BLU3402
+CAC3403 = BLU3403
+CAC3501 = BLU3501
+CAC3502 = BLU3502
+CAC3503 = BLU3503
+CAC3504 = BLU3504
+CAC3505 = BLU3505
+CAC3602 = BLU3602
+CAC3603 = BLU3603
+CAC3604 = BLU3604
+CAC3702 = BLU3702
+CAC3704 = BLU3704
+CAC3705 = BLU3705
+CAC3900 = BLU3900
+CAC6000 = BLU3101
+CAC6002 = BLU6002
+CAC6013 = BLU6013
+CAC7008 = BLU7000
+CAC7009 = BLU7001
+CAC7010 = BLU7003
+CAC7011 = BLU7004
+CAC7012 = BLU7005
+CAC7210 = BLU7210
+CAC7995 = BLU7995
+CEE6106 = BLU6106
+CEE6109 = BLU6109
+CEE6110 = BLU6110
+CEE6206 = BLU6206
+CEE6209 = BLU6209
+CEE6210 = BLU6210
+DET1812 = BLU8000
+DET3301 = BLU3301
+DET3706 = BLU3706
+DET3800 = BLU3800
+DET6014 = BLU6014
+DET7025 = DET1525
+MAT2301 = MAT4741
+MAT2401 = BLU6008

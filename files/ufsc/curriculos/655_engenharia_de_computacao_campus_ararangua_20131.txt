@@ -1,0 +1,235 @@
+# Engenharia de Computação [campus Araranguá] (curso 655), currículo 20131
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=655&curriculo=20131
+#   (texto em files/ufsc/fontes/655_20131.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 655
+# curriculo: 20131
+# habilitacao: Engenharia de Computação
+# situacao: automatico
+# ch_obrigatoria_pdf: 5094
+# ch_obrigatoria_grade: 5022
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+
+[Fase 1]
+DEC7143 | Lógica de Programação                 | ha: 72
+DEC7530 | Introdução à Engenharia da Computação | ha: 72
+FQM7101 | Cálculo I                             | ha: 72
+FQM7103 | Geometria Analítica                   | ha: 72
+FQM7110 | Física A                              | ha: 72
+FQM7113 | Química Geral                         | ha: 72
+FQM7529 | Laboratório de Física Experimental A  | ha: 72
+
+[Fase 2]
+CIT7122 | Elaboração de Trabalhos Acadêmicos      | ha: 36
+DEC7121 | Fundamentos Matemáticos para Computação | ha: 72
+DEC7531 | Linguagem de Programação I              | ha: 72
+EES7180 | Desenho Técnico                         | ha: 72
+FQM7102 | Cálculo II                              | ha: 72
+FQM7104 | Álgebra Linear                          | ha: 72
+FQM7111 | Física B                                | ha: 72
+
+[Fase 3]
+DEC7125 | Estruturas de Dados I         | ha: 72
+DEC7138 | Análise e Projeto de Software | ha: 72
+DEC7502 | Lógica Aplicada à Computação  | ha: 72
+DEC7535 | Teoria Geral de Sistemas      | ha: 72
+FQM7105 | Cálculo III                   | ha: 72
+FQM7107 | Probabilidade e Estatística   | ha: 72
+FQM7112 | Física C                      | ha: 72
+
+[Fase 4]
+DEC7142 | Cálculo Numérico em Computadores      | ha: 72
+DEC7504 | Análise de Sinais e Sistemas Lineares | ha: 72
+DEC7524 | Pesquisa Operacional                  | ha: 72
+DEC7532 | Linguagem de Programação II           | ha: 72
+DEC7536 | Projeto e Análise de Algoritmos       | ha: 72
+DEC7541 | Inteligência Artificial I             | ha: 72
+FQM7106 | Cálculo IV                            | ha: 72
+
+[Fase 5]
+DEC7129 | Banco de Dados I           | ha: 72
+DEC7523 | Modelagem e Simulação      | ha: 72
+DEC7542 | Inteligência Artificial II | ha: 72
+EES7374 | Fundamentos de Controle    | ha: 72
+EES7527 | Fenômenos de Transporte    | ha: 72
+FQM7331 | Fundamentos de Materiais   | ha: 72
+FQM7537 | Mecânica dos Materiais     | ha: 72
+
+[Fase 6]
+DEC7123 | Organização e Arquitetura de Computadores I         | ha: 72
+DEC7545 | Circuitos Elétricos para Computação                 | ha: 72
+DEC7546 | Circuitos Digitais                                  | ha: 72
+DEC7547 | Laboratórios de Circuitos Elétricos                 | ha: 72
+DEC7548 | Comunicação de Dados                                | ha: 72
+DEC7549 | Laboratório de Circuitos Digitais                   | ha: 72
+DEC7551 | Tópicos Especiais I                                 | ha: 72
+DEC7003 | Atividades Complementares: Engenharia de Computação | ha: 144
+
+[Fase 7]
+DEC7510 | Linguagens Formais e Autômatos          | ha: 72
+DEC7511 | Microprocessadores e Microcontroladores | ha: 72
+DEC7552 | Tópicos Especiais II                    | ha: 72
+DEC7555 | Linguagem de Descrição de Hardware      | ha: 72
+DEC7556 | Arquitetura de Sistemas Operacionais    | ha: 72
+DEC7557 | Redes de Computadores                   | ha: 72
+DEC7558 | Sistemas Distribuídos                   | ha: 72
+
+[Fase 8]
+DEC7553 | Tópicos Especiais III            | ha: 72
+DEC7560 | Sistemas Digitais Embarcados     | ha: 72
+DEC7561 | Sistemas de Aquisição de Sinais  | ha: 72
+DEC7562 | Sistemas Operacionais Embarcados | ha: 72
+DEC7563 | Redes sem Fios                   | ha: 72
+DEC7564 | Projetos de Sistemas Ubíquos     | ha: 72
+DEC7565 | Construção de Compiladores       | ha: 72
+
+[Fase 9]
+CIT7137 | Ciência, Tecnologia e Sociedade    | ha: 54
+CIT7567 | Inovação e Propriedade Intelectual | ha: 72
+DEC7130 | Engenharia de Software II          | ha: 72
+DEC7513 | Projeto de Sistemas Embarcados     | ha: 72
+DEC7554 | Seminários Técnicos Científicos    | ha: 36 | preCH: 3600
+DEC7566 | Gerenciamento de Projetos          | ha: 72
+DEC7571 | Trabalho de Conclusão de Curso I   | ha: 72 | preCH: 3600
+
+[Fase 10]
+DEC7572 | Trabalho de Conclusão de Curso II | ha: 72 | pre: DEC7571
+DEC7573 | Estágio Curricular                | ha: 360
+
+[Optativas Profissionalizantes]
+CIT7031 | Sociologia Digital                                | ha: 54
+CIT7034 | Relações Interétnicas                             | ha: 54
+CIT7212 | Empreendedorismo                                  | ha: 72
+CIT7216 | Desenvolvimento de Sistemas para WEB              | ha: 72
+CIT7217 | Segurança da Informação e de Sistemas             | ha: 72
+CIT7218 | Web Semântica                                     | ha: 72
+CIT7224 | Gestão do Conhecimento                            | ha: 72
+CIT7226 | Plano de Negócios                                 | ha: 72
+CIT7227 | Gestão de Pessoas em Negócios Digitais            | ha: 72
+DEC0001 | Tópicos Especiais IV                              | ha: 72
+DEC7134 | Banco de Dados II                                 | ha: 72
+DEC7574 | Computação Gráfica                                | ha: 72
+DEC7575 | Processamento Digital de Imagens                  | ha: 72
+DEC7576 | Sistemas de Tempo Real                            | ha: 72
+DEC7577 | Tópicos Avançados em Computação                   | ha: 72
+EES7328 | Direito e Legislação Ambiental                    | ha: 72
+LSB7904 | Língua Brasileira de Sinais I (PCC 18horas- aula) | ha: 72
+DEC7001 | Programa de Intercâmbio I
+DEC7002 | Programa de Intercâmbio II
+DEC7007 | Programa de Intercâmbio III
+DEC7039 | Estágio Não Obrigatório
+DEC7040 | Programa de Intercâmbio IV
+
+[Equivalências]
+ARA7001 = DEC7001
+ARA7002 = DEC7002
+ARA7003 = DEC7003
+ARA7007 = DEC7007
+ARA7031 = CIT7031
+ARA7032 = CIT7224
+ARA7034 = CIT7034
+ARA7039 = DEC7039
+ARA7040 = DEC7040
+ARA7101 = FQM7101
+ARA7102 = FQM7102
+ARA7103 = FQM7103
+ARA7104 = FQM7104
+ARA7105 = FQM7105
+ARA7106 = FQM7106
+ARA7107 = FQM7107
+ARA7110 = FQM7110
+ARA7111 = FQM7111
+ARA7112 = FQM7112
+ARA7113 = FQM7113
+ARA7120 = DEC7530
+ARA7121 = DEC7121
+ARA7122 = CIT7122
+ARA7123 = DEC7123
+ARA7124 = DEC7138
+ARA7125 = DEC7125
+ARA7127 = DEC7532
+ARA7129 = DEC7129
+ARA7130 = DEC7130
+ARA7131 = DEC7556
+ARA7132 = DEC7558
+ARA7134 = DEC7134
+ARA7136 = CIT7122
+ARA7137 = CIT7137
+ARA7138 = DEC7138
+ARA7140 = DEC7143
+ARA7141 = DEC7531
+ARA7142 = DEC7142
+ARA7143 = DEC7143
+ARA7170 = DEC7545
+ARA7180 = EES7180
+ARA7210 = DEC7566
+ARA7212 = CIT7212
+ARA7216 = CIT7216
+ARA7217 = CIT7217
+ARA7218 = CIT7218
+ARA7224 = CIT7224
+ARA7226 = CIT7226
+ARA7227 = CIT7227
+ARA7328 = EES7328
+ARA7331 = FQM7331
+ARA7374 = EES7374
+ARA7381 = FQM7537
+ARA7501 = DEC7546
+ARA7502 = DEC7502
+ARA7503 = DEC7536
+ARA7504 = DEC7504
+ARA7510 = DEC7510
+ARA7511 = DEC7511
+ARA7512 = DEC7565
+ARA7513 = DEC7513
+ARA7523 = DEC7523
+ARA7524 = DEC7524
+ARA7527 = EES7527
+ARA7529 = FQM7529
+ARA7530 = DEC7530
+ARA7531 = DEC7531
+ARA7532 = DEC7532
+ARA7535 = DEC7535
+ARA7536 = DEC7536
+ARA7537 = FQM7537
+ARA7541 = DEC7541
+ARA7542 = DEC7542
+ARA7545 = DEC7545
+ARA7546 = DEC7546
+ARA7547 = DEC7547
+ARA7548 = DEC7548
+ARA7549 = DEC7549
+ARA7551 = DEC7551
+ARA7552 = DEC7552
+ARA7553 = DEC7553
+ARA7554 = DEC7554
+ARA7555 = DEC7555
+ARA7556 = DEC7556
+ARA7557 = DEC7557
+ARA7558 = DEC7558
+ARA7560 = DEC7560
+ARA7561 = DEC7561
+ARA7562 = DEC7562
+ARA7563 = DEC7563
+ARA7564 = DEC7564
+ARA7565 = DEC7565
+ARA7566 = DEC7566
+ARA7567 = CIT7567
+ARA7571 = DEC7571
+ARA7572 = DEC7572
+ARA7573 = DEC7573
+ARA7574 = DEC7574
+ARA7575 = DEC7575
+ARA7576 = DEC7576
+ARA7577 = DEC7577
+CIT7140 = DEC7143
+CIT7141 = DEC7531
+CIT7210 = DEC7566
+DEC7124 = DEC7138
+DEC7127 = DEC7532
+DEC7131 = DEC7556
+DEC7132 = DEC7558
+EES7170 = DEC7545

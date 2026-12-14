@@ -1,0 +1,129 @@
+# Animação - Bacharelado (curso 455), currículo 20161
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=455&curriculo=20161
+#   (texto em files/ufsc/fontes/455_20161.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 455
+# curriculo: 20161
+# habilitacao: Animação Bacharelado
+# situacao: automatico
+# ch_obrigatoria_pdf: 3348
+# ch_obrigatoria_grade: 2970
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - 4 obrigatória(s) fora das fases (títulos: Disciplinas Obrigatórias Gerias); ficaram na fase 8
+
+[Fase 1]
+EGR7107 | História da Arte       | ha: 54
+EGR7110 | Plástica               | ha: 54
+EGR7113 | Semiótica              | ha: 54
+EGR7192 | Tratamento de Imagem I | ha: 54
+GMT7105 | Desenho de Observação  | ha: 72
+GMT7212 | Animação e Cinema      | ha: 72
+
+[Fase 2]
+EGR7108 | Desenho Aplicado             | ha: 72
+EGR7190 | Ilustração Digital           | ha: 72
+EGR7424 | Roteiro e Direção            | ha: 72
+GMT7411 | Narrativa e Linguagem Visual | ha: 72 | pre: EGR7113
+GMT7434 | Princípios de Animação       | ha: 72
+
+[Fase 3]
+EGR7422 | Edição de Som                       | ha: 72 | pre: GMT7411
+EGR7423 | Edição e Composição de Vídeo        | ha: 72 | pre: EGR7192
+GMT5014 | Gestão de Projetos                  | ha: 36
+GMT5026 | Design de Personagens e Concept Art | ha: 72 | pre: EGR7108
+GMT7425 | Projeto 1                           | ha: 72 | pre: GMT7411
+GMT7431 | Design de Cenários                  | ha: 72 | pre: EGR7108
+
+[Fase 4]
+GMT5030 | Laboratório de Animação | ha: 144 | pre: GMT7425
+GMT7129 | Stop-motion             | ha: 72
+GMT7435 | Projeto 2               | ha: 72 | pre: GMT7425
+GMT7481 | Animação de Personagens | ha: 72 | pre: GMT7434
+
+[Fase 5]
+GMT7251 | Modelagem de Personagens                                              | ha: 72 | pre: GMT7435
+GMT7441 | Animação 3D                                                           | ha: 72 | pre: GMT7435
+GMT7443 | Modelagem 3D Iluminação, texturização e renderização de animações 3d. | ha: 72 | pre: GMT7435
+GMT7444 | Rendering de Animação                                                 | ha: 72 | pre: GMT7435
+GMT7445 | Projeto 3                                                             | ha: 72 | pre: GMT7435
+
+[Fase 6]
+GMT7455 | Estágio Curricular Obrigatório | ha: 360 | pre: GMT7445
+GMT7467 | Pré-Projeto 4 - TCC            | ha: 108 | pre: GMT7445
+
+[Fase 7]
+GMT7468 | Projeto 4 - TCC | ha: 396 | pre: GMT7467
+
+[Fase 8]
+EGR7188 | Fotografia Digital          | ha: 72
+GMT5315 | Captura de Movimentos       | ha: 72 | pre: GMT7441
+GMT7186 | Sustentabilidade e Animação | ha: 54
+GMT7472 | Efeitos Especiais           | ha: 72 | pre: EGR7423
+
+[Optativas Profissionalizantes]
+EGR7109 | Teoria da Cor                                      | ha: 54
+GMT7224 | Caricatura e Charge Animada                        | ha: 54
+EGR7104 | Criatividade                                       | ha: 72
+EGR7118 | Design e Cultura                                   | ha: 36
+EGR7516 | Teoria da Forma e Composição                       | ha: 54
+GMT5801 | Programa de Intercâmbio I
+GMT5802 | Programa de Intercâmbio II
+GMT7191 | Marketing                                          | ha: 54
+GMT7195 | Empreendedorismo                                   | ha: 54
+GMT7471 | Arte para Games                                    | ha: 54
+GMT7482 | Criação de Série Animada                           | ha: 36
+GMT7483 | Gestão de Entretenimento                           | ha: 54
+GMT7484 | Motion Design                                      | ha: 72
+GMT7485 | Tópicos Especiais em Animação 1                    | ha: 54
+GMT7486 | Tópicos Especiais em Animação 2                    | ha: 72
+GMT7487 | Tópicos Especiais em Animação 3                    | ha: 54
+GMT7488 | Tópicos Especiais em Animação 4                    | ha: 72
+LSB7244 | Língua Brasileira de Sinais - Libras I (PCC 18h-a) | ha: 72
+
+[Equivalências]
+EGR5014 = GMT5014
+EGR5026 = GMT5026
+EGR5030 = GMT5030
+EGR5315 = GMT5315
+EGR5801 = GMT5801
+EGR5802 = GMT5802
+EGR7105 = GMT7105
+EGR7129 = GMT7129
+EGR7186 = GMT7186
+EGR7191 = GMT7191
+EGR7195 = GMT7195
+EGR7196 = GMT7467
+EGR7212 = GMT7212
+EGR7224 = GMT7224
+EGR7251 = GMT7251
+EGR7411 = GMT7411
+EGR7425 = GMT7425
+EGR7431 = GMT7431
+EGR7434 = GMT7434
+EGR7435 = GMT7435
+EGR7441 = GMT7441
+EGR7443 = GMT7443
+EGR7444 = GMT7444
+EGR7445 = GMT7445
+EGR7455 = GMT7455
+EGR7465 = GMT7468
+EGR7466 = GMT7468
+EGR7467 = GMT7467
+EGR7468 = GMT7468
+EGR7471 = GMT7471
+EGR7472 = GMT7472
+EGR7481 = GMT7481
+EGR7482 = GMT7482
+EGR7483 = GMT7483
+EGR7484 = GMT7484
+EGR7485 = GMT7485
+EGR7486 = GMT7486
+EGR7487 = GMT7487
+EGR7488 = GMT7488
+EGR7706 = EGR7110
+LSB7904 = LSB7244

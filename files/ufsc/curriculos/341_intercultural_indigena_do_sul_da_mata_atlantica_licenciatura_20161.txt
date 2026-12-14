@@ -1,0 +1,170 @@
+# Intercultural Indigena do Sul da Mata Atlântica - Licenciatura (curso 341), currículo 20161
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=341&curriculo=20161
+#   (texto em files/ufsc/fontes/341_20161.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 341
+# curriculo: 20161
+# habilitacao: Licenciatura Intercultural Indígena do Sul da Mata Atlântica
+# situacao: automatico
+# ch_obrigatoria_pdf: 3852
+# ch_obrigatoria_grade: 5796
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+
+[Fase 1]
+ANT8103 | Mitologia Indígena I                                       | ha: 72
+HST8110 | Língua Guarani I (*)                                       | ha: 72
+HST8111 | Língua Kaingang I (*)                                      | ha: 72
+HST8112 | Língua Laklãnõ-Xokleng I (*)                               | ha: 72
+HST8113 | Língua Português-Brasileira I: Turma Guarani (**)          | ha: 72
+HST8114 | Língua Português-Brasileira I: Turma Kaingang (**)         | ha: 72
+HST8115 | Língua Português- Brasileira I: Turma Laklãnõ-Xokleng (**) | ha: 72
+HST8116 | Projetos de Pesquisa e Ação I (PCC 72h-a)                  | ha: 144
+
+[Fase 2]
+ANT8203 | Mitologia Indígena II                                      | ha: 108
+HST8210 | Língua Guarani II (*)                                      | ha: 72
+HST8211 | Língua Kaingang II (*)                                     | ha: 72
+HST8212 | Língua Laklãnõ-Xokleng II (**)                             | ha: 72
+HST8213 | Língua Português-Brasileira II: Turma Guarani (**)         | ha: 72
+HST8214 | Língua Português-Brasileira II: Turma Kaingang (**)        | ha: 72
+HST8215 | Língua Português-Brasileira II: Turma Laklãnõ-Xokleng (**) | ha: 72
+HST8216 | Projetos de Pesquisa e Ação II (PCC 72h-a)                 | ha: 144
+LSB8201 | Libras: Turma Guarani (***)                                | ha: 72
+LSB8202 | Libras: Turma Kaingang (***)                               | ha: 72
+LSB8203 | Libras:Turma Laklãnõ-Xokleng (***)                         | ha: 72
+
+[Fase 3]
+ANT8303 | Antropologia I                              | ha: 72
+DIR8301 | Direitos Indígenas I                        | ha: 108
+DIR8401 | Direitos Indígenas II                       | ha: 72
+HST8300 | História Indígena Pré e Pós-Colonial I      | ha: 108
+HST8310 | Língua Guarani III (*)                      | ha: 108
+HST8311 | Língua Kaingang III (*)                     | ha: 108
+HST8312 | Língua Laklãnõ-Xokleng III (*)              | ha: 108
+HST8316 | Projetos de Pesquisa e Ação III (PCC 54h-a) | ha: 108
+
+[Fase 4]
+ANT8403 | Antropologia II                            | ha: 108
+HST8401 | História Indígina Pré- e Pós-Colonial II   | ha: 72
+HST8410 | Língua Guarani IV (*)                      | ha: 72
+HST8411 | Língua Kaingang IV (*)                     | ha: 72
+HST8412 | Língua Laklãnõ-Xokleng IV (*)              | ha: 72
+HST8416 | Projetos de Pesquisa e ação IV (PCC 54h-a) | ha: 108
+HST8900 | Atividades Acadêmica-Científica-Culturais  | ha: 252
+
+[Fase 5]
+HST8501 | Patrimônio Material e Imaterial I            | ha: 72
+HST8616 | Projetos de Pesquisa e Ação V (PCC 54h-a)    | ha: 108
+MEN8500 | Metodologia de Ensino (PCC 36h-a)            | ha: 108
+MEN8501 | Estágio I                                    | ha: 108
+ANT8510 | Controle e Monitoramento de Áreas Indígenas  | ha: 72
+ECZ8510 | Saberes Tradicionais no Bioma Mata Atlântica | ha: 72
+ANT8520 | Artes I                                      | ha: 72
+ANT8521 | Literatura Indígena                          | ha: 72
+
+[Fase 6]
+EED8600 | Organização do Trabalho Escolar (PCC 36h-a) | ha: 108
+ENS8600 | Gestão da Água                              | ha: 72
+HST8601 | Patrimônio Material e Imaterial II          | ha: 72
+MEN8601 | Estágio II                                  | ha: 108
+ANT8610 | Saúde Indígena                              | ha: 72
+ECZ8610 | Projetos para Sustentabilidade              | ha: 72
+ANT8620 | Artes II                                    | ha: 72
+ANT8621 | Literatura II                               | ha: 72
+
+[Fase 7]
+GCN8500 | Cartografia e Reconhecimento do Espaço Geográfico Indígena | ha: 144
+HST8701 | Produção de Material de Apoio Audiovisual 1 (PCC 36h-a)    | ha: 72
+HST8716 | Projetos de Pesquisa e Ação VI (PCC 54h- a)                | ha: 108
+MEN8701 | Estágio III (Turma Guarani) (*)                            | ha: 144
+MEN8702 | Estágio III (Turma Kaingang) (*)                           | ha: 144
+MEN8703 | Estágio III (Turma Laklãnõ-Xokleng) (*)                    | ha: 144
+
+[Fase 8]
+HST8801 | Projetos de Pesquisa e Ação VII (PCC 54h- a)             | ha: 108
+HST8816 | Produção de Material de Apoio Audiovisual II (PCC 36h-a) | ha: 72
+MEN8801 | Estágio IV (Turma Guarani) (*)                           | ha: 144
+MEN8802 | Estágio IV (Turma Kaingang) (*)                          | ha: 144
+MEN8803 | Estágio IV (Turma Laklãnõ-Xokleng) (*) (*)               | ha: 144
+
+[Optativas Profissionalizantes]
+HST8405 | Oficina de Pesquisa e Ação de Conclusão de Curso | ha: 102
+
+[Equivalências]
+ANT8008 = ANT8303
+ANT8027 = HST8316
+ANT8101 = ANT8103
+ANT8104 = ANT8103
+ANT8201 = ANT8103
+ANT8204 = ANT8203
+ANT8301 = ANT8103
+ANT8304 = ANT8303
+ANT8404 = ANT8403
+ANT8522 = ANT8520
+ANT8523 = ANT8521
+ANT8611 = ANT8610
+ANT8622 = ANT8620
+ANT8623 = ANT8621
+ART8001 = HST8701
+DIR8001 = DIR8301
+DIR8002 = DIR8401
+DIR8302 = DIR8301
+DIR8402 = DIR8401
+ECZ8511 = ECZ8510
+ECZ8611 = ECZ8610
+EED8007 = EED8600
+ENS8602 = ENS8600
+GCN8501 = GCN8500
+HST8000 = HST8113
+HST8001 = HST8300
+HST8004 = HST8116
+HST8010 = HST8216
+HST8020 = HST8213
+HST8024 = ANT8203
+HST8027 = HST8316
+HST8033 = HST8405
+HST8101 = HST8110
+HST8102 = HST8210
+HST8103 = HST8310
+HST8104 = HST8410
+HST8117 = HST8116
+HST8120 = HST8110
+HST8121 = HST8111
+HST8122 = HST8112
+HST8123 = HST8113
+HST8124 = HST8114
+HST8125 = HST8115
+HST8218 = HST8216
+HST8220 = HST8210
+HST8221 = HST8211
+HST8222 = HST8212
+HST8223 = HST8213
+HST8224 = HST8214
+HST8225 = HST8215
+HST8322 = HST8300
+HST8400 = HST8900
+HST8402 = HST8401
+HST8406 = HST8316
+HST8417 = HST8416
+HST8420 = HST8410
+HST8421 = HST8411
+HST8422 = HST8412
+HST8617 = HST8616
+LSB7904 = LSB8201
+MEN8510 = MEN8500
+MEN8511 = MEN8501
+MEN8512 = MEN8501
+MEN8513 = MEN8501
+MEN8611 = MEN8601
+MEN8612 = MEN8601
+MEN8613 = MEN8601
+MEN8711 = MEN8701
+MEN8712 = MEN8702
+MEN8713 = MEN8703
+MEN8811 = MEN8801
+MEN8812 = MEN8802
+MEN8813 = MEN8803
+MUS7924 = HST8501

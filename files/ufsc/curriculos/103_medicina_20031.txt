@@ -1,0 +1,153 @@
+# Medicina (curso 103), currículo 20031
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=103&curriculo=20031
+#   (texto em files/ufsc/fontes/103_20031.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 103
+# curriculo: 20031
+# habilitacao: Medicina
+# situacao: automatico
+# ch_obrigatoria_pdf: 7670
+# ch_obrigatoria_grade: 9204
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+
+[Fase 1]
+MED7001 | Introdução ao Estudo da Medicina I (*) MÓDULO II | ha: 504
+MED7101 | Interação Comunitária I                          | ha: 36
+
+[Fase 2]
+MED7002 | Introdução ao Estudo da Medicina II (*) MÓDULO IV | ha: 504 | pre: MED7001
+MED7102 | Interação Comunitária II                          | ha: 36 | pre: MED7101
+
+[Fase 3]
+MED7003 | Saúde da Criança I (*) MÓDULO VI  | ha: 72 | pre: MED7002
+MED7004 | Saúde da Mulher I (*) MÓDULO VII  | ha: 108 | pre: MED7002
+MED7005 | Saúde do Adulto I (*) MÓDULO VIII | ha: 288 | pre: MED7002
+MED7006 | Saúde e Sociedade I (*) MÓDULO IX | ha: 36 | pre: MED7002
+MED7103 | Interação Comunitária III         | ha: 36 | pre: MED7102
+
+[Fase 4]
+MED7007 | Saúde da Criança II (*) MÓDULO VII | ha: 72 | pre: MED7003
+MED7008 | Saúde da Mulher II (*) MÓDULO XII  | ha: 108 | pre: MED7004
+MED7009 | Saúde do Adulto II (*) MÓDULO XIII | ha: 252 | pre: MED7005
+MED7010 | Saúde e Sociedade II (*) MÓDULO X  | ha: 36 | pre: MED7006
+MED7041 | Raciocínio Clínico (*) MÓDULO XIV  | ha: 72
+MED7104 | Interação Comunitária IV           | ha: 36 | pre: MED7103
+
+[Fase 5]
+MED7011 | Saúde da Criança III (*) MÓDULO XVI  | ha: 72 | pre: MED7007
+MED7012 | Saúde da Mulher III (*) MÓDULO XVII  | ha: 54 | pre: MED7008
+MED7013 | Saúde do Adulto III (*) MÓDULO XVIII | ha: 360 | pre: MED7009, MED7041
+MED7014 | Saúde e Sociedade III (*) MÓDULO XI  | ha: 36 | pre: MED7010
+MED7105 | Interação Comunitária V              | ha: 36 | pre: MED7104
+
+[Fase 6]
+MED7015 | Saúde da Criança IV (*) MÓDULO XXI   | ha: 72 | pre: MED7011
+MED7016 | Saúde da Mulher IV (*) MÓDULO XXII   | ha: 72 | pre: MED7012
+MED7017 | Saúde do Adulto IV (*) MÓDULO XXIII  | ha: 396 | pre: MED7013
+MED7018 | Saúde e Sociedade IV (*) MÓDULO XXIV | ha: 36 | pre: MED7014
+MED7106 | Interação Comunitária VI             | ha: 36 | pre: MED7105
+
+[Fase 7]
+MED7019 | Saúde da Criança V (*) MÓDULO XXVI  | ha: 72 | pre: MED7015
+MED7020 | Saúde da Mulher V (*) MÓDULO XXVII  | ha: 72 | pre: MED7016
+MED7021 | Saúde do Adulto V (*) MÓDULO XXVIII | ha: 432 | pre: MED7017
+MED7022 | Saúde e Sociedade V (*) MÓDULO XXIX | ha: 36 | pre: MED7018
+MED7107 | Interação Comunitária VII           | ha: 36 | pre: MED7106
+
+[Fase 8]
+MED7023 | Saúde da Criança VI (*) MÓDULO XXXI  | ha: 72 | pre: MED7019
+MED7024 | Saúde da Mulher VI (*) MÓDULO XXXII  | ha: 108 | pre: MED7020
+MED7025 | Saúde do Adulto VI (*) MÓDULO XXXII  | ha: 468 | pre: MED7021
+MED7026 | Saúde e Sociedade VI (*) MÓDULO XXII | ha: 36 | pre: MED7022
+MED7108 | Interação Comunitária VIII           | ha: 36 | pre: MED7107
+MED7301 | Trabalho de Conclusão de Curso (TCC) | ha: 54
+
+[Fase 9]
+MED7027 | Internato Médico I - Saúde da Criança                   | ha: 368 | pre: MED7023, MED7024, MED7025, MED7026, MED7108
+MED7028 | Internato Médico I - Saúde da Mulher                    | ha: 368 | pre: MED7023, MED7024, MED7025, MED7026, MED7108
+MED7029 | Internato Médico I - Medicina de Família e Comunidade 1 | ha: 368 | pre: MED7023, MED7024, MED7025, MED7026, MED7108
+
+[Fase 10]
+MED7030 | Internato Médico II - Saúde do Adulto - Clínico         | ha: 368 | pre: MED7027, MED7028, MED7029
+MED7031 | Internato Médico II - Saúde do Adulto - Cirúrgico       | ha: 368 | pre: MED7027, MED7028, MED7029
+MED7032 | Internato Médico II -Medicina de Família e Comunidade 2 | ha: 368 | pre: MED7027, MED7028, MED7029
+
+[Fase 11]
+MED7033 | Internato Médico III - Saúde da Criança | ha: 368 | pre: MED7027
+MED7034 | Internato Médico III - Saúde da Mulher  | ha: 368 | pre: MED7028
+MED7039 | Internato Médico III - Estágio Eletivo  | ha: 368 | pre: MED7030, MED7031, MED7032
+
+[Fase 12]
+MED7036 | Internato Médico IV - Saúde do Adulto - Clínico   | ha: 368 | pre: MED7030
+MED7037 | Internato Médico IV - Saúde do Adulto - Cirúrgico | ha: 368 | pre: MED7031
+MED7040 | Internato Médico IV - Saúde do Adulto - Clinico 2 | ha: 368 | pre: MED7030
+
+[Optativas Profissionalizantes]
+BEG7030 | Embriologia Clínica aplicada à                      | ha: 54
+DPT5119 | A Arte dos que Curam Plenamente                     | ha: 18
+EGC5263 | Finanças Pessoais                                   | ha: 72
+LSB7244 | Língua Brasileira de Sinais - Libras I (PCC 18h-a)  | ha: 72
+LSB7269 | Língua Brasileira de Sinais - Libras II (PCC 18h-a) | ha: 72
+MED7216 | Geriatria                                           | ha: 36
+MED7221 | Teste de Progresso 2011.2                           | ha: 18
+MED7222 | Teste de progresso 2012.2                           | ha: 18
+MED7223 | Teste de progresso                                  | ha: 18
+MED7224 | Intercâmbio CLEV                                    | ha: 144
+MED7225 | Teste de Progresso 2014.2                           | ha: 18
+MED7226 | Teste de Progresso 2015.2                           | ha: 18
+MIP9109 | Virologia Médica                                    | ha: 36
+NFR7010 | Biossegurança na Assistência em Saúde               | ha: 36
+SPB5123 | Metodologia da Pesquisa/TCC                         | ha: 36
+SPB5128 | Gênero Diversidade Sexual e Saúde                   | ha: 54
+MED7209 | Racionalidades Médicas no Contexto da PNPIC         | ha: 36
+SPB7010 | Introdução ao Estudo das Plantas Medicinais         | ha: 36
+MED7201 | Acupuntura                                          | ha: 36
+MED7206 | Introdução a Medicina Tradicional Chinesa           | ha: 36
+DTO5137 | Atendimento Integral a Saúde da Mulher              | ha: 54
+MED7110 | Alergia e Imunologia Clínica                        | ha: 36
+MED7203 | Antimicrobianos na Prática Médica                   | ha: 36
+MED7213 | Bioética Clínica                                    | ha: 36
+SPB5135 | Saúde Mental e Atenção Psicossocial                 | ha: 36
+CAD5103 | Administração I                                     | ha: 72
+CAD5115 | Administração Hospitalar                            | ha: 54
+CLC5701 | Anestesiologia                                      | ha: 36
+CLM5126 | Cardiologia II                                      | ha: 54
+CLM5153 | Hematologia II                                      | ha: 54
+CLC5123 | Técnica Operatória II                               | ha: 54
+CLC5133 | Cirurgia Vascular II                                | ha: 54
+CLC5502 | Plantões em Clínica Cirúrgica                       | ha: 72
+CLM5312 | Plantões em Clínica Médica                          | ha: 72
+DPT5118 | Plantões em Pediatria                               | ha: 72
+DTO5111 | Plantões em Clínica Ginecologia e Obstetrícia       | ha: 72
+MED7204 | Exame Clínico Racional                              | ha: 36
+MED7207 | Hepatites Virais                                    | ha: 72
+MIP5208 | Imunopatologia                                      | ha: 36
+CLC5126 | Cirurgia Plástica                                   | ha: 54
+CLC5205 | Traumatologia e Ortopedia II                        | ha: 54
+CLC5305 | Otorrinolaringologia e Endoscopia Peroral II        | ha: 72
+CLC5405 | Oftalmologia II                                     | ha: 54
+CLC5604 | Urologia II                                         | ha: 54
+CLM5133 | Reumatologia II                                     | ha: 54
+CLM5143 | Nefrologia II                                       | ha: 54
+CLM7005 | Suporte Avançado de Vida                            | ha: 36
+MED7202 | Radiologia - Imagenologia                           | ha: 36
+MED7205 | Epileptologia I                                     | ha: 36
+MED7208 | Neuropsiquiatria Geriátrica Ambulatorial            | ha: 54
+MED7210 | Semiotécnica do Exame Neurológico                   | ha: 36
+MED7214 | Reumatologia à Beira do leito                       | ha: 36
+PTL5319 | Medicina Legal II                                   | ha: 54
+MED7211 | Programa de Intercâmbio I
+MED7212 | Programa de Intercâmbio II
+MED7215 | Programa de Intercâmbio III
+MED7400 | Estudo Complementar
+MED7401 | Vivência em Medicina 1                              | ha: 90
+MED7402 | Vivência em Medicina 2                              | ha: 144
+
+[Equivalências]
+INT7023 = MED7023
+LSB7904 = LSB7244
+LSB7910 = LSB7269
+NFR5125 = NFR7010

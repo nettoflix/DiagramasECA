@@ -1,0 +1,237 @@
+# Química - Licenciatura (Noturno) [campus Blumenau] (curso 752), currículo 20171
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=752&curriculo=20171
+#   (texto em files/ufsc/fontes/752_20171.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 752
+# curriculo: 20171
+# habilitacao: Licenciatura em Química
+# situacao: automatico
+# ch_obrigatoria_pdf: 3906
+# ch_obrigatoria_grade: 4920
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - BLU5101 e CEE5101 são equivalentes na mesma fase; ficou BLU5101 (CEE5101 vira equivalência)
+#   - BLU5105 e CEE5105 são equivalentes na mesma fase; ficou BLU5105 (CEE5105 vira equivalência)
+#   - BLU5107 e CEE5107 são equivalentes na mesma fase; ficou BLU5107 (CEE5107 vira equivalência)
+#   - BLU5108 e CEE5108 são equivalentes na mesma fase; ficou BLU5108 (CEE5108 vira equivalência)
+#   - BLU5106 e MAT3101 são equivalentes na mesma fase; ficou BLU5106 (MAT3101 vira equivalência)
+#   - BLU7110 e MAT3111 são equivalentes na mesma fase; ficou BLU7110 (MAT3111 vira equivalência)
+#   - BLU5201 e BLU7010 são equivalentes na mesma fase; ficou BLU5201 (BLU7010 vira equivalência)
+#   - BLU5201 e CEE5201 são equivalentes na mesma fase; ficou BLU5201 (CEE5201 vira equivalência)
+#   - BLU7192 e CEE7192 são equivalentes na mesma fase; ficou BLU7192 (CEE7192 vira equivalência)
+#   - BLU5303 e CEE5303 são equivalentes na mesma fase; ficou BLU5303 (CEE5303 vira equivalência)
+#   - BLU5391 e CEE5391 são equivalentes na mesma fase; ficou BLU5391 (CEE5391 vira equivalência)
+#   - BLU7196 e CEE7196 são equivalentes na mesma fase; ficou BLU7196 (CEE7196 vira equivalência)
+#   - BLU7922 e CEE7922 são equivalentes na mesma fase; ficou BLU7922 (CEE7922 vira equivalência)
+#   - BLU5401 e CEE5401 são equivalentes na mesma fase; ficou BLU5401 (CEE5401 vira equivalência)
+#   - BLU5404 e CEE5404 são equivalentes na mesma fase; ficou BLU5404 (CEE5404 vira equivalência)
+#   - BLU7106 e CEE7106 são equivalentes na mesma fase; ficou BLU7106 (CEE7106 vira equivalência)
+#   - BLU7195 e CEE7195 são equivalentes na mesma fase; ficou BLU7195 (CEE7195 vira equivalência)
+#   - BLU5499 e MAT3401 são equivalentes na mesma fase; ficou BLU5499 (MAT3401 vira equivalência)
+#   - BLU5403 e CEE5403 são equivalentes na mesma fase; ficou BLU5403 (CEE5403 vira equivalência)
+#   - BLU5502 e CEE5502 são equivalentes na mesma fase; ficou BLU5502 (CEE5502 vira equivalência)
+#   - BLU7116 e CEE7116 são equivalentes na mesma fase; ficou BLU7116 (CEE7116 vira equivalência)
+#   - BLU7194 e CEE7194 são equivalentes na mesma fase; ficou BLU7194 (CEE7194 vira equivalência)
+#   - BLU7295 e CEE7295 são equivalentes na mesma fase; ficou BLU7295 (CEE7295 vira equivalência)
+#   - BLU5501 e CEE5501 são equivalentes na mesma fase; ficou BLU5501 (CEE5501 vira equivalência)
+#   - BLU5507 e CEE5507 são equivalentes na mesma fase; ficou BLU5507 (CEE5507 vira equivalência)
+#   - BLU5603 e CEE5603 são equivalentes na mesma fase; ficou BLU5603 (CEE5603 vira equivalência)
+#   - BLU5671 e CEE5671 são equivalentes na mesma fase; ficou BLU5671 (CEE5671 vira equivalência)
+#   - BLU5706 e CEE5706 são equivalentes na mesma fase; ficou BLU5706 (CEE5706 vira equivalência)
+#   - BLU6310 e CEE6310 são equivalentes na mesma fase; ficou BLU6310 (CEE6310 vira equivalência)
+#   - BLU7199 e CEE7199 são equivalentes na mesma fase; ficou BLU7199 (CEE7199 vira equivalência)
+#   - BLU5505 e CEE5505 são equivalentes na mesma fase; ficou BLU5505 (CEE5505 vira equivalência)
+#   - BLU5700 e CEE5700 são equivalentes na mesma fase; ficou BLU5700 (CEE5700 vira equivalência)
+#   - BLU5707 e CEE5707 são equivalentes na mesma fase; ficou BLU5707 (CEE5707 vira equivalência)
+#   - BLU5772 e CEE5772 são equivalentes na mesma fase; ficou BLU5772 (CEE5772 vira equivalência)
+#   - BLU5791 e CEE5791 são equivalentes na mesma fase; ficou BLU5791 (CEE5791 vira equivalência)
+#   - BLU5794 e CEE5794 são equivalentes na mesma fase; ficou BLU5794 (CEE5794 vira equivalência)
+#   - BLU5602 e BLU7011 são equivalentes na mesma fase; ficou BLU5602 (BLU7011 vira equivalência)
+#   - BLU5503 e CEE5503 são equivalentes na mesma fase; ficou BLU5503 (CEE5503 vira equivalência)
+#   - BLU5602 e CEE5602 são equivalentes na mesma fase; ficou BLU5602 (CEE5602 vira equivalência)
+#   - BLU5800 e CEE5800 são equivalentes na mesma fase; ficou BLU5800 (CEE5800 vira equivalência)
+#   - BLU5804 e CEE5804 são equivalentes na mesma fase; ficou BLU5804 (CEE5804 vira equivalência)
+#   - BLU5873 e CEE5873 são equivalentes na mesma fase; ficou BLU5873 (CEE5873 vira equivalência)
+#   - BLU5874 e CEE5874 são equivalentes na mesma fase; ficou BLU5874 (CEE5874 vira equivalência)
+#   - BLU5605 e CEE5605 são equivalentes na mesma fase; ficou BLU5605 (CEE5605 vira equivalência)
+#   - BLU5708 e CEE5708 são equivalentes na mesma fase; ficou BLU5708 (CEE5708 vira equivalência)
+#   - BLU5900 e CEE5900 são equivalentes na mesma fase; ficou BLU5900 (CEE5900 vira equivalência)
+#   - BLU5904 e CEE5904 são equivalentes na mesma fase; ficou BLU5904 (CEE5904 vira equivalência)
+#   - BLU5990 e CEE5990 são equivalentes na mesma fase; ficou BLU5990 (CEE5990 vira equivalência)
+#   - 1 obrigatória(s) fora das fases (títulos: horas) de Atividades Técnico-científico-Culturais conforme as orientações do Colegiado do Curso.); ficaram na fase 10
+#   - CEE7921: pré-requisito BLU7921 está na mesma fase ou depois; ficou de fora
+#   - MAT3201: pré-requisito BLU5299 está na mesma fase ou depois; ficou de fora
+#   - MAT3301: pré-requisito BLU5399 está na mesma fase ou depois; ficou de fora
+
+[Fase 1]
+BLU5101 | Química Geral                                           | ha: 108
+BLU5105 | Educação, Ciência e Tecnologia                          | ha: 36
+BLU5106 | Pré-Cálculo                                             | ha: 36
+BLU5107 | Escrita Acadêmica na formação de Professores de Química | ha: 36
+BLU5108 | Química Geral Experimental                              | ha: 72
+BLU7110 | Geometria Analítica                                     | ha: 72
+
+[Fase 2]
+BLU5191 | Filosofia e História da Química (PCC 18h-a)                        | ha: 36
+BLU5201 | Química Inorgânica I (PCC 18 horas/aula)                           | ha: 72 | pre: BLU5101
+BLU5299 | Cálculo I (BLU5299)                                                | ha: 72 | pre: BLU5106
+BLU7191 | Fundamentos Histórico-Filosóficos da Educação (BLU7191)            | ha: 72
+BLU7192 | Psicologia Educacional: Desenvolvimento e Aprendizagem (PCC 18h-a) | ha: 72
+BLU7921 | LIBRAS I (PCC 18h-a) (BLU7921)                                     | ha: 36
+CEE5191 | Filosofia e História da Química (PCC 18 horas/aula)                | ha: 36
+CEE7191 | Fundamentos Histórico-Filosóficos da Educação (CEE7191)            | ha: 72
+# pre (CAGR): BLU7921
+CEE7921 | LIBRAS I (PCC 18h-a) (CEE7921)                                     | ha: 36
+# pre (CAGR): BLU5299 e MAT3101
+MAT3201 | Cálculo I (MAT3201)                                                | ha: 72 | pre: BLU5106
+
+[Fase 3]
+BLU5303 | Química Inorgânica Experimental              | ha: 72 | pre: BLU5108, BLU5201
+BLU5391 | Química Analítica (PCC 18h-a)                | ha: 108 | pre: BLU5101
+BLU5399 | Cálculo II (BLU5399)                         | ha: 72 | pre: BLU5299
+BLU7196 | Organização e Gestão da Educação (PCC 18h-a) | ha: 72
+BLU7922 | LIBRAS II (PCC18h-a)                         | ha: 36 | pre: BLU7921
+# pre (CAGR): BLU5399 e MAT3201
+MAT3301 | Cálculo II (MAT3301)                         | ha: 72 | pre: MAT3201
+
+[Fase 4]
+BLU5401 | Química Orgânica I (PCC 18 horas/aula). | ha: 72 | pre: BLU5101
+BLU5404 | Química Analítica Experimental          | ha: 72 | pre: BLU5108, BLU5391
+BLU5499 | Cálculo III                             | ha: 72 | pre: BLU5399
+BLU7106 | Didática (PCC 18 horas/aula)            | ha: 72 | pre: BLU7196
+BLU7195 | Física I                                | ha: 72 | pre: BLU5399
+
+[Fase 5]
+BLU5403 | Termodinâmica Química                          | ha: 72 | pre: BLU5101, BLU5399
+BLU5502 | Química Orgânica II                            | ha: 72 | pre: BLU5401
+BLU7116 | Metodologia para Ensino de Química (PCC 36h-a) | ha: 72 | pre: BLU7106
+BLU7194 | Educação Especial (PCC 18h-a)                  | ha: 72
+BLU7295 | Física II                                      | ha: 72 | pre: BLU7195
+
+[Fase 6]
+BLU5501 | Fundamentos de Química Quântica e Espectroscopia                   | ha: 72 | pre: BLU5101, BLU5399, BLU7110, BLU7195
+BLU5507 | Química Orgânica Experimental                                      | ha: 72 | pre: BLU5502
+BLU5603 | Análise Orgânica                                                   | ha: 72 | pre: BLU5502
+BLU5671 | Pesquisa em Educação Química                                       | ha: 36 | pre: BLU7116
+BLU5706 | Métodos Instrumentais de Análise I                                 | ha: 36 | pre: BLU5391
+BLU6310 | Ótica                                                              | ha: 36 | pre: BLU7295
+BLU7199 | Educação, Direitos Humanos e Diversidade Sociocultural (PCC 18h-a) | ha: 36
+
+[Fase 7]
+BLU5505 | Física Experimental                                                     | ha: 36 | pre: BLU6310
+BLU5700 | Estágio Supervisionado I                                                | ha: 72 | pre: BLU5101, BLU7116, BLU7196
+BLU5707 | Métodos Instrumentais de Análise II                                     | ha: 72 | pre: BLU5391
+BLU5772 | Laboratório de Prática de Ensino- Aprendizagem em Química I (PCC 72h-a) | ha: 72 | pre: BLU5108, BLU7116
+BLU5791 | Química Biológica I                                                     | ha: 36 | pre: BLU5401
+BLU5794 | Fundamentos de Cinática e Catálise Química                              | ha: 72 | pre: BLU5403
+BLU7015 | Estágio Supervisionado I - 126h-a                                       | ha: 126 | pre: BLU5101, BLU7116
+
+[Fase 8]
+BLU5503 | Soluções e Equilíbrio entre Fases (PCC 18 hora/aula)                     | ha: 72 | pre: BLU5403
+BLU5602 | Química Inorgânica II                                                    | ha: 72 | pre: BLU5201
+BLU5800 | Estágio Supervisionado II                                                | ha: 180 | pre: BLU5700
+BLU5804 | TCC 1                                                                    | ha: 36 | pre: BLU5201, BLU5391, BLU5502, BLU5671, BLU5794
+BLU5873 | Laboratório de Prática de Ensino- Aprendizagem em Química II (PCC 72h-a) | ha: 72 | pre: BLU5772
+BLU5874 | Tecnologias no Ensino de Química (PCC 36h-a)                             | ha: 36 | pre: BLU5671
+BLU5891 | Química Biológica II (PCC 18h-a)                                         | ha: 72 | pre: BLU5791
+BLU7018 | Estágio Supervisionado II - 180h-a                                       | ha: 180 | pre: BLU7015
+CEE5891 | Química Biológica II (PCC 18 horas/aula)                                 | ha: 72
+
+[Fase 9]
+BLU5605 | Físico-Química Experimental               | ha: 72 | pre: BLU5503
+BLU5708 | Química Ambiental                         | ha: 72 | pre: BLU5391, BLU5401
+BLU5900 | Estágio Supervisionado III                | ha: 234 | pre: BLU5800
+BLU5904 | TCC 2                                     | ha: 72 | pre: BLU5804
+BLU5905 | Atividades Acadêmico-Científico-Culturais | ha: 240
+BLU5990 | Mineralogia (PCC 36h-a)                   | ha: 72 | pre: BLU5101
+BLU7020 | Estágio Supervisionado III - 180h-a       | ha: 180 | pre: BLU7018
+
+[Fase 10]
+CEE5905 | Atividades Acadêmico Científico Culturais | ha: 252
+
+[Optativas Profissionalizantes]
+BLU5703 | Introdução à Ciências dos Polímeros             | ha: 36
+BLU5903 | Química de Coordenação                          | ha: 72
+BLU5951 | Introdução à Química Medicinal                  | ha: 72
+BLU5959 | Fundamentos de Produção de Cerveja              | ha: 72
+BLU5962 | Laboratório de Métodos Eletroanalíticas         | ha: 72
+BLU7200 | Gestão Democrática da Escola                    | ha: 72
+CEE5703 | Introdução à Ciência dos Polímeros              | ha: 36
+CEE5903 | Química de Coordenação                          | ha: 72
+CEE5951 | Introdução à Química Medicinal                  | ha: 72
+CEE5959 | Fundamentos de Produção de Cerveja              | ha: 72
+CEE5962 | Laboratório de Métodos Eletroanalíticos         | ha: 72
+CEE7200 | Gestão Democrática da Escola                    | ha: 72
+CEE7909 | Laboratório de Métodos Instrumentais de Análise | ha: 72
+CEE7910 | Tópicos gerais de química                       | ha: 72
+
+[Equivalências]
+BLU5102 = BLU5108
+BLU5103 = BLU5106
+BLU5402 = BLU5404
+BLU5504 = BLU5507
+BLU5601 = BLU5605
+BLU5604 = BLU5794
+BLU5701 = BLU5772
+BLU5705 = BLU5708
+BLU5802 = BLU5873
+BLU5958 = CEE7909
+BLU7010 = BLU5201
+BLU7011 = BLU5602
+BLU7102 = BLU7192
+BLU7103 = BLU7196
+BLU7108 = BLU7116
+BLU7115 = BLU7195
+BLU7197 = BLU7199
+BLU7198 = BLU7194
+CEE5101 = BLU5101
+CEE5105 = BLU5105
+CEE5107 = BLU5107
+CEE5108 = BLU5108
+CEE5201 = BLU5201
+CEE5303 = BLU5303
+CEE5391 = BLU5391
+CEE5401 = BLU5401
+CEE5403 = BLU5403
+CEE5404 = BLU5404
+CEE5501 = BLU5501
+CEE5502 = BLU5502
+CEE5503 = BLU5503
+CEE5505 = BLU5505
+CEE5507 = BLU5507
+CEE5602 = BLU5602
+CEE5603 = BLU5603
+CEE5605 = BLU5605
+CEE5671 = BLU5671
+CEE5700 = BLU5700
+CEE5706 = BLU5706
+CEE5707 = BLU5707
+CEE5708 = BLU5708
+CEE5772 = BLU5772
+CEE5791 = BLU5791
+CEE5794 = BLU5794
+CEE5800 = BLU5800
+CEE5804 = BLU5804
+CEE5873 = BLU5873
+CEE5874 = BLU5874
+CEE5900 = BLU5900
+CEE5904 = BLU5904
+CEE5990 = BLU5990
+CEE6310 = BLU6310
+CEE7101 = CEE7910
+CEE7106 = BLU7106
+CEE7116 = BLU7116
+CEE7192 = BLU7192
+CEE7194 = BLU7194
+CEE7195 = BLU7195
+CEE7196 = BLU7196
+CEE7199 = BLU7199
+CEE7295 = BLU7295
+CEE7922 = BLU7922
+MAT3101 = BLU5106
+MAT3111 = BLU7110
+MAT3401 = BLU5499

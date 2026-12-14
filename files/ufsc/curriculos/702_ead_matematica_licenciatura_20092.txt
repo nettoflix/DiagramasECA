@@ -1,0 +1,67 @@
+# Ead Matemática - Licenciatura (curso 702), currículo 20092
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=702&curriculo=20092
+#   (texto em files/ufsc/fontes/702_20092.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 702
+# curriculo: 20092
+# habilitacao: Licenciatura em Matemática
+# situacao: automatico
+# ch_obrigatoria_pdf: 3462
+# ch_obrigatoria_grade: 3462
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+
+[Fase 1]
+EED9400 | Educação e Sociedade - PCC 20 horas/aula   | ha: 80
+MEN9101 | Introdução à Educação a Distância          | ha: 60
+MTM9001 | Problemas - Sistematização e Representação | ha: 90
+MTM9300 | Fundamentos de Matemática I - PCC 20 horas | ha: 110
+
+[Fase 2]
+FIL9401 | Fundamentos Filosóficos da Educação - PCC 20 horas/aula   | ha: 80
+MTM9101 | Geometria I - PCC 20 horas                                | ha: 100
+MTM9600 | Fundamentos de Matemática II - PCC 20 horas               | ha: 100
+MTM9601 | Estatística Aplicada à Educação Matemática - PCC 20 horas | ha: 80
+
+[Fase 3]
+EED9403 | Organização Escolar - PCC 20 horas/aula | ha: 80
+MTM9102 | Geometria II - PCC 20 horas             | ha: 100
+MTM9200 | Introdução ao Cálculo - PCC 20 horas    | ha: 110
+MTM9900 | Geometria Analítica - PCC 20 horas      | ha: 110
+
+[Fase 4]
+MTM9002 | Resolução de Problemas - PCC 20 horas      | ha: 110
+MTM9103 | Geometria III - PCC 20 horas               | ha: 100
+MTM9201 | Cálculo I - PCC 10 horas                   | ha: 110
+PSI9402 | Psicologia da Educação - PCC 20 horas/aula | ha: 80
+
+[Fase 5]
+MEN9404 | Didática Geral - PCC 20 horas/aula                          | ha: 80
+MTM9202 | Cálculo II                                                  | ha: 110
+MTM9501 | Informática Aplicada Aprendizagem/Matemática - PCC 20 horas | ha: 100
+MTM9901 | Álgebra Linear I                                            | ha: 110
+
+[Fase 6]
+MEN9405 | Metodologia Ensino Aplicada/Matemática - PCC 20 horas/aula | ha: 70
+MTM9203 | Cálculo III                                                | ha: 110
+MTM9301 | Álgebra I - PCC 20 horas                                   | ha: 100
+MTM9302 | Álgebra II                                                 | ha: 80
+MTM9902 | Álgebra Linear II                                          | ha: 80
+
+[Fase 7]
+MEN9416 | Estágio Supervisionado I | ha: 240 | pre: EED9403, FIL9401, MEN9404, MEN9405, MTM9001, MTM9002, MTM9101, MTM9200, MTM9300, MTM9600, MTM9601, MTM9900, PSI9402
+MTM9701 | Seminários               | ha: 100
+
+[Fase 8]
+FSC9801 | Tópicos de Física - PCC 10 horas    | ha: 90
+MEN9417 | Estágio Supervisionado II           | ha: 240 | pre: MEN9416
+MTM9204 | Elementos de Análise - PCC 10 horas | ha: 110
+
+[Fase 9]
+LSB9904 | Língua Brasileira de Sinais I (PCC 18 horas-aula)                                             | ha: 72
+MTM9602 | Tópicos de Matemática Financeira - PCC 20 horas                                               | ha: 80
+MTM9702 | Iniciação-Pesquisa-Didática da Matemática                                                     | ha: 100 | pre: MEN9417
+MTM9802 | Métodos de Física Matemática - PCC 10 horas (*) OBS: PCC - Prática como Componente Curricular | ha: 90
+OPT        | Optativas | ha: 216 | optativa

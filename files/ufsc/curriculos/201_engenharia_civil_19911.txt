@@ -1,0 +1,339 @@
+# Engenharia Civil (curso 201), currículo 19911
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=201&curriculo=19911
+#   (texto em files/ufsc/fontes/201_19911.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 201
+# curriculo: 19911
+# habilitacao: Engenharia Civil
+# situacao: automatico
+# ch_obrigatoria_pdf: 4590
+# ch_obrigatoria_grade: 4356
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+
+[Fase 1]
+ECV5327 | Função Social e Formação do Engenheiro | ha: 36
+EGR5213 | Representação Gráfica Espacial         | ha: 54
+FSC5101 | Física I                               | ha: 72
+INE5201 | Introdução à Ciência da Computação     | ha: 54
+MTM3101 | Cálculo 1                              | ha: 72
+MTM3111 | Geometria Analítica                    | ha: 72
+QMC5125 | Química Geral Experimental A           | ha: 36
+QMC5138 | Química Geral                          | ha: 36
+
+[Fase 2]
+ECZ5102 | Conservação de Recursos Naturais | ha: 36
+EGR5604 | Desenho Técnico I                | ha: 54
+EQA5118 | Química Tecnológica B            | ha: 72 | pre: QMC5125, QMC5138
+FSC5002 | Física II                        | ha: 72 | pre: FSC5101, MTM3101, MTM3111
+MTM3102 | Cálculo 2                        | ha: 72 | pre: MTM3101
+MTM3112 | Álgebra Linear                   | ha: 72 | pre: MTM3111
+
+[Fase 3]
+ECV5136 | Topografia I                                     | ha: 54 | pre: EGR5213, EGR5604
+EGR5621 | Desenho Técnico para Engenharia Civil            | ha: 72 | pre: EGR5213, EGR5604
+FSC5113 | Física III                                       | ha: 72 | pre: FSC5002
+FSC5122 | Física Experimental I                            | ha: 54 | pre: FSC5002
+INE5108 | Estatística e Probabilidade para Ciências Exatas | ha: 54 | pre: MTM3102
+MTM3103 | Cálculo 3                                        | ha: 72 | pre: MTM3102, MTM3111
+
+[Fase 4]
+ARQ5115 | Arquitetura I                    | ha: 72 | pre: EGR5621
+ECV5051 | Estática para Engenharia Civil   | ha: 72 | pre: FSC5002, MTM3102
+ECV5137 | Topografia II                    | ha: 36 | pre: ECV5136, EGR5621
+EMC5425 | Fenômenos de Transportes         | ha: 72 | pre: FSC5002
+FSC5123 | Física Experimental II           | ha: 54 | pre: FSC5113, FSC5122
+FSC5207 | Mecânica II - Dinâmica           | ha: 54 | pre: FSC5002, MTM3102
+INE5202 | Cálculo Numérico em Computadores | ha: 72 | pre: INE5201, MTM3103
+
+[Fase 5]
+ECV5119 | Sistemas de Transportes           | ha: 54 | pre: ECV5137
+ECV5143 | Fotogrametria e Fotointerpretação | ha: 72 | pre: ECV5137
+ECV5149 | Geologia de Engenharia            | ha: 72 | pre: ECV5137
+ECV5213 | Mecânica de Sólidos I             | ha: 72 | pre: ECV5051
+ECV5219 | Análise Estrutural I              | ha: 72 | pre: ECV5051
+ECV5302 | Materiais de Construção Civil I   | ha: 72 | pre: EQA5118, INE5108
+ENS5101 | Hidráulica                        | ha: 90 | pre: EMC5425
+
+[Fase 6]
+ECV5104 | Mecânica dos Solos I             | ha: 72 | pre: ECV5149, ECV5213
+ECV5115 | Projeto Geométrico de Estradas   | ha: 72 | pre: ECV5143
+ECV5129 | Engenharia de Tráfego            | ha: 54 | pre: ECV5119
+ECV5214 | Mecânica de Sólidos II           | ha: 72 | pre: ECV5213, ECV5219, FSC5207
+ECV5261 | Estruturas de Concreto Armado I  | ha: 72 | pre: ECV5219
+ECV5311 | Materiais de Construção Civil II | ha: 72 | pre: EQA5118, INE5108
+ENS5102 | Hidrologia                       | ha: 72 | pre: ENS5101
+
+[Fase 7]
+ECV5114 | Mecânica dos Solos II               | ha: 72 | pre: ECV5104
+ECV5134 | Implantação de Estradas             | ha: 54 | pre: ECV5104, ECV5115
+ECV5220 | Análise Estrutural II               | ha: 72 | pre: ECV5214, INE5202
+ECV5262 | Estruturas de Concreto Armado II    | ha: 72 | pre: ECV5214, ECV5261
+ECV5356 | Técnicas de Construção Civil I      | ha: 72 | pre: ECV5302, ECV5311
+ECV5357 | Técnicas de Construção Civil II     | ha: 72 | pre: ECV5302, ECV5311
+ECV5500 | Planejamento Econômico e Financeiro | ha: 54 | preCH: 2000
+
+[Fase 8]
+ECV5135 | Fundações                              | ha: 54 | pre: ECV5114
+ECV5154 | Pavimentação de Estradas               | ha: 72 | pre: ECV5114, ECV5119, ECV5134
+ECV5251 | Estruturas de Madeira I                | ha: 54 | pre: ECV5220
+ECV5255 | Estruturas Metálicas I                 | ha: 54 | pre: ECV5220
+ECV5307 | Administração da Construção            | ha: 72 | pre: ECV5356, ECV5357, ECV5500
+ECV5317 | Instalações I                          | ha: 54 | pre: ARQ5115, ENS5101, FSC5123
+ECV5319 | Instalações II                         | ha: 54 | pre: ARQ5115, ENS5101, FSC5123
+ECV5335 | Fundamentos de Engenharia de Segurança | ha: 54 | pre: ECV5356, ECV5357
+
+[Fase 9]
+ARQ5515 | Urbanismo                               | ha: 54 | pre: ECV5143
+ECV5318 | Planejamento e Controle das Construções | ha: 72 | pre: ECV5356, ECV5357
+ECV5333 | Legislação e Exercício Profissional     | ha: 36 | preCH: 3348
+ECV5511 | Trabalho de Conclusão de Curso I (TCC)  | ha: 18 | preCH: 3348
+ENS5106 | Saneamento                              | ha: 72 | pre: ENS5101
+
+[Fase 10]
+ECV5513 | Trabalho de Conclusão de Curso II (TCC)   | ha: 18 | pre: ARQ5515, ECV5129, ECV5135, ECV5154, ECV5251, ECV5255, ECV5262, ECV5307, ECV5317, ECV5318, ECV5319, ECV5327, ECV5333, ECV5335, ECV5500, ECV5511, ECZ5102, ENS5102, ENS5106 | preCH: 162
+ECV5717 | Estágio Profissionalizante Supervisionado | ha: 540 | pre: ARQ5515, ECV5129, ECV5135, ECV5154, ECV5251, ECV5255, ECV5262, ECV5307, ECV5317, ECV5318, ECV5319, ECV5327, ECV5333, ECV5335, ECV5500, ECV5511, ECZ5102, ENS5102, ENS5106 | preCH: 162
+OPT        | Optativas | ha: 162 | optativa
+
+[Optativas Profissionalizantes]
+CAD5103 | Administração I                                               | ha: 72
+CNM5105 | Introdução à Economia                                         | ha: 72
+DIR5923 | Direito do Comércio Internacional                             | ha: 36
+DIR5952 | Instituições de Direito Publico                               | ha: 30
+ECV5110 | Solos Tropicais e Subtropicais                                | ha: 54
+ECV5123 | Ferrovias                                                     | ha: 54
+ECV5125 | Portos de Mar, Rios e Canais I                                | ha: 54
+ECV5133 | Estabilização dos Solos                                       | ha: 54
+ECV5141 | Obras de Terra                                                | ha: 54
+ECV5144 | Fotointerpretação Aplicada a Engenharia                       | ha: 36
+ECV5145 | Assuntos Especiais de Topografia                              | ha: 36
+ECV5148 | Fotointerpretação Aplicada ao Planejamento Regional           | ha: 36
+ECV5150 | Propriedades Físico-químicos dos Solos                        | ha: 54
+ECV5152 | Mecânica das Rochas                                           | ha: 54
+ECV5153 | Investigação de Sub-Superficie                                | ha: 36
+ECV5155 | Conservação e Restauração dos Pavimentos                      | ha: 54
+ECV5157 | Planejamento de Transportes Urbanos                           | ha: 54
+ECV5159 | Tecnologia Aplicada ao Aproveitamento Múltiplo da Água        | ha: 54
+ECV5160 | Aeroportos                                                    | ha: 54
+ECV5161 | Desempenho Térmico das Edificações                            | ha: 54
+ECV5167 | Uso de Técnicas de Geoprocessamento em Perícias em Engenharia | ha: 54
+ECV5222 | Alvenaria Estrutural                                          | ha: 54
+ECV5225 | Análise Computacional de Estruturas                           | ha: 54
+ECV5230 | Analise Qualitativa das Estruturas                            | ha: 54
+ECV5240 | Instrumentação e Ensaios em Engenharia Civil                  | ha: 72
+ECV5252 | Estruturas de Madeira II                                      | ha: 54
+ECV5256 | Estruturas Metálicas II                                       | ha: 36
+ECV5260 | Pontes                                                        | ha: 90
+ECV5263 | Estruturas de Concreto Armado III                             | ha: 72
+ECV5264 | Estruturas de Concreto Armado IV                              | ha: 54
+ECV5265 | Estruturas de Fundações                                       | ha: 54
+ECV5266 | Concreto Protendido                                           | ha: 54
+ECV5308 | Programação de Obras                                          | ha: 54
+ECV5315 | Instalações Especiais                                         | ha: 36
+ECV5332 | Geologia da Engenharia                                        | ha: 36
+ECV5347 | Engenharia de Avaliação I                                     | ha: 36
+ECV5348 | Engenharia de Avaliações II                                   | ha: 36
+ECV5352 | Industrialização da Construção                                | ha: 36
+ECV5353 | Controle do Desperdício na Construção Civil                   | ha: 54
+ECV5355 | Patologia das Construções                                     | ha: 54
+ECV5358 | Desempenho de Edificações                                     | ha: 54
+ECV5359 | Sistema NAVSTAR-GPS: Descrição, Fundamentos e Aplicações      | ha: 36
+ECV5360 | Ferramentas Computacionais aplicadas a Engenharia Civil       | ha: 72
+ECV5361 | Geoprocessamento                                              | ha: 54
+ECV5362 | Sensoriamento Remoto                                          | ha: 54
+ECV5363 | Instrumental para Sistemas de Informações Geográficas         | ha: 54
+ECV5364 | Sustentabilidade em Edificações                               | ha: 54
+ECV5365 | Métodos dos Elementos Finitos                                 | ha: 54
+ECV5366 | Barragens                                                     | ha: 54
+ECV5721 | Programa de Intercâmbio I
+ECV5722 | Programa de Intercâmbio II
+ECV5723 | Programa de Intercâmbio III
+ECV5724 | Programa de Intercâmbio IV
+ECV5731 | Intercâmbio Nacional I                                        | ha: 36
+ECV5732 | Intercâmbio Nacional II                                       | ha: 54
+ECV5733 | Intercâmbio Nacional III                                      | ha: 72
+ECV5741 | Intercâmbio Internacional I                                   | ha: 36
+ECV5742 | Intercâmbio Internacional II                                  | ha: 54
+ECV5743 | Intercâmbio Internacional III                                 | ha: 72
+ECV5751 | Disciplina de Pós-Graduação I
+ECV5752 | Disciplina de Pós-Graduação II
+ECV5753 | Disciplina de Pós-Graduação III
+ECV5754 | Disciplina de Pós-Graduação IV
+ECV5755 | Disciplina de Pós-Graduação V
+ECV5756 | Disciplina de Pós-Graduação VI
+ECV5800 | Atividades Complementares                                     | ha: 54
+EGR5671 | Desenho Arquitetônico com Auxilio do Computador               | ha: 72
+ENS5103 | Hidráulica II                                                 | ha: 54
+ENS5108 | Hidráulica Marítima                                           | ha: 72
+ENS5164 | Drenagem Urbana                                               | ha: 54
+ENS5168 | Obras Hidráulicas                                             | ha: 54
+EPS5209 | Economia e Organização Industrial                             | ha: 54
+LSB7904 | Língua Brasileira de Sinais I (PCC 18horas- aula)             | ha: 72
+NFR5122 | Enfermagem de Primeiros Socorros                              | ha: 36
+NFR5128 | Enfermagem em Primeiros Socorros                              | ha: 36
+MTM5801 | H Cálculo I                                                   | ha: 108
+MTM5802 | H Cálculo II                                                  | ha: 108
+MTM5803 | H Cálculo III                                                 | ha: 108
+MTM5804 | H-Cálculo IV                                                  | ha: 108
+MTM5811 | H-Álgebra I                                                   | ha: 108
+MTM5812 | H-Álgebra II                                                  | ha: 108
+MTM5813 | H-Álgebra III                                                 | ha: 108
+MTM5814 | H-Análise Linear                                              | ha: 108
+MTM5820 | H-Algebra Linear II                                           | ha: 144
+ECV5704 | Estagio Básico - Estruturas                                   | ha: 18
+ECV5705 | Estagio Básico - Transportes                                  | ha: 18
+ECV5706 | Estágio Básico - Geotécnia                                    | ha: 18
+ECV5707 | Estágio Básico - Ciências Geodésicas                          | ha: 18
+ECV5708 | Estágio Básico - Construção Civil                             | ha: 18
+ECV5709 | Estágio Básico - Hidro Saneamento                             | ha: 18
+ECV5711 | Estágio Profissionalizante - Estruturas                       | ha: 162
+ECV5712 | Estágio Profissionalizante - Transportes                      | ha: 162
+ECV5713 | Estágio Profissionalizante - Geotécnia                        | ha: 162
+ECV5714 | Estágio Profissionalizante - Ciências Geodésicas              | ha: 162
+ECV5715 | Estágio Profissionalizante - Construção Civil                 | ha: 162
+ECV5716 | Estágio Profissionalizante - Hidro Saneamento                 | ha: 162
+EEL5721 | Est. Fund. em Eletrotécnica                                   | ha: 72
+EMC5611 | Solda Elétrica e Solda Oxiacetilica                           | ha: 36
+
+[Equivalências]
+ARQ1115 = ARQ5115
+ARQ1515 = ARQ5515
+CAD1103 = CAD5103
+CEC1101 = INE5201
+CEC1103 = INE5202
+CEC1128 = INE5201
+CEC1221 = INE5108
+CEC5108 = INE5108
+CEC5201 = INE5201
+CEC5202 = INE5202
+CNM1105 = CNM5105
+CNM5106 = CNM5105
+DPC5123 = DIR5952
+DPS1140 = ECV5333
+DPS5113 = DIR5923
+ECV1104 = ECV5114
+ECV1114 = ECV5104
+ECV1115 = ECV5115
+ECV1116 = ECV5134
+ECV1119 = ECV5119
+ECV1123 = ECV5123
+ECV1124 = ECV5143
+ECV1125 = ECV5125
+ECV1127 = ECV5154
+ECV1129 = ECV5129
+ECV1133 = ECV5133
+ECV1134 = ECV5134
+ECV1135 = ECV5135
+ECV1136 = ECV5136
+ECV1141 = ECV5141
+ECV1143 = ECV5143
+ECV1145 = ECV5145
+ECV1148 = ECV5148
+ECV1150 = ECV5150
+ECV1152 = ECV5152
+ECV1153 = ECV5153
+ECV1154 = ECV5154
+ECV1155 = ECV5155
+ECV1157 = ECV5157
+ECV1159 = ECV5159
+ECV1160 = ECV5160
+ECV1161 = ECV5161
+ECV1211 = ECV5219
+ECV1212 = ECV5220
+ECV1217 = ECV5219
+ECV1219 = ECV5265
+ECV1220 = ECV5266
+ECV1222 = ECV5222
+ECV1223 = ECV5255
+ECV1224 = ECV5251
+ECV1234 = ECV5252
+ECV1237 = ECV5261
+ECV1238 = ECV5262
+ECV1239 = ECV5263
+ECV1250 = ECV5260
+ECV1251 = ECV5251
+ECV1252 = ECV5252
+ECV1255 = ECV5255
+ECV1256 = ECV5256
+ECV1260 = ECV5260
+ECV1261 = ECV5261
+ECV1262 = ECV5262
+ECV1263 = ECV5263
+ECV1264 = ECV5264
+ECV1265 = ECV5265
+ECV1266 = ECV5266
+ECV1302 = ECV5311
+ECV1310 = ECV5317
+ECV1311 = ECV5302
+ECV1315 = ECV5315
+ECV1317 = ECV5317
+ECV1318 = ECV5318
+ECV1319 = ECV5319
+ECV1327 = ECV5327
+ECV1329 = ECV5318
+ECV1332 = ECV5332
+ECV1333 = ECV5333
+ECV1339 = ECV5347
+ECV1347 = ECV5347
+ECV1352 = ECV5352
+ECV1401 = ENS5101
+ECV1402 = ENS5102
+ECV1501 = ECV5513
+ECV1511 = ECV5511
+ECV1512 = ECV5513
+ECV1704 = ECV5704
+ECV1705 = ECV5705
+ECV1706 = ECV5706
+ECV1707 = ECV5707
+ECV1708 = ECV5708
+ECV1709 = ECV5709
+ECV1711 = ECV5711
+ECV1712 = ECV5712
+ECV1713 = ECV5713
+ECV1714 = ECV5714
+ECV1715 = ECV5715
+ECV1716 = ECV5716
+ECV2404 = ECV5213
+ECV2405 = ECV5119
+ECV2505 = ECV5214
+ECV2603 = ECV5129
+ECV2604 = ECV5317
+ECV2605 = ECV5114
+ECV2705 = ECV5135
+ECV2707 = ECV5500
+ECV2802 = ECV5154
+ECV5139 = ECV5149
+ECV5216 = ECV5214
+ECV5217 = ECV5219
+ECV5218 = ECV5220
+ECV5512 = ECV5513
+EEL1112 = ECV5319
+EEL1721 = EEL5721
+EGR5212 = EGR5213
+EMC1126 = ECV5214
+EMC1425 = EMC5425
+EMC1611 = EMC5611
+EMC5128 = ECV5213
+ENS1101 = ENS5101
+ENS1102 = ENS5102
+ENS1106 = ENS5106
+ENS5105 = ENS5102
+ENS5176 = ECV5335
+EPS1211 = ECV5500
+EPS5211 = ECV5500
+EQA5113 = EQA5118
+EQA5114 = EQA5118
+FIL1115 = ECV5327
+FSC5051 = ECV5051
+FSC5112 = FSC5002
+FSC5132 = FSC5002
+FSC5133 = FSC5113
+MTM1131 = MTM3102
+MTM1162 = MTM3102
+NFR1122 = NFR5122
+RTS1604 = EGR5604
+RTS1621 = EGR5621
+RTS5604 = EGR5604
+RTS5621 = EGR5621

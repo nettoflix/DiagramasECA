@@ -1,0 +1,165 @@
+# Ead Libras - Língua Brasileira de Sinais - Bacharelado (curso 715), currículo 20082
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=715&curriculo=20082
+#   (texto em files/ufsc/fontes/715_20082.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 715
+# curriculo: 20082
+# habilitacao: Bacharelado em Letras, habilitação em Língua Brasileira de Sinais - LIBRAS
+# situacao: automatico
+# ch_obrigatoria_pdf: 3420
+# ch_obrigatoria_grade: 3378
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - 3 obrigatória(s) fora das fases (títulos: ATIVIDADES ACADÊMICO-CIENTÍFICO-CULTURAIS: Carga mínima obrigatória de); ficaram na fase 9
+
+[Fase 1]
+LSB9101 | Introdução aos Estudos da Tradução | ha: 72
+LSB9151 | Estudos da Tradução I              | ha: 72
+LSB9201 | Fundamentos da Educação de Surdos  | ha: 72
+LSB9301 | Estudos Linguísticos               | ha: 72
+LSB9401 | Introdução a Educação a Distância  | ha: 72
+
+[Fase 2]
+LSB9111 | Escrita de Sinais I           | ha: 72
+LSB9152 | Estudos da Tradução II        | ha: 72
+LSB9161 | Língua Brasileira de Sinais I | ha: 108
+LSB9303 | Fonética e Fonologia          | ha: 72
+LSB9304 | Morfologia                    | ha: 72
+
+[Fase 3]
+LSB9112 | Escrita de Sinais II           | ha: 72
+LSB9162 | Língua Brasileira de Sinais II | ha: 108
+LSB9305 | Sintaxe                        | ha: 72
+LSB9306 | Aquisição da Linguagem         | ha: 72
+LSB9307 | Sociolinguística               | ha: 72
+
+[Fase 4]
+LSB9113 | Escrita de Sinais III                                                             | ha: 72
+LSB9153 | Estudos da Tradução III                                                           | ha: 72
+LSB9155 | Aquisição de Segunda Língua                                                       | ha: 72
+LSB9163 | Língua Brasileiria de Sinais III                                                  | ha: 108
+LSB9171 | Laboratório de Interpretação de Língua Brasileira de Sinais e Língua Portuguesa I | ha: 72
+
+[Fase 5]
+LSB9104 | Literatura Surda               | ha: 72
+LSB9105 | Leitura e Produção de Textos   | ha: 72
+LSB9164 | Língua Brasileira de Sinais IV | ha: 108
+LSB9308 | Semântica e Pragmática         | ha: 72
+LSB9311 | Psicolinguística               | ha: 72
+
+[Fase 6]
+LSB9106 | Análise do Discurso                                                                  | ha: 72
+LSB9108 | Tradução e Interpretação da Língua de Sinais I                                       | ha: 72
+LSB9165 | Língua Brasileira de Sinais V                                                        | ha: 108
+LSB9172 | Laboratório de Interpretação de Língua Brasileira de Sinais e Língua a Portuguesa II | ha: 72
+LSB9312 | Aquisição da Língua de Sinais                                                        | ha: 72
+
+[Fase 7]
+LSB9109 | Tradução e Interpretação da Língua de Sinais II                                     | ha: 72
+LSB9166 | Língua Brasileira de Sinais VI                                                      | ha: 108
+LSB9173 | Laboratório de Interpretação de Língua Brasileira de Sinais e Língua Portuguesa III | ha: 72
+LSB9175 | Estágio em Interpretação da Língua Brasileira de Sinais                             | ha: 216
+
+[Fase 8]
+LSB9174 | Laboratório de Interpretação de Língua Brasileira de Sinais e Língua Portuguesa IV | ha: 72
+LSB9176 | Trabalho de Conclusão de Curso                                                     | ha: 216
+LSB9177 | Estágio em Tradução Escrita da Língua de Sinais e Língua Portuguesa                | ha: 72
+
+[Fase 9]
+LSB7901 | Atividades de Extensão | ha: 80
+LSB7902 | Atividades de Pesquisa | ha: 80
+LSB7903 | Seminários             | ha: 50
+
+[Equivalências]
+EED9201 = LSB9201
+LLE9101 = LSB9101
+LLE9104 = LSB9104
+LLE9105 = LSB9105
+LLE9106 = LSB9106
+LLE9108 = LSB9108
+LLE9109 = LSB9109
+LLE9111 = LSB9111
+LLE9112 = LSB9112
+LLE9113 = LSB9113
+LLE9151 = LSB9151
+LLE9152 = LSB9152
+LLE9153 = LSB9153
+LLE9155 = LSB9155
+LLE9161 = LSB9161
+LLE9162 = LSB9162
+LLE9163 = LSB9163
+LLE9164 = LSB9164
+LLE9165 = LSB9165
+LLE9166 = LSB9166
+LLE9171 = LSB9171
+LLE9172 = LSB9172
+LLE9173 = LSB9173
+LLE9174 = LSB9174
+LLE9175 = LSB9175
+LLE9176 = LSB9176
+LLE9177 = LSB9177
+LLV9101 = LSB9301
+LLV9103 = LSB9303
+LLV9104 = LSB9304
+LLV9105 = LSB9305
+LLV9106 = LSB9306
+LLV9107 = LSB9307
+LLV9108 = LSB9308
+LLV9111 = LSB9311
+LLV9112 = LSB9312
+LSB7021 = LSB9111
+LSB7031 = LSB9301
+LSB7033 = LSB9108
+LSB7035 = LSB9306
+LSB7041 = LSB9303
+LSB7042 = LSB9153
+LSB7043 = LSB9109
+LSB7044 = LSB9105
+LSB7051 = LSB9112
+LSB7060 = LSB9171
+LSB7062 = LSB9113
+LSB7063 = LSB9106
+LSB7070 = LSB9172
+LSB7071 = LSB9104
+LSB7074 = LSB9307
+LSB7101 = LSB9201
+LSB7102 = LSB9101
+LSB7103 = LSB9301
+LSB7111 = LSB9111
+LSB7131 = LSB9151
+LSB7202 = LSB9303
+LSB7203 = LSB9304
+LSB7212 = LSB9112
+LSB7221 = LSB9161
+LSB7232 = LSB9152
+LSB7301 = LSB9305
+LSB7303 = LSB9308
+LSB7313 = LSB9113
+LSB7322 = LSB9162
+LSB7333 = LSB9153
+LSB7401 = LSB9306
+LSB7402 = LSB9307
+LSB7423 = LSB9163
+LSB7441 = LSB9171
+LSB7451 = LSB9108
+LSB7501 = LSB9106
+LSB7503 = LSB9105
+LSB7524 = LSB9164
+LSB7542 = LSB9172
+LSB7552 = LSB9109
+LSB7602 = LSB9311
+LSB7604 = LSB9104
+LSB7605 = LSB9312
+LSB7625 = LSB9165
+LSB7643 = LSB9173
+LSB7704 = LSB9155
+LSB7726 = LSB9166
+LSB7744 = LSB9174
+LSB7801 = LSB9175
+LSB7802 = LSB9176
+LSB7803 = LSB9177
+MEN9101 = LSB9401

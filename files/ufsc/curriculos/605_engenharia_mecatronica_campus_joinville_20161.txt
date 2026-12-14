@@ -1,0 +1,193 @@
+# Engenharia Mecatrônica [campus Joinville] (curso 605), currículo 20161
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=605&curriculo=20161
+#   (texto em files/ufsc/fontes/605_20161.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 605
+# curriculo: 20161
+# habilitacao: Engenharia Mecatrônica
+# situacao: automatico
+# ch_obrigatoria_pdf: 4320
+# ch_obrigatoria_grade: 4212
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - 1 obrigatória(s) fora das fases (títulos: Atividades Complememtares); ficaram na fase 11
+
+[Fase 1]
+EMB5001 | Cálculo Diferencial e Integral I    | ha: 72
+EMB5005 | Geometria Analítica                 | ha: 72
+EMB5034 | Física I                            | ha: 72
+EMB5035 | Representação Gráfica               | ha: 54
+EMB5037 | Comunicação e Expressão             | ha: 36
+EMB5600 | Programação I                       | ha: 72
+EMB5683 | Introdução à Engenharia Mecatrônica | ha: 36
+
+[Fase 2]
+EMB5006 | Química Tecnológica               | ha: 72
+EMB5007 | Álgebra Linear                    | ha: 72 | pre: EMB5005
+EMB5029 | Cálculo Diferencial e Integral II | ha: 72 | pre: EMB5001
+EMB5039 | Física II                         | ha: 72 | pre: EMB5001, EMB5034
+EMB5626 | Circuitos Digitais                | ha: 72
+EMB5630 | Programação II                    | ha: 54 | pre: EMB5600
+
+[Fase 3]
+EMB5010 | Estatística e Probabilidade | ha: 72 | pre: EMB5001
+EMB5011 | Estática                    | ha: 72 | pre: EMB5001, EMB5005, EMB5034
+EMB5016 | Cálculo Numérico            | ha: 72 | pre: EMB5001, EMB5600
+EMB5022 | Ciência dos Materiais       | ha: 72 | pre: EMB5001, EMB5006
+EMB5030 | Cálculo Vetorial            | ha: 72 | pre: EMB5007, EMB5029
+EMB5631 | Programação III             | ha: 54 | pre: EMB5630
+
+[Fase 4]
+EMB5014 | Séries e Equações Diferenciais | ha: 72 | pre: EMB5007, EMB5016, EMB5029
+EMB5041 | Dinâmica                       | ha: 54 | pre: EMB5011
+EMB5043 | Física III                     | ha: 72 | pre: EMB5030, EMB5039
+EMB5108 | Circuitos Elétricos            | ha: 72 | pre: EMB5030
+EMB5113 | Modelagem de Sistemas          | ha: 72 | pre: EMB5631
+EMB5642 | Microcontroladores             | ha: 54 | pre: EMB5626, EMB5630
+
+[Fase 5]
+EMB5012 | Desenho e Modelagem Geométrica | ha: 54 | pre: EMB5035
+EMB5021 | Mecânica dos Sólidos I         | ha: 72 | pre: EMB5011, EMB5022
+EMB5040 | Fenômenos de Transporte        | ha: 72 | pre: EMB5030, EMB5039
+EMB5116 | Eletrônica Analógica           | ha: 72 | pre: EMB5108
+EMB5632 | Sistemas Operacionais          | ha: 54 | pre: EMB5631, EMB5642
+EMB5640 | Sinais e Sistemas              | ha: 72 | pre: EMB5014
+
+[Fase 6]
+EMB5105 | Mecanismos                      | ha: 36 | pre: EMB5041
+EMB5609 | Sistemas de Comunicação         | ha: 72 | pre: EMB5640
+EMB5627 | Sistemas Motrizes I             | ha: 72 | pre: EMB5043, EMB5108
+EMB5633 | Sistemas de Tempo Real          | ha: 54 | pre: EMB5632
+EMB5636 | Projeto Integrador I            | ha: 36 | pre: EMB5116, EMB5642 | preCH: 1638
+EMB5641 | Sistema de Controle             | ha: 72 | pre: EMB5640
+EMB5645 | Processamento Digital de Sinais | ha: 54 | pre: EMB5640
+
+[Fase 7]
+EMB5032 | Avaliação de Impactos Ambientais | ha: 36
+EMB5602 | Controle Digital                 | ha: 54 | pre: EMB5641
+EMB5604 | Instrumentação                   | ha: 72 | pre: EMB5116
+EMB5617 | Sistemas Inteligentes            | ha: 72 | pre: EMB5631
+EMB5628 | Sistemas Motrizes II             | ha: 54 | pre: EMB5627
+EMB5634 | Redes de Comunicação de Dados    | ha: 72 | pre: EMB5609, EMB5630
+EMB5655 | Eletrônica de Potência           | ha: 72 | pre: EMB5116
+
+[Fase 8]
+EMB5044 | Planejamento do Trabalho de Conclusão de Curso | ha: 36 | preCH: 2592
+EMB5047 | Sistemas Hidráulicos e Pneumáticos             | ha: 72 | pre: EMB5040
+EMB5635 | Informática Industrial                         | ha: 54 | pre: EMB5113
+EMB5637 | Projeto Integrador II                          | ha: 36 | pre: EMB5636 | preCH: 2430
+EMB5656 | Acionamentos Elétricos                         | ha: 72 | pre: EMB5655
+EMB5695 | Dispositivos Lógicos Programáveis              | ha: 54 | pre: EMB5609, EMB5633
+EMB5961 | Engenharia Econômica                           | ha: 54 | pre: EMB5010
+
+[Fase 9]
+EMB5038 | Ciência, Tecnologia e Sociedade  | ha: 36
+EMB5045 | Trabalho de Conclusão de Curso   | ha: 72 | pre: EMB5044
+EMB5120 | Gestão e Organização             | ha: 72
+EMB5615 | Robótica e Sistemas Mecatrônicos | ha: 72 | pre: EMB5105, EMB5630, EMB5641
+
+[Fase 10]
+EMB5046 | Estágio Curricular Obrigatório | ha: 396 | preCH: 2970
+
+[Fase 11]
+EMB5684 | Atividades Complementares | ha: 324 | preCH: 324
+
+[Optativas Profissionalizantes]
+EMB5009 | Termodinâmica                                     | ha: 72
+EMB5026 | Ergonomia e Segurança                             | ha: 36
+EMB5033 | Metrologia                                        | ha: 54
+EMB5042 | Metodologia de Projeto de Produto                 | ha: 54
+EMB5050 | Língua Inglesa: Prática de Redação e de Tradução  | ha: 36
+EMB5052 | Tópicos Especiais em Língua Estrangeiras          | ha: 36
+EMB5054 | Relações Interpessoais nas Organizações           | ha: 36
+EMB5096 | Intercâmbio III
+EMB5097 | Intercâmbio I
+EMB5098 | Intercâmbio II
+EMB5102 | Processo de Fabricação                            | ha: 72
+EMB5107 | Manutenção e Confiabilidade                       | ha: 36
+EMB5115 | Vibrações                                         | ha: 72
+EMB5204 | Sistemas de Transportes                           | ha: 72
+EMB5215 | Logística I                                       | ha: 36
+EMB5316 | Dinâmica Veicular                                 | ha: 72
+EMB5320 | Empreendedorismo e Inovação                       | ha: 36
+EMB5351 | Introdução à Engenharia Automotiva                | ha: 36
+EMB5357 | Gestão da qualidade Automotiva                    | ha: 36
+EMB5380 | Tópicos Especiais em Gestão Automotiva            | ha: 54
+EMB5410 | Mecânica do Vôo Espacial                          | ha: 72
+EMB5451 | Tópicos Especiais em Pós-Graduação I              | ha: 54
+EMB5526 | Introdução à Engenharia Ferroviária e Metroviária | ha: 36
+EMB5621 | Disciplina de Pós-Graduação PG1                   | ha: 36
+EMB5622 | Disciplina de Pós-Graduação PG2                   | ha: 36
+EMB5623 | Disciplina de Pós-Graduação PG3                   | ha: 36
+EMB5643 | Eletricidade Aplicada                             | ha: 36
+EMB5671 | Tópicos em Sistemas Embarcados I                  | ha: 54
+EMB5672 | Tópicos em Sistemas Embarcados II                 | ha: 54
+EMB5673 | Tópicos em Eletrônica de Potência I               | ha: 36
+EMB5674 | Tópicos em Eletrônica de Potência II              | ha: 36
+EMB5675 | Tópicos em Controle I                             | ha: 36
+EMB5676 | Tópicos em Controle II                            | ha: 36
+EMB5677 | Tópicos em Robótica I                             | ha: 36
+EMB5678 | Tópicos em Robótica II                            | ha: 36
+EMB5679 | Tópicos em Comunicação I                          | ha: 36
+EMB5680 | Tópicos em Comunicação II                         | ha: 36
+EMB5681 | Tópicos em Comunicação III                        | ha: 36
+EMB5682 | Teste e Verificação de Sistemas Embarcados        | ha: 54
+EMB5834 | Geologia de Engenharia                            | ha: 54
+EMB5849 | Instalaçoes Elétricas                             | ha: 54
+EMB5913 | Impactos Ambientais dos Transportes               | ha: 54
+EMB5918 | Planejamento Estratégico                          | ha: 54
+EMB5937 | Impactos Ambientais dos Transportes               | ha: 36
+EMB5938 | Grafos e Redes                                    | ha: 54
+EMB5952 | Pesquisa Operacional III                          | ha: 72
+INE5458 | Tecnologias Blockchain e Criptomoedas             | ha: 72
+LSB7904 | Língua Brasileira de Sinais I (PCC 18horas- aula) | ha: 72
+
+[Equivalências]
+BLU3015 = EMB5645
+DEC7131 = EMB5632
+DEC7557 = EMB5634
+EEL7522 = EMB5645
+EMB5002 = EMB5034
+EMB5003 = EMB5035
+EMB5013 = EMB5600
+EMB5015 = EMB5041
+EMB5017 = EMB5040
+EMB5020 = EMB5032
+EMB5027 = EMB5042
+EMB5028 = EMB5037
+EMB5031 = EMB5043
+EMB5036 = EMB5006
+EMB5048 = EMB5034
+EMB5055 = EMB5035
+EMB5057 = EMB5010
+EMB5061 = EMB5604
+EMB5062 = EMB5037
+EMB5065 = EMB5047
+EMB5101 = EMB5105
+EMB5109 = EMB5120
+EMB5111 = EMB5641
+EMB5603 = EMB5630
+EMB5605 = EMB5655
+EMB5606 = EMB5695
+EMB5610 = EMB5635
+EMB5611 = EMB5656
+EMB5614 = EMB5682
+EMB5618 = EMB5044
+EMB5619 = EMB5045
+EMB5620 = EMB5046
+EMB5624 = EMB5609
+EMB5629 = EMB5642
+EMB5648 = EMB5600
+EMB5649 = EMB5630
+EMB5651 = EMB5617
+EMB5652 = EMB5604
+EMB5653 = EMB5627
+EMB5654 = EMB5628
+EMB5657 = EMB5641
+EMB5658 = EMB5602
+EMB5662 = EMB5636
+EMB5962 = EMB5918

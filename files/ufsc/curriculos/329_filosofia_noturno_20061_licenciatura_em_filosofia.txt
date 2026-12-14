@@ -1,0 +1,191 @@
+# Filosofia (Noturno) (curso 329), currículo 20061 — Licenciatura em Filosofia
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=329&curriculo=20061
+#   (texto em files/ufsc/fontes/329_20061.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 329
+# curriculo: 20061
+# habilitacao: Licenciatura em Filosofia
+# situacao: automatico
+# ch_obrigatoria_pdf: 2940
+# ch_obrigatoria_grade: 2544
+# blocos do PDF usados: Bacharelado e Licenciatura em Filosofia; Licenciatura em Filosofia
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - LSB7244 e LSB7904 são equivalentes na mesma fase; ficou LSB7244 (LSB7904 vira equivalência)
+
+[Fase 1]
+FIL5600 | Teoria do Conhecimento (PCC - 18 horas/aula) | ha: 72
+FIL5601 | História da Filosofia I (PCC 36h-a)          | ha: 90
+FIL5611 | Ética I (PCC - 18 horas/aula)                | ha: 72
+FIL5631 | Lógica I (PCC - 18 horas/aula)               | ha: 72
+
+[Fase 2]
+FIL5602 | História da Filosofia II (PCC 36h-a)      | ha: 90
+FIL5621 | Ontologia I (PCC - 18 horas/aula)         | ha: 72
+FIL5632 | Lógica II (PCC - 18 horas/aula)           | ha: 72 | pre: FIL5631
+FIL5641 | Filosofia Política I (PCC - 18horas/aula) | ha: 72
+
+[Fase 3]
+FIL5603 | História da Filosofia III (PCC 36h-a)     | ha: 90
+FIL5622 | Ontologia II (PCC - 18 horas/aula)        | ha: 72 | pre: FIL5621
+FIL5642 | Filosofia Política II (PCC 18 horas/aula) | ha: 72 | pre: FIL5641
+FIL5650 | Estética (PCC - 18 horas-aula) _          | ha: 72
+
+[Fase 4]
+FIL5604 | História da Filosofia IV (PCC - 36 horas/aula) | ha: 90 | pre: FIL5603
+FIL5612 | Ética II (PCC - 18 horas/aula)                 | ha: 72 | pre: FIL5611
+FIL5651 | Filosofia da Linguagem (PCC - 18 horas/aula)   | ha: 72
+FIL5652 | Filosofia da Ciência (PCC - 18 horas/aula)     | ha: 72
+
+[Fase 5]
+FIL5660 | Seminário de Ensino da Filosofia (PCC 60 horas/aula)                 | ha: 108
+MEN5602 | Didática B (PCC 12h-a)                                               | ha: 72
+PSI5137 | Psicologia Educacional: Desenvolvimento e Aprendizagem (PCC 12h-a) _ | ha: 72
+
+[Fase 6]
+EED5185 | Organização Escolar I                                        | ha: 72
+FIL5680 | Filosofia da Educação (PCC - 54 horas/aula)                  | ha: 108
+MEN5142 | Metodologia de Ensino de Filosofia - PCC - 28,8 horas/aula _ | ha: 72 | pre: MEN5602
+
+[Fase 7]
+MEN5315 | Estágio Supervisionado de Ensino de Filosofia I _ | ha: 252 | pre: MEN5142, MEN5602
+
+[Fase 8]
+FIL5690 | Atividades Acadêmico-científico-culturais          | ha: 240
+LSB7244 | Língua Brasileira de Sinais - Libras I (PCC 18h-a) | ha: 72
+MEN5316 | Estágio Supervisionado de Ensino de Filosofia II _ | ha: 252 | pre: MEN5315
+OPT        | Optativas | ha: 900 | optativa
+
+[Optativas Profissionalizantes]
+FIL7205 | Filosofia e Literatura                                                                | ha: 90
+EED5186 | Organização Escolar II (PCC - 18 horas)                                               | ha: 72
+EED5331 | Teorias da Educação                                                                   | ha: 72
+FIL5125 | Teoria do Conhecimento I Epistemologias naturalizadas.                                | ha: 72
+FIL5126 | Teoria do Conhecimento II Tópicos Especiais de Antropologia Filosófica                | ha: 72
+FIL5142 | Antropologia Filosófica I Tópicos de Estética clássica.                               | ha: 72
+FIL5171 | Estética I Tópicos de Estética contemporânea.                                         | ha: 72
+FIL5172 | Estética II                                                                           | ha: 72
+FIL5187 | Filosofia Política III Tópicos da Filosofia Antiga.                                   | ha: 72
+FIL5213 | Filosofia Antiga                                                                      | ha: 72
+FIL5214 | Pensamento Oriental Aprofundamento das questões da filosofia antiga.                  | ha: 72
+FIL5215 | Filosofia Antiga I Tópicos de Filosofia Medieval.                                     | ha: 72
+FIL5223 | Filosofia Medieval Aprofundamento das questões da filosofia medieval.                 | ha: 72
+FIL5224 | Filosofia Medieval I Tópicos da filosofia nos séculos XVII e XVIII.                   | ha: 72
+FIL5233 | Filosofia Moderna I Tópicos da Filosofia no século XIX.                               | ha: 72
+FIL5234 | Filosofia Moderna II                                                                  | ha: 72
+FIL5243 | Filosofia Contemporânea I                                                             | ha: 72
+FIL5244 | Filosofia Contemporânea II Problemas gerais da investigação em Filosofia da História. | ha: 72
+FIL5308 | Filosofia da História História das idéias filosóficas na América Latina.              | ha: 72
+FIL5309 | Filosofia na América Latina                                                           | ha: 72
+FIL5312 | Filosofia no Brasil                                                                   | ha: 72
+FIL5313 | Filosofia do Direito                                                                  | ha: 72
+FIL5314 | Filosofia da Religião                                                                 | ha: 72
+FIL5316 | Filosofia da Ciência I                                                                | ha: 72
+FIL5317 | Filosofia da Ciência II Tópicos de filosofia da mente.                                | ha: 72
+FIL5320 | Filosofia da Mente                                                                    | ha: 72
+FIL5368 | Monitoria em Filosofia I                                                              | ha: 18
+FIL5400 | Metafísica                                                                            | ha: 72
+FIL5468 | Monitoria em Filosofia II                                                             | ha: 18
+FIL5568 | Pesquisa em Filosofia                                                                 | ha: 36
+FIL5569 | Pesquisa em Filosofia II                                                              | ha: 36
+FIL5580 | Seminário de Interpretação de Textos I                                                | ha: 36
+FIL5581 | Seminário de Interpretação Textos II                                                  | ha: 36
+FIL5582 | Seminário de Interpretação Textos III                                                 | ha: 36
+FIL5583 | Seminário de Interpretação Textos IV                                                  | ha: 36
+FIL5605 | Idealismo Alemão I                                                                    | ha: 72
+FIL5606 | Idealismo Alemão II                                                                   | ha: 72
+FIL5613 | Ética III                                                                             | ha: 72
+FIL5614 | Ética IV                                                                              | ha: 72
+FIL5615 | Ética V                                                                               | ha: 72
+FIL5653 | Filosofia da Arte I                                                                   | ha: 72
+FIL5654 | Filosofia da Arte II                                                                  | ha: 72
+FIL5655 | Filosofia da Arte III                                                                 | ha: 72
+FIL5668 | Atividade de Extensão em Filosofia                                                    | ha: 18
+FIL5701 | Teorias da Justiça I                                                                  | ha: 72
+FIL5702 | Teorias da Justiça II Introdução aos fundamentos da teoria dos conjuntos.             | ha: 72
+FIL5705 | Teoria dos Conjuntos                                                                  | ha: 72
+FIL5706 | Teoria da Ciência                                                                     | ha: 72
+FIL5707 | Teorias da Democracia                                                                 | ha: 72
+FIL5708 | Teorias Políticas Medievais                                                           | ha: 72
+FIL5709 | Teoria do Objeto e da Propriedade                                                     | ha: 36
+FIL5710 | Teoria das Modalidades                                                                | ha: 36
+FIL5711 | Ética Política I                                                                      | ha: 72
+FIL5712 | Ética Política II                                                                     | ha: 72
+FIL5715 | Ética e Ciência                                                                       | ha: 72
+FIL5716 | Meta-Ética                                                                            | ha: 72
+FIL5721 | Ética Global I                                                                        | ha: 72
+FIL5722 | Ética Global II                                                                       | ha: 72
+FIL5723 | Ética Global III                                                                      | ha: 72
+FIL5731 | Tópicos Especiais da História da Ética I                                              | ha: 36
+FIL5732 | Tópicos Especiais da História da Ética II                                             | ha: 36
+FIL5733 | Tópicos Especiais da História da Ética III                                            | ha: 36
+FIL5735 | Tópicos de Filosofia Política do Século XX                                            | ha: 72
+FIL5736 | Tópicos Especiais de Filosofia da Linguagem                                           | ha: 72
+FIL5737 | Tópicos Especiais de teoria do Conhecimento                                           | ha: 72
+FIL5740 | Filosofia do Renascimento                                                             | ha: 72
+FIL5741 | Seminário de Interpretação de Textos Filosóficos I                                    | ha: 36
+FIL5742 | Seminário de Interpretação de Textos Filosóficos II                                   | ha: 36
+FIL5743 | Seminário de Interpretação de Textos Filosóficos III                                  | ha: 36
+FIL5751 | História da Filosofia Chinesa I                                                       | ha: 72
+FIL5752 | História da Filosofia Chinesa II                                                      | ha: 72
+FIL5753 | Filosofia e Economia                                                                  | ha: 72
+FIL5761 | História da Filosofia Indiana I                                                       | ha: 72
+FIL5762 | História da Filosofia Indiana II                                                      | ha: 72
+FIL5770 | Filosofia das Ciências Biológicas                                                     | ha: 72
+FIL5771 | Filosofia Especulativa da História                                                    | ha: 72
+FIL5772 | Filosofia Crítica da História                                                         | ha: 72
+FIL5773 | Filosofia da Matemática                                                               | ha: 72
+FIL5774 | Filosofia da Lógica                                                                   | ha: 72
+FIL5775 | Filosofia da Física                                                                   | ha: 72
+FIL5776 | Filosofia da Tecnologia                                                               | ha: 72
+FIL5777 | Filosofia Política: Herança e Modernidade                                             | ha: 72
+FIL5778 | Filosofia Política: Herança e Contemporaneidade                                       | ha: 72
+FIL5779 | Filosofia da Psicanálise                                                              | ha: 72
+FIL5780 | Filosofia Hermenêutica                                                                | ha: 72
+FIL5781 | Filosofia da Educação I                                                               | ha: 72
+FIL5785 | Filosofia da Psicologia                                                               | ha: 72
+FIL5786 | Filosofia da Ação                                                                     | ha: 72
+FIL5787 | Filosofia Grega I                                                                     | ha: 72
+FIL5788 | Filosofia da Música                                                                   | ha: 72
+FIL5789 | Introdução à Escrita e à Leitura de Textos Filosóficos                                | ha: 36
+FIL5790 | Antropologia Filosófica                                                               | ha: 72
+FIL5791 | Epistemologia Das Ciências Humanas (PCC 18 horas-aula)                                | ha: 72
+FIL5792 | Ciência e Natureza                                                                    | ha: 72
+FIL5793 | Lógicas Não-Clássicas                                                                 | ha: 72
+FIL5794 | História da Lógica                                                                    | ha: 72
+FIL5795 | Metalógica                                                                            | ha: 72
+FIL5796 | Mereologia                                                                            | ha: 72
+FIL5797 | Lógica Tradicional                                                                    | ha: 72
+FIL5798 | Fundamentos Filosóficos da Justiça                                                    | ha: 72
+FIL5799 | Fundamentos Filosóficos da Bioética                                                   | ha: 72
+FIL5811 | Análise de Textos Filosóficos em Grego I (PCC 18 horas/aula)                          | ha: 72
+FIL5812 | Análise de Textos Filosóficos em Grego II (PCC 18 horas/aula)                         | ha: 72
+FIL5813 | Análise de Textos Filosóficos em Grego III (PCC 18 horas/aula)                        | ha: 72
+FIL5814 | Análise de Textos Filosóficos em Grego IV (PCC 18 horas/aula)                         | ha: 72
+FIL5821 | Fenomenologia e Existencialismo                                                       | ha: 72
+
+[Equivalências]
+EED5129 = EED5185
+FIL5122 = FIL5600
+FIL5165 = FIL5631
+FIL5166 = FIL5632
+FIL5170 = FIL5650
+FIL5175 = FIL5611
+FIL5176 = FIL5612
+FIL5179 = FIL5641
+FIL5181 = FIL5642
+FIL5182 = FIL5187
+FIL5306 = FIL5651
+FIL5310 = FIL5652
+FIL5311 = FIL5652
+FIL5401 = FIL5621
+FIL5406 = FIL5621
+LLE7881 = LSB7244
+LSB7904 = LSB7244
+MEN5121 = MEN5602
+MEN5604 = MEN5602
+PSI5107 = PSI5137

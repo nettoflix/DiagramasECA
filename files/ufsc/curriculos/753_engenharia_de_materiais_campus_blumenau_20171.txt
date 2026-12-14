@@ -1,0 +1,192 @@
+# Engenharia de Materiais [campus Blumenau] (curso 753), currículo 20171
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=753&curriculo=20171
+#   (texto em files/ufsc/fontes/753_20171.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 753
+# curriculo: 20171
+# habilitacao: Engenharia de Materiais
+# situacao: automatico
+# ch_obrigatoria_pdf: 4320
+# ch_obrigatoria_grade: 5274
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - EMT3034 (Programa de Intercâmbio I Programa de Intercâmbio II) sem h/a no PDF; ficou de fora
+#   - EMT3035 (Programa de Intercâmbio II) sem h/a no PDF; ficou de fora
+#   - BLU6014 e DET6014 são equivalentes na mesma fase; ficou BLU6014 (DET6014 vira equivalência)
+#   - BLU2903 e CAC2903 são equivalentes na mesma fase; ficou BLU2903 (CAC2903 vira equivalência)
+#   - BLU2701 e DET1812 são equivalentes na mesma fase; ficou BLU2701 (DET1812 vira equivalência)
+#   - BLU2701 e DET1813 são equivalentes na mesma fase; ficou BLU2701 (DET1813 vira equivalência)
+#   - 24 obrigatória(s) fora das fases (títulos: Aividades Acadêmico-Científico-Culturais; Disciplinas Optativas da Área de Ciências Humanas.; pelo Col. do Curso. O aluno poderá cursar qquer discip. de outros cursos e esta será val. c/ opt.); ficaram na fase 11
+#   - CEE7922: pré-requisito CEE7921 está na mesma fase ou depois; ficou de fora
+
+[Fase 1]
+CAC6000 | Introdução a Ciência da Computação   | ha: 72
+CAC6002 | Desenho Técnico para Engenharia      | ha: 72
+CEE6003 | Química Geral e Inorgânica           | ha: 72
+EMT2102 | Introdução à Engenharia de Materiais | ha: 36
+MAT8101 | Cálculo I                            | ha: 108
+MAT8111 | Geometria Analítica e Álgebra Linear | ha: 108
+
+[Fase 2]
+CEE1101 | Química Experimental                                   | ha: 54 | pre: CEE6003
+CEE2400 | Química Orgânica                                       | ha: 72 | pre: CEE6003
+CEE6106 | Física I                                               | ha: 72 | pre: MAT8101
+# conjunto (CAGR): CEE6106
+CEE6202 | Física Experimental I                                  | ha: 36
+EMT2204 | Laboratório de Caracterização Microestrutural          | ha: 36 | pre: EMT2102
+EMT2205 | Fundamentos de Estrutura e Microestrutura de Materiais | ha: 72 | pre: EMT2102
+MAT8201 | Cálculo II                                             | ha: 108 | pre: MAT8101
+
+[Fase 3]
+CAC6011 | Mecânica dos Sólidos                                       | ha: 72
+CAC6013 | Estatística                                                | ha: 72 | pre: MAT8101
+CEE6109 | Física II Fluídos. Oscilações. Ondas e Som. Termodinâmica. | ha: 72 | pre: CEE6106
+# conjunto (CAGR): CEE6109
+CEE6209 | Física Experimental II                                     | ha: 36
+DET1024 | Gestão da Inovação                                         | ha: 36
+DET1025 | Empreendedorismo                                           | ha: 36
+DET1026 | Gestão de Projetos e Produtos                              | ha: 72
+EMT2506 | Síntese e Química de Polímeros                             | ha: 72 | pre: CEE2400
+MAT8301 | Cálculo III                                                | ha: 72 | pre: MAT8201
+
+[Fase 4]
+# pre (CAGR): CEE6109 ou MAT8201
+CEE6110 | Física III                                 | ha: 72
+# conjunto (CAGR): CEE6110
+CEE6210 | Física Experimental III                    | ha: 36
+EMT2010 | Estrutura e Propriedades de Polímeros      | ha: 72 | pre: EMT2506
+EMT2014 | Materiais Metálicos e suas Aplicações      | ha: 72 | pre: EMT2205
+EMT2015 | Materiais Cerâmicos e suas Aplicações      | ha: 72 | pre: EMT2205
+EMT2302 | Termodinâmica para Engenharia de Materiais | ha: 72 | pre: CEE6109, CEE6209
+EMT2405 | Resistência e Falha em Materiais           | ha: 72 | pre: CAC6011
+
+[Fase 5]
+BLU6014 | Fenômenos de Transporte                | ha: 72 | pre: EMT2302, MAT8301
+CAC2505 | Metodologia Científica                 | ha: 36
+CEE2500 | Física IV                              | ha: 72 | pre: CEE6110, MAT8301
+EMT2011 | Processamento de Materiais Poliméricos | ha: 72 | pre: EMT2010
+EMT2020 | Processamento de Materiais Metálicos   | ha: 72 | pre: EMT2014
+EMT2402 | Ensaios de Materiais                   | ha: 72 | pre: EMT2014, EMT2405
+EMT2504 | Processamento de Materiais Cerâmicos   | ha: 72 | pre: EMT2015
+
+[Fase 6]
+EMT2006 | Estagio Supervisionado I | ha: 234 | preCH: 2050
+
+[Fase 7]
+CAC7000 | Ciência, Tecnologia e Sociedade                   | ha: 72
+EMT2401 | Reciclagem de Materiais e Valorização de Resíduos | ha: 72
+EMT2704 | Materiais Compósitos                              | ha: 108 | pre: EMT2010, EMT2014, EMT2015
+
+[Fase 8]
+EMT2007 | Estágio Supervisionado II | ha: 234 | preCH: 2750
+
+[Fase 9]
+BLU2701 | Adminsitração e Economia                            | ha: 72
+BLU2903 | Ética, Direitos Humanos e Diversidade Sociocultural | ha: 36
+EMT2702 | Engenharia de Superfícies                           | ha: 72 | pre: EMT2006, EMT2011, EMT2020, EMT2302, EMT2504
+
+[Fase 10]
+EMT2008 | Estágio Supervisionado III | ha: 234 | pre: EMT2007
+EMT2031 | TCC                        | ha: 234 | pre: EMT2007
+
+[Fase 11]
+BLU2028 | Projeto de Materias                                      | ha: 36
+BLU2030 | Ergonomia                                                | ha: 72
+EMT2013 | Aditivação de Polímeros                                  | ha: 72 | pre: EMT2010
+EMT2017 | Materiais Vítreos                                        | ha: 72 | pre: EMT2015
+EMT2018 | Processamento e Caracterização de Materiais Particulados | ha: 72 | pre: EMT2205
+EMT2019 | Técnicas de União e Usinagem de Materiais                | ha: 72 | pre: EMT2014
+EMT2021 | Blendas Poliméricas                                      | ha: 36 | pre: EMT2010
+EMT2022 | Ciência e Tecnologia dos Elastômeros                     | ha: 54 | pre: EMT2010
+EMT2023 | Nanocompósitos poliméricos                               | ha: 36 | pre: EMT2010
+EMT2024 | Tópicos Especiais: Fundamentos de Reologia               | ha: 54 | pre: BLU6014
+EMT2025 | Tópicos Especiais: Propriedades Ópticas dos Materiais    | ha: 54 | pre: EMT2205
+EMT2026 | Tópicos Especiais: Materiais Elétricos                   | ha: 36
+EMT2027 | Tópicos Especiais: Materiais Magnéticos                  | ha: 36
+EMT2901 | Tópicos Avançados em Materiais Programa de Intercâmbio I | ha: 72
+MAT1831 | Métodos Numéricos                                        | ha: 108
+MAT8001 | Cálculo IV                                               | ha: 72
+EMT2009 | Atividades Acadêmico-Científico-Culturais                | ha: 162
+BLU7002 | Língua Brasileira de Sinais.                             | ha: 36
+BLU7003 | Teoria do Conhecimento para Engenharia                   | ha: 72
+CAC7001 | Tecnologia, Inovação, Desenvolvimento e Sociedade        | ha: 72
+CAC7004 | Tecnologias para o Desenvolvimento Inclusivo             | ha: 72
+CAC7005 | Sociedade, Tecnologia e História                         | ha: 72
+CEE7921 | LIBRAS I (PCC 18h-a)                                     | ha: 36
+# pre (CAGR): CEE7921
+CEE7922 | LIBRAS II (PCC 18h-a)                                    | ha: 36
+
+[Equivalências]
+BLU1101 = CEE1101
+BLU2001 = EMT2006
+BLU2002 = EMT2007
+BLU2003 = EMT2008
+BLU2006 = EMT2006
+BLU2007 = EMT2007
+BLU2008 = EMT2008
+BLU2009 = EMT2009
+BLU2010 = EMT2010
+BLU2011 = EMT2011
+BLU2013 = EMT2013
+BLU2014 = EMT2014
+BLU2015 = EMT2015
+BLU2017 = EMT2017
+BLU2018 = EMT2018
+BLU2019 = EMT2019
+BLU2020 = EMT2020
+BLU2021 = EMT2021
+BLU2022 = EMT2022
+BLU2023 = EMT2023
+BLU2024 = EMT2024
+BLU2025 = EMT2025
+BLU2031 = EMT2031
+BLU2100 = EMT2102
+BLU2102 = EMT2102
+BLU2203 = EMT2205
+BLU2204 = EMT2204
+BLU2205 = EMT2205
+BLU2302 = EMT2302
+BLU2400 = CEE2400
+BLU2401 = EMT2401
+BLU2402 = EMT2402
+BLU2405 = EMT2405
+BLU2500 = CEE2500
+BLU2501 = EMT2506
+BLU2504 = EMT2504
+BLU2505 = CAC2505
+BLU2506 = EMT2506
+BLU2702 = EMT2702
+BLU2704 = EMT2704
+BLU2902 = BLU2903
+BLU3101 = CAC6000
+BLU6000 = CAC6000
+BLU6001 = MAT8101
+BLU6002 = CAC6002
+BLU6003 = CEE6003
+BLU6004 = MAT8201
+BLU6005 = MAT8111
+BLU6008 = MAT8301
+BLU6011 = CAC6011
+BLU6013 = CAC6013
+BLU6106 = CEE6106
+BLU6109 = CEE6109
+BLU6110 = CEE6110
+BLU6206 = CEE6202
+BLU6209 = CEE6209
+BLU6210 = CEE6210
+BLU6905 = MAT8111
+BLU7000 = CAC7000
+BLU7001 = CAC7001
+BLU7004 = CAC7004
+BLU7005 = CAC7005
+BLU7006 = CAC2505
+BLU7921 = CEE7921
+BLU7922 = CEE7922
+CAC2903 = BLU2903
+DET1812 = BLU2701
+DET1813 = BLU2701
+DET6014 = BLU6014

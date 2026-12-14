@@ -1,0 +1,143 @@
+# Matemática - Licenciatura (curso 223), currículo 20081
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=223&curriculo=20081
+#   (texto em files/ufsc/fontes/223_20081.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 223
+# curriculo: 20081
+# habilitacao: Licenciatura em Matemática
+# situacao: automatico
+# ch_obrigatoria_pdf: 3702
+# ch_obrigatoria_grade: 3552
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+
+[Fase 1]
+EED5331 | Teorias da Educação                        | ha: 72
+EGR7101 | Desenho Geométrico                         | ha: 72
+MTM7101 | Fundamentos de Matemática I - PCC 18 horas | ha: 108
+MTM7111 | Geometria Quantitativa I - PCC 18 horas    | ha: 108
+MTM7121 | Laboratório de Matemática I - PCC 72 horas | ha: 72
+
+[Fase 2]
+EED5187 | Organização Escolar (PCC 18h-a)             | ha: 72
+MTM7102 | Fundamentos de Matemática II - PCC 18 horas | ha: 90 | pre: MTM7121
+MTM7112 | Geometria Quantitativa II - PCC 18 horas    | ha: 108 | pre: MTM7111
+MTM7113 | Geometria Euclidiana                        | ha: 90 | pre: MTM7111
+MTM7123 | Seminários I                                | ha: 72
+
+[Fase 3]
+INE5123 | Estatística Aplicada à Educação Matemática (PCC 18h-a)             | ha: 72 | pre: MTM7102
+MTM7103 | Álgebra I - PCC 18 horas                                           | ha: 90 | pre: MTM7101
+MTM7114 | Geometria Analítica                                                | ha: 108 | pre: MTM7112
+MTM7130 | Introdução ao Cálculo                                              | ha: 108 | pre: MTM7101
+PSI5137 | Psicologia Educacional: Desenvolvimento e Aprendizagem (PCC 12h-a) | ha: 72
+
+[Fase 4]
+MEN5605 | Didática E (PCC 12h-a)                      | ha: 72 | pre: MTM7123, PSI5137
+MTM7104 | Álgebra II                                  | ha: 72 | pre: MTM7103
+MTM7105 | Álgebra Linear I - PCC 18 horas             | ha: 108 | pre: MTM7114
+MTM7122 | Laboratório de Matemática II - PCC 72 horas | ha: 72 | pre: MTM7102, MTM7114, MTM7130
+MTM7131 | Cálculo I                                   | ha: 108 | pre: MTM7113, MTM7130
+
+[Fase 5]
+FSC5101 | Física I                                                | ha: 72
+MEN7006 | Metodologia do Ensino da Matemática - PCC 12 horas/aula | ha: 90 | pre: MEN5605
+MEN7031 | Estágio Supervisionado I - Matemática                   | ha: 72 | pre: EED5187
+MTM7106 | Álgebra Linear II                                       | ha: 72 | pre: MTM7105
+MTM7132 | Cálculo II                                              | ha: 108 | pre: MTM7131
+
+[Fase 6]
+MTM7124 | Seminários II                             | ha: 72
+EGC5034 | Projetos Interdisciplinares I (PCC 78h/a) | ha: 90 | pre: MTM7122
+EGR7102 | Geometria Descritiva                      | ha: 90 | pre: EGR7101
+MTM7133 | Cálculo III                               | ha: 108 | pre: MTM7132
+MTM7135 | Introdução à Análise                      | ha: 108 | pre: MTM7132
+
+[Fase 7]
+EGC5035 | Projetos Interdisciplinares II (PCC 78h-a)                  | ha: 90 | pre: EGC5034
+FSC5002 | Física II                                                   | ha: 72 | pre: FSC5101
+MEN7032 | Estágio Supervisionado II - Matemática (Ensino Fundamental) | ha: 198 | pre: EGC5034, MEN7006, MEN7031
+MTM7134 | Métodos Numéricos em Calculo                                | ha: 72 | pre: MTM7133
+MTM7143 | Trabalho de Conclusão de Curso I                            | ha: 72 | preCH: 2100
+
+[Fase 8]
+LSB7904 | Língua Brasileira de Sinais I (PCC 18horas- aula)      | ha: 72
+MEN7033 | Estágio Supervisionado III - Matemática (Ensino Médio) | ha: 204 | pre: EGC5034, MEN7006, MEN7031
+MTM7144 | Trabalho de Conclusão de Curso II (TCC II)             | ha: 144 | pre: MTM7143
+OPT        | Optativas | ha: 144 | optativa
+
+[Optativas Profissionalizantes]
+FIL5705 | Teoria dos Conjuntos                       | ha: 72
+FIL5773 | Filosofia da Matemática                    | ha: 72
+FIL5776 | Filosofia da Tecnologia                    | ha: 72
+FIL5781 | Filosofia da Educação I                    | ha: 72
+FIL5797 | Lógica Tradicional                         | ha: 72
+HST5180 | História da Educação I                     | ha: 72
+MEN7109 | História da Educação Matemática            | ha: 72
+MEN7111 | História da Educação I                     | ha: 72
+MTM5120 | Calculo Avançado                           | ha: 72
+MTM5263 | Introdução a Teoria de Galois              | ha: 108
+MTM5264 | Estruturas Algébricas                      | ha: 108
+MTM5327 | Variável Complexa                          | ha: 90
+MTM5517 | Geometria Diferencial                      | ha: 108
+MTM5533 | Álgebra Linear Computacional               | ha: 108
+MTM5628 | Equações Diferenciais Ordinarias           | ha: 108
+MTM5629 | Equações Diferenciais Parciais             | ha: 108
+MTM5704 | Tópicos em Educação Matemática             | ha: 72
+MTM5724 | Laboratório de Matemática Computacional II | ha: 54
+MTM5865 | Calculo Variacional                        | ha: 108
+MTM5875 | Programação Linear                         | ha: 108
+MTM5876 | Programação Não Linear                     | ha: 108
+MTM7004 | Matemática Financeira                      | ha: 72
+
+[Equivalências]
+FSC5104 = FSC5002
+FSC5112 = FSC5002
+FSC5132 = FSC5002
+LLE7881 = LSB7904
+MTM3400 = MTM7130
+MTM3401 = MTM7131
+MTM3411 = MTM7121
+MTM3412 = MTM7122
+MTM3421 = MTM7105
+MTM3422 = MTM7106
+MTM3436 = MTM5327
+MTM3450 = MTM7101
+MTM3451 = MTM7103
+MTM3452 = MTM7104
+MTM3453 = MTM5263
+MTM3454 = MTM5264
+MTM3471 = MTM7111
+MTM3472 = MTM7112
+MTM3474 = MTM7113
+MTM3476 = MTM7114
+MTM3481 = MTM5517
+MTM3501 = MTM5628
+MTM3506 = MTM5629
+MTM3510 = MTM7102
+MTM3521 = MTM7134
+MTM3523 = MTM5533
+MTM3531 = MTM5875
+MTM3532 = MTM5876
+MTM3541 = MTM5865
+MTM3561 = MTM7004
+MTM3581 = MTM7123
+MTM3582 = MTM7124
+MTM3591 = MTM7143
+MTM3592 = MTM7144
+MTM5261 = MTM7103
+MTM5262 = MTM7104
+MTM5531 = MTM7134
+MTM5603 = MTM7143
+MTM5604 = MTM7144
+MTM5812 = MTM7105
+MTM5860 = MTM7130
+MTM5861 = MTM7131
+MTM5862 = MTM7132
+MTM5864 = MTM5120
+MTM5871 = MTM7105
+MTM5872 = MTM7106
+MTM7141 = EGC5034
+MTM7142 = EGC5035

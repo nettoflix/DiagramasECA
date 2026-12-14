@@ -1,0 +1,186 @@
+# Arquivologia (curso 335), currículo 20161
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=335&curriculo=20161
+#   (texto em files/ufsc/fontes/335_20161.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 335
+# curriculo: 20161
+# habilitacao: Bacharelado em Arquivologia
+# situacao: automatico
+# ch_obrigatoria_pdf: 2880
+# ch_obrigatoria_grade: 2736
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - 1 obrigatória(s) fora das fases (títulos: Núcleo Específico - Ciência da Informação); ficaram na fase 9
+
+[Fase 1]
+CIN7139 | Introdução às Tecnologias da Informação e Comunicação | ha: 36
+CIN7140 | Pesquisa Bibliográfica                                | ha: 72
+CIN7141 | Lógica Instrumental I                                 | ha: 36
+CIN7142 | Evolução do Pensamento Filosófico e Científico        | ha: 36
+CIN7143 | Empreendedorismo I                                    | ha: 36
+CIN7144 | Tutoria Acadêmica I                                   | ha: 18
+CIN7154 | Fundamentos em Arquivologia                           | ha: 72
+LLV7802 | Leitura e Produção do Texto                           | ha: 72
+
+[Fase 2]
+CAD5103 | Administração I                         | ha: 72
+CIN7201 | Sistemas de Organização do Conhecimento | ha: 72
+CIN7202 | Sociedade da Informação                 | ha: 36
+CIN7203 | Ética Profissional                      | ha: 36
+CIN7204 | Tutoria Acadêmica II                    | ha: 18
+CIN7205 | Recuperação da Informação               | ha: 72
+CIN7206 | Fontes Gerais de Informação             | ha: 72
+
+[Fase 3]
+CIN7301 | Introdução à Representação Temática   | ha: 36
+CIN7302 | Introdução à Representação Descritiva | ha: 36
+CIN7303 | Metodologia da Pesquisa               | ha: 36
+CIN7304 | Introdução à Bancos de Dados          | ha: 36
+CIN7306 | Competência Informacional             | ha: 36
+CIN7309 | Gestão de Processos Organizacionais   | ha: 72
+CIN7936 | Proteção de Dados Pessoais            | ha: 36
+HST7921 | História do Brasil Contemporâneo      | ha: 72
+
+[Fase 4]
+CIN7401 | Estudos Métricos da Informação         | ha: 72
+CIN7402 | Editoração Científica                  | ha: 36
+CIN7403 | Acessibilidade e Inclusão Digital      | ha: 36
+CIN7404 | Planejamento Estratégico               | ha: 36
+CIN7405 | Projeto de Informatização              | ha: 36
+CIN7406 | Preservação Digital                    | ha: 36
+CIN7410 | Laboratório de Empreendimentos Sociais | ha: 36
+CIN7412 | Marketing da Informação                | ha: 36
+INE5111 | Estatística Aplicada I                 | ha: 72
+
+[Fase 5]
+CIN7138 | Introdução à Ciência da Informação       | ha: 72
+CIN7155 | Normalização da Documentação de Arquivos | ha: 36
+CIN7513 | Arquivos Correntes e Intermediários      | ha: 72
+CIN7514 | Memória, Patrimônio e Arquivo            | ha: 36
+CIN7515 | Classificação Arquivística               | ha: 72
+
+[Fase 6]
+CIN7153 | Descrição Arquivística                  | ha: 72
+CIN7612 | Paleografia                             | ha: 36
+CIN7613 | Preservação e Conservação de Documentos | ha: 36
+CIN7614 | Avaliação de Documentos                 | ha: 72 | pre: CIN7515
+CIN7947 | Introdução à Diplomática Contemporânea  | ha: 36
+HST7922 | História Oral, Documentos e Arquivos    | ha: 72
+
+[Fase 7]
+CIN7122 | Arquivo Permanente                                                               | ha: 72
+CIN7152 | Gestão Arquivística de Documentos Eletrônicos Elaboração do projeto de pesquisa. | ha: 72
+CIN7701 | Projeto de Pesquisa                                                              | ha: 36 | preCH: 2124
+
+[Fase 8]
+CIN7800 | Estágio Supervisionado         | ha: 288 | preCH: 2124
+CIN7801 | Trabalho de Conclusão de Curso | ha: 72
+
+[Fase 9]
+LSB7244 | Língua Brasileira de Sinais - Libras I (PCC 18h-a) | ha: 72
+OPT        | Optativas | ha: 216 | optativa
+
+[Optativas Profissionalizantes]
+EGC5028 | Habitats de Inovação                                                                                 | ha: 72
+CIN7151 | Práticas em Documentação Empresarial                                                                 | ha: 36
+CIN7156 | Informação em Imagem Fotográfica                                                                     | ha: 72
+CIN7157 | Difusão da Informação                                                                                | ha: 36
+CIN7607 | Indexação                                                                                            | ha: 72
+CIN7919 | Informação, Direito e Cidadania                                                                      | ha: 36
+CIN7920 | Informação Tecnológica e Inovação                                                                    | ha: 36
+CIN7921 | Marketing em Arquivo                                                                                 | ha: 72
+CIN7922 | Direito na Gestão da Inovação                                                                        | ha: 36
+CIN7924 | Tipologia de Bibliotecas                                                                             | ha: 36
+CIN7925 | Introdução a Algoritmos                                                                              | ha: 36
+CIN7927 | Gestão da Informação Pública                                                                         | ha: 36
+CIN7928 | Tópicos Especiais em Informação e Tecnologia                                                         | ha: 36
+CIN7929 | Engenharia de Dados                                                                                  | ha: 36
+CIN7930 | Arquivos Pessoais                                                                                    | ha: 36
+CIN7931 | Informação em Arte                                                                                   | ha: 72
+CIN7932 | Ciência da Informação e Museologia                                                                   | ha: 36
+CIN7933 | Gestão da Inovação                                                                                   | ha: 36
+CIN7934 | Práticas de Inteligência Competitiva                                                                 | ha: 36
+CIN7935 | Liderança e Gerência                                                                                 | ha: 36
+CIN7951 | O Marco Legal das Startups e o Marco Legal da Ciência, Tecnologia e Inovação: interfaces entre direi | ha: 72
+CIN7991 | Repositórios Arquivísticos Digitais                                                                  | ha: 36
+CIN7994 | Políticas e Legislação Arquivística                                                                  | ha: 36
+CIN9230 | Estratégias para Gestão de Arquivos                                                                  | ha: 72
+CIN9231 | Difusão Arquivística                                                                                 | ha: 36
+CIN7501 | Arquitetura da Informação e Usabilidade                                                              | ha: 36
+CIN7502 | Mineração de Texto                                                                                   | ha: 36
+CIN7503 | Bancos de Dados                                                                                      | ha: 36
+CIN7504 | Gerenciamento de Projetos                                                                            | ha: 36
+CIN7601 | Linked Data                                                                                          | ha: 36
+CIN7602 | Mídias Sociais                                                                                       | ha: 36
+CIN7603 | Empreendedorismo II                                                                                  | ha: 72
+CIN7901 | Análise de Risco e Negociação                                                                        | ha: 36
+CIN7903 | Inteligência Competitiva                                                                             | ha: 36
+CIN7904 | Avaliação de Desempenho                                                                              | ha: 36
+CIN7905 | Teoria da Decisão                                                                                    | ha: 36
+CIN7906 | Inovação e Informação                                                                                | ha: 72
+CIN7907 | Lógica Aplicada I                                                                                    | ha: 72
+CIN7908 | Lógica Aplicada II                                                                                   | ha: 72
+CIN7909 | Prototipagem de Cenários Informacionais                                                              | ha: 72
+CIN7910 | Projeto de Implemetação de Cenários Web                                                              | ha: 72
+CIN7911 | Informação na Web                                                                                    | ha: 36
+CIN7912 | Linguagens de Marcação                                                                               | ha: 36
+CIN7913 | Lógica Instrumental II                                                                               | ha: 36
+CIN7914 | Análise de Redes Sociais                                                                             | ha: 72
+CIN7915 | Data Science                                                                                         | ha: 72
+CIN7916 | Teoria e Análise de Sistemas                                                                         | ha: 36
+CIN7917 | Visualização da Informação                                                                           | ha: 36
+CIN7918 | Sistemas de Suporte à Informação Digital                                                             | ha: 36
+CIN5046 | Gerenciador de Bases de Dados - CDS/ISIS                                                             | ha: 72
+CIN5047 | Programa de Intercâmbio I
+CIN7103 | História do Pensamento Arquivístico                                                                  | ha: 72
+CIN7110 | Políticas de Informação                                                                              | ha: 54
+CIN7120 | Documentação em Unidades de Saúde                                                                    | ha: 72
+CIN7130 | Práticas em Arquivos Digitais                                                                        | ha: 54
+CIN7133 | Práticas na Documentação de Unidades de Ensino                                                       | ha: 54
+LLE5105 | Inglês Instrumental I-B                                                                              | ha: 72
+SPO5113 | Sociologia e Cultura                                                                                 | ha: 36
+
+[Equivalências]
+CAD5213 = CIN7309
+CAD7001 = CAD5103
+CIN5001 = CIN7138
+CIN5002 = CIN7140
+CIN5004 = CIN7206
+CIN5012 = CIN7205
+CIN5016 = CIN7404
+CIN5026 = CIN7203
+CIN5034 = CIN7402
+CIN5043 = CIN7141
+CIN5049 = CIN7401
+CIN5054 = CIN7306
+CIN5100 = CIN7140
+CIN7101 = CIN7154
+CIN7102 = CIN7155
+CIN7106 = CIN7142
+CIN7107 = CIN7203
+CIN7108 = CIN7404
+CIN7111 = CIN7405
+CIN7112 = CIN7205
+CIN7114 = CIN7303
+CIN7115 = CIN7515
+CIN7116 = CIN7613
+CIN7117 = CIN7152
+CIN7118 = CIN7612
+CIN7119 = CIN7614
+CIN7121 = CIN7151
+CIN7123 = CIN7701
+CIN7124 = CIN7801
+CIN7129 = CIN7514
+CIN7135 = CIN7401
+CIN7136 = CIN7153
+CIN7137 = CIN7143
+CIN7407 = CIN7412
+CIN7511 = CIN7154
+CIN7512 = CIN7155
+CIN7611 = CIN7947
+CIN7615 = CIN7153
+LSB7904 = LSB7244

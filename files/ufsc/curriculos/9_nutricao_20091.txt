@@ -1,0 +1,160 @@
+# Nutrição (curso 9), currículo 20091
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=9&curriculo=20091
+#   (texto em files/ufsc/fontes/9_20091.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 9
+# curriculo: 20091
+# habilitacao: Nutricionista
+# situacao: automatico
+# ch_obrigatoria_pdf: 4302
+# ch_obrigatoria_grade: 4302
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - 1 obrigatória(s) fora das fases (títulos: Curso.Portaria nº 2012/2019.); ficaram na fase 10
+
+[Fase 1]
+BEG5101 | Fundamentos da Biologia Celular                | ha: 54
+MOR5210 | Anatomia Humana                                | ha: 72
+NTR5600 | Cultura, Consumo e Padrões Alimentares         | ha: 54
+NTR5624 | Introdução à Segurança Alimentar e Nutricional | ha: 72
+SPB5200 | Políticas Públicas em Saúde                    | ha: 54
+SPO5114 | Sociologia e Saúde                             | ha: 54
+
+[Fase 2]
+BQA5123 | Bioquímica 03 - Básica                       | ha: 72
+MIP5306 | Parasitologia VI                             | ha: 72 | pre: BEG5101
+MOR5118 | Histologia                                   | ha: 72 | pre: BEG5101, MOR5210
+NTR5625 | Políticas Públicas de Alimentação e Nutrição | ha: 72
+NTR5626 | Sistema Alimentar                            | ha: 54 | pre: NTR5600, NTR5624
+SPB5210 | Epidemiologia e Bioestatística               | ha: 90
+
+[Fase 3]
+BQA5104 | Bioquímica 04 - Fisiológica                   | ha: 72 | pre: BQA5123
+CFS5146 | Fisiologia Humana I                           | ha: 72 | pre: BQA5123, MOR5118, MOR5210
+CIN5105 | Metodologia Científica                        | ha: 36
+MIP5118 | Microbiologia III                             | ha: 72 | pre: BEG5101, BQA5123
+NTR1119 | Introdução a Trabalhos Acadêmicos em Nutrição | ha: 36
+NTR5120 | Epidemiologia Nutricional                     | ha: 72 | pre: SPB5210
+NTR5604 | Avaliação Nutricional                         | ha: 72
+
+[Fase 4]
+CAL5301 | Tecnologia de Alimentos III                                    | ha: 54 | pre: BQA5104
+CAL5305 | Microbiologia, Higiene e Controle dos Alimentos                | ha: 72 | pre: MIP5118
+CAL5309 | Bromatologia                                                   | ha: 54 | pre: BQA5104
+NTR5605 | Vigilância Sanitária Alimentar                                 | ha: 72 | pre: MIP5118, NTR5625, NTR5626
+NTR5606 | Nutrição Humana                                                | ha: 54 | pre: BQA5104, CFS5146
+NTR5607 | Planejamento e Programação de Ações em Alimentação e Nutrição. | ha: 72 | pre: NTR5120, NTR5624, NTR5625, NTR5626
+NTR5608 | Técnica Dietética                                              | ha: 108 | pre: MIP5118
+
+[Fase 5]
+BEG5204 | Embriologia Humana                                                                | ha: 36 | pre: MOR5118
+BEG5406 | Genética Humana                                                                   | ha: 36 | pre: BEG5101
+MIP5202 | Imunologia II                                                                     | ha: 54 | pre: BQA5123, MOR5118
+NTR5611 | Gestão em Unidades de Alimentação e Nutrição Integração com as temáticas da fase. | ha: 108 | pre: CAL5305, NTR5605, NTR5606, NTR5608
+NTR5612 | Seminário Integrador I                                                            | ha: 18
+NTR5627 | Nutrição e Cálculo de Dietas nos Ciclos de Vida I                                 | ha: 108 | pre: NTR5604, NTR5606, NTR5608
+
+[Fase 6]
+CFS1102 | Fisiologia Humana II                                                                | ha: 54 | pre: CFS5146
+NTR5613 | Nutrição em Saúde Pública                                                           | ha: 72 | pre: NTR5604, NTR5607
+NTR5614 | Gestão em Unidades de Alimentação e Nutrição II Integração com as temáticas da fase | ha: 108 | pre: NTR5611
+NTR5615 | Seminário Integrador II                                                             | ha: 18
+NTR5628 | Nutrição e Cálculo de Dietas nos Ciclos de Vida II                                  | ha: 108 | pre: NTR5627
+PTL5121 | Patologia Geral V                                                                   | ha: 72 | pre: BQA5104, CFS5146, MIP5118, MIP5202, MIP5306
+SPB1118 | Promoção e Educação em Saúde                                                        | ha: 36 | pre: NTR5607
+
+[Fase 7]
+NTR5617 | Dietoterapia I Integração com as temáticas da fase  | ha: 108 | pre: NTR5628, PTL5121
+NTR5618 | Seminário Integrador III                            | ha: 18
+NTR5619 | Nutrição Experimental I                             | ha: 54 | pre: NTR5606, PTL5121
+NTR5629 | Fisiopatologia da Nutrição I                        | ha: 72 | pre: NTR5628, PTL5121
+NTR5631 | Desenvolvimento do Trabalho de Conclusão de Curso I | ha: 36 | pre: NTR1119
+PSI5608 | Psicologia e Nutrição                               | ha: 36
+
+[Fase 8]
+NTR5620 | Ética e Bioética                                     | ha: 54
+NTR5621 | Atenção e Assistência Alimentar e Nutricional        | ha: 54 | pre: NTR5611, NTR5617
+NTR5622 | Dietoterapia II                                      | ha: 108 | pre: NTR5628, PTL5121
+NTR5630 | Fisiopatologia da Nutrição II                        | ha: 72 | pre: NTR5628, PTL5121
+NTR5632 | Desenvolvimento do Trabalho de Conclusão de Curso II | ha: 36 | pre: NTR5631
+
+[Fase 9]
+NTR5412 | Estágio Supervisionado em Nutrição Clínica                   | ha: 324 | pre: BEG5101, BEG5204, BEG5406, BQA5104, BQA5123, CAL5301, CAL5305, CAL5309, CFS1102, CFS5146, CIN5105, MIP5202, MIP5306, MOR5118, MOR5210, NTR1119, NTR5120, NTR5600, NTR5604, NTR5605, NTR5606, NTR5607, NTR5608, NTR5611, NTR5612, NTR5613, NTR5614, NTR5615, NTR5617, NTR5618, NTR5619, NTR5620, NTR5621, NTR5622, NTR5624, NTR5625, NTR5626, NTR5627, NTR5628, NTR5629, NTR5630, PSI5608, PTL5121, SPB1118, SPB5200, SPB5210, SPO5114 | preCH: 288
+NTR5414 | Estágio Supervisionado de Nutrição em Saúde Pública          | ha: 324 | preCH: 288
+NTR5415 | Estágio Supervisionado em Unidades de Alimentação e Nutrição | ha: 324 | preCH: 288
+
+[Fase 10]
+NTR5807 | Atividades Complementares | ha: 144
+OPT        | Optativas | ha: 144 | optativa
+
+[Optativas Profissionalizantes]
+BEG5206 | Nutrição, Epigenética e Embriologia                | ha: 36
+CAL5307 | Bioquímica de Alimentos                            | ha: 54
+FMC5209 | Interação Fármacos e Nutrientes                    | ha: 36
+GCN7951 | Geografia da Alimentação                           | ha: 72
+LSB7244 | Língua Brasileira de Sinais - Libras I (PCC 18h-a) | ha: 72
+MIP9108 | Diagnóstico Imuno-Molecular em Parasitologia       | ha: 54
+NFR5128 | Enfermagem em Primeiros Socorros                   | ha: 36
+NTR5209 | Padrões Alimentares                                | ha: 54
+NTR5501 | Programa de Intercâmbio Acadêmico I
+NTR5502 | Programa de Intercâmbio Acadêmico II
+NTR5503 | Programa de Intercâmbio Acadêmico III
+NTR5504 | Programa de Intercâmbio Acadêmico IV
+NTR5633 | Nutrição e exercício físico                        | ha: 54
+NTR5706 | Habilidades Culinárias e Alimentação Saudável      | ha: 72
+SPB5128 | Gênero Diversidade Sexual e Saúde - a definir      | ha: 54
+SPB5129 | Movimentos Sociais e Saúde                         | ha: 72
+
+[Equivalências]
+BEG5106 = BEG5101
+BEG5112 = BEG5101
+BQA5124 = BQA5123
+CAL5304 = CAL5309
+CAL5403 = CAL5305
+CAL5404 = CAL5309
+CFS7100 = CFS5146
+LSB7904 = LSB7244
+MIP7004 = MIP5202
+MIP7013 = MIP5118
+MOR5120 = MOR5118
+MOR5219 = MOR5210
+MOR5231 = MOR5210
+MOR7001 = MOR5210
+MOR7003 = MOR5118
+NTR5105 = NTR5606
+NTR5111 = NTR5619
+NTR5115 = NTR5620
+NTR5121 = NTR5611
+NTR5122 = NTR5614
+NTR5132 = NTR5629
+NTR5152 = NTR5628
+NTR5213 = NTR5617
+NTR5214 = NTR5622
+NTR5225 = NTR5633
+NTR5307 = NTR5605
+NTR5601 = NTR5624
+NTR5602 = NTR5625
+NTR5603 = NTR5626
+NTR5616 = NTR5630
+NTR5623 = NTR1119
+NTR7000 = NTR5600
+NTR7001 = NTR5624
+NTR7003 = NTR5625
+NTR7004 = NTR5626
+NTR7006 = NTR5120
+NTR7007 = NTR5605
+NTR7008 = NTR5607
+NTR7009 = NTR5608
+NTR7010 = NTR5611
+NTR7011 = NTR5627
+NTR7012 = NTR5613
+NTR7013 = NTR5614
+NTR7014 = NTR5628
+PSI5125 = PSI5608
+PTL5111 = PTL5121
+PTL7002 = PTL5121
+SPB5520 = SPB5210

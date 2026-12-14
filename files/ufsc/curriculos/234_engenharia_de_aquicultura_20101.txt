@@ -1,0 +1,181 @@
+# Engenharia de Aquicultura (curso 234), currículo 20101
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=234&curriculo=20101
+#   (texto em files/ufsc/fontes/234_20101.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 234
+# curriculo: 20101
+# habilitacao: Bacharelado em Engenharia de Aquicultura
+# situacao: automatico
+# ch_obrigatoria_pdf: 4410
+# ch_obrigatoria_grade: 4806
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+
+[Fase 1]
+AQI5103 | Aquicultura Geral I                 | ha: 36
+AQI5109 | Metodologia de Trabalhos Acadêmicos | ha: 36
+AQI5202 | Sociologia para Aquicultura         | ha: 36
+ECZ5310 | Zoologia Aquática                   | ha: 54
+ENR5100 | Fundamentos em Solos                | ha: 54
+ENR5512 | Hidrologia e Climatologia           | ha: 36
+MTM3180 | Pré-Cálculo                         | ha: 72
+QMC5109 | Química Geral                       | ha: 36
+
+[Fase 2]
+AQI5104 | Aquicultura Geral II              | ha: 36 | pre: AQI5103
+BEG5106 | Biologia Celular para Aquicultura | ha: 54
+BOT5140 | Biologia de Vegetais Aquáticos    | ha: 90
+BQA5121 | Bioquímica para Aquicultura       | ha: 108
+EXR5105 | Administração para Aquicultura    | ha: 54
+MTM3181 | Cálculo para Ciências Agrárias    | ha: 72 | pre: MTM3180
+
+[Fase 3]
+AQI5108 | Estatística e Informática para Aquicultura  | ha: 72 | pre: MTM3180
+AQI5204 | Fisiologia de Animais Aquáticos Cultiváveis | ha: 72
+AQI5210 | Viagem de Estudo                            | ha: 36 | pre: AQI5103
+AQI5320 | Materiais e Apetrechos para Aquicultura     | ha: 36
+BEG5205 | Embriologia                                 | ha: 54
+ENR5609 | Desenho Técnico Rural                       | ha: 54
+MTM3182 | Álgebra Linear e Equações Diferenciais      | ha: 72 | pre: MTM3181
+
+[Fase 4]
+AQI5211 | Qualidade de Água I               | ha: 54 | pre: QMC5109
+AQI5213 | Cultivo de Microalgas             | ha: 72 | pre: BOT5140
+ECZ5110 | Ecologia de Ecossistemas Marinhos | ha: 54
+ECZ5111 | Ecologia de Águas Continentais    | ha: 54
+ENR5400 | Topografia para Aquicultura       | ha: 54
+ENR5813 | Ecologia do Solo                  | ha: 36 | pre: ENR5100
+FSC7118 | Física para Ciências Agrárias     | ha: 72
+MIP5122 | Microbiologia Aquática            | ha: 54 | pre: BEG5106
+
+[Fase 5]
+AQI5106 | Planejamento e Gestão da Aquicultura | ha: 72 | pre: AQI5108
+AQI5212 | Qualidade de Água II                 | ha: 54 | pre: AQI5211
+AQI5214 | Nutrição em Aquicultura              | ha: 72 | pre: AQI5204, BQA5121
+AQI5215 | Aquicultura e o Meio Ambiente        | ha: 54 | pre: AQI5211
+AQI5220 | Estágio Supervisionado I             | ha: 108 | preCH: 1530
+ENR5514 | Mecanização para Aquicultura         | ha: 72 | pre: FSC7118
+ENR5610 | Hidráulica para Aquicultura          | ha: 54 | pre: ENR5609, FSC7118, MTM3181
+ZOT5003 | Genética para Aquicultura            | ha: 54
+
+[Fase 6]
+AQI5107 | Piscicultura Continental              | ha: 72 | pre: AQI5212
+AQI5201 | Engenharia Econômica para Aquicultura | ha: 54
+AQI5315 | Experimentação em Aquicultura         | ha: 54 | pre: AQI5108
+AQI5340 | Patologia de Organismos Aquáticos I   | ha: 54 | pre: MIP5122
+CAL5601 | Análise de Alimentos para Aquicultura | ha: 54 | pre: BQA5121, QMC5109
+ENR5611 | Construção Civil e Obras Hidráulicas  | ha: 72 | pre: ENR5400, ENR5610
+EXR5125 | Sistemas de Organização Social        | ha: 54 | pre: AQI5202
+
+[Fase 7]
+AQI5207 | Cultivo de Moluscos                         | ha: 72 | pre: AQI5212
+AQI5223 | Melhoramento Genético para Aquicultura      | ha: 54 | pre: AQI5315, ZOT5003
+AQI5225 | Piscicultura Marinha                        | ha: 54 | pre: AQI5212, AQI5214
+AQI5316 | Instalações e Construções para Aquicultura  | ha: 72 | pre: ENR5611
+AQI5345 | Tratamento de Efluentes de Aquicultura      | ha: 54 | pre: ENR5610
+AQI7815 | Controle e Melhoria de Sistemas de Produção | ha: 54 | pre: AQI5106
+
+[Fase 8]
+AQI5235 | Legislação da Aquicultura                   | ha: 36 | pre: AQI5215
+AQI5327 | Cultivo de Organismos Aquáticos Ornamentais | ha: 72 | pre: AQI5204, ECZ5310
+AQI5341 | Patologia de Organismos Aquáticos II        | ha: 54 | pre: AQI5212, AQI5340
+CAL5602 | Tecnologia Pós-Despesca                     | ha: 72
+ENR7314 | Instalações Elétricas para fins Rurais      | ha: 54 | pre: FSC7118
+
+[Fase 9]
+AQI5203 | Carcinicultura                                                                                           | ha: 72 | pre: AQI5212, AQI5214
+AQI5231 | Elaboração de Projetos de Aquicultura                                                                    | ha: 54 | pre: AQI5316, AQI7815
+AQI5303 | Cultivo de Macroalgas                                                                                    | ha: 36 | pre: BOT5140
+AQI5342 | Empreendedorismo na Aquicultura                                                                          | ha: 36 | pre: AQI5106
+AQI5343 | Impactos, Manejos e Usos Múltiplos de Reservatórios                                                      | ha: 54 | pre: AQI5107
+AQI5344 | Sistemas de Recirculação em Aquicultura                                                                  | ha: 54 | pre: AQI5316, ENR5610
+AQI5350 | Introdução ao Trabalho de Conclusão do Curso (TCC)                                                       | ha: 36 | pre: AQI5220
+AQI5401 | Atividade Complementar: Congressos, Palestras e Seminários                                               | ha: 36 | pre: AQI5103
+AQI5409 | Atividade Complementar: Curso de Língua Estrangeira 1                                                    | ha: 36
+AQI5410 | Atividade Complementar: Curso de Língua Estrangeira 2                                                    | ha: 36
+AQI5411 | Atividade Complementar: Representação Estudantil em Órgãos Colegiado 1                                   | ha: 36
+AQI5412 | Atividade Complementar: Representação Estudantil em Órgãos Colegiados 2                                  | ha: 36
+AQI5413 | Atividade Complementar: Organização de evento Técnico-Científico 1                                       | ha: 18
+AQI5414 | Atividade Complementar: Organização de Evento Técnico-Científico 2                                       | ha: 18
+AQI5415 | Atividade Complementar: Atividade de Apoio Pedagógico 1                                                  | ha: 18
+AQI5416 | Atividade complementar: Atividade de Apoio Pedagógico 2                                                  | ha: 18
+AQI5417 | Atividade Complementar: Atividade de Apoio Pedagógico 3                                                  | ha: 18
+AQI5418 | Atividade Complementar: Atividade de Voluntariado                                                        | ha: 36
+AQI5419 | Atividade Complementar: Estágio Extracurricular 1                                                        | ha: 36
+AQI5420 | Atividade Complementar: Estágio Extracurricular 2                                                        | ha: 36
+AQI5421 | Atividade Complementar: Atividade de Monitoria                                                           | ha: 36
+AQI5422 | Atividade complementar: Atividade de Pesquisa                                                            | ha: 36
+AQI5423 | Atividade Complementar: Atividade de Extensão                                                            | ha: 36
+AQI6001 | Participação em Cursos ou Minicursos Técnicos 1                                                          | ha: 18
+AQI6002 | Participação em Cursos ou Minicursos Técnicos 2                                                          | ha: 18
+AQI6003 | Atividades Voluntária em Projeto de Pesquisa ou Extensão 1                                               | ha: 18
+AQI6004 | Atividade Voluntária em Projeto de Pesquisa ou Extensão 2 -1(um) resumo publicado em Anais de Congresso. | ha: 18
+AQI6005 | Publicação de Resumo em Anais de Congresso 1 -1(um) resumo publicado em Anais de Congresso               | ha: 18
+AQI6006 | Publicação de Resumo em Anais de Congresso 2                                                             | ha: 18
+AQI6007 | Publicação de Artigo Científico 1                                                                        | ha: 18
+AQI6008 | Publicação de Artigo Científico 2                                                                        | ha: 18
+AQI6009 | Apresentação de Banner em Congresso Científico 1                                                         | ha: 18
+AQI6010 | Apresentação de Banner em Congresso Científico 2                                                         | ha: 18
+AQI6011 | Mandato em Diretoria de Empresa Júnior da UFSC 1                                                         | ha: 18
+AQI6012 | Mandato em Diretoria de Empresa Júnior da UFSC 2                                                         | ha: 18
+
+[Fase 10]
+AQI5240 | Estágio Supervisionado de Engenharia de Aquicultura               | ha: 360 | preCH: 3474
+AQI5351 | Trabalho de Conclusão de Curso de Engenharia de Aquicultura (TCC) | ha: 180 | pre: AQI5203, AQI5231, AQI5303, AQI5342, AQI5343, AQI5344, AQI5350
+
+[Optativas Profissionalizantes]
+AQI5301 | Aquicultura em Lagos e Represas                            | ha: 36
+AQI5302 | Desenvolvimento Sustentável em Aquicultura                 | ha: 36
+AQI5305 | Cultivo de Alimento Vivo                                   | ha: 36
+AQI5306 | Reprodução de Peixes                                       | ha: 36
+AQI5308 | Cultivo de Peixes Salmonídeos                              | ha: 36
+AQI5310 | Tópicos Especiais em Aquicultura                           | ha: 36
+AQI5311 | Biotecnologia Aplicada à Aquicultura Não se aplica         | ha: 54
+AQI5312 | Tópicos Especiais Aqüicultura: Poluição Marinha            | ha: 36
+AQI5313 | Biomateriais, Biocompostos e Novos Mercados da Aquicultura | ha: 36
+AQI5325 | Mergulho Autônomo                                          | ha: 36
+AQI5330 | Prática de Extensão                                        | ha: 54
+AQI5335 | Prática de Pesquisa                                        | ha: 54
+AQI5336 | Monitoria                                                  | ha: 54
+AQI5430 | Vivência em Carcinocultura                                 | ha: 72
+AQI5431 | Vivência em Cultivo de Moluscos                            | ha: 72
+AQI5432 | Vivência em Piscicultura Marinha                           | ha: 72
+AQI5433 | Vivência em Piscicultura Continental                       | ha: 72
+AQI5434 | Vivência em Patologia Aquícola                             | ha: 72
+AQI5435 | Vivência em Algocultura                                    | ha: 72
+AQI5436 | Vivência em Nutrição (*)                                   | ha: 72
+AQI5911 | Programa de Intercâmbio I
+AQI5912 | Programa de Intercâmbio II
+AQI5913 | Programa de Intercâmbio III
+AQI7807 | Ranicultura                                                | ha: 36
+CAL5603 | Microbiologia do Pescado                                   | ha: 54
+ECZ5210 | Biodiversidade e Conservação de Ecossistemas Aquáticos     | ha: 54
+EGR7490 | Desenho Técnico Aplicado para Aquicultura                  | ha: 72
+ENS5108 | Hidráulica Marítima                                        | ha: 72
+FIT5927 | Produtos Naturais de Origem Marinha                        | ha: 54
+GCN5310 | Aplicação de Geotecnologias em Sistemas Aquáticos          | ha: 54
+LSB7244 | Língua Brasileira de Sinais - Libras I (PCC 18h-a)         | ha: 72
+
+[Equivalências]
+BEG5403 = ZOT5003
+EGR5104 = ENR5609
+FSC5061 = FSC7118
+FSC5064 = FSC7118
+FSC5071 = FSC7118
+FSC7303 = FSC7118
+LSB7904 = LSB7244
+MTM3100 = MTM3180
+MTM3101 = MTM3181
+MTM3111 = MTM3182
+MTM5104 = MTM3182
+MTM5501 = MTM3181
+MTM5512 = MTM3182
+MTM5515 = MTM3182
+MTM7101 = MTM3181
+MTM7136 = MTM3180
+MTM7301 = MTM3180
+MTM7304 = MTM3181
+ZOT5504 = AQI5223
+ZOT7702 = BQA5121

@@ -6,7 +6,8 @@ repositório por um PR.
 
 ## `baixar_curriculos.py` e `conferir_gerados.js`
 
-Baixam o currículo vigente de **todos** os cursos da UFSC no CAGR e geram
+Baixam o currículo vigente de **todos** os cursos da UFSC no CAGR (e o
+anterior, dos cursos que trocaram de currículo há pouco) e geram
 um `.txt` por habilitação em `files/ufsc/curriculos/`, com catálogo e
 relatório de conferência. Como usar e o que cada arquivo é:
 [`../files/ufsc/README.md`](../files/ufsc/README.md). Plano:
@@ -14,6 +15,7 @@ relatório de conferência. Como usar e o que cada arquivo é:
 
 ```
 python ferramentas/baixar_curriculos.py tudo       # descobrir + baixar + gerar
+python ferramentas/baixar_curriculos.py antigos    # acha o currículo anterior (antigos.txt)
 node ferramentas/conferir_gerados.js               # relatório com nota de cada currículo
 ```
 

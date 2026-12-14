@@ -1,0 +1,107 @@
+# Ead Matemática - Licenciatura (curso 702), currículo 20242
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=702&curriculo=20242
+#   (texto em files/ufsc/fontes/702_20242.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 702
+# curriculo: 20242
+# habilitacao: Licenciatura em Matemática
+# situacao: automatico
+# ch_obrigatoria_pdf: 3924
+# ch_obrigatoria_grade: 3438
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+
+[Fase 1]
+MTM9630 | Fundamentos de Aritmética               | ha: 108
+MTM9651 | Geometria Quantitativa I                | ha: 108
+MTM9661 | Seminários I                            | ha: 72
+MTM9671 | Laboratório de Matemática I (PCC 72h-a) | ha: 72
+
+[Fase 2]
+FSC9601 | Teorias da Educação e da Didatização (PCC 18h-a) | ha: 72
+MTM9640 | Geometria Analítica (PCC 18h-a)                  | ha: 108
+MTM9650 | Introdução à Combinatória e Probabilidade        | ha: 72
+PSI9637 | Psicologia da Educação (PCC 12h-a)               | ha: 72
+
+[Fase 3]
+FSC9602 | Organização Escolar (PCC 18h-a)                        | ha: 72
+INE9623 | Estatística Aplicada à Educação Matemática (PCC 18h-a) | ha: 72
+MTM9620 | Introdução ao Cálculo (PCC 18h-a)                      | ha: 108
+MTM9652 | Geometria Quantitativa II                              | ha: 72
+
+[Fase 4]
+CEE9600 | Didática (PCC 18h-a)  | ha: 72
+MTM9621 | Cálculo I (PCC 18h-a) | ha: 108
+MTM9631 | Álgebra I (PCC 18h-a) | ha: 108
+MTM9641 | Álgebra Linear I      | ha: 108
+
+[Fase 5]
+EGC9034 | Projetos Interdisciplinares I (PCC 78h-a) | ha: 90
+FSC9621 | Física I                                  | ha: 72
+MTM9622 | Cálculo II                                | ha: 108
+MTM9642 | Álgebra Linear II                         | ha: 90
+
+[Fase 6]
+CEE9601 | Metodologia para o Ensino de Matemática I (PCC 12h-a) | ha: 54
+EGC9035 | Projetos Interdisciplinares II (PCC 78 h-a)           | ha: 90
+MTM9623 | Cálculo III                                           | ha: 108
+MTM9632 | Álgebra II                                            | ha: 90
+
+[Fase 7]
+CEE9602 | Metodologia para o Ensino de Matemática II (PCC 18h-a) | ha: 54
+EGC9036 | Introdução à Ciência de Dados Aplicada                 | ha: 108
+FSC9622 | Física II                                              | ha: 72
+MTM9662 | Tecnologias Computacionais em Educação Matemática      | ha: 72
+
+[Fase 8]
+CEE9611 | Estágio Supervisionado I                           | ha: 252 | pre: CEE9600, CEE9601, FSC9602, MTM9620, MTM9623, MTM9630, MTM9640, MTM9651, PSI9637
+LSB9244 | Língua Brasileira de Sinais - Libras I (PCC 18h-a) | ha: 72
+MTM9624 | Equações Diferenciais Ordinárias                   | ha: 72
+MTM9625 | Elementos de Análise (PCC 18h-a)                   | ha: 108
+
+[Fase 9]
+CEE9612 | Estágio Supervisionado II                    | ha: 252 | pre: CEE9611
+MTM9626 | Métodos Numéricos                            | ha: 72
+MTM9663 | Tópicos de Matemática Financeira (PCC 18h-a) | ha: 90
+MTM9664 | Métodos de Física-Matemática (PCC 18h-a)     | ha: 108
+
+[Optativas Profissionalizantes]
+EGC9037 | Ferramentas de programação para engenharia do conhecimento        | ha: 72
+EGC9038 | Introdução à Análise exploratória para engenharia do conhecimento | ha: 72
+EGC9039 | Ciência de Dados para Engenharia do Conhecimento                  | ha: 72
+EGC9040 | Projeto de Ciência de Dados para Engenharia do Conhecimento       | ha: 72
+MTM9680 | Atividades de Extensão (EXT 486h-a)                               | ha: 486
+
+[Equivalências]
+EED5331 = FSC9601
+EGC5034 = EGC9034
+EGC5035 = EGC9035
+FSC5002 = FSC9622
+FSC5101 = FSC9621
+INE5123 = INE9623
+LSB7244 = LSB9244
+MEN5605 = CEE9600
+MEN7029 = CEE9601
+MEN7030 = CEE9602
+MTM3400 = MTM9620
+MTM3401 = MTM9621
+MTM3402 = MTM9622
+MTM3403 = MTM9623
+MTM3411 = MTM9671
+MTM3421 = MTM9641
+MTM3422 = MTM9642
+MTM3450 = MTM9630
+MTM3451 = MTM9631
+MTM3452 = MTM9632
+MTM3471 = MTM9651
+MTM3472 = MTM9652
+MTM3476 = MTM9640
+MTM3501 = MTM9624
+MTM3510 = MTM9650
+MTM3521 = MTM9626
+MTM3561 = MTM9664
+MTM3571 = MTM9662
+MTM3581 = MTM9661
+PSI9137 = PSI9637

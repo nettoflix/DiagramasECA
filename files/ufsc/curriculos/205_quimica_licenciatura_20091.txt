@@ -1,0 +1,140 @@
+# Química - Licenciatura (curso 205), currículo 20091
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=205&curriculo=20091
+#   (texto em files/ufsc/fontes/205_20091.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 205
+# curriculo: 20091
+# habilitacao: Licenciatura em Química
+# situacao: automatico
+# ch_obrigatoria_pdf: 3876
+# ch_obrigatoria_grade: 3660
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - 1 obrigatória(s) fora das fases (títulos: pelo Colegiado do Curso, mediante a participação comprovada do aluno.); ficaram na fase 9
+
+[Fase 1]
+EGR5620 | Desenho Técnico Aplicado a Química   | ha: 72
+MTM3100 | Pré-Cálculo                          | ha: 72
+MTM3101 | Cálculo 1                            | ha: 72
+MTM5512 | Geometria Analítica                  | ha: 72
+QMC5103 | Seminários                           | ha: 36
+QMC5115 | Química geral                        | ha: 108
+QMC5119 | Introdução ao Laboratório de Química | ha: 54
+
+[Fase 2]
+EED5187 | Organização Escolar (PCC 18h-a) | ha: 72
+FSC5101 | Física I                        | ha: 72
+MTM3102 | Cálculo 2                       | ha: 72 | pre: MTM3101
+QMC5120 | Química Geral Experimental      | ha: 54 | pre: QMC5115, QMC5119
+QMC5127 | Química Inorgânica Teórica IA   | ha: 72 | pre: QMC5115
+QMC5402 | Termodinâmica Química           | ha: 72 | pre: MTM3101, QMC5115
+
+[Fase 3]
+FSC5113 | Física III                                                         | ha: 72 | pre: FSC5101, MTM3102
+PSI5137 | Psicologia Educacional: Desenvolvimento e Aprendizagem (PCC 12h-a) | ha: 72
+QMC5136 | Química Inorgânica Experimental I                                  | ha: 72 | pre: QMC5120, QMC5127
+QMC5222 | Química Orgânica Teórica A                                         | ha: 72 | pre: QMC5115
+QMC5302 | Equilíbrios Químicos e Métodos de Análises                         | ha: 72 | pre: QMC5127
+QMC5309 | Estatística Aplicada à Química                                     | ha: 36
+QMC5501 | Ensino de Química I(PCC 36 horas-aula)                             | ha: 36 | pre: QMC5115, QMC5127
+
+[Fase 4]
+MEN5601 | Didática A - PCC 12 horas-aula                   | ha: 72
+QMC5223 | Química Orgânica Teórica B                       | ha: 72 | pre: QMC5222
+QMC5230 | Química Orgânica Experimental I                  | ha: 72 | pre: QMC5120, QMC5222
+QMC5310 | Química Analítica Experimental I                 | ha: 54 | pre: QMC5120, QMC5127, QMC5309
+QMC5403 | Fundamentos de Química Quântica e Espectroscopia | ha: 72 | pre: MTM3102, MTM5512, QMC5115
+QMC5404 | Soluções e Equilíbrio entre Fases                | ha: 72 | pre: QMC5402
+QMC5502 | Ensino de Química II (PCC 36 horas-aula)         | ha: 36 | pre: QMC5302
+
+[Fase 5]
+GCN5910 | Mineralogia                                                                       | ha: 72 | pre: QMC5127
+MEN7007 | Metodologia para o Ensino de Química (PCC 36 horas-aula)                          | ha: 90 | pre: MEN5601
+QMC5216 | Análise Orgânica Teórica                                                          | ha: 54 | pre: QMC5223
+QMC5351 | Química Analítica Instrumental Cinética química e noções de dinâmica química.     | ha: 72 | pre: QMC5302, QMC5310
+QMC5450 | Fundamentos da Cinética Química                                                   | ha: 36 | pre: MTM3101, QMC5402
+QMC5504 | Ensino de Química III(PCC 36 horas-aula)                                          | ha: 36 | pre: QMC5223
+QMC5506 | Ambientes para Aulas Experimentais de Química no Ensino Médio (PCC54 horas- aula) | ha: 72 | pre: QMC5136
+
+[Fase 6]
+FSC5123 | Física Experimental II                                                   | ha: 54 | pre: FSC5113
+MEN7045 | Estágio Supervisionado I - Química                                       | ha: 54 | pre: MEN7007
+QMC5123 | Química de Coordenação                                                   | ha: 72 | pre: QMC5127, QMC5136, QMC5403
+QMC5415 | Química de Superfície e Coloides                                         | ha: 36 | pre: QMC5402
+QMC5416 | Fisico-Química Experimental A                                            | ha: 54 | pre: QMC5404
+QMC5505 | Ensino de Química IV (PCC 36 horas-aula)                                 | ha: 36 | pre: QMC5404
+QMC5507 | Estratégias e Instrumentos para o Ensino de Qumica I (PCC 72 horas-aula) | ha: 72 | pre: MEN7007, QMC5506
+
+[Fase 7]
+MEN7046 | Estágio Supervisionado II - Química                                        | ha: 108 | pre: MEN7045
+QMC5124 | Química Bioinorgânica                                                      | ha: 36 | pre: QMC5123
+QMC5217 | Química Orgânica Biológica Teórica                                         | ha: 54 | pre: QMC5223
+QMC5218 | Química Orgânica Biológica Experimental                                    | ha: 54 | pre: QMC5223, QMC5230
+QMC5508 | Estratégias e Instrumentos para o Ensino de Química II (PCC 72 horas-aula) | ha: 72 | pre: QMC5507
+QMC5513 | Trabalho de Conclusão de Curso I (TCC)                                     | ha: 36 | pre: QMC5501, QMC5502, QMC5504, QMC5505, QMC5507
+QMC5705 | Química Ambiental                                                          | ha: 72 | pre: QMC5222, QMC5302
+
+[Fase 8]
+LSB7904 | Língua Brasileira de Sinais I (PCC 18horas- aula)       | ha: 72
+MEN7047 | Estágio Supervisionado III - Química                    | ha: 180 | pre: MEN7046
+QMC5509 | Estratégias e Instrumentos para o Ensino de Quimica III | ha: 72 | pre: QMC5508
+QMC5514 | Trabalho de Conclusão de Curso II (TCC)                 | ha: 72 | pre: QMC5513
+
+[Fase 9]
+QMC5803 | Atividades Técnico-Científico-Culturais | ha: 240
+
+[Optativas Profissionalizantes]
+QMC5128 | Análise Inorgânica                                                | ha: 72
+QMC5353 | Preparo de Amostras                                               | ha: 72
+QMC5516 | História da Química Programa de intercâmbio I.                    | ha: 36
+QMC5801 | Programa de Intercâmbio I Programa de intercâmbio II,
+QMC5802 | Programa de Intercâmbio II Tópicos Especiais em Química I.
+QMC5811 | Tópicos Especiais em Química I Tópicos Especiais em Química II.   | ha: 36
+QMC5812 | Tópicos Especiais em Química II Tópicos Especiais em Química III. | ha: 36
+QMC5813 | Tópicos Especiais em Química II Tópicos Especiais em Química IV.  | ha: 54
+QMC5814 | Tópicos Especiais em Química IV Tópicos Especiais em Química V.   | ha: 54
+QMC5815 | Tópicos Especiais em Química V Tópicos Especiais em Química VI.   | ha: 72
+QMC5816 | Tópicos Especiais em Química VI                                   | ha: 72
+QMC5202 | Introdução a Síntese Orgânica                                     | ha: 72
+QMC5711 | Introdução à Química Verde Programa de intercâmbio III.           | ha: 36
+QMC5804 | Programa de Intercâmbio III Programa de intercâmbio IV.
+QMC5805 | Programa de Intercâmbio IV
+
+[Equivalências]
+EED8007 = EED5187
+GMT5620 = EGR5620
+LSB7244 = LSB7904
+MTM3110 = MTM3101
+MTM3120 = MTM3102
+MTM3121 = MTM5512
+MTM7136 = MTM3101
+MTM7137 = MTM3102
+QMC5129 = QMC5103
+QMC5139 = QMC5123
+QMC5146 = QMC5127
+QMC5153 = QMC5124
+QMC5213 = QMC5216
+QMC5238 = QMC5218
+QMC5245 = QMC5217
+QMC5329 = QMC5302
+QMC5331 = QMC5310
+QMC5338 = QMC5351
+QMC5413 = QMC5402
+QMC5414 = QMC5450
+QMC5419 = QMC5416
+QMC5420 = QMC5450
+QMC5424 = QMC5404
+QMC5425 = FSC5113
+QMC5431 = QMC5403
+QMC5521 = QMC5501
+QMC5522 = QMC5505
+QMC5523 = QMC5504
+QMC5524 = QMC5502
+QMC5525 = QMC5507
+QMC5527 = QMC5508
+QMC5528 = QMC5509
+QMC5903 = QMC5705

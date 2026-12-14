@@ -1,0 +1,154 @@
+# Ciência e Tecnologia de Alimentos (curso 503), currículo 20091
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=503&curriculo=20091
+#   (texto em files/ufsc/fontes/503_20091.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 503
+# curriculo: 20091
+# habilitacao: Ciência e Tecnologia de Alimentos
+# situacao: automatico
+# ch_obrigatoria_pdf: 3996
+# ch_obrigatoria_grade: 3690
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+
+[Fase 1]
+BEG5112 | Biologia Celular Aplicada à Ciência e Tecnologia de Alimentos | ha: 54
+CAL5100 | Introdução a Ciências e Tecnologia de Alimentos               | ha: 54
+MTM3111 | Geometria Analítica                                           | ha: 72
+MTM3180 | Pré-Cálculo                                                   | ha: 72
+QMC5150 | Química Geral e Inorgânica                                    | ha: 72
+
+[Fase 2]
+FSC7118 | Física para Ciências Agrárias  | ha: 72
+MOR5226 | Morfologia Humana              | ha: 108 | pre: BEG5112
+MTM3181 | Cálculo para Ciências Agrárias | ha: 72 | pre: MTM3180
+QMC5125 | Química Geral Experimental A   | ha: 36 | pre: QMC5150
+QMC5304 | Química Analítica Teórica      | ha: 72 | pre: QMC5150
+
+[Fase 3]
+BEG5407 | Genética Básica                | ha: 54 | pre: BEG5112
+BQA7005 | Bioquímica 02 - Básica         | ha: 108
+FIT5920 | Morfo - Fisiologia Vegetal     | ha: 54
+QMC5222 | Química Orgânica Teórica A     | ha: 72 | pre: QMC5150
+QMC5307 | Química Analítica Experimental | ha: 72 | pre: QMC5304
+ZOT7108 | Morfo - Fisiologia Animal      | ha: 54
+
+[Fase 4]
+CAL5406 | Microbiologia de Alimentos I                             | ha: 72
+CFS5155 | Fisiologia Humana para Ciência e Tecnologia de Alimentos | ha: 72 | pre: BQA7005, MOR5226
+NTR5100 | Princípios de Nutrição                                   | ha: 54 | pre: BQA7005
+QMC5223 | Química Orgânica Teórica B                               | ha: 72 | pre: QMC5222
+QMC5351 | Química Analítica Instrumental                           | ha: 72 | pre: QMC5307
+QMC5451 | Físico-Química Aplicada a Ciência dos Alimentos          | ha: 72 | pre: MTM3181
+
+[Fase 5]
+CAL5407 | Microbiologia de Alimentos II                               | ha: 72 | pre: CAL5406
+CAL5502 | Operações Unitárias Aplicadas aos Processos Agroindustriais | ha: 72 | pre: QMC5451
+CAL5503 | Microscopia de Alimentos                                    | ha: 54
+QMC5220 | Química Orgânica e Biológica A                              | ha: 90 | pre: QMC5223
+QMC5230 | Química Orgânica Experimental I                             | ha: 72 | pre: QMC5223
+
+[Fase 6]
+CAL5401 | Bioquímica de Alimentos I          | ha: 72 | pre: QMC5220
+CAL5504 | Biologia Molecular e Biotecnologia | ha: 72 | pre: BQA7005, CAL5406
+CAL5505 | Propriedade Física dos Alimentos   | ha: 54 | pre: QMC5451
+CAL5506 | Análise Química dos Alimentos      | ha: 108 | pre: QMC5230, QMC5351
+NTR5123 | Nutrição Experimental              | ha: 54 | pre: NTR5100
+
+[Fase 7]
+CAL5106 | Gestão da Qualidade na Indústria de Alimentos                     | ha: 54 | pre: CAL5502
+CAL5124 | Tecnologia de Cereais                                             | ha: 54 | pre: CAL5502
+CAL5402 | Bioquímica de Alimentos II                                        | ha: 72 | pre: QMC5220
+CAL5408 | Análise Sensorial de Alimentos                                    | ha: 72
+CAL5410 | Análise de Substâncias Tóxicas e Outros Contaminantes Alimentares | ha: 72 | pre: CAL5506
+CAL5507 | Processos Fermentativos e Bioprocessos                            | ha: 54 | pre: CAL5502
+
+[Fase 8]
+CAL5109 | Tecnologia de Carnes e Derivados      | ha: 54 | pre: CAL5502
+CAL5110 | Tecnologia de Leite e Derivados       | ha: 54 | pre: CAL5502
+CAL5111 | Tecnologia de Frutas e Hortaliças     | ha: 54 | pre: CAL5502
+CAL5112 | Tecnologia de Pescado e Derivados     | ha: 54 | pre: CAL5502
+CAL5125 | Tecnologia de Óleos e Gorduras        | ha: 54 | pre: CAL5502
+CAL5508 | Planejamento e Projeto Agroindustrial | ha: 54 | pre: CAL5502
+CAL5530 | Trabalho de Conclusão de Curso        | ha: 36 | pre: CAL5401, CAL5402, CAL5407, CAL5408, CAL5502, CAL5504, CAL5505, CAL5506 | preCH: 288
+
+[Fase 9]
+CAL5130 | Estágio Supervisionado | ha: 720 | pre: CAL5109, CAL5110, CAL5112, CAL5125, CAL5508, CAL5530
+OPT        | Optativas | ha: 288 | optativa
+
+[Optativas Profissionalizantes]
+AQI7001 | Maricultura                                                                  | ha: 54
+AQI7002 | Piscicultura de Águas Continentais                                           | ha: 36
+CAD5240 | Aspectos Comportamentais do Empreendedor                                     | ha: 36
+CAL5129 | Planej. de Est. Curric. Superv. e TCC Aplic. à C. e Tec. de Alimentos        | ha: 36
+CAL5509 | Higiene e Sanitização de Alimentos                                           | ha: 54
+CAL5510 | Tecnologia de Amidos                                                         | ha: 54
+CAL5511 | Garantia e Sistemas de Qualidade para Laboratórios e Indústrias de Alimentos | ha: 54
+CAL5512 | Toxicologia de Alimentos                                                     | ha: 54
+CAL5513 | Tecnologia de Panificação                                                    | ha: 54
+CAL5514 | Tecnologia de Bebidas                                                        | ha: 54
+CAL5515 | Tratamento de Resíduos Agroindustriais                                       | ha: 54
+CAL5516 | Embalagem de Alimentos                                                       | ha: 36
+CAL5517 | Alimentos Funcionais                                                         | ha: 36
+CAL5518 | Desenvolvimento e Registro de Produtos                                       | ha: 54
+CAL5519 | Qualidade de Águas                                                           | ha: 36
+CAL5520 | Tecnologias Limpas na Agroindústria                                          | ha: 54
+CAL5521 | Armazenagem de Grãos                                                         | ha: 54
+CAL5531 | Atividades Complementares I                                                  | ha: 72
+CAL5541 | Programa de Intercâmbio I
+CAL5542 | Programa de Intercâmbio II
+CAL5543 | Programa de Intercâmbio III
+CAL5551 | Tópicos Especiais em Ciências e Tecnologia de Alimentos I                    | ha: 18
+CAL5552 | Tópicos Especiais em Ciências e Tecnologia de Alimentos II                   | ha: 36
+CAL5553 | Tópicos Especiais em Ciências e Tecnologia de Alimentos III                  | ha: 54
+CAL5554 | História dos Alimentos e da Alimentação                                      | ha: 36
+EXR6000 | Ciência, Tecnologia e Saberes na Agricultura                                 | ha: 36
+EXR7402 | Legislação Agrária, Gestão e Planejamento Ambiental                          | ha: 36
+FIT5921 | Botânica Aplicada a Ciência e Tecnologia de Alimentos                        | ha: 54
+FIT5922 | Plantas Condimentares e Medicinais                                           | ha: 54
+FIT5923 | Nutrigenômica e Metabolômica                                                 | ha: 54
+FIT5924 | Tecnologia de Produção de Frutas                                             | ha: 54
+FIT5925 | Patologia Pós-Colheita                                                       | ha: 54
+FIT5926 | Matérias Primas Agropecuárias                                                | ha: 54
+LSB7904 | Língua Brasileira de Sinais I (PCC 18horas- aula)                            | ha: 72
+PSI5112 | Relações Humanas                                                             | ha: 36
+ZOT7804 | Apicultura                                                                   | ha: 54
+ZOT7808 | Avicultura                                                                   | ha: 72
+ZOT7809 | Suinocultura                                                                 | ha: 72
+ZOT7811 | Bovinocultura                                                                | ha: 54
+
+[Equivalências]
+BEG5107 = BEG5112
+CAL5200 = CAL5100
+CAL5421 = CAL5401
+CAL5422 = CAL5402
+CAL5527 = CAL5507
+CAL5562 = CAL5502
+CAL5565 = CAL5505
+CAL5580 = CAL5506
+CAL5581 = CAL5106
+CAL5582 = CAL5109
+CAL5583 = CAL5111
+CAL5584 = CAL5112
+CAL5585 = CAL5508
+CAL5586 = CAL5110
+CAL5587 = CAL5124
+CAL5588 = CAL5125
+CAL5589 = CAL5410
+FIT5930 = FIT5920
+FSC5061 = FSC7118
+FSC5064 = FSC7118
+FSC5071 = FSC7118
+FSC7303 = FSC7118
+MTM3100 = MTM3180
+MTM3101 = MTM3181
+MTM5104 = MTM3111
+MTM5512 = MTM3111
+QMC5152 = QMC5150
+QMC5232 = QMC5230
+QMC5302 = QMC5304
+QMC5310 = QMC5307
+QMC5461 = QMC5451
+ZOT7118 = ZOT7108

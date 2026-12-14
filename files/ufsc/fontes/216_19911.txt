@@ -1,0 +1,1070 @@
+                                             CURRÍCULO DO CURSO
+
+Curso:            216 - ENGENHARIA QUÍMICA
+
+Currículo:        19911
+
+Habilitação:      Engenharia Química
+
+Documentação:     Curso Reconhecido pela Portaria/MEC n° 06/1985 de 11/01/1985, publicado no D.O.U. de 15/01/1985. Renovação de
+
+                  Reconhecimento do Curso Portaria nº 1.316 de 03/09/2010, D.O.U. 06/09/2010
+
+                  Portaria n° 427/GR/1978 de 13/10/1978
+
+                  Renovação de Reconhecimento do Curso pela Portaria nº 111 de 04/02/2021 e Publicada no D.O.U. em 05/02/2021.
+
+Objetivo:         O curso de Engenharia Química tem por objetivo formar profissionais para atuarem em vários setores da indústria química, tais
+
+                  como: petróleo, petroquímica, tintas, papel e celulose, têxtil, cerâmica, podendo atuar como Engenheiros de Projetos,
+
+                  Engenheiros de Processo e de Produção, trabalhando no desenvolvimento e aprimoramento de novos processos e novos
+
+                  produtos.
+
+Titulação:        Engenheiro Químico
+
+Diplomado em:     Engenharia, área Química,  habilitação Engenharia Química
+
+Período de Conclusão do Curso:               Mínimo:     8 semestres         Máximo:          18 semestres
+
+Carga Horária Obrigatória:                   UFSC:     4374 H/A              CNE:  4320 H
+
+                                             Estágio:    720 H/A             Optativas Profissionais:       216 H/A
+
+Número de aulas semanais:                    Mínimo:     13                  Máximo:          30
+
+Coordenador do Curso:                        Prof.ª Dr.ª Camila Michels
+
+Telefone:                                    37212503
+
+10/12/2026 09:43  SeTIC - Superintendência de Governança Eletrônica e Tecnologia da Informação e Comunicação                    Página: 1        de  15
+                                                      CURRÍCULO DO CURSO
+
+Curso:            216 - ENGENHARIA QUÍMICA
+
+Currículo:        19911
+
+Habilitação:      Engenharia Química
+
+                                                                                    Fase 01
+
+Disciplina                                                 Tipo                     H/A  Aulas  Equivalentes                  Pré-Requisito       Conjunto         Pré CH
+
+                  O conceito de Engenharia. Metodologia da solução de problemas de Engenharia. Modelos e otimização. A Engenharia Química. Atribuições do Engenheiro
+
+                  Químico. Legislação e regulamentação profissional. Importância dos laboratórios na Engenharia Química. Organização Curricular.
+
+EQA5103           Introdução à Engenharia Química          Ob                       36       2  ENQ1103
+
+                  Introdução aos conceitos fundamentais da cinemática, dinâmica e estática. Leis de conservação da energia e do momento linear.
+
+FSC5101           Física I                                 Ob                       72       4  FSC1101
+
+                  Normas Técnicas, Noções de técnicas de traçado a mão livre, Sistemas de representação: Perpectiva e Projeções Ortogonais, Vistas omitidas, CAD,
+
+                  Cotagem, Noções de corte.
+
+GMT5617           Desenho Técnico para Engenharia Química  Ob                       72       4  EGR5617
+
+                  e de Alimentos
+
+                  Noções de sistemas de computação. Formulação de algoritmos e sua representação. Noções sobre linguagem de programação e programas. Implementação
+
+                  prática de algoritmos em uma linguagem de programação. Descrição de algumas aplicações típicas. Métodos computacionais na área científica e tecnológica.
+
+INE5201           Introdução à Ciência da Computação       Ob                       54       3  (CEC1128                ou
+
+                                                                                                CEC5201)
+
+                  Cálculo de funções de uma variável real: limites; continuidade; derivada; aplicações da derivada (taxas de  variação, retas tangentes e normais, problemas    de
+
+                  otimização e máximos e mínimos); integral definida e indefinida.
+
+MTM3110           Cálculo 1                                Ob                       72       4  (MTM3101 ou
+
+                                                                                                MTM5115                 ou
+
+                                                                                                MTM5161)
+
+                  Estrutura Atômica e Tabela Periódica. Propriedades Periódicas. Ligações Químicas. Reações Químicas e        Estequiometria. Teoria Ácido-Base. Soluções.
+
+                  Compostos de Coordenação.
+
+QMC5152           Química Geral e Inorgânica I             Ob                       72       4  QMC5150
+
+10/12/2026 09:43            SeTIC - Superintendência de Governança Eletrônica e Tecnologia da Informação e Comunicação                            Página: 2                 de  15
+                                                                 CURRÍCULO DO CURSO
+
+Curso:            216 - ENGENHARIA QUÍMICA
+
+Currículo:        19911
+
+Habilitação:      Engenharia Química
+
+                                                                       Fase 02
+
+Disciplina                                                       Tipo  H/A                     Aulas  Equivalentes  Pré-Requisito  Conjunto                                      Pré CH
+
+                  Estudo da Cinemática e Dinâmica da rotação de corpos rígidos. Oscilações e ondas Mecânicas(som). Estática e Dinãmica dos Fluídos. Noções sobre
+
+                  temperatura, calor, princípios da Termodiâmica e teoria cinética dos gases.
+
+FSC5002           Física II                                      Ob    72                      4      (FSC5112  ou  FSC5101                                                       90 hs
+
+                                                                                                      FSC5132)
+
+                  Complementação  dos conteúdos de mecânica, acústica, termologia. Obtida através de montagem e realização de experiências, em número de 12 (doze),
+
+                  versando sobre os tópicos acima.
+
+FSC5122           Física Experimental I                          Ob    54                      3      FSC1122       FSC5101
+
+                  -Aplicações   da integral definida. Técnicas de integração (por partes, substituição trigonométrica, frações parciais). Integral imprópria. Álgebra vetorial.  Estudo
+
+                  da reta e do  plano. Curvas planas. Superfícies. Funções de várias variáveis. Derivadas parciais. Máximos e mínimos de funções de duas variáveis.
+
+MTM3120           Cálculo 2                                      Ob    72                      4      (MTM3102 eh   (MTM3101 ou
+
+                                                                                                      MTM3111) ou   MTM3110)
+
+                                                                                                      (MTM3102 eh
+
+                                                                                                      MTM5512) ou
+
+                                                                                                      (MTM3111 eh
+
+                                                                                                      MTM5162) ou
+
+                                                                                                      (MTM5162 eh
+
+                                                                                                      MTM5512) ou
+
+                                                                                                      (MTM5116 eh
+
+                                                                                                      MTM5512) ou
+
+                                                                                                      (MTM5184 eh
+
+                                                                                                      MTM5512)
+
+                  -Matrizes. Determinantes. Sistemas lineares. Espaço vetorial real. Produto interno. Transformações lineares. Autovalores e autovetores de um operador linear.
+
+                  Diagonalização. Aplicações da Álgebra Linear.
+
+MTM3121           Álgebra Linear                                 Ob    72                      4      (MTM3112 ou
+
+                                                                                                      MTM5245   ou
+
+                                                                                                      MTM5247)
+
+                  Matéria. Conceitos gerais. Teoria atômica. Estrutura atômica. ConfiguraçãoEletrônica. Orbital Atômico. Ligações químicas: iônicas, covalentes, metálicas. Leis
+
+                  dos gases. Conceito de Mol. Funções químicas. Misturas. Soluções. Concentração de soluções. Equações químicas. Reações redox. Introdução ao Equilíbrio
+
+                  químico; ácidos ebases; ph. Calor de reação. Introdução á Termoquímica.
+
+QMC5125           Química Geral Experimental A                   Ob    36                      2      QMC1125       QMC5152
+
+                  Fundamentos: estrutura, ligações, isomeria de compostos orgânicos, estereoquímica. Classificação de reagentes e reações. Métodos de obtenção,
+
+                  propriedades químicas e físicas de alcanos, alcenos, alcadienos, alcinos e cicloalcanos. Efeitos eletrônicos. Ressonância e aromaticidade. Benzeno e
+
+                  compostos aromáticos relacionados.
+
+QMC5222           Química Orgânica Teórica A                     Ob    72                      4      QMC1222       QMC5152
+
+10/12/2026 09:43             SeTIC - Superintendência de Governança Eletrônica e Tecnologia da Informação e Comunicação            Página: 3                                      de     15
+                                                                    CURRÍCULO DO CURSO
+
+Curso:            216 - ENGENHARIA QUÍMICA
+
+Currículo:        19911
+
+Habilitação:      Engenharia Química
+
+                                                                                    Fase 03
+
+Disciplina                                                          Tipo            H/A  Aulas  Equivalentes  Pré-Requisito                   Conjunto                       Pré CH
+
+                  Operações básicas com vetores (forças).  Definição de momento de uma força.   Equivalência entre conjuntos de forças.   Equilíbrio de ponto material e de
+
+                  corpo rígido, no plano e no espaço.  Definição, cálculo e representação gráfica das cargas internas em vigas no plano.  Definição de deformações e de
+
+                  tensões.    Relações entre deformações e tensões (Lei de Hooke).  Análise dos efeitos individuais das cargas internas em vigas: cargas axiais, torques,
+
+                  momentos fletores e esforços cortantes.  Superposição de tensões normais.  Transformação de tensões (Círculo de Mohr).
+
+EMC5131           Estática e Introdução à Mecânica dos                      Ob      72       4  (EMC5125 eh   (FSC5002                    ou
+
+                  Sólidos                                                                       FSC5050)      FSC5112)                    ou
+
+                                                                                                              (FSC5132                    eh
+
+                                                                                                              MTM5162) ou
+
+                                                                                                              (FSC5132                    eh
+
+                                                                                                              MTM3102)
+
+                  Análise dos principais fenômenos da eletricidade  e magnetismo abrangendo o estudo de campo elétrico, potencial elétrico, capacitor, corrente elétrica, força
+
+                  eletromotriz, campo magnético e indução eletromagnética.
+
+FSC5113           Física III                                                Ob      72       4  FSC5133       (FSC5002                    ou
+
+                                                                                                              FSC5112                     ou
+
+                                                                                                              FSC5132)
+
+                  -Integração múltipla: integrais duplas e triplas. Noções de cálculo vetorial: curvas e superfícies. Campos escalares e vetoriais. Integrais de linha e de
+
+                  superfícies. Teoremas de Green, Stokes e da Divergência.
+
+MTM3103           Cálculo 3                                                 Ob      72       4  (MTM1163 ou   (MTM3102 ou
+
+                                                                                                MTM5163   ou  MTM3120                     ou
+
+                                                                                                MTM5803)      MTM5162)
+
+                  -Equações diferenciais ordinárias de primeira ordem. Equações diferenciais ordinárias lineares homogêneas de ordem n. Equações diferenciais ordinárias
+
+                  lineares não homogêneas de ordem 2. Noções gerais de Transformada de Laplace. Sistemas de Equações Diferenciais.
+
+MTM3131           Equações Diferenciais Ordinárias                          Ob      72       4  (MTM3102 ou   (MTM3120 eh
+
+                                                                                                MTM5117   ou  MTM3121) ou
+
+                                                                                                MTM5163)      (MTM3101 eh
+
+                                                                                                              MTM5162)
+
+                  Haletos de alquila e arila. Compostos organometálicos. Compostos orgânicos oxigenados. Compostos orgânicos nitrogenados. Compostos orgânicos
+
+                  sulfurados. Compostos polifuncionais carbonilados. Heterocíclicos. Compostos de interesse biológico. Compostos orgânicos de interesse tecnológico.
+
+QMC5229           Química Orgânica                                          Ob      72       4  QMC1229       QMC5222
+
+                  Cinética química e noções de dinâmica química.
+
+QMC5450           Fundamentos da Cinética Química                           Ob      36       2  QMC5412       (MTM5162 eh
+
+                                                                                                              QMC5152) ou
+
+                                                                                                              (MTM3102 eh
+
+                                                                                                              QMC5152) ou
+
+                                                                                                              (MTM3120 eh
+
+                                                                                                              QMC5152)
+
+10/12/2026 09:43            SeTIC - Superintendência de Governança Eletrônica e Tecnologia da Informação e Comunicação                        Página: 4                      de      15
+                                                             CURRÍCULO DO CURSO
+
+Curso:            216 - ENGENHARIA QUÍMICA
+
+Currículo:        19911
+
+Habilitação:      Engenharia Química
+
+                                                                   Fase 04
+
+Disciplina                                                   Tipo  H/A  Aulas                       Equivalentes  Pré-Requisito  Conjunto                               Pré CH
+
+                  Sistemas de unidade e análise dimensional. Balanços materiais. Balanços energéticos. Balanços material e energético combinados. Balanços em processos
+
+                  no estado não-estacionário.
+
+EQA5318           Introdução aos Processos Químicos          Ob    72                            4  (ENQ1321  ou  (FSC5002  eh
+
+                                                                                                    ENQ5318)      QMC5152) ou
+
+                                                                                                                  (FSC5112  eh
+
+                                                                                                                  QMC5152)
+
+                  Indutância e suas aplicações; as propriedades magnéticas da matéria: materiais diamagnéticos, paramagnéticos e ferromagnéticos, as leis que os regem.
+
+                  Equações de Maxwell: interpretação física e aplicações. Solução de circuitos em série (RLC) de corrente alternada e transformadores. Luz: natureza,
+
+                  propagação e fenômenos ópticos (interferência, difração e polarização). Física Moderna: introdução à Mecânica Quântica, Física Atômica e Nuclear.
+
+                  Relatividade Especial: Leis e aplicações.
+
+FSC5114           Física IV                                  Ob    72                            4  FSC5120       FSC5113
+
+                  Complementação dos conteúdos de eletrostática, eletromagnetismo e óptica.Obtida através de montagem e realização de experiências em número de 12
+
+                  (doze) versando sobre os tópicos acima.
+
+FSC5123           Física Experimental II                     Ob    54                            3  FSC5125       FSC5113
+
+                  Sequências e séries numéricas. Sequências e séries de funções: séries de potências e séries de Fourier. Equações diferenciais parciais: método da
+
+                  separação de variáveis nas equações clássicas da onda, do calor e de Laplace.
+
+MTM3104           Cálculo 4                                  Ob    72                            4  (MTM5164 ou   (MTM3102 ou
+
+                                                                                                    MTM5166   ou  MTM3131)
+
+                                                                                                    MTM5804)
+
+                  Síntese e técnicas de purificação de substâncias orgânicas líquidas: Destilação simples e fracionada. Destilação por arraste de vapor. Síntese e técnicas de
+
+                  purificação de substâncias orgânicas sólidas: Recristalização e uso de carvão ativo. Técnicas de refluxo e utilização de Tubo Dean-Stark. Determinação de
+
+                  pureza de compostos orgânicos através de constantes físicas. Purificação de sólidos por sublimação. Técnicas e extração: líquido-líquido e Soxhlet
+
+                  Cromatografia: Camada delgada e coluna.
+
+QMC5230           Química Orgânica Experimental I            Ob    72                            4  QMC1230       QMC5222
+
+                  Equilíbrio químico ácido-base. Equilíbrio químico em sistemas heterogêneos. Equilíbrios químico de óxido-redução. Equilíbrio químico de complexação.
+
+                  Princípios da gravimétrica e volumétrica.
+
+QMC5350           Fundamentos da Química Analítica           Ob    36                            2  QMC5312       QMC5152
+
+10/12/2026 09:43  SeTIC - Superintendência de Governança Eletrônica e Tecnologia da Informação e Comunicação                     Página: 5                                      de  15
+                                                    CURRÍCULO DO CURSO
+
+Curso:            216 - ENGENHARIA QUÍMICA
+
+Currículo:        19911
+
+Habilitação:      Engenharia Química
+
+                                                                                    Fase 05
+
+Disciplina                                                   Tipo                   H/A  Aulas  Equivalentes                       Pré-Requisito          Conjunto         Pré CH
+
+                  Pessoas. Bens. Fato jurídico. Direito de vizinhança. A empresa. Registro do Comércio. Nome comercial. Propriedade industrial. Sociedades comerciais.
+
+                  Títulos de crédito. Empregado. Empregador. Contrato de trabalho. Estabilidade e Fundo de Garantia do Tempo de Serviço. Segurança e Medicina do
+
+                  Trabalho. Previdência Social. Legislação relativa aos profissionais da engenharia. CONFEA. CREA. Exercício profissional. Responsabilidade profissional.
+
+                  Registro de autonomia de planos e projetos. Remuneração profissional.
+
+DIR5996           Noções Gerais de Direito                                      Ob  54       3  (DPS1140          ou
+
+                                                                                                DPS5140)
+
+                  Metais ferrosos e não ferrosos. Metais não ferrosos especiais. Produtos minerais não metálicas. Polímeros. Revestimentos protetores metálicos e tintas.
+
+                  Critérios de seleção de materiais de construção de equipamentos da indústria química. Ensaio dos materiais. Corrosão.
+
+EQA5201           Materiais e Corrosão                                          Ob  54       3  (ENQ1201          ou               (QMC5412 ou
+
+                                                                                                ENQ5201)                           QMC5450)
+
+                  Primeira Lei da Termodinâmica e o balanço de energia; Entropia e a Segunda Lei da Termodinâmica; Máquinas Térmicas; Equações de estado; Propriedades
+
+                  termodinâmicas de substâncias reais; Equilíbrio, estabilidade e mudanças de fase de substâncias puras; Fugacidade.
+
+EQA5341           Termodinâmica para Engenharia Química I                       Ob  72       4  (ENQ1341          ou               (EQA5318       eh
+
+                                                                                                ENQ5341)                           MTM5162) ou
+
+                                                                                                                                   (EQA5318       eh
+
+                                                                                                                                   MTM3102) ou
+
+                                                                                                                                   (EQA5318       eh
+
+                                                                                                                                   MTM3120)
+
+                  Estática dos fluidos. Balanços globais e diferenciais de massa, energia e quantidade de movimento. Análise dimensional e similaridade.
+
+EQA5415           Fenômenos de Transferência I                                  Ob  72       4  (ENQ1415          ou               (EQA5318       eh
+
+                                                                                                ENQ5415)                           MTM5162) ou
+
+                                                                                                                                   (EQA5318       eh
+
+                                                                                                                                   MTM3102) ou
+
+                                                                                                                                   (EQA5318       eh
+
+                                                                                                                                   MTM3120)
+
+                  Teoria da probabilidade. Variáveis aleatórias e distribuição      de probabilidade. Principais distribuições de  probabilidade  discretas. Distribuição normal.
+
+                  Outras distribuições de probabilidade contínuas. Estimação de parâmetros. Testes de hipóteses.
+
+INE5108           Estatística e Probabilidade para Ciências                     Ob  54       3  (CEC1221          ou               (MTM3102 ou
+
+                  Exatas                                                                        CEC5108)                           MTM3120        ou
+
+                                                                                                                                   MTM5162)
+
+                  Erros e Sistemas de Numeracão. Solução de equações algébricas e transcendentais. Solução de equações polinomiais. Sistemas de equações lineares e não
+
+                  lineares. Interpolação Ajustamento de curvas. Integração numérica. Solução numérica de equações diferenciais ordinárias e sistemas de equações
+
+                  diferenciais.
+
+INE5202           Cálculo Numérico em Computadores                              Ob  72       4  (CEC1103          ou               (INE5201       eh
+
+                                                                                                CEC5202)                           MTM5163) ou
+
+                                                                                                                                   (INE5201       eh
+
+                                                                                                                                   MTM3103)
+
+                  Condutimetria.Potenciometria. Espectroscopia de absorção mlecular no ultravioleta e visível. Espectrometria de absorção atômica. Espectrometria de emissão
+
+                  óptica por plasma indutivamente acoplado (ICP OES) e espectrometria de masssa com plasma indutivamente acoplado (ICP-MS). Fotometria de chama.
+
+                  Cromatografia gasosa. Cromatografia líquida de alta eficiência. Métodos térmicos de análise.
+
+QMC5351           Química Analítica Instrumental                                Ob  72       4  QMC5314                            (QMC5312 ou
+
+                                                                                                                                   QMC5350)
+
+10/12/2026 09:43          SeTIC - Superintendência de Governança Eletrônica e Tecnologia da Informação e Comunicação                                      Página: 6                de  15
+                                                      CURRÍCULO DO CURSO
+
+Curso:            216 - ENGENHARIA QUÍMICA
+
+Currículo:        19911
+
+Habilitação:      Engenharia Química
+
+                                                                  Fase 06
+
+Disciplina                                                  Tipo  H/A  Aulas  Equivalentes                                             Pré-Requisito  Conjunto            Pré CH
+
+                  Estrutura celular de organismos procarióticos e eucarióticos. Crescimento microbiano: cinética requerimentos nutricionais. Estrutura geral e função de
+
+                  proteínas, carboidratos, lipídios e ácidos nucléicos. Enzimas: cinética e regulação. Bioenergética celular. Principais vias do metabolismo de carboidratos e
+
+                  lipídios. Bases bioquímicas dos processos biotecnológicos. Interrelações e regulação metabólica. Introdução à biologia molecular.
+
+BQA5126           Introdução à Engenharia Bioquímica        Ob    72       4                                                           QMC5230
+
+                  Operações unitárias da indústria química e de alimentos utilizados para o transporte de fluídos; agitação e mistura, fragmentação, separação, classificação e
+
+                  transporte de sólidos, fluidização, separação, gás-sólido e líquido-sólido: filtração, sedimentação, centrifugação.
+
+EQA5313           Operações Unitárias de Transferência de   Ob    72       4  (ENQ5313) ou                                             EQA5415
+
+                  Quantidade de Movimento                                     (ENQ1303                                 eh
+
+                                                                              ENQ1304)
+
+                  Propriedades termodinâmicas das misturas homogêneas. Propriedade molar parcial. Propriedade em excesso. Coeficiente de atividade. Equilíbrio de fase.
+
+                  Coeficientes de atividades obtido experimentalmente. Equilíbrio químico. Equilíbrio multireacional.
+
+EQA5342           Termodinâmica para Engenharia Química II  Ob    72       4  (ENQ1342                                 ou              EQA5341
+
+                                                                              ENQ5342)
+
+                  Cinética das reações homogêneas. Introdução ao Cálculo de Reatores. Equações básicas dos reatores. Comparação de reatores de mistura e tubular.
+
+                  Combinação de reator tubular e de mistura. Reatores ideais não isotérmicos. Reatores não ideais.
+
+EQA5408           Cálculo de Reatores I                     Ob    72       4  (ENQ1408                                 ou              EQA5318
+
+                                                                              ENQ5408)
+
+                  Transferência de calor por condução. Transferência de calor por convecção. Radiação térmica.
+
+EQA5416           Fenômenos de Transferência II             Ob    72       4  (ENQ1416                                 ou              EQA5415
+
+                                                                              ENQ5416)
+
+10/12/2026 09:43  SeTIC - Superintendência de Governança Eletrônica e Tecnologia da Informação e Comunicação                                          Página: 7                  de  15
+                                                                CURRÍCULO DO CURSO
+
+Curso:            216 - ENGENHARIA QUÍMICA
+
+Currículo:        19911
+
+Habilitação:      Engenharia Química
+
+                                                                      Fase 07
+
+Disciplina                                                      Tipo  H/A  Aulas                          Equivalentes  Pré-Requisito                Conjunto           Pré CH
+
+                  Sistema Econômico: juros simples e compostos; taxa nominal e efetiva; método valor atual; balanço e princípios contábeis básicos. Plano de cotas. Patrimônio
+
+                  líquido. Demonstração de lucros e perdas. Sistema tributário. Estoques. Classificação ABC. Introdução à administração financeira.
+
+EPS5211           Programação Econômica e Financeira            Ob    54       3                          EPS1211                                                       2000 hs Ob
+
+                  Engenharia Bioquímica. Cinética enzimática. Reatores ideais, reatores reais. Estequiometria e cinética microbiana. Biorreatores. Tecnologia dos biorreatores.
+
+                  Reatores com enzimas e células imobilizadas.
+
+EQA5316           Engenharia Bioquímica                         Ob    72       4                          (ENQ1316  ou  (BQA5126                eh
+
+                                                                                                          ENQ5316)      EQA5318)
+
+                  Operações unitárias da indústria química envolvendo fenômenos de transferência de calor (trocadores de calor, evaporadores).
+
+EQA5331           Operações Unitárias de Transferência de       Ob    72       4                          (ENQ1331  ou  EQA5416
+
+                  Calor I                                                                                 ENQ5331)
+
+                  Capilaridade. Termodinâmica de Interfaces; aspectos elétricos da química superficial; interfaces sólidos-líquidos-gás; Molhabilidade e detergência; Adsorção;
+
+                  Fricção, Lubrificação e Adesão; Emulsões, espumas e aerosóis. Quimissorção e catálise.
+
+EQA5345           Fenômenos de Superfície                       Ob    72       4                                        EQA5342
+
+                  Reatores multifásicos. Catálise heterogênea. Reatores catalíticos heterogêneos. Reatores fluido-fluido. Reatores sólido-fluido. Análise de reatores.
+
+EQA5409           Cálculo de Reatores II                        Ob    72       4                          (ENQ1409  ou  EQA5408
+
+                                                                                                          ENQ5409)
+
+                  Transferência de massa por difusão. Transferência de massa por convecção. Correlações para o cálculo dos coeficientes de transferência de massa.
+
+EQA5417           Fenômenos de Transferência III                Ob    72       4                          (ENQ1417  ou  EQA5415
+
+                                                                                                          ENQ5417)
+
+-                 Optativa I                                    Op    54       3
+
+10/12/2026 09:43           SeTIC - Superintendência de Governança Eletrônica e Tecnologia da Informação e Comunicação                                Página: 8                   de  15
+                                                         CURRÍCULO DO CURSO
+
+Curso:            216 - ENGENHARIA QUÍMICA
+
+Currículo:        19911
+
+Habilitação:      Engenharia Química
+
+                                                                 Fase 08
+
+Disciplina                                                 Tipo  H/A  Aulas                              Equivalentes           Pré-Requisito  Conjunto               Pré CH
+
+                  Argila e calcário como matéria prima. Indústria de Madeira e do Papel. Refino do Petróleo. Petroquímica.
+
+EQA5214           Indústrias Químicas                      Ob    72       4                              (ENQ5214) ou           EQA5318
+
+                                                                                                         (ENQ1101           eh
+
+                                                                                                         ENQ1102)
+
+                  Modelos matemáticos para sistemas de Engenharia Química. Resolução numérica a parâmetros concentrados. Resolução numérica a parâmetros
+
+                  distribuídos. Noções de balanço de massa e energia de plantas químicas em computador.
+
+EQA5312           Análise e Simulação de Processos         Ob    72       4                              (ENQ1312           ou  (EQA5416  eh
+
+                                                                                                         ENQ5312)               INE5202)
+
+                  Operações unitárias da indústria química e de alimentos envolvendo fenômenos de transferência simultânea de calor e massa: destilação, absorção, extração,
+
+                  secagem.
+
+EQA5333           Operações Unitárias de Transferência de  Ob    72       4                              (ENQ1333           ou  EQA5416
+
+                  Calor e Massa                                                                          ENQ5333)
+
+                  Generalidades para implantação e planejamento de uma indústria química. Simbologia utilizada em processos químicos. Tipos de plantas, templates e
+
+                  maquetes. Tipos de fluxogramas. Generalidades sobre Layout industrial e sobre cartas de processos. Identificação das variáveis de processo e de projeto e
+
+                  os parâmetros de equipamentos. Estudo da Economia de processos químicos. Número de variáveis necessárias ao Cálculo de um processo. Equações de
+
+                  projeto de um dado processo e utilização da equação de projeto para otimização do processo. Utilização de computadores eletrônicos nas equações de
+
+                  projeto e na otimização. Elaboração, análise e otimização de um processo químico específico.
+
+EQA5506           Projetos I                               Ob    72       4                              (ENQ1505           ou                                        2520 hs Ob
+
+                                                                                                         ENQ5506)
+
+                  Desenvolvimento de práticas de laboratório envolvendo conceitos de fenômenos de transferência e operações unitárias, com montagem, medição e análise
+
+                  dos resultados.
+
+EQA5531           Laboratório de Fenômenos de              Ob    72       4                              (ENQ1531           ou  (EQA5313  eh
+
+                  Transferência e Operações Unitárias I                                                  ENQ5531)               EQA5416)
+
+-                 Optativa II                              Op    54       3
+
+10/12/2026 09:43            SeTIC - Superintendência de Governança Eletrônica e Tecnologia da Informação e Comunicação                         Página: 9                     de  15
+                                                          CURRÍCULO DO CURSO
+
+Curso:            216 - ENGENHARIA QUÍMICA
+
+Currículo:        19911
+
+Habilitação:      Engenharia Química
+
+                                                                Fase 09
+
+Disciplina                                                Tipo  H/A  Aulas  Equivalentes                                  Pré-Requisito  Conjunto  Pré CH
+
+                  Ciência do ambiente. Tratamento de água para uso industrial. Tratamento de efluentes. Poluentes atmosféricos e seu tratamento. Instrumentação e análise no
+
+                  controle da poluição ambiental.
+
+EQA5309           Engenharia Ambiental                    Ob    72       4  (ENQ1309                                  ou  EQA5313
+
+                                                                            ENQ5309)
+
+                  Elaboração, dimensionamento e otimização de um projeto de processos químicos de âmbito industrial.
+
+EQA5508           Projeto de Conclusão de Curso           Ob    54       3  EQA5507                                       EQA5506
+
+                  Conteúdo multidisciplinar com experiências na área de Fundamentos e Processos de Engenharia Química.
+
+EQA5517           Laboratório para Engenharia Química     Ob    54       3  (ENQ5517) ou                                  (EQA5342  eh
+
+                                                                            (ENQ1515                                  eh  EQA5409)
+
+                                                                            ENQ1516)
+
+                  Controle automático de processos: características estáticas e dinâmicas do processo, do controlador e do elemento final. Função de transferência. Atuação do
+
+                  controlador. Estudo frequencial.
+
+EQA5521           Controle de Processos I                 Ob    72       4  (ENQ1521                                  ou  (EQA5417) eh
+
+                                                                            ENQ5521)                                      (MTM3104 ou
+
+                                                                                                                          MTM5164)
+
+                  Desenvolvimento de práticas de laboratório envolvendo conceitos de fenômenos de transferência e operações unitárias, com montagem, medição e análise
+
+                  dos resultados.
+
+EQA5532           Laboratório de Fenômenos de             Ob    72       4  (ENQ1532                                  ou  (EQA5331  eh
+
+                  Transferência e Operações Unitárias II                    ENQ5532)                                      EQA5417)
+
+-                 Optativa III                            Op    54       3
+
+-                 Optativa IV                             Op    54       3
+
+                  (*) A optativa IV - tem 54h/a
+
+10/12/2026 09:43  SeTIC - Superintendência de Governança Eletrônica e Tecnologia da Informação e Comunicação                             Página: 10                     de      15
+                                                       CURRÍCULO DO CURSO
+
+Curso:            216 - ENGENHARIA QUÍMICA
+
+Currículo:        19911
+
+Habilitação:      Engenharia Química
+
+                                                                                Fase 10
+
+Disciplina                                                 Tipo                 H/A  Aulas   Equivalentes                                 Pré-Requisito  Conjunto            Pré  CH
+
+                  Estágio supervisionado com carga horária miníma de 600 horas, em indústria ou instituição de pesquisa relacionados a área de           Engenharia Química.
+
+                  Atividade individual orientada por um docente do departamento. Apresentação de relatório das atividades desenvolvidas.
+
+EQA5615           Estágio Supervisionado                   Ob                   720      40  (ENQ1615           ou                        (EQA5333) eh                   3474     hs Ob
+
+                                                                                             ENQ5615)                                     (QMC5412 ou
+
+                                                                                                                                          QMC5450)
+
+                                                           Disciplinas Optativas
+
+Disciplina                                                 Tipo                 H/A  Aulas   Equivalentes                                 Pré-Requisito  Conjunto            Pré CH
+
+                  Conceitos, histórico (dados, informação e conhecimento). Diretrizes e recomendações básicas e principais abordagens utilizadas na gestão do conhecimento.
+
+                  Criação do conhecimento: formatos e conversões. Facilitadores do trabalho com o formato tácito e explícito do conhecimento. Aplicações da tecnologia da
+
+                  informação na gestão do conhecimento. Aplicação da gestão do conhecimento na organização por meio de seus processos empresariais.
+
+EGC5013           Gestão do Conhecimento nas               Op                   72       4
+
+                  Organizações
+
+                  Reações e propriedades dos óleos e gorduras. Transporte e armazenamento das matérias primas oleaginosas. Extração de óleos e gorduras. Refinação e
+
+                  hidrogenação. Equipamentos, instalações industriais e serviços de suporte. Cálculo dos rendimentos e custos industriais. Aproveitamento de sub-produtos e
+
+                  tratamento de resíduos. Recepção e controle da matéria prima para produção de bebidas. Estocagem. Processamento de bebidas não alcoolicas fermentadas
+
+                  e destiladas.
+
+EQA5219           Indústrias de Óleos, Gorduras e Bebidas  Op                   54       3
+
+                  Introdução. Processos fermentativos. Producão de biomassa. Produção de alcóois. Produção de solventes. Produção de ácidos. Produção de
+
+                  polissacarídeos. Produção de antibióticos. Produção de vitaminas. Produção de enzimas. Transformações de esteróides.
+
+EQA5226           Fermentações Industriais                 Op                   54       3
+
+                  Acidentes em plantas. Segurança no transporte de substâncias químicas. Equipamentos de proteção individual e coletivo. Prevenções de acidentes com
+
+                  líquidos combustíveis e inflamáveis. Requisitos básicos em projetos para prevenções de acidentes. Normas e legislação básica sobre segurança. Algumas
+
+                  propriedades dos produtos químicos.
+
+EQA5230           Segurança em Indústria                   Op                   54       3   ENQ5230
+
+                  Materiais fibrosos. Processos de produção do fio. Fios naturais, sintéticos e suas propriedades. Propriedades do tecido, gramatura, malhas e dos tecidos.
+
+                  Tingimento. Antioxidantes e controle microbiano nos tecidos.
+
+EQA5235           Tecnologia Têxtil                        Op                   54       3   (ENQ1235           ou                        EQA5214
+
+                                                                                             ENQ5235)
+
+                  Técnicas de mineração, preparação e composição de argilas para a producão de materiais cerâmicos. Descrição do processo e condições de operação na
+
+                  produção de azulejos e tijolos refratários. Tópicos de cerâmica fina, isolantes elétricos para a indústria eletrônica.
+
+EQA5236           Tecnologia Cerâmica                      Op                   54       3   (ENQ1236           ou                        EQA5201
+
+                                                                                             ENQ5236)
+
+                  O petróleo, a composição e fracionamento. O eteno como fonte de matéria-prima para indústria  petroquímica. Produção de MVC, PVC. Produção do
+
+                  butadieno. Produção do estireno. Outros derivados do eteno.
+
+EQA5237           Petroquímica                             Op                   54       3   (ENQ1237           ou                        EQA5214
+
+                                                                                             ENQ5237)
+
+                  Aplicação das principais estratégias de controle aos equipamentos e processos da indústria de petróleo e gás. Estudo de casos: Reatores FCC,
+
+                  Fracionadores, Colunas de Destilação, Trocadores de Calor.
+
+EQA5238           Análise e Controle de Processos da       Op                   54       3
+
+                  Indústria de Petróleo e Gás
+
+                  O petróleo e seus derivados. Caracterização das formações geológicas. Reservatórios. A prospecção de petróleo e os métodos de perfuração de poços. O
+
+                  processo de completação e métodos de elevação de petróleo. Processamento primário de fluidos. Refino de petróleo, processos e equipamentos.
+
+EQA5239           Fundamentos da Engenharia de Petróleo    Op                   54       3
+
+                  Conceitos básicos em catálise heterogênea. Adsorção e modelos cinéticos. Preparação e fabricação de catalisadores. Caracterização. Catalisadores
+
+                  metálicos suportados. Catalisadores ácidos e zeólitas. Transferência de massa em catálise heterogênea. Principais processos catalíticos heterogêneos.
+
+                  Desativação de catalisadores.
+
+EQA5413           Catálise Heterogênea                     Op                   54       3   (ENQ1413           ou                        EQA5409
+
+                                                                                             ENQ5413)
+
+10/12/2026 09:43  SeTIC - Superintendência de Governança Eletrônica e Tecnologia da Informação e Comunicação                                              Página: 11              de  15
+                                                                  CURRÍCULO DO CURSO
+
+Curso:                 216 - ENGENHARIA QUÍMICA
+
+Currículo:             19911
+
+Habilitação:           Engenharia Química
+
+                                                                                                         (ENQ1413    ou         EQA5409
+
+                                                                                                         ENQ5413)
+
+                  Aprofundamento e desdobramento de matéria na área de operações unitárias e fenômenos de transferência.
+
+EQA5425           Tópicos Especiais em Fenômenos de               Op            54            3          (ENQ1425    ou         (EQA5313          eh
+
+                  Transferência e Operações Unitárias                                                    ENQ5425)               EQA5417)
+
+                  Biocombustíveis: Histórico; Combustíveis Convencionais; Conceitos, Mercado
+
+                  de Créditos de Carbono; Biocombustíveis  Sólidos, Líquidos e Gasosos;
+
+                  Matérias Primas; Biodiesel; Etanol; Tecnologias de Produção;
+
+                  Sustentabilidade; Desafios e Potencialidades.
+
+EQA5426           Tópicos Especiais em Engenharia Química         Op            54            3
+
+                  I
+
+                  Estudo do desenvolvimento de novos produtos: matéria-prima,   composição,   operações  unitárias,  resíduos,  embalagem      e  estimativa  de  rendimento e custo.
+
+                  Desenvolvimento de um produto por equipes de estudantes.
+
+EQA5427           Tópicos Especiais em Engenharia de              Op            54            3
+
+                  Alimentos
+
+EQA5429           Tópicos Especiais em Engenharia Química         Op            54            3
+
+                  II
+
+EQA5430           Tópicos Especiais em Engenaria Química          Op            54            3
+
+                  III
+
+                  _
+
+EQA5501           Estágio Curricular Optativo I                   Op            54            3          ENQ5501
+
+                  _
+
+EQA5502           Iniciação Científica                            Op            54            3          ENQ5502                                                         1400 hs Ob
+
+EQA5512           Estágio Curricular Optativo II                  Op
+
+                  História do papel e desenvolvimento tecnológico da indústria de celulose e papel no Brasil e no mundo. Matérias-primas para         fabricação de pasta celulósica.
+
+                  Etapas do processo de fabricação de pasta celulósica e papel: preparação de madeira, processos de obtenção e processamento da pasta celulósica e
+
+                  técnicas de fabricação do papel.
+
+EQA5550           Tecnologia de Celulose e Papel                  Op            54            3          ENQ5550                EQA5214
+
+                  Polímeros. Mecanismos de polimerização. Caracterização dos polímeros. Processos de polimerização. Processos de transformação de polímeros.
+
+                  Reprocessamento e reciclagem de polímeros. Técnicas matemáticas para o cálculo das curvas de distribuição de peso molecular.
+
+EQA5560           Introdução à Engenharia de Sistemas             Op            54            3                                 QMC5229
+
+                  Poliméricos
+
+                  Fundamentos de bioquímica. Biologia molecular e Biologia celular. Conceitos e ferramentas de bioinformática. Análise de dados de sequenciamento
+
+                  genômico, genomica, proteômica e metabolômica. Fundamentos de engenharia metabólica. Regulação gênica. Análise de vias matabólicas e regulatórias.
+
+                  Conceitos e aplicações de engenharia genômica.
+
+EQA5561           Introdução à Engenharia Genômica                Op            54            3
+
+                  O papel dos métodos numéricos na engenharia química. Ferramentas computacionais disponíveis e sua utilização na área de engenharia. Resolução de
+
+                  modelos não lineares físico-químicos e biológicos empregando-se métodos numéricos e ferramentas computacionais.
+
+EQA5562           Aplicação de Ferramentas Computacionais         Op            54            3                                 (EQA5415          eh
+
+                  na Solução de Problemas de Eng. Química                                                                       INE5202)          eh
+
+                                                                                                                                (MTM3104 ou
+
+                                                                                                                                MTM5164)
+
+EQA5563           Atividades de Gestão e Empreendedorismo         Op            54            3                                                                          1400 hs Ob
+
+                  Especificidades da indústria de petróleo e gás. Controle de operação de poços. Controle de estações de superfície. Controle de elevação e de bombeio.
+
+                  Inteligência artificial aplicada. Controle baseado em modelo híbrido. Controle supervisório. Controle não linear. Detecção de falhas e meio ambiente.
+
+EQA5622           Pós-Graduação - Controle de Processos da        Op            54            3
+
+                  Indústria de Petróleo e Gás
+
+10/12/2026 09:43       SeTIC - Superintendência de Governança Eletrônica e Tecnologia da Informação e Comunicação                                                 Página: 12  de       15
+                                                     CURRÍCULO DO CURSO
+
+Curso:               216 - ENGENHARIA QUÍMICA
+
+Currículo:           19911
+
+Habilitação:         Engenharia Química
+
+                  Aplicação do método dos volumes finitos para a solução de problemas ambientais e da indústria do petróleo e gás. Simulação computacional de reatores
+
+                  químicos e biorreatores homogêneos e heterogêneos. Simulação computacional de processos de remoção de poluentes líquidos, gasosos e particulados.
+
+                  Simulação de processos de separação na indústria de petróleo e gás.
+
+EQA5623           Pós- Graduação  - Simulação Numérica de        Op  54                  3
+
+                  Fenômenos de Transporte
+
+                  Classificação da biomassa. Caracterização físico-química. Processos de conversão: pirólise, gaseificação e combustão - balanço de massa e energia.
+
+                  Controle da emissão de poluentes.
+
+EQA5624           Pós-Graduação Conversão            Térmica de  Op  54                  3
+
+                  Biomassa
+
+                  Projeto e operação de biorreatores. Monitoramento e segurança de biorreatores. Inovações na configuração de biorreatores. Alteração de escala de
+
+                  biorreatores. Análise de bioprocessos com biocatalisadores imobilizados. Aplicações de biorreatores em processos sustentáveis.
+
+EQA5625           Pós-Graduação - Tecnologia de                  Op  54                  3
+
+                  Biorreatores
+
+                  Fundamentos dos processos de separação por adsorção, absorção, extração e membranas; Processos cíclicos de adsorção e absorção; Extração
+
+                  supercrítica; Membranas: operações de fluxo transversal e tangencial.
+
+EQA5626           Pós-Graduação - Fundamentos em                 Op  54                  3
+
+                  Processos de Separação
+
+EQA5627           Pós-Graduação - Tecnologias de Produção        Op  54                  3
+
+                  de Biocombustíveis
+
+EQA5801           Programa de Intercâmbio I                      Op
+
+                  _
+
+EQA5802           Programa de Intercâmbio II                     Op                                  EQA5801
+
+EQA5803           Programa de Intercâmbio III                    Op                                  EQA5802
+
+                  Prática de conversação em Libras habilitando o aluno a se comunicar nível básico. Mitos e Crenças relacionadas à Língua Brasileira de Sinais (Libras) e aos
+
+                  Surdos. Noções sobre os estudos linguísticos das línguas de sinais em diferentes níveis da descrição linguística. Conceitos básicos da Língua Brasileira de
+
+                  Sinais como iconicidade e arbitrariedade e aspectos culturais e históricos específicos da comunidade surda brasileira. Educação de surdos, papéis dos
+
+                  professores e de intérpretes de libras-português em uma perspectiva inclusiva. Atividades de prática como componente curricular aplicadas à comunicação
+
+                  em Libras.
+
+LSB7244           Língua Brasileira de Sinais - Libras I (PCC    Op  72                  4  LSB7904
+
+                  18h-a)
+
+10/12/2026 09:43          SeTIC - Superintendência de Governança Eletrônica e Tecnologia da Informação e Comunicação                              Página: 13                   de  15
+                                                   CURRÍCULO DO CURSO
+
+Curso:            216 - ENGENHARIA QUÍMICA
+
+Currículo:        19911
+
+Habilitação:      Engenharia Química
+
+                                    PAM - Programa Avançado de Matemática
+
+Disciplina                                                                Tipo  H/A   Aulas                  Equivalentes     Pré-Requisito  Conjunto                    Pré CH
+
+                  Números: propriedades básicas, valor absoluto, desigualdades, números naturais, inteiros, racionais e reais. Funções reais de uma variável real: gráficos,
+
+                  limites, continuidade, ínfimo e supremo, existência de máximo de uma função contínua em um intervalo fechado. Derivada: diferenciação, significado da
+
+                  derivada, convexidade, derivada da função inversa. Integral: somas de Riemann, Teorema fundamental do cálculo. Funções trigonométricas, logarítmica e
+
+                  exponencial. Aplicações numéricas. Uso de pacotes.
+
+MTM5801           H Cálculo I                                             Op    108   6                      MTM5161
+
+                  Integral, Técnicas de Integração, Aproximações por Polinômios, Seqüências e Séries, Convergência Uniforme.
+
+MTM5802           H Cálculo II                                            Op    108   6                      (MTM3102 ou      MTM5801
+
+                                                                                                             MTM5162)
+
+                  Sistemas de coordenadas: cartesianas, polares, cilíndricas, esféricas, mudança de coordenadas. Funções reais de várias variáveis: gráficos, limite,
+
+                  continuidade, derivação, gradiente, derivada direcional. Funções vetoriais: campos de vetores, divergente, rotacional, cálculo diferencial vetorial. Derivadas de
+
+                  ordem superior: teorema de Taylor, extremos de funções reais, multiplicadores de Lagrange, teorema da função implícita. Integrais duplas: integração sobre
+
+                  diversos tipos de regiões, mudança na ordem de integração. Uso de pacotes. Aplicações numéricas.
+
+MTM5803           H Cálculo III                                           Op    108   6                      (MTM3103 ou      MTM5802
+
+                                                                                                             MTM5163)
+
+                  Integrais de Curva e Superfícies, Teoremas de Integração da Análise Vetorial, Aplicações.
+
+MTM5804           H-Cálculo IV                                            Op    108   6                      MTM5166          MTM5803
+
+                  Espaços vetoriais. Bases e dimensão. Transformações lineares. Produto interno. Bases ortonormais. Decomposição QR. Autovalores e autovetores de um
+
+                  operador linear. Métodos numéricos para cálculo de autovalores e autovetores. Matrizes autoadjuntas e o teorema espectral. Identificação de cônicas em R2 e
+
+                  quádricas em R3. Uso de pacotes. Aplicações numéricas.
+
+MTM5812           H-Álgebra II                                            Op    108   6                      MTM5245          MTM5512
+
+                  Autovalores e autovetores: aplicações, Matrizes definidas positivas, Computação com matrizes,
+
+                  Programação linear , Uso de pacotes computacionais
+
+MTM5813           H-Álgebra III                                           Op    108   6                                       MTM5812
+
+                  Convergência em Espaços Euclidianos. Teoria Geral das EDO.
+
+                  Transformada de Laplace. Séries de Fourier. Problemas de fronteira
+
+                  para EDO e EDP. Uso de Pacotes.
+
+MTM5814           H-Análise Linear                                        Op    108   6                                       MTM5813
+
+Observações
+
+O aluno somente poderá matricular-se na disciplina EQA5615 – Estágio Supervisionado (10ª fase), após cursar todas as disciplinas
+
+anteriores, com aproveitamento, ou seja, todas as disciplinas obrigatórias e mais duas disciplinas optativas, perfazendo um total de
+
+3.474 h/a.
+
+A carga horária do curso não inclui as h/a referentes à Educação Física Curricular.
+
+Estabelecer, para efeito de integralização curricular dos alunos, o cumprimento de 216 h/a de carga mínima obrigatória de disciplinas
+
+optativas, das quais, no mínimo, 162 h/a devem ser do rol definido na estrutura curricular. As demais 54 h/a podem ser de livre
+
+escolha dentre as disciplinas oferecidas pela UFSC, obedecidos os pré-requisitos.
+
+Considerar como optativas, para efeito de integralização curricular dos alunos, as 54 h/a de EFC I cursadas até 97.2, inclusive.
+
+Dispensar do cumprimento da disciplina MTM5161 – Cálculo A (72 h/a) o aluno que cursou com aproveitamento a disciplina
+
+MTM7001 – Cálculo Não Presencial.
+
+Parágrafo único – Os requisitos para matrícula na referida disciplina constam na Portaria nº 060/PREG/00, de 09/05/2000 (Portaria nº
+
+030/PREG/01). A Portaria nº 079/PREG/01 antecipa para o segundo período letivo de 2000 os efeitos da Portaria nº 030/PREG/01,
+
+conforme 19/03/2001.
+
+10/12/2026 09:43  SeTIC - Superintendência de Governança Eletrônica e Tecnologia da Informação e Comunicação                                 Página: 14                              de  15
+                                            CURRÍCULO DO CURSO
+
+Curso:            216 - ENGENHARIA QUÍMICA
+
+Currículo:        19911
+
+A disciplina EQA5801 – Programa de Intercâmbio I tem como pré-requisito o cumprimento do disposto na Resolução nº 007CUn/99,
+
+de 30/03/1999.
+
+Fica obrigado ao cumprimento da disciplina EQA5345 o aluno matriculado a partir de 2004.1.
+
+Fica dispensado do cumprimento da disciplina EEL5114 o aluno matriculado a partir de 2004.2, inclusive.
+
+Estabelece, para efeito de integralização curricular dos alunos com matrícula a partir do semestre 2011.2, inclusive, vinculados ao
+
+currículo, o cumprimento de, no mínimo, 216 horas-aula de disciplinas optativas. Portaria nº 171/PREG/2011.
+
+Parágrafo único – Das 216 horas-aula de optativas, no mínimo, 162 horas-aula devem ser do rol definido na matriz curricular e as
+
+demais 54 horas-aula podem ser de livre escolha dentre as disciplinas oferecidas pela UFSC, obedecidos os pré-requisitos.
+
+Parágrafo 1º – Ficam dispensados do cumprimento da disciplina MTM3100 (Pré-Cálculo) todos os alunos com ingresso no curso até
+
+2016.2, inclusive. Portaria nº 709/PROGRAD/2016.
+
+Parágrafo 2º – Ficam dispensados do cumprimento do pré-requisito MTM3100 (Pré-Cálculo) da disciplina MTM3101 (Cálculo I) todos
+
+os alunos com ingresso no curso até 2016.2, inclusive. Portaria nº 709/PROGRAD/2016.
+
+Parágrafo 3º – Será efetivada a matrícula na disciplina MTM3101 (Cálculo I) apenas se os alunos com ingresso a partir de 2017.1,
+
+inclusive, cumprirem a disciplina MTM3100 (Pré-Cálculo), mediante aprovação na prova de proficiência em cálculo prevista no
+
+calendário acadêmico ou se cursarem com aprovação a disciplina MTM3100 durante o semestre letivo. Portaria nº
+
+709/PROGRAD/2016.
+
+Legenda:          Tipo: Ob=Disciplina Obrigatória; Op=Disciplina Optativa; Es=Estágio; Ex=Extracurso; H/A=Hora Aula Equivalente:
+
+                  Disciplina equivalente; Conjunto: Disciplinas que devem ser cursadas em conjunto
+
+10/12/2026 09:43  SeTIC - Superintendência de Governança Eletrônica e Tecnologia da Informação e Comunicação   Página: 15            de  15
+

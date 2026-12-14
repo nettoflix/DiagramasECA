@@ -1,0 +1,201 @@
+# Engenharia Civil de Infraestrutura [campus Joinville] (curso 607), currículo 20161
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=607&curriculo=20161
+#   (texto em files/ufsc/fontes/607_20161.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 607
+# curriculo: 20161
+# habilitacao: Engenharia Civil de Infraestrutura
+# situacao: automatico
+# ch_obrigatoria_pdf: 4392
+# ch_obrigatoria_grade: 4320
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - 1 obrigatória(s) fora das fases (títulos: Atividades Complemtares); ficaram na fase 11
+
+[Fase 1]
+EMB5001 | Cálculo Diferencial e Integral I                | ha: 72
+EMB5005 | Geometria Analítica                             | ha: 72
+EMB5034 | Física I                                        | ha: 72
+EMB5035 | Representação Gráfica                           | ha: 54
+EMB5037 | Comunicação e Expressão                         | ha: 36
+EMB5038 | Ciência, Tecnologia e Sociedade                 | ha: 36
+EMB5832 | Introdução à Engenharia Civil de Infraestrutura | ha: 36
+
+[Fase 2]
+EMB5006 | Química Tecnológica                       | ha: 72
+EMB5007 | Álgebra Linear                            | ha: 72 | pre: EMB5005
+EMB5029 | Cálculo Diferencial e Integral II         | ha: 72 | pre: EMB5001
+EMB5039 | Física II                                 | ha: 72 | pre: EMB5001, EMB5034
+EMB5600 | Programação I                             | ha: 72
+EMB5833 | Desenho Técnico Aplicado à Infraestrutura | ha: 54 | pre: EMB5035
+
+[Fase 3]
+EMB5010 | Estatística e Probabilidade | ha: 72 | pre: EMB5001
+EMB5011 | Estática                    | ha: 72 | pre: EMB5001, EMB5005, EMB5034
+EMB5016 | Cálculo Numérico            | ha: 72 | pre: EMB5001, EMB5600
+EMB5022 | Ciência dos Materiais       | ha: 72 | pre: EMB5001, EMB5006
+EMB5030 | Cálculo Vetorial            | ha: 72 | pre: EMB5007, EMB5029
+EMB5120 | Gestão e Organização        | ha: 72
+EMB5825 | Topografia I                | ha: 54 | pre: EMB5833
+
+[Fase 4]
+EMB5014 | Séries e Equações Diferenciais | ha: 72 | pre: EMB5007, EMB5016, EMB5029
+EMB5021 | Mecânica dos Sólidos I         | ha: 72 | pre: EMB5011
+EMB5040 | Fenômenos de Transporte        | ha: 72 | pre: EMB5030, EMB5039
+EMB5041 | Dinâmica                       | ha: 54 | pre: EMB5011
+EMB5043 | Física III                     | ha: 72 | pre: EMB5030, EMB5039
+EMB5829 | Topografia II                  | ha: 54 | pre: EMB5825
+
+[Fase 5]
+EMB5834 | Geologia de Engenharia                 | ha: 54 | pre: EMB5006, EMB5829
+EMB5835 | Materiais de Construção I              | ha: 54 | pre: EMB5022
+EMB5836 | Estudos de Impactos Ambientais         | ha: 36
+EMB5837 | Projeto Arquitetônico                  | ha: 54 | pre: EMB5833
+EMB5838 | Hidráulica Geral                       | ha: 72 | pre: EMB5040
+EMB5839 | Mecânica dos Sólidos II                | ha: 72 | pre: EMB5021
+EMB5864 | Planejamento e Gestão do Espaço Urbano | ha: 36 | pre: EMB5829
+EMB5927 | Engenharia de Tráfego I                | ha: 36 | pre: EMB5010
+
+[Fase 6]
+EMB5840 | Custos e Orçamentação      | ha: 54
+EMB5841 | Projeto Geométrico de Vias | ha: 72 | pre: EMB5829, EMB5927
+EMB5842 | Teoria das Estruturas      | ha: 72 | pre: EMB5839
+EMB5843 | Hidrologia Aplicada        | ha: 72 | pre: EMB5838
+EMB5844 | Mecânica dos Solos I       | ha: 72 | pre: EMB5834
+EMB5845 | Materiais de Construção II | ha: 54 | pre: EMB5835
+
+[Fase 7]
+EMB5846 | Gerenciamento de Obras                 | ha: 72 | pre: EMB5840
+EMB5847 | Estruturas de Concreto Armado I        | ha: 72 | pre: EMB5842, EMB5845
+EMB5848 | Técnicas de Construção Civil           | ha: 36 | pre: EMB5835
+EMB5849 | Instalaçoes Elétricas                  | ha: 54 | pre: EMB5837
+EMB5850 | Instalações Hidráulicas Prediais       | ha: 54 | pre: EMB5837, EMB5838
+EMB5851 | Mecânica dos Solos II                  | ha: 72 | pre: EMB5839, EMB5844
+EMB5852 | Elementos e Técnicas de Infraestrutura | ha: 72 | pre: EMB5841, EMB5844
+
+[Fase 8]
+EMB5044 | Planejamento do Trabalho de Conclusão de Curso                   | ha: 36 | preCH: 2600
+EMB5853 | Saneamento                                                       | ha: 72 | pre: EMB5843
+EMB5854 | Estrutura de Concreto Armado II                                  | ha: 72 | pre: EMB5847
+EMB5855 | Legislação Profissional e Fundamentos de Engenharia de Segurança | ha: 36
+EMB5856 | Pavimentação de Vias                                             | ha: 72 | pre: EMB5851, EMB5852
+EMB5857 | Fundações                                                        | ha: 72 | pre: EMB5851
+EMB5961 | Engenharia Econômica                                             | ha: 54 | pre: EMB5010
+
+[Fase 9]
+EMB5045 | Trabalho de Conclusão de Curso    | ha: 72 | pre: EMB5044
+EMB5858 | Túneis e Obras de Terra           | ha: 54 | pre: EMB5851
+EMB5859 | Portos e Vias Navegáveis          | ha: 72 | pre: EMB5838, EMB5851
+EMB5860 | Pontes                            | ha: 54 | pre: EMB5854
+EMB5861 | Ferrovias e Metrovias             | ha: 54 | pre: EMB5841, EMB5851
+EMB5862 | Estruturas Metálicas e de Madeira | ha: 72 | pre: EMB5842
+EMB5865 | Aeroportos                        | ha: 36 | pre: EMB5856
+
+[Fase 10]
+EMB5046 | Estágio Curricular Obrigatório | ha: 396 | preCH: 3470
+
+[Fase 11]
+EMB5863 | Atividades Complementares | ha: 180
+
+[Optativas Profissionalizantes]
+EMB5012 | Desenho e Modelagem Geométrica                                     | ha: 54
+EMB5026 | Ergonomia e Segurança                                              | ha: 36
+EMB5032 | Avaliação de Impactos Ambientais                                   | ha: 36
+EMB5033 | Metrologia                                                         | ha: 54
+EMB5042 | Metodologia de Projeto de Produto                                  | ha: 54
+EMB5050 | Língua Inglesa: Prática de Redação e de Tradução                   | ha: 36
+EMB5051 | Tradução de Textos Literários e Acadêmicos-Inglês-Português-Inglês | ha: 36
+EMB5052 | Tópicos Especiais em Língua Estrangeiras                           | ha: 36
+EMB5053 | Aprimoramento da Escrita Acadêmica                                 | ha: 36
+EMB5096 | Intercâmbio III
+EMB5097 | Intercâmbio I
+EMB5098 | Intercâmbio II
+EMB5115 | Vibrações                                                          | ha: 72
+EMB5204 | Sistemas de Transportes                                            | ha: 72
+EMB5215 | Logística I                                                        | ha: 36
+EMB5320 | Empreendedorismo e Inovação                                        | ha: 36
+EMB5630 | Programação II                                                     | ha: 54
+EMB5631 | Programação III                                                    | ha: 54
+EMB5713 | Métodos Computacionais para Engenharia                             | ha: 72
+EMB5918 | Planejamento Estratégico                                           | ha: 54
+EMB5923 | Projeto e Operação de Terminais                                    | ha: 72
+EMB5925 | Transportes não Motorizados                                        | ha: 36
+EMB5928 | Engenharia de Tráfego III                                          | ha: 36
+EMB5936 | Engenharia de Tráfego II                                           | ha: 54
+EMB5937 | Impactos Ambientais dos Transportes                                | ha: 36
+EMB5950 | Pesquisa Operacional I                                             | ha: 72
+EMB5951 | Pesquisa Operacional II                                            | ha: 72
+EMB5962 | Planejamento Estratégico                                           | ha: 54
+EMB6800 | Disciplina em Pós-graduação 1                                      | ha: 54
+EMB6801 | Disciplina em Pós-graduação 2                                      | ha: 54
+EMB6802 | Disciplina em Pós-graduação 3                                      | ha: 54
+LSB7904 | Língua Brasileira de Sinais I (PCC 18horas- aula)                  | ha: 72
+
+[Equivalências]
+ECV5302 = EMB5845
+EMB5002 = EMB5034
+EMB5003 = EMB5035
+EMB5013 = EMB5600
+EMB5015 = EMB5041
+EMB5027 = EMB5042
+EMB5028 = EMB5037
+EMB5031 = EMB5043
+EMB5036 = EMB5006
+EMB5048 = EMB5034
+EMB5055 = EMB5035
+EMB5057 = EMB5010
+EMB5062 = EMB5037
+EMB5063 = EMB5038
+EMB5109 = EMB5120
+EMB5201 = EMB5834
+EMB5206 = EMB5927
+EMB5211 = EMB5846
+EMB5214 = EMB5840
+EMB5321 = EMB5044
+EMB5420 = EMB5044
+EMB5521 = EMB5044
+EMB5618 = EMB5044
+EMB5648 = EMB5600
+EMB5720 = EMB5044
+EMB5801 = EMB5844
+EMB5802 = EMB5843
+EMB5803 = EMB5847
+EMB5804 = EMB5838
+EMB5805 = EMB5835
+EMB5806 = EMB5839
+EMB5808 = EMB5851
+EMB5810 = EMB5852
+EMB5811 = EMB5856
+EMB5812 = EMB5854
+EMB5813 = EMB5849
+EMB5814 = EMB5850
+EMB5816 = EMB5860
+EMB5817 = EMB5857
+EMB5820 = EMB5861
+EMB5821 = EMB5044
+EMB5822 = EMB5045
+EMB5823 = EMB5046
+EMB5830 = EMB5841
+EMB5866 = EMB5825
+EMB5867 = EMB5829
+EMB5869 = EMB5834
+EMB5870 = EMB5845
+EMB5871 = EMB5837
+EMB5872 = EMB5839
+EMB5873 = EMB5842
+EMB5874 = EMB5843
+EMB5875 = EMB5864
+EMB5876 = EMB5848
+EMB5878 = EMB5852
+EMB5880 = EMB5840
+EMB5881 = EMB5853
+EMB5882 = EMB5854
+EMB5884 = EMB5860
+EMB5919 = EMB5044
+EMB5982 = EMB5927
+EPS7019 = EMB5961
+FSC5101 = EMB5034

@@ -1,0 +1,106 @@
+# Design - Habilitação em Design de Produto (curso 452), currículo 20191
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=452&curriculo=20191
+#   (texto em files/ufsc/fontes/452_20191.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 452
+# curriculo: 20191
+# habilitacao: Bacharelado em Design, habilitação em Design de Produto
+# situacao: automatico
+# ch_obrigatoria_pdf: 3456
+# ch_obrigatoria_grade: 3894
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - 8 obrigatória(s) fora das fases (títulos: Módulo de Disciplinas Eletivas/Atividades Complementares; O aluno deve cumprir, para efeito de integralização curricular, 90 horas-aula de disciplinas optativas.); ficaram na fase 9
+
+[Fase 1]
+EGR7104 | Criatividade          | ha: 72
+EGR7106 | Representação Gráfica | ha: 72
+EGR7107 | História da Arte      | ha: 54
+EGR7109 | Teoria da Cor         | ha: 54
+EGR7110 | Plástica              | ha: 54
+EGR7118 | Design e Cultura      | ha: 36
+GMT7105 | Desenho de Observação | ha: 72
+
+[Fase 2]
+EGR7115 | História e Evolução do Design     | ha: 54
+EGR7116 | Teoria da Forma                   | ha: 54
+EGR7190 | Ilustração Digital                | ha: 72
+EGR7800 | Metodologia de Projeto            | ha: 72
+EGR7801 | Teoria e Prática do Design Social | ha: 54
+EGR7802 | Sketch e Rendering                | ha: 72
+EGR7803 | Modelagem 3D                      | ha: 72
+
+[Fase 3]
+EGR5101 | Semiótica                         | ha: 54
+# conjunto (CAGR): EGR7257 EGR7258 EGR7804
+EGR7151 | Materiais e Processos             | ha: 72
+# conjunto (CAGR): EGR7151 EGR7258 EGR7804
+EGR7257 | Ergonomia do Produto I            | ha: 72
+# conjunto (CAGR): EGR7151 EGR7257 EGR7804
+EGR7258 | Oficina de Modelos e Protótipos   | ha: 72
+EGR7291 | Fotografia e Tratamento de Imagem | ha: 72
+# conjunto (CAGR): EGR7151 EGR7257 EGR7258
+EGR7804 | Projeto de Produto 1              | ha: 72
+
+[Fase 4]
+EGR7114 | Comportamento do Consumidor e Economia | ha: 36
+# conjunto (CAGR): EGR7261 EGR7262 EGR7805
+EGR7153 | Materiais e Processos II               | ha: 72
+# conjunto (CAGR): EGR7153 EGR7262 EGR7805
+EGR7261 | Ergonomia do Produto II                | ha: 72
+# conjunto (CAGR): EGR7153 EGR7261 EGR7805
+EGR7262 | Oficina de Modelos e Protótipos II     | ha: 72
+EGR7280 | Gestão de Projetos                     | ha: 72
+# conjunto (CAGR): EGR7153 EGR7261 EGR7262
+EGR7805 | Projeto de Produto 2                   | ha: 72
+
+[Fase 5]
+EGR7186 | Design e Sustentabilidade | ha: 54
+EGR7193 | Pesquisa em Design        | ha: 36
+# conjunto (CAGR): EGR7266 EGR7267 EGR7806
+EGR7265 | Prototipagem              | ha: 72
+# conjunto (CAGR): EGR7265 EGR7267 EGR7806
+EGR7266 | Modelagem 3D Avançada     | ha: 72
+# conjunto (CAGR): EGR7265 EGR7266 EGR7806
+EGR7267 | Design e Inovação         | ha: 72
+# conjunto (CAGR): EGR7265 EGR7266 EGR7267
+EGR7806 | Projeto de Produto 3      | ha: 72
+GMT7191 | Marketing                 | ha: 54
+
+[Fase 6]
+# conjunto (CAGR): EGR7270 EGR7271 EGR7807
+EGR7269 | Materialização                       | ha: 72
+# conjunto (CAGR): EGR7269 EGR7271 EGR7807
+EGR7270 | Design de Interação                  | ha: 72
+# conjunto (CAGR): EGR7269 EGR7270 EGR7807
+EGR7271 | Design e Inteligência (Smart Design) | ha: 72
+# conjunto (CAGR): EGR7269 EGR7270 EGR7271
+EGR7807 | Projeto de Produto 4                 | ha: 72
+GMT7195 | Empreendedorismo                     | ha: 54
+
+[Fase 7]
+EGR7196 | PCC 1   | ha: 90
+EGR7198 | Estágio | ha: 360
+
+[Fase 8]
+EGR7197 | PCC 2 | ha: 450
+
+[Fase 9]
+EGR5801 | Programa de Intercâmbio I               | ha: 32
+EGR5802 | Programa de Intercâmbio II              | ha: 32
+EGR5803 | Programa de Intercâmbio III             | ha: 32
+EGR7808 | Prototipagem Digital com Corte Laser    | ha: 72
+EGR7809 | Introdução à Programação para Designer  | ha: 54
+EGR7810 | Modelagem Nurbs                         | ha: 72
+LSB7409 | Língua Brasileira de Sinais (PCC 18h-a) | ha: 72
+EGR7811 | Atividades Complementares               | ha: 180
+OPT        | Optativas | ha: 180 | optativa
+
+[Equivalências]
+EGR7105 = GMT7105
+EGR7191 = GMT7191
+EGR7195 = GMT7195

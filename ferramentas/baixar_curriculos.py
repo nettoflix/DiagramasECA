@@ -6,10 +6,17 @@ Três passos, que podem rodar juntos ("tudo") ou um de cada vez:
     python ferramentas/baixar_curriculos.py descobrir [--de 1] [--ate 1999]
         varre os códigos de curso no CAGR e grava files/ufsc/cursos.txt
         (um código por linha). Código que não existe volta vazio.
+    python ferramentas/baixar_curriculos.py antigos [CURSO ...] [--desde 20171]
+        procura no CAGR o currículo anterior de cada curso cujo vigente é de
+        --desde em diante (alunos antigos ainda seguem o anterior) e grava
+        files/ufsc/antigos.txt. Volta semestre a semestre até 1991/1; se o
+        anterior também for de --desde em diante, procura o anterior dele.
+        Retoma do mais antigo já anotado em antigos.txt.
     python ferramentas/baixar_curriculos.py baixar [CURSO ...]
         baixa o PDF do currículo vigente de cada curso de cursos.txt (ou só
-        dos códigos dados), guarda o PDF em files/ufsc/pdf/ (fora do git) e
-        o texto do pdftotext em files/ufsc/fontes/<curso>_<currículo>.txt.
+        dos códigos dados) e dos currículos antigos de antigos.txt, guarda o
+        PDF em files/ufsc/pdf/ (fora do git) e o texto do pdftotext em
+        files/ufsc/fontes/<curso>_<currículo>.txt.
     python ferramentas/baixar_curriculos.py gerar
         lê files/ufsc/fontes/ (sem internet) e grava um .txt por
         habilitação em files/ufsc/curriculos/, o catálogo
@@ -21,7 +28,9 @@ Depois, confira com:  node ferramentas/conferir_gerados.js
 
 O endereço do CAGR é público, sem login:
     https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=220
-Sem "&curriculo=", ele devolve o currículo vigente.
+Sem "&curriculo=", ele devolve o currículo vigente; com "&curriculo=19911",
+aquele currículo. Currículo que não existe volta como um PDF quase vazio, só
+com o cabeçalho (sem nenhuma tabela de disciplinas).
 
 Precisa do pdftotext do Xpdf 4 (opção -table): o do Git para Windows serve
 (C:\\Program Files\\Git\\mingw64\\bin\\pdftotext.exe). Veja ferramentas/README.md.
@@ -59,15 +68,17 @@ PASTA_PDF = os.path.join(PASTA, 'pdf')
 PASTA_FONTES = os.path.join(PASTA, 'fontes')
 PASTA_CURRICULOS = os.path.join(PASTA, 'curriculos')
 ARQ_CURSOS = os.path.join(PASTA, 'cursos.txt')
+ARQ_ANTIGOS = os.path.join(PASTA, 'antigos.txt')
 ARQ_CATALOGO = os.path.join(PASTA, 'catalogo.txt')
 ARQ_LISTA = os.path.join(PASTA, 'lista.txt')
 
 # currículos que já têm versão revisada à mão em files/curriculos/ (curso, currículo):
 # o gerado não entra na lista do site
-REVISADOS = {('220', '20241'), ('319', '20101'), ('102', '20221')}
+REVISADOS = {('220', '20241'), ('319', '20101'), ('102', '20221'), ('202', '20051')}
 ORDEM_GRUPOS = ['Florianópolis', 'Araranguá', 'Blumenau', 'Curitibanos', 'Joinville', 'EaD', 'Currículos antigos']
 
 URL = 'https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso={}'
+URL_CURRICULO = URL + '&curriculo={}'
 PAUSA = 0.5  # segundos entre requisições ao CAGR
 
 CODIGO = re.compile(r'^([A-Z]{3}\d{4})\s')
@@ -95,10 +106,17 @@ def pdftotext():
     sys.exit('pdftotext não encontrado. Veja o cabeçalho deste script.')
 
 
-def buscar(curso):
-    req = urllib.request.Request(URL.format(curso), headers={'User-Agent': 'fluxograma-curriculos'})
+def buscar(curso, curriculo=None):
+    url = URL_CURRICULO.format(curso, curriculo) if curriculo else URL.format(curso)
+    req = urllib.request.Request(url, headers={'User-Agent': 'fluxograma-curriculos'})
     with urllib.request.urlopen(req, timeout=60) as r:
         return r.read()
+
+
+def tem_disciplinas(dados):
+    """O PDF de um currículo que não existe tem só o cabeçalho (uns 23 KB);
+    um de verdade tem as tabelas e passa de 30 KB."""
+    return dados.startswith(b'%PDF') and len(dados) > 30000
 
 
 def descobrir(de, ate):
@@ -135,20 +153,104 @@ def ler_cursos():
     return cursos
 
 
+def ler_antigos():
+    """files/ufsc/antigos.txt -> [(curso, currículo)]. Linha: "202 19911  # nome"."""
+    if not os.path.exists(ARQ_ANTIGOS):
+        return []
+    pares = []
+    with open(ARQ_ANTIGOS, encoding='utf-8') as f:
+        for linha in f:
+            t = linha.split('#')[0].split()
+            if len(t) == 2:
+                pares.append((int(t[0]), t[1]))
+    return pares
+
+
+def vigentes():
+    """{curso: currículo vigente}, pelo maior currículo de cada curso em fontes/."""
+    vig = {}
+    for n in os.listdir(PASTA_FONTES) if os.path.isdir(PASTA_FONTES) else []:
+        m = re.fullmatch(r'(\d+)_(\d{5})\.txt', n)
+        if m and m.group(2) > vig.get(int(m.group(1)), ''):
+            vig[int(m.group(1))] = m.group(2)
+    return vig
+
+
+def semestres_antes(curriculo):
+    """'20271' -> '20262', '20261', '20252', ... até '19911'."""
+    a, s = int(curriculo[:4]), int(curriculo[4])
+    while (a, s) > (1991, 1):
+        a, s = (a, 1) if s == 2 else (a - 1, 2)
+        yield f'{a}{s}'
+
+
+def gravar_antigos(pares):
+    with open(ARQ_ANTIGOS, 'w', encoding='utf-8', newline='\n') as f:
+        f.write('# Currículos antigos que o passo "baixar" busca além do vigente\n'
+                '# (ferramentas/baixar_curriculos.py antigos; pode acrescentar à mão).\n'
+                '#   curso currículo\n')
+        for c, cur in sorted(set(pares)):
+            f.write(f'{c} {cur}\n')
+
+
+def anotar_antigo(curso, curriculo):
+    gravar_antigos(ler_antigos() + [(curso, curriculo)])
+    print(f'{curso}: o currículo {curriculo} deixou de ser o vigente; anotado em antigos.txt', file=sys.stderr)
+
+
+def antigos(cursos, desde):
+    """Procura o currículo anterior ao vigente de cada curso e grava antigos.txt."""
+    vig = vigentes()
+    if not vig:
+        sys.exit('Sem files/ufsc/fontes/: rode antes o passo "baixar".')
+    pares = dict.fromkeys(ler_antigos())
+    for c in (cursos or sorted(vig)):
+        if c not in vig:
+            continue
+        # parte do mais antigo já conhecido e vai voltando enquanto ele for de --desde em diante
+        inicio = min([vig[c]] + [cur for cc, cur in pares if cc == c])
+        while inicio >= str(desde):
+            achado = None
+            for cur in semestres_antes(inicio):
+                try:
+                    dados = buscar(c, cur)
+                except Exception as e:  # noqa: BLE001 - rede: avisa e segue
+                    print(f'{c} {cur}: erro ({e}); pulei', file=sys.stderr)
+                    dados = b''
+                time.sleep(PAUSA)
+                if tem_disciplinas(dados):
+                    achado = cur
+                    break
+            print(f'{c} ({inicio}): ' + (f'anterior {achado}' if achado else 'nenhum anterior'), file=sys.stderr)
+            if not achado:
+                break
+            pares[(c, achado)] = None
+            inicio = achado
+    gravar_antigos(pares)
+    print(f'{len(pares)} currículos antigos em {os.path.relpath(ARQ_ANTIGOS, RAIZ)}', file=sys.stderr)
+
+
 def baixar(cursos):
     os.makedirs(PASTA_PDF, exist_ok=True)
     os.makedirs(PASTA_FONTES, exist_ok=True)
     exe = pdftotext()
-    for c in cursos:
+    lista_antigos = ler_antigos()
+    manter = {f'{c}_{cur}.txt' for c, cur in lista_antigos}
+    pedidos = [(c, None) for c in cursos] + [(c, cur) for c, cur in lista_antigos if c in cursos]
+    for c, curriculo in pedidos:
+        rotulo = f'{c} {curriculo}' if curriculo else f'{c}'
         try:
-            dados = buscar(c)
+            dados = buscar(c, curriculo)
         except Exception as e:  # noqa: BLE001
-            print(f'{c}: erro ao baixar ({e})', file=sys.stderr)
+            print(f'{rotulo}: erro ao baixar ({e})', file=sys.stderr)
             continue
         if not dados.startswith(b'%PDF'):
-            print(f'{c}: o CAGR não devolveu PDF', file=sys.stderr)
+            print(f'{rotulo}: o CAGR não devolveu PDF', file=sys.stderr)
             continue
-        pdf = os.path.join(PASTA_PDF, f'{c}.pdf')
+        if curriculo and not tem_disciplinas(dados):
+            print(f'{rotulo}: o CAGR não tem mais este currículo', file=sys.stderr)
+            continue
+        pdf = os.path.join(PASTA_PDF, f'{c}_{curriculo}.pdf' if curriculo else f'{c}.pdf')
         with open(pdf, 'wb') as f:
             f.write(dados)
         r = subprocess.run([exe, '-table', '-enc', 'UTF-8', pdf, '-'], capture_output=True)
@@ -158,10 +260,12 @@ def baixar(cursos):
         texto = r.stdout.decode('utf-8', 'replace').replace('\r\n', '\n')
         cab = ler_cabecalho(texto)
         nome = f"{c}_{cab['curriculo'] or 'sem'}.txt"
-        # um currículo novo do mesmo curso substitui o anterior
-        for velho in os.listdir(PASTA_FONTES):
-            if velho.startswith(f'{c}_') and velho != nome:
-                os.remove(os.path.join(PASTA_FONTES, velho))
+        # currículo vigente novo: o que era vigente vira antigo (alunos ainda o seguem)
+        for velho in os.listdir(PASTA_FONTES) if not curriculo else []:
+            m = re.fullmatch(rf'{c}_(\d{{5}})\.txt', velho)
+            if m and velho != nome and velho not in manter and m.group(1) < cab['curriculo']:
+                anotar_antigo(c, m.group(1))
+                manter.add(velho)
         with open(os.path.join(PASTA_FONTES, nome), 'w', encoding='utf-8', newline='\n') as f:
             f.write(texto)
         print(f"{c}: {cab['nome']} ({cab['curriculo']})", file=sys.stderr)
@@ -494,7 +598,7 @@ def habilitacoes_finais(habs):
     return out
 
 
-def montar(cab, regs, blocos, hab_nome, varias, fonte):
+def montar(cab, regs, blocos, hab_nome, varias, fonte, vigente=True):
     """-> (texto do .txt, avisos, resumo)"""
     avisos = []
     meus = [r for r in regs if r['hab'] in blocos]
@@ -634,7 +738,7 @@ def montar(cab, regs, blocos, hab_nome, varias, fonte):
     out = [f"# {nome} (curso {cab['codigo']}), currículo {cab['curriculo']}"
            + (f' — {hab_nome}' if varias else ''),
            f'# Gerado por ferramentas/baixar_curriculos.py em {hoje}, a partir do PDF do CAGR:',
-           f'#   {URL.format(cab["codigo"])}',
+           f'#   {URL.format(cab["codigo"]) if vigente else URL_CURRICULO.format(cab["codigo"], cab["curriculo"])}',
            f'#   (texto em files/ufsc/fontes/{fonte}). Não oficial: confira sempre no CAGR.',
            '#',
            f"# curso: {cab['codigo']}",
@@ -707,6 +811,7 @@ def gerar():
         if velho.endswith('.txt'):
             os.remove(os.path.join(PASTA_CURRICULOS, velho))
     catalogo = []
+    vig = vigentes()
     fontes = sorted(os.listdir(PASTA_FONTES), key=lambda n: (int(n.split('_')[0]), n))
     for fonte in fontes:
         with open(os.path.join(PASTA_FONTES, fonte), encoding='utf-8') as f:
@@ -722,7 +827,8 @@ def gerar():
         for hab, blocos in finais:
             base = f"{cab['codigo']}_{slug(cab['nome'])}_{cab['curriculo']}"
             arq = base + (f'_{slug(hab)}' if varias else '') + '.txt'
-            txt, avisos, resumo = montar(cab, regs, blocos, hab, varias, fonte)
+            txt, avisos, resumo = montar(cab, regs, blocos, hab, varias, fonte,
+                                         vigente=cab['curriculo'] >= vig.get(int(cab['codigo']), ''))
             if txt is None:
                 catalogo.append((cab, hab, '', None, avisos))
                 continue
@@ -782,7 +888,8 @@ def escrever_lista(catalogo):
     for cab, hab, arq, res, _ in catalogo:
         if not res or (cab['codigo'], cab['curriculo']) in REVISADOS:
             continue
-        varias = sum(1 for c in catalogo if c[0]['codigo'] == cab['codigo'] and c[3]) > 1
+        varias = sum(1 for c in catalogo if c[0]['codigo'] == cab['codigo']
+                     and c[0]['curriculo'] == cab['curriculo'] and c[3]) > 1
         nome, grupo = nome_na_lista(cab, hab, varias)
         itens.append((ORDEM_GRUPOS.index(grupo) if grupo in ORDEM_GRUPOS else len(ORDEM_GRUPOS),
                       sem_acento(nome).lower(), arq, nome, grupo))
@@ -801,6 +908,9 @@ def main():
     d = sub.add_parser('descobrir', help='varre os códigos de curso no CAGR')
     d.add_argument('--de', type=int, default=1)
     d.add_argument('--ate', type=int, default=1999)
+    v = sub.add_parser('antigos', help='procura o currículo anterior de cada curso')
+    v.add_argument('cursos', nargs='*', type=int, help='códigos (padrão: todos os de files/ufsc/fontes/)')
+    v.add_argument('--desde', type=int, default=20171, help='só cursos com vigente deste em diante')
     b = sub.add_parser('baixar', help='baixa os PDFs e extrai o texto')
     b.add_argument('cursos', nargs='*', type=int, help='códigos (padrão: os de files/ufsc/cursos.txt)')
     sub.add_parser('gerar', help='gera os .txt a partir de files/ufsc/fontes/')
@@ -813,6 +923,8 @@ def main():
     sys.stderr.reconfigure(encoding='utf-8')
     if a.passo in ('descobrir', 'tudo'):
         descobrir(a.de, a.ate)
+    if a.passo == 'antigos':
+        antigos(a.cursos, a.desde)
     if a.passo in ('baixar', 'tudo'):
         cursos = getattr(a, 'cursos', None) or ler_cursos()
         baixar(cursos)

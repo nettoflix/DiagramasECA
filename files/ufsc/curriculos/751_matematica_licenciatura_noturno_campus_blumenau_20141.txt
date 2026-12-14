@@ -1,0 +1,101 @@
+# Matemática - Licenciatura (Noturno) [campus Blumenau] (curso 751), currículo 20141
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=751&curriculo=20141
+#   (texto em files/ufsc/fontes/751_20141.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 751
+# curriculo: 20141
+# habilitacao: Licenciatura em Matemática
+# situacao: automatico
+# ch_obrigatoria_pdf: 3144
+# ch_obrigatoria_grade: 3180
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - BLU7106: pré-requisito BLU7105 está na mesma fase ou depois; ficou de fora
+
+[Fase 1]
+BLU4100 | Fundamentos de Álgebra (PCC 18 horas)   | ha: 108
+BLU4101 | Geometria I (PCC 18 horas)              | ha: 108
+BLU4102 | Resolução de Problemas I (PCC 72 horas) | ha: 72
+BLU7101 | Teorias da Educação (PCC 18 horas)      | ha: 72
+
+[Fase 2]
+BLU4202 | Geometria II (PCC 18 horas)                 | ha: 108 | pre: BLU4101
+BLU4203 | Combinatória e Probabilidade (PCC 18 horas) | ha: 72
+BLU4301 | Introdução ao Cálculo (PCC 18 horas)        | ha: 108 | pre: BLU4100
+
+[Fase 3]
+BLU4302 | Estatística Aplicada (PCC 18 horas)                    | ha: 72 | pre: BLU4203
+BLU7102 | Psicologia Educacional: Desenvolvimento e Aprendizagem | ha: 54
+BLU7109 | Geometria Analítica (PCC 18 horas)                     | ha: 108 | pre: BLU4202
+BLU7111 | Cálculo I                                              | ha: 108 | pre: BLU4301
+
+[Fase 4]
+BLU4401 | Álgebra Linear I (PCC 18 horas)          | ha: 108 | pre: BLU7109
+BLU4402 | Resolução de Problemas II (PCC 72 horas) | ha: 72
+BLU7103 | Organização Escolar (PCC 18 horas/aula)  | ha: 72
+BLU7112 | Cálculo II                               | ha: 108 | pre: BLU7111
+
+[Fase 5]
+BLU4501 | Álgebra I (PCC 18 horas) | ha: 90 | pre: BLU4100
+BLU4502 | Álgebra Linear II        | ha: 72 | pre: BLU4401
+BLU7113 | Cálculo III              | ha: 108 | pre: BLU7112
+
+[Fase 6]
+BLU4602 | Álgebra II                        | ha: 72 | pre: BLU4501
+BLU4790 | História e Filosofia a Matemática | ha: 72 | pre: BLU4401, BLU7112
+# pre (CAGR): BLU7105
+BLU7106 | Didática (PCC 18 horas/aula)      | ha: 72
+BLU7115 | Física                            | ha: 72 | pre: BLU7112
+
+[Fase 7]
+BLU4791 | Laboratório de Prática de Ensino- Aprendizagem de Matemática | ha: 72 | pre: BLU4202, BLU4402
+BLU4803 | Introdução à Análise                                         | ha: 108 | pre: BLU7112
+BLU7105 | Metodologia do Ensino da Matemática (PCC 36 horas)           | ha: 108 | pre: BLU7106
+BLU7121 | Língua Brasileira de Sinais (PCC 18 horas- aula)             | ha: 72
+
+[Fase 8]
+BLU4393 | Educação Financeira (PCC 18 horas-aula)                | ha: 36
+BLU4801 | Trabalho de Conclusão de Curso I                       | ha: 72 | preCH: 2070
+BLU4881 | Estágio Supervisionado I                               | ha: 240 | pre: BLU4301, BLU4302, BLU4791, BLU7105, BLU7121
+BLU4990 | Introdução às Geometrias não-Euclidianas               | ha: 72 | pre: BLU4202
+BLU7197 | Educação, Direitos Humanos e Diversidade Sociocultural | ha: 36
+
+[Fase 9]
+BLU4702 | Métodos Numéricos                 | ha: 72 | pre: BLU7113
+BLU4902 | Trabalho de Conclusão do Curso II | ha: 144 | pre: BLU4801
+BLU4982 | Estágio Supervisionado II         | ha: 240 | pre: BLU4881, BLU7109
+
+[Optativas Profissionalizantes]
+BLU4200 | Semináros I (PCC 18 horas)   | ha: 72
+BLU4500 | Seminários II (PCC 18 horas) | ha: 72
+BLU7205 | Tópicos de Geometria         | ha: 72
+BLU4900 | Atividades Extracuricculares | ha: 132
+
+[Equivalências]
+BLU4190 = BLU4100
+BLU4192 = BLU4102
+BLU4201 = BLU4990
+BLU4391 = BLU7111
+BLU4392 = BLU4302
+BLU4491 = BLU4401
+BLU4493 = BLU4203
+BLU4499 = BLU4200
+BLU4591 = BLU4501
+BLU4694 = BLU7113
+BLU4699 = BLU4500
+BLU4792 = BLU4702
+BLU4799 = BLU4791
+BLU4891 = BLU4881
+BLU4992 = BLU4982
+BLU7104 = BLU7106
+BLU7122 = BLU7197
+BLU7191 = BLU7101
+BLU7192 = BLU7102
+BLU7193 = BLU7103
+BLU7195 = BLU7115
+BLU7196 = BLU7103
+BLU7199 = BLU7197

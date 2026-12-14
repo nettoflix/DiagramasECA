@@ -1,0 +1,206 @@
+# Matemática - Licenciatura [campus Blumenau] (curso 756), currículo 20171
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=756&curriculo=20171
+#   (texto em files/ufsc/fontes/756_20171.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 756
+# curriculo: 20171
+# habilitacao: Licenciatura em Matemática
+# situacao: automatico
+# ch_obrigatoria_pdf: 3924
+# ch_obrigatoria_grade: 4032
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - BLU5105 e CEE5105 são equivalentes na mesma fase; ficou BLU5105 (CEE5105 vira equivalência)
+#   - BLU4190 e MAT1101 são equivalentes na mesma fase; ficou BLU4190 (MAT1101 vira equivalência)
+#   - BLU4101 e MAT1111 são equivalentes na mesma fase; ficou BLU4101 (MAT1111 vira equivalência)
+#   - BLU4192 e MAT1121 são equivalentes na mesma fase; ficou BLU4192 (MAT1121 vira equivalência)
+#   - BLU7191 e CEE7191 são equivalentes na mesma fase; ficou BLU7191 (CEE7191 vira equivalência)
+#   - BLU7192 e CEE7192 são equivalentes na mesma fase; ficou BLU7192 (CEE7192 vira equivalência)
+#   - BLU4301 e MAT1201 são equivalentes na mesma fase; ficou BLU4301 (MAT1201 vira equivalência)
+#   - BLU4202 e MAT1211 são equivalentes na mesma fase; ficou BLU4202 (MAT1211 vira equivalência)
+#   - BLU7196 e CEE7196 são equivalentes na mesma fase; ficou BLU7196 (CEE7196 vira equivalência)
+#   - BLU4391 e MAT1301 são equivalentes na mesma fase; ficou BLU4391 (MAT1301 vira equivalência)
+#   - BLU7109 e MAT1331 são equivalentes na mesma fase; ficou BLU7109 (MAT1331 vira equivalência)
+#   - BLU4499 e CEE4499 são equivalentes na mesma fase; ficou BLU4499 (CEE4499 vira equivalência)
+#   - BLU7106 e CEE7106 são equivalentes na mesma fase; ficou BLU7106 (CEE7106 vira equivalência)
+#   - BLU4492 e MAT1401 são equivalentes na mesma fase; ficou BLU4492 (MAT1401 vira equivalência)
+#   - BLU4491 e MAT1431 são equivalentes na mesma fase; ficou BLU4491 (MAT1431 vira equivalência)
+#   - BLU4493 e MAT1441 são equivalentes na mesma fase; ficou BLU4493 (MAT1441 vira equivalência)
+#   - BLU7921 e CEE7921 são equivalentes na mesma fase; ficou BLU7921 (CEE7921 vira equivalência)
+#   - BLU4593 e MAT1501 são equivalentes na mesma fase; ficou BLU4593 (MAT1501 vira equivalência)
+#   - BLU4502 e MAT1531 são equivalentes na mesma fase; ficou BLU4502 (MAT1531 vira equivalência)
+#   - BLU4392 e MAT1541 são equivalentes na mesma fase; ficou BLU4392 (MAT1541 vira equivalência)
+#   - BLU4699 e CEE4699 são equivalentes na mesma fase; ficou BLU4699 (CEE4699 vira equivalência)
+#   - BLU7922 e CEE7922 são equivalentes na mesma fase; ficou BLU7922 (CEE7922 vira equivalência)
+#   - BLU4694 e MAT1601 são equivalentes na mesma fase; ficou BLU4694 (MAT1601 vira equivalência)
+#   - BLU4799 e CEE4799 são equivalentes na mesma fase; ficou BLU4799 (CEE4799 vira equivalência)
+#   - BLU4793 e MAT1701 são equivalentes na mesma fase; ficou BLU4793 (MAT1701 vira equivalência)
+#   - BLU4602 e MAT1721 são equivalentes na mesma fase; ficou BLU4602 (MAT1721 vira equivalência)
+#   - BLU4891 e CEE4891 são equivalentes na mesma fase; ficou BLU4891 (CEE4891 vira equivalência)
+#   - BLU7195 e CEE7195 são equivalentes na mesma fase; ficou BLU7195 (CEE7195 vira equivalência)
+#   - BLU4893 e MAT1801 são equivalentes na mesma fase; ficou BLU4893 (MAT1801 vira equivalência)
+#   - BLU4801 e MAT1891 são equivalentes na mesma fase; ficou BLU4801 (MAT1891 vira equivalência)
+#   - BLU4902 e MAT1991 são equivalentes na mesma fase; ficou BLU4902 (MAT1991 vira equivalência)
+#   - 1 obrigatória(s) fora das fases (títulos: de Seminário I e II, de acordo com normas estabelecidos pelo Colegiado do Curso.); ficaram na fase 10
+#   - BLU4699: pré-requisito BLU7105 está na mesma fase ou depois; ficou de fora
+#   - BLU4799: pré-requisito BLU7105 está na mesma fase ou depois; ficou de fora
+#   - BLU7105: pré-requisito BLU7193 não está na grade desta habilitação; ficou de fora
+
+[Fase 1]
+BLU4101 | Geometria I (PCC 18 horas)                     | ha: 108
+BLU4190 | Elementos de Aritmética e Álgebra (PCC 18h-a)* | ha: 108
+BLU4192 | Fundamentos de Matemática                      | ha: 72
+BLU5105 | Educação, Ciência e Tecnologia                 | ha: 36
+
+[Fase 2]
+BLU4202 | Geometria II (PCC 18 horas)                                        | ha: 108 | pre: BLU4101
+BLU4301 | Introdução ao Cálculo (PCC 18 horas)                               | ha: 108 | pre: BLU4190
+BLU7191 | Fundamentos Histórico-Filosóficos da Educação                      | ha: 72
+BLU7192 | Psicologia Educacional: Desenvolvimento e Aprendizagem (PCC 18h-a) | ha: 72
+
+[Fase 3]
+BLU4391 | Cálculo I                                    | ha: 72 | pre: BLU4301
+BLU7109 | Geometria Analítica (PCC 18 horas)           | ha: 108
+BLU7196 | Organização e Gestão da Educação (PCC 18h-a) | ha: 72
+CEE4393 | Educação Financeira (PCC 18h-a)              | ha: 36
+CEE7194 | Educação Especial (PCC 18h-a)                | ha: 72
+
+[Fase 4]
+BLU4491 | Álgebra Linear I                                | ha: 72 | pre: BLU7109
+BLU4492 | Cálculo II                                      | ha: 72 | pre: BLU4391
+BLU4493 | Matemática Discreta (PCC 18h-a)                 | ha: 72
+BLU4499 | Tecnologias no Ensino da Matemática (PCC 54h-a) | ha: 72
+BLU7106 | Didática (PCC 18 horas/aula)                    | ha: 72
+
+[Fase 5]
+BLU4392 | Estatística e Probabilidade (PCC 18h-a)         | ha: 72 | pre: BLU4492, BLU4493
+BLU4502 | Álgebra Linear II                               | ha: 72 | pre: BLU4491
+BLU4593 | Cálculo III                                     | ha: 72 | pre: BLU4492
+BLU7921 | LIBRAS I (PCC 18h-a)                            | ha: 36
+CEE7105 | Metodologia do Ensino de Matemática (PCC 36h-a) | ha: 108 | pre: BLU7106, BLU7191, BLU7192, BLU7196
+
+[Fase 6]
+BLU4591 | Álgebra I (BLU4591)                                                        | ha: 72 | pre: BLU4190, BLU4192
+BLU4694 | Cálculo IV                                                                 | ha: 72 | pre: BLU4593
+BLU4695 | Séries e Equações Diferenciais Ordinárias (BLU4695)                        | ha: 72 | pre: BLU4491, BLU4593
+# pre (CAGR): BLU4101 e BLU4190 e BLU4392 e BLU4499 e BLU7105
+BLU4699 | Laboratório de Prática de Ensino- Aprendizagem de Matemática I (PCC 72h-a) | ha: 72 | pre: BLU4101, BLU4190, BLU4392, BLU4499
+BLU7922 | LIBRAS II (PCC18h-a)                                                       | ha: 36 | pre: BLU7921
+CEE7199 | Educação, Direitos Humanos e Diversidade Sociocultural (PCC 18h-a)         | ha: 36
+MAT1602 | Séries e Equações Diferenciais Ordinárias (MAT1602)                        | ha: 72
+MAT1621 | Álgebra I (MAT1621)                                                        | ha: 72
+
+[Fase 7]
+BLU4602 | Álgebra II                                                                   | ha: 72 | pre: BLU4591
+BLU4793 | Análise na Reta I                                                            | ha: 72 | pre: BLU4192, BLU4492
+# pre (CAGR): BLU4202 e BLU4301 e BLU4499 e BLU7105 e BLU7109
+BLU4799 | Laboratório de Prática de Ensino- Aprendizagem de Matemática II (PCC 72h- a) | ha: 72 | pre: BLU4202, BLU4301, BLU4499, BLU7109
+# pre (CAGR): BLU7106 e BLU7191 e BLU7192 e BLU7193
+BLU7105 | Metodologia do Ensino da Matemática (PCC 36 horas)                           | ha: 108 | pre: BLU7106, BLU7191, BLU7192
+CEE4790 | História e Filosofia da Matemática                                           | ha: 72 | pre: BLU4491, BLU4492
+
+[Fase 8]
+BLU4801 | Trabalho de Conclusão de Curso I | ha: 72 | preCH: 2070
+BLU4891 | Estágio Supervisionado I         | ha: 252 | pre: BLU4699, BLU7922
+BLU4893 | Análise na Reta II               | ha: 72 | pre: BLU4793
+BLU7195 | Física I                         | ha: 72 | pre: BLU4492
+MAT1831 | Métodos Numéricos                | ha: 108 | pre: BLU4502, BLU4694
+
+[Fase 9]
+BLU4902 | Trabalho de Conclusão do Curso II                    | ha: 144 | pre: BLU4801
+CEE4992 | Estágio Supervisionado II                            | ha: 252 | pre: BLU4799, BLU4891
+# pre (CAGR): BLU7115 ou BLU7195 ou CEE7195
+CEE7295 | Física II                                            | ha: 72 | pre: BLU7195
+# pre (CAGR): BLU4202 ou MAT1211
+MAT1911 | Introdução às Geometrias Não-Euclidianas (PCC 18h-a) | ha: 72 | pre: BLU4202
+
+[Fase 10]
+MAT2000 | Atividades Acadêmico-Técnico-Científico- Culturais | ha: 252
+
+[Optativas Profissionalizantes]
+CEE7200 | Gestão Democrática da Escola       | ha: 72
+CEE7204 | Educação e Tecnologias Digitais    | ha: 72
+CEE7206 | Pesquisa em Educação Matemática    | ha: 72
+MAT1001 | Análise no Rn                      | ha: 72
+MAT1002 | Introdução à Teoria dos Números    | ha: 72
+MAT1003 | Funções de Variáveis Complexas     | ha: 72
+MAT1011 | Tópicos de Geometria               | ha: 72
+MAT1012 | Introdução à Geometria Diferencial | ha: 72
+MAT1013 | Espaços Métricos                   | ha: 72
+MAT1014 | Topologia                          | ha: 72
+MAT1021 | Álgebra III                        | ha: 72
+MAT1022 | Teoria de Galois                   | ha: 72
+MAT1031 | Álgebra Linear Aplicada            | ha: 72
+MAT1032 | Otimização Contínua                | ha: 72
+MAT1051 | Resolução de Problemas             | ha: 72
+MAT4004 | Teoria dos Jogos                   | ha: 72
+MAT4005 | Introdução à Análise Funcional     | ha: 72
+MAT4042 | Introdução à Otimização Contínua   | ha: 72
+MAT4043 | Introdução à Biomatemática         | ha: 72
+
+[Equivalências]
+BLU4102 = BLU4192
+BLU4200 = BLU4499
+BLU4203 = BLU4493
+BLU4302 = BLU4392
+BLU4393 = CEE4393
+BLU4401 = BLU4491
+BLU4500 = BLU4699
+BLU4702 = MAT1831
+BLU4790 = CEE4790
+BLU4791 = BLU4799
+BLU4792 = MAT1831
+BLU4881 = BLU4891
+BLU4982 = CEE4992
+BLU4990 = MAT1911
+BLU4992 = CEE4992
+BLU7101 = BLU7191
+BLU7102 = BLU7192
+BLU7111 = BLU4391
+BLU7113 = BLU4694
+BLU7115 = BLU7195
+BLU7194 = CEE7194
+BLU7197 = CEE7199
+BLU7199 = CEE7199
+BLU7200 = CEE7200
+BLU7201 = CEE7206
+BLU7202 = MAT1001
+BLU7205 = MAT1011
+BLU7295 = CEE7295
+CEE4499 = BLU4499
+CEE4699 = BLU4699
+CEE4799 = BLU4799
+CEE4891 = BLU4891
+CEE5105 = BLU5105
+CEE7106 = BLU7106
+CEE7191 = BLU7191
+CEE7192 = BLU7192
+CEE7195 = BLU7195
+CEE7196 = BLU7196
+CEE7921 = BLU7921
+CEE7922 = BLU7922
+MAT1101 = BLU4190
+MAT1111 = BLU4101
+MAT1121 = BLU4192
+MAT1201 = BLU4301
+MAT1211 = BLU4202
+MAT1301 = BLU4391
+MAT1331 = BLU7109
+MAT1401 = BLU4492
+MAT1431 = BLU4491
+MAT1441 = BLU4493
+MAT1501 = BLU4593
+MAT1531 = BLU4502
+MAT1541 = BLU4392
+MAT1601 = BLU4694
+MAT1701 = BLU4793
+MAT1721 = BLU4602
+MAT1801 = BLU4893
+MAT1891 = BLU4801
+MAT1991 = BLU4902
+MAT2201 = MAT4004
+MAT4701 = MAT4005

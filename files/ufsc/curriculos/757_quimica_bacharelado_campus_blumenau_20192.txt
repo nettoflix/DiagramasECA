@@ -1,0 +1,144 @@
+# Química Bacharelado[campus Blumenau] (curso 757), currículo 20192
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=757&curriculo=20192
+#   (texto em files/ufsc/fontes/757_20192.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 757
+# curriculo: 20192
+# habilitacao: Bacharelado em Química
+# situacao: automatico
+# ch_obrigatoria_pdf: 3636
+# ch_obrigatoria_grade: 3420
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - 1 obrigatória(s) fora das fases (títulos: variedade de atividades extraclasse a serem sugeridas pelo Colegiado do Curso.); ficaram na fase 9
+
+[Fase 1]
+CEE5101 | Química Geral              | ha: 108
+CEE5108 | Química Geral Experimental | ha: 72
+CEE7102 | Educação Ambiental         | ha: 36
+CEE7103 | Metodologia Científica     | ha: 36
+MAT3101 | Pré-Cálculo                | ha: 36
+MAT3111 | Geometria Analítica        | ha: 72
+
+[Fase 2]
+CEE7201 | Química Inorgânica I | ha: 72 | pre: CEE5101
+CEE7202 | Química Analítica    | ha: 108 | pre: CEE5101
+CEE7203 | Química Geral II     | ha: 72 | pre: CEE5101
+MAT3201 | Cálculo I            | ha: 72 | pre: MAT3101
+
+[Fase 3]
+CEE5404 | Química Analítica Experimental               | ha: 72 | pre: CEE5108, CEE7202
+CEE7195 | Física I                                     | ha: 72 | pre: MAT3201
+CEE7301 | Química Orgânica I                           | ha: 72 | pre: CEE5101
+CEE7302 | Direitos Humanos e Diversidade Sociocultural | ha: 72
+MAT3301 | Cálculo II                                   | ha: 72 | pre: MAT3201
+
+[Fase 4]
+CEE5303 | Química Inorgânica Experimental    | ha: 72 | pre: CEE5108, CEE7201
+CEE5502 | Química Orgânica II                | ha: 72 | pre: CEE7301
+CEE5707 | Métodos Intrumentais de Análise II | ha: 72 | pre: CEE7202
+CEE7295 | Física II                          | ha: 72 | pre: CEE7195
+MAT3401 | Cálculo III                        | ha: 72 | pre: MAT3301
+
+[Fase 5]
+CEE5403 | Termodinâmica Química              | ha: 72 | pre: CEE5101, MAT3401
+CEE5507 | Química Orgânica Experimental      | ha: 72 | pre: CEE5502
+CEE5603 | Análise Orgânica                   | ha: 72 | pre: CEE5502
+CEE5706 | Métodos Instrumentais de Análise I | ha: 36 | pre: CEE7202
+CEE6310 | Ótica                              | ha: 36 | pre: CEE7295
+CEE7502 | Química Inorgânica II              | ha: 72 | pre: CEE7201
+
+[Fase 6]
+CEE5505 | Física Experimental                        | ha: 36 | pre: CEE6310
+CEE5791 | Química Biológica I                        | ha: 36 | pre: CEE5502
+CEE5794 | Fundamentos de Cinética e Catálise Química | ha: 72 | pre: CEE5403
+CEE7501 | Química de Superfície e Colóides           | ha: 36 | pre: CEE5403
+CEE7602 | Química Orgânica III                       | ha: 72 | pre: CEE5502
+CEE7603 | Química Inorgânica Experimental II         | ha: 72 | pre: CEE7502
+CEE7604 | Fundamentos de Química Quântica            | ha: 72 | pre: CEE5101, CEE7295, MAT3111, MAT3401
+
+[Fase 7]
+CEE5703 | Introdução à Ciência dos Polímeros                     | ha: 36 | pre: CEE5403
+CEE5958 | Laboratório de Métodos Eletroanalíticos                | ha: 36 | pre: CEE5706
+CEE7601 | Espectroscopia                                         | ha: 36 | pre: CEE7604
+CEE7701 | Soluções e Equilíbrio entre Fases                      | ha: 72 | pre: CEE5403
+CEE7702 | Química Biológica II                                   | ha: 72 | pre: CEE5791
+CEE7703 | Química Orgânica Experimental II                       | ha: 72 | pre: CEE7602
+CEE7704 | Laboratório de Métodos Espectrométricos e de Separação | ha: 36 | pre: CEE5707
+CEE7705 | Mineralogia                                            | ha: 36 | pre: CEE5101
+CEE7706 | TCC 1                                                  | ha: 36 | pre: CEE5502, CEE5794, CEE7201, CEE7202
+
+[Fase 8]
+CEE5605 | Físico-Química Experimental    | ha: 72 | pre: CEE5794, CEE7701
+CEE5708 | Química Ambiental              | ha: 72 | pre: CEE7202, CEE7301
+CEE7801 | Química Biológica Experimental | ha: 72 | pre: CEE7702
+CEE7802 | TCC 2                          | ha: 360 | pre: CEE7706
+
+[Fase 9]
+CEE5905 | Atividades Acadêmico Científico Culturais | ha: 252
+
+[Optativas Profissionalizantes]
+CEE5951 | Introdução à Química Medicinal                  | ha: 72
+CEE5959 | Fundamentos de Produção de Cerveja              | ha: 72
+CEE7305 | História da Química                             | ha: 72
+CEE7406 | Química Verde                                   | ha: 72
+CEE7407 | Bioinorgânica                                   | ha: 36
+CEE7805 | Práticas em Química Analítica Ambiental         | ha: 36
+CEE7806 | Introdução à Química Forense                    | ha: 36
+CEE7807 | Caracterização de Polímeros                     | ha: 72
+CEE7909 | Laboratório de Métodos Instrumentais de Análise | ha: 72
+CEE7921 | LIBRAS I (PCC 18h-a)                            | ha: 36
+CEE7922 | LIBRAS II (PCC 18h-a)                           | ha: 36
+
+[Equivalências]
+BLU5101 = CEE5101
+BLU5102 = CEE5108
+BLU5106 = MAT3101
+BLU5108 = CEE5108
+BLU5201 = CEE7201
+BLU5299 = MAT3201
+BLU5302 = CEE5303
+BLU5303 = CEE5303
+BLU5391 = CEE7202
+BLU5399 = MAT3301
+BLU5401 = CEE7301
+BLU5403 = CEE5403
+BLU5404 = CEE5404
+BLU5499 = MAT3401
+BLU5501 = CEE7604
+BLU5502 = CEE5502
+BLU5503 = CEE7701
+BLU5504 = CEE5507
+BLU5505 = CEE5505
+BLU5507 = CEE5507
+BLU5602 = CEE7502
+BLU5603 = CEE5603
+BLU5604 = CEE5794
+BLU5605 = CEE5605
+BLU5703 = CEE5703
+BLU5706 = CEE5706
+BLU5707 = CEE5707
+BLU5708 = CEE5708
+BLU5791 = CEE5791
+BLU5794 = CEE5794
+BLU5891 = CEE7702
+BLU5905 = CEE5905
+BLU5951 = CEE5951
+BLU5958 = CEE7909
+BLU5959 = CEE5959
+BLU5990 = CEE7705
+BLU6310 = CEE6310
+BLU7110 = MAT3111
+BLU7115 = CEE7195
+BLU7195 = CEE7195
+BLU7295 = CEE7295
+BLU7921 = CEE7921
+CEE5201 = CEE7201
+CEE5391 = CEE7202
+CEE5501 = CEE7604
+CEE5602 = CEE7502
+CEE5990 = CEE7705

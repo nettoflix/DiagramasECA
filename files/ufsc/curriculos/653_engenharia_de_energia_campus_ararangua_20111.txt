@@ -1,0 +1,234 @@
+# Engenharia de Energia [campus Araranguá] (curso 653), currículo 20111
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=653&curriculo=20111
+#   (texto em files/ufsc/fontes/653_20111.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 653
+# curriculo: 20111
+# habilitacao: Engenharia de Energia
+# situacao: automatico
+# ch_obrigatoria_pdf: 4320
+# ch_obrigatoria_grade: 3816
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - 1 obrigatória(s) fora das fases (títulos: de curso e durante qualquer fase-sugestão do curso.); ficaram na fase 11
+#   - EES7325: pré-requisito EES7372 está na mesma fase ou depois; ficou de fora
+
+[Fase 1]
+EES7360 | Introdução à Engenharia de Energia | ha: 36
+FQM7101 | Cálculo I                          | ha: 72
+FQM7103 | Geometria Analítica                | ha: 72
+FQM7110 | Física A                           | ha: 72
+FQM7113 | Química Geral                      | ha: 72
+
+[Fase 2]
+CIT7140 | Programação em Computadores I | ha: 72
+EES7330 | Fundamentos de Biotecnologia  | ha: 72 | pre: FQM7113
+FQM7102 | Cálculo II                    | ha: 72 | pre: FQM7101, FQM7103
+FQM7104 | Álgebra Linear                | ha: 72 | pre: FQM7101, FQM7103
+FQM7111 | Física B                      | ha: 72 | pre: FQM7110
+FQM7331 | Fundamentos de Materiais      | ha: 72 | pre: FQM7113
+
+[Fase 3]
+EES7332 | Energias Renováveis e Sustentabilidade | ha: 72 | pre: FQM7113
+EES7350 | Termodinâmica I                        | ha: 72 | pre: FQM7102, FQM7111
+EES7369 | Geologia de Carvão e Petróleo          | ha: 36 | pre: FQM7113
+FQM7105 | Cálculo III                            | ha: 72 | pre: FQM7102
+FQM7112 | Física C                               | ha: 72 | pre: FQM7102, FQM7103, FQM7110
+FQM7334 | Laboratório de Química                 | ha: 72 | pre: FQM7113
+
+[Fase 4]
+EES7366 | Termodinâmica II      | ha: 36 | pre: EES7350, FQM7113
+EES7368 | Energia Oceânica      | ha: 36 | pre: FQM7111
+FQM7106 | Cálculo IV            | ha: 72 | pre: FQM7105
+FQM7335 | Laboratório de Física | ha: 72 | pre: FQM7111, FQM7112
+FQM7336 | Estática e Dinâmica   | ha: 72 | pre: FQM7103, FQM7110
+
+[Fase 5]
+DEC7142 | Cálculo Numérico em Computadores | ha: 72 | pre: CIT7140, FQM7104, FQM7106
+EES7170 | Circuitos Elétricos              | ha: 72 | pre: FQM7106, FQM7112
+EES7324 | Atmosfera                        | ha: 72 | pre: EES7350
+EES7353 | Mecânica dos Fluidos             | ha: 72 | pre: EES7350, FQM7106, FQM7336
+EES7354 | Transferência de Calor e Massa I | ha: 72 | pre: EES7350, FQM7106
+FQM7107 | Probabilidade e Estatística      | ha: 72 | pre: FQM7102
+
+[Fase 6]
+CIT7122 | Elaboração de Trabalhos Acadêmicos    | ha: 36
+EES7180 | Desenho Técnico                       | ha: 72
+# pre (CAGR): (ARA7332 ou EES7364 ou EES7372) e (ARA7334 ou FQM7334)
+EES7325 | Poluição Ambiental                    | ha: 72 | pre: FQM7334
+EES7355 | Transferência de Calor e Massa II     | ha: 72 | pre: EES7353, EES7354
+EES7367 | Teoria Eletromagnética                | ha: 36 | pre: FQM7106, FQM7112
+EES7372 | Transmissão e Distribuição de Energia | ha: 72 | pre: EES7170
+
+[Fase 7]
+CIT7146 | Introdução à Economia na Engenharia    | ha: 36 | preCH: 2160
+EES7145 | Gestão e Eficiência Energética         | ha: 36 | preCH: 1440
+EES7371 | Conversão Eletromecânica de Energia    | ha: 72 | pre: EES7170
+EES7374 | Fundamentos de Controle                | ha: 72 | pre: DEC7142, EES7170
+EES7378 | Eletrônica de Potência                 | ha: 36 | pre: EES7170
+EES7382 | Refrigeração e Condicionamento de Ar   | ha: 36 | pre: EES7355, EES7366
+EES7385 | Sistemas Térmicos                      | ha: 72 | pre: DEC7142, EES7355, EES7366
+EES7326 | Gerenciamento e Tratamento de Resíduos | ha: 72 | pre: EES7325, EES7330, EES7350
+EES7361 | Fundamentos de Ecologia                | ha: 72
+
+[Fase 8]
+DEC7524 | Pesquisa Operacional                        | ha: 72 | pre: DEC7142
+EES7376 | Interligação de Fonte de Geração com a Rede | ha: 72 | pre: EES7372
+EES7377 | Instalação Industriais                      | ha: 72 | pre: EES7372
+EES7387 | Energia Térmica na Edificação               | ha: 36 | pre: EES7382
+EES7328 | Direito e Legislação Ambiental              | ha: 72 | pre: EES7325
+EES7329 | Valoracão de Impactos                       | ha: 72 | pre: EES7325
+
+[Fase 9]
+EES7389 | Projeto em Engenharia de Energia | ha: 36 | preCH: 3024
+EES7393 | Estágio Profissional             | ha: 432 | preCH: 3024
+
+[Fase 10]
+EES7147 | Medicina e Segurança no Trabalho | ha: 36 | pre: EES7145
+EES7394 | Trabalho de Conclusão de Curso   | ha: 36 | pre: EES7389
+
+[Fase 11]
+EES7004 | Atividades Complementares: Engenharia de Energia | ha: 144
+
+[Optativas Profissionalizantes]
+EES7001 | Programa de Intercâmbio I
+EES7002 | Programa de Intercâmbio II
+EES7007 | Programa de Intercâmbio III
+EES7037 | Estágio Não Obrigatório
+EES7040 | Programa de Intercâmbio IV
+CIT7034 | Relações Interétnicas                                 | ha: 54
+CIT7210 | Gestão de Projetos                                    | ha: 72
+CIT7226 | Plano de Negócios                                     | ha: 72
+CIT7567 | Inovação e Propriedade Intelectual                    | ha: 72
+CIT7590 | Ciências, Tecnologia e Sociedade                      | ha: 72
+DEC7523 | Modelagem e Simulação                                 | ha: 72
+DEC7547 | Laboratórios de Circuitos Elétricos                   | ha: 72
+EES7304 | Energia Solar Fotovoltaica                            | ha: 72
+EES7306 | Conversão Térmica dos Sólidos                         | ha: 72
+EES7320 | Recursos Naturais para Energia                        | ha: 72
+EES7327 | Biorreatores                                          | ha: 72
+EES7338 | Bioenergia e Sustentabilidade                         | ha: 72
+EES7340 | Produção de Biocombustíveis e Coprodutos              | ha: 72
+EES7341 | Tópicos Especiais em Energia I                        | ha: 72
+EES7342 | Tópicos Especiais em Energia II                       | ha: 72
+EES7343 | Tópicos Especiais em Energia III                      | ha: 72
+EES7362 | Fundamentos de Química Orgânica                       | ha: 72
+EES7363 | Fundamentos de Bioquímica                             | ha: 72
+EES7365 | Topografia e Geoprocessamento                         | ha: 72
+EES7380 | Planejamento Energético                               | ha: 36
+EES7381 | Recursos Hídricos e Aproveitamentos Hidrelétricos     | ha: 72
+EES7386 | Empreendedorismo em Engenharia de Energia (EXT 36h-a) | ha: 72
+EES7601 | Energia Eólica II                                     | ha: 36
+EES7602 | Energia Solar Térmica                                 | ha: 36
+EES7603 | Hidrogênio e Células Combustíveis                     | ha: 36
+EES7604 | Fundamentos de Engenharia de Petróleo e Gás           | ha: 36
+EES7605 | Mercado de Energia                                    | ha: 36
+EES7606 | Qualidade da Energia Elétrica                         | ha: 36
+EES7607 | Acionamentos Elétricos                                | ha: 36
+EES7608 | Automação Industrial                                  | ha: 36
+EES7609 | Análise Exergética                                    | ha: 36
+EES7610 | Tópicos Especiais em Energia                          | ha: 36
+EES7611 | Tópicos Avançados em Energia                          | ha: 54
+EES7612 | Tópicos Especiais                                     | ha: 72
+FQM7114 | Física D                                              | ha: 72
+FQM7359 | Energia Nuclear                                       | ha: 72
+LSB7244 | Língua Brasileira de Sinais - Libras I (PCC 18h-a)    | ha: 72
+
+[Equivalências]
+ARA7001 = EES7001
+ARA7002 = EES7002
+ARA7004 = EES7004
+ARA7007 = EES7007
+ARA7034 = CIT7034
+ARA7037 = EES7037
+ARA7040 = EES7040
+ARA7102 = FQM7102
+ARA7103 = FQM7103
+ARA7104 = FQM7104
+ARA7105 = FQM7105
+ARA7106 = FQM7106
+ARA7107 = FQM7107
+ARA7110 = FQM7110
+ARA7111 = FQM7111
+ARA7112 = FQM7112
+ARA7114 = FQM7114
+ARA7122 = CIT7122
+ARA7140 = CIT7140
+ARA7142 = DEC7142
+ARA7145 = EES7145
+ARA7146 = CIT7146
+ARA7147 = EES7147
+ARA7170 = EES7170
+ARA7180 = EES7180
+ARA7210 = CIT7210
+ARA7212 = EES7386
+ARA7226 = CIT7226
+ARA7304 = EES7304
+ARA7306 = EES7306
+ARA7320 = EES7320
+ARA7321 = EES7361
+ARA7324 = EES7324
+ARA7325 = EES7325
+ARA7326 = EES7326
+ARA7328 = EES7328
+ARA7329 = EES7329
+ARA7330 = EES7330
+ARA7331 = FQM7331
+ARA7332 = EES7332
+ARA7334 = FQM7334
+ARA7335 = FQM7335
+ARA7336 = FQM7336
+ARA7337 = EES7389
+ARA7341 = EES7341
+ARA7342 = EES7342
+ARA7343 = EES7343
+ARA7350 = EES7350
+ARA7353 = EES7353
+ARA7354 = EES7354
+ARA7355 = EES7355
+ARA7357 = EES7385
+ARA7359 = FQM7359
+ARA7371 = EES7371
+ARA7372 = EES7372
+ARA7373 = EES7367
+ARA7374 = EES7374
+ARA7376 = EES7376
+ARA7377 = EES7377
+ARA7389 = EES7389
+ARA7390 = EES7393
+ARA7393 = EES7393
+ARA7394 = EES7394
+ARA7523 = DEC7523
+ARA7524 = DEC7524
+ARA7547 = DEC7547
+CIT7212 = EES7386
+CIT7586 = CIT7210
+DEC7143 = CIT7140
+EES7357 = EES7385
+EES7364 = EES7332
+EES7370 = EES7324
+EES7379 = EES7145
+EES7383 = EES7377
+EES7384 = EES7394
+EES7395 = EES7376
+EES7396 = EES7389
+EES7398 = EES7147
+ENE7101 = FQM7101
+ENE7102 = FQM7102
+ENE7103 = FQM7103
+ENE7104 = FQM7104
+ENE7110 = FQM7110
+ENE7111 = FQM7111
+ENE7112 = FQM7113
+ENE7120 = EES7320
+ENE7130 = EES7330
+ENE7140 = CIT7140
+ENE7157 = FQM7331
+ENE7247 = EES7180
+ENE7250 = EES7350
+ENE7301 = FQM7107
+LSB7904 = LSB7244

@@ -1,0 +1,213 @@
+# Engenharia de Controle e Automação (curso 220), currículo 19911
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=220&curriculo=19911
+#   (texto em files/ufsc/fontes/220_19911.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 220
+# curriculo: 19911
+# habilitacao: Engenharia de Controle e Automação
+# situacao: automatico
+# ch_obrigatoria_pdf: 4338
+# ch_obrigatoria_grade: 3834
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - DAS5332 e EAS5332 são equivalentes na mesma fase; ficou DAS5332 (EAS5332 vira equivalência)
+#   - DAS5142 e EAS5142 são equivalentes na mesma fase; ficou DAS5142 (EAS5142 vira equivalência)
+#   - DAS5308: pré-requisito DAS5305 não está na grade desta habilitação; ficou de fora
+
+[Fase 1]
+DAS5334 | Introdução à Informática para Automação         | ha: 72
+DAS5411 | Introdução à Engenharia de Controle e Automação | ha: 72
+ECZ5102 | Conservação de Recursos Naturais                | ha: 36
+EGR5606 | Desenho Técnico para Automação                  | ha: 72
+FSC5101 | Física I                                        | ha: 72
+MTM3110 | Cálculo 1                                       | ha: 72
+
+[Fase 2]
+DAS5102 | Fundamentos da Estrutura da Informação | ha: 72 | pre: DAS5334
+EEL5105 | Circuitos e Técnicas Digitais          | ha: 90 | pre: DAS5334
+FSC5002 | Física II                              | ha: 72 | pre: FSC5101, MTM3110
+FSC5122 | Física Experimental I                  | ha: 54 | pre: FSC5101
+MTM3120 | Cálculo 2                              | ha: 72 | pre: MTM3110
+MTM3121 | Álgebra Linear                         | ha: 72
+
+[Fase 3]
+DAS5210 | Introdução ao Controle de Processos                    | ha: 54 | pre: DAS5411, FSC5101, MTM3110
+DAS5332 | Arquitetura e Programação de Sistemas Microcontrolados | ha: 72 | pre: EEL5105
+ECV5215 | Mecânica dos Sólidos I                                 | ha: 90 | pre: FSC5002, MTM3120
+FSC5113 | Física III                                             | ha: 72
+MTM3103 | Cálculo 3                                              | ha: 72
+MTM3131 | Equações Diferenciais Ordinárias                       | ha: 72
+
+[Fase 4]
+DAS5103 | Cálculo Numérico para Controle e Automação       | ha: 72 | pre: DAS5102, MTM3110, MTM3121
+DAS5214 | Sinais e Sistemas Lineares                       | ha: 108 | pre: DAS5210, MTM3131
+# pre (CAGR): (DAS5305 e (DAS5411 e EEL5105)) ou (DAS5412 e EEL5105)
+DAS5307 | Sistemas de Automação Discreta                   | ha: 72 | pre: EEL5105
+# pre (CAGR): DAS5305 e (DAS5102 e DAS5332)
+DAS5308 | Programação de Sistemas Automatizados            | ha: 72 | pre: DAS5102, DAS5332
+# pre (CAGR): (EEL5104 ou ((FSC5113 e EEL5106) e MTM3131)) ou (FSC5113 e MTM3102) ou (FSC5113 e MTM5163) ou (FSC5133 e MTM3131) ou (FSC5133 e MTM3102) ou (MTM5133 e MTM5163)
+EEL7540 | Circuitos Elétricos para Automação               | ha: 72
+# pre (CAGR): CEC1221 ou ((MTM3101 ou CEC5108) e MTM3110) ou MTM5161
+INE5108 | Estatística e Probabilidade para Ciências Exatas | ha: 54
+
+[Fase 5]
+DAS5109 | Modelagem e Simulação de Processos                   | ha: 72 | pre: DAS5214, EEL7540
+DAS5203 | Modelagem e Controle de Sistemas a Eventos Discretos | ha: 90 | pre: DAS5307
+DAS5312 | Metodologia para Desenvolvimento de Sistemas         | ha: 54 | pre: DAS5308
+EEL7550 | Eletrônica Aplicada                                  | ha: 72 | pre: EEL7540
+EMC5235 | Metrologia Industrial                                | ha: 72 | pre: EEL7540
+EMC5425 | Fenômenos de Transportes                             | ha: 72 | pre: FSC5002, MTM3103
+
+[Fase 6]
+CNM7820 | Aspectos Econômicos e Sociais da Automação            | ha: 36
+DAS5120 | Sistemas de Controle                                  | ha: 108 | pre: DAS5109
+DAS5151 | Instrumentação em Controle                            | ha: 72 | pre: DAS5109, EEL7550, EMC5235
+DAS5314 | Redes de Computadores para Automação                  | ha: 72 | pre: DAS5307, DAS5308
+EEL5193 | Máquinas e Acionamentos Elétricos para Automação      | ha: 54 | pre: EEL7540
+EMC5467 | Acionamentos Hidráulicos e Pneumáticos para Automação | ha: 54 | pre: DAS5307, EMC5425
+
+[Fase 7]
+DAS5104 | Projeto Integrador                                        | ha: 108 | pre: DAS5109, DAS5203, DAS5312, EEL7550
+DAS5142 | Sistemas Dinâmicos                                        | ha: 72 | pre: DAS5120
+DAS5310 | Avaliação de Desempenho de Sistemas de Automação Discreta | ha: 36 | pre: DAS5203, INE5108
+EEL5354 | Eletrotécnica para Automação                              | ha: 72 | pre: EEL5193, EEL7540
+EMC5251 | Introdução à Robótica Industrial                          | ha: 72 | pre: DAS5214
+EMC5258 | Introdução à Automação da Manufatura                      | ha: 108
+
+[Fase 8]
+DAS5402 | Ética e Aspectos de Segurança em Sistemas de Controle e Automação | ha: 36 | preCH: 2300
+DAS5501 | Estágio em Controle e Automação                                   | ha: 288 | pre: DAS5104
+EPS7076 | Gestão Econômica e de Investimentos                               | ha: 54 | preCH: 900
+
+[Fase 10]
+DAS5511 | Projeto de Fim de Curso | ha: 450 | pre: DAS5501 | preCH: 3000
+OPT        | Optativas | ha: 432 | optativa
+
+[Optativas Profissionalizantes]
+DAS5131 | Controle Multivariável                                              | ha: 72
+DAS5319 | Integração de Sistemas Industriais e Empresariais                   | ha: 72
+DAS5341 | Inteligência Artificial Aplicada a Controle e Automação             | ha: 72
+DAS5520 | Processamento de Sinais                                             | ha: 72
+DAS5959 | Tópicos Avançados em Controle e Automação IX                        | ha: 54
+DAS5960 | Tópicos Avançados em Controle e Automação X                         | ha: 54
+DAS5961 | Tópicos Avançados em Controle e Automação XI                        | ha: 72
+DAS5962 | Tópicos Avançados em Controle e Automação XII                       | ha: 72
+EAS5306 | Concorrência e Tempo Real                                           | ha: 36
+EAS5341 | Inteligência Artificial                                             | ha: 36
+EAS5901 | Tópicos Especiais em Controle: Introdução                           | ha: 36
+EAS5921 | Automação Aplicada a Petróleo, Gás e Energias Renováveis            | ha: 36
+EAS5944 | Instrumentação Aplicada a Petróleo, Gás e Energias Renováveis       | ha: 36
+EAS5945 | Controle Avançado de Sistemas de                                    | ha: 36
+EAS5946 | Introdução à Engenharia de Petróleo e Gás                           | ha: 36
+EAS5947 | Introdução ao Controle de Sistemas de                               | ha: 36
+EAS5948 | Seminários em Petróleo, Gás e Energias Renováveis                   | ha: 36
+EAS5951 | Tópicos Avançados em Controle e Automação I                         | ha: 36
+EAS5952 | Tópicos Avançados em Controle e Automação II                        | ha: 36
+EAS5953 | Tópicos Avançados em Controle e Automação III                       | ha: 36
+EAS5954 | Tópicos Avançados em Controle e Automação IV                        | ha: 36
+EAS5955 | Tópicos Avançados em Controle e Automação V                         | ha: 36
+EAS5956 | Tópicos Avançados em Controle e Automação VI                        | ha: 36
+EAS5957 | Tópicos Avançados em Controle e Automação VII                       | ha: 36
+EAS5958 | Tópicos Avançados em Controle e Automação VIII                      | ha: 36
+EAS5970 | Modelagem, Otimização e Controle de Sistemas de Energias Renováveis | ha: 36
+EAS5971 | Identificação de Sistemas                                           | ha: 36
+EAS5972 | Controle de Processos Industriais                                   | ha: 36
+EAS5973 | Controle Preditivo                                                  | ha: 36
+EAS5974 | Controle Robusto                                                    | ha: 36
+EAS5975 | Controle Não-Linear                                                 | ha: 36
+EAS5976 | Otimização Convexa                                                  | ha: 36
+EAS5977 | Modelagem para Otimização                                           | ha: 36
+EAS5978 | Programação Inteira                                                 | ha: 36
+EAS5979 | Introdução a Algoritmos                                             | ha: 36
+EAS5980 | Sistemas a Eventos Discretos II                                     | ha: 36
+EAS5981 | Verificação Formal                                                  | ha: 36
+EAS5982 | Fundamentos de Matemática Discreta para Controle e Automação        | ha: 36
+EAS5983 | Relação Humano-Máquina em Sistemas Inteligentes                     | ha: 36
+EAS5984 | Projeto e Desenvolvimento de Sistemas Embarcados                    | ha: 36
+EAS5985 | Robótica Móvel                                                      | ha: 36
+EAS5986 | Conceitos Básicos de IoT e de Sistemas Distribuídos                 | ha: 36
+EAS5987 | Sistemas Multiagentes                                               | ha: 36
+EAS5988 | Aprendizado de Máquina                                              | ha: 36
+EAS5989 | Inteligência Artificial Generativa                                  | ha: 36
+EAS5990 | Algoritmos Baseados em Dados para                                   | ha: 36
+EEL7125 | Instrumentação Biomédica                                            | ha: 72
+EEL7307 | Introdução a Informática Médica                                     | ha: 72
+EEL7324 | Engenharia Clínica para Uso Médico                                  | ha: 72
+EEL7885 | Fundamentos de Engenharia Biomédica                                 | ha: 72
+EMC5123 | Mecanismos                                                          | ha: 54
+EMC5219 | Tecnologia de Comando Numérico                                      | ha: 72
+EMC5227 | Automação de Processos de Soldagem                                  | ha: 54
+EMC5246 | Administração de Operações de Manufatura                            | ha: 54
+EMC5260 | Tópicos Especiais em Automação Industrial                           | ha: 54
+EPS2351 | Gerenciamento de Projetos (EXT 18h-a)                               | ha: 72
+FSC7152 | Computação Quântica I                                               | ha: 72
+INE5413 | Grafos                                                              | ha: 72
+INE5423 | Banco de Dados I                                                    | ha: 72
+INE5443 | Reconhecimento de Padrões                                           | ha: 72
+INE5455 | Testes de Software                                                  | ha: 72
+INE5600 | Bancos de Dados III                                                 | ha: 36
+INE5616 | Bancos de Dados II                                                  | ha: 72
+INE5633 | Sistemas Inteligentes                                               | ha: 72
+INE5643 | Data Warehouse                                                      | ha: 72
+INE5644 | Data Mining                                                         | ha: 72
+INE5649 | Técnicas Estatísticas de Predição                                   | ha: 72
+INE5681 | Modelagem e Automação de Processos de Negócios                      | ha: 72
+
+[Optativas Livres]
+ANT7003 | Relações Inter-étnicas                            | ha: 72
+DAS5100 | Atividades Complementares                         | ha: 72
+DAS5931 | Programa de Intercâmbio I
+DAS5932 | Programa de Intercâmbio II
+EGC5037 | Felicidade e Bem-Estar no Ambiente Acadêmico      | ha: 72
+LSB7904 | Língua Brasileira de Sinais I (PCC 18horas- aula) | ha: 72
+
+[Equivalências]
+CNM5111 = CNM7820
+DAS5105 = DAS5104
+DAS5110 = DAS5210
+DAS5112 = DAS5210
+DAS5113 = DAS5214
+DAS5114 = DAS5214
+DAS5121 = DAS5120
+DAS5141 = DAS5142
+DAS5202 = DAS5203
+DAS5313 = DAS5310
+DAS5316 = DAS5319
+DAS5318 = DAS5310
+DAS5331 = DAS5314
+DAS5401 = DAS5402
+DAS5412 = DAS5411
+EAS5142 = DAS5142
+EAS5332 = DAS5332
+EEL5106 = EEL7550
+EEL5181 = DAS5151
+EEL5191 = EEL5193
+EEL5192 = EEL5193
+EEL5346 = EEL7550
+EEL5355 = EEL5354
+EEL5901 = DAS5511
+EEL5950 = DAS5501
+EEL7020 = EEL5105
+EEL7030 = DAS5332
+EGR5604 = EGR5606
+EMC5236 = EMC5235
+EPS5211 = EPS7076
+FSC1101 = FSC5101
+FSC1122 = FSC5122
+INE5207 = DAS5103
+INE5208 = DAS5334
+INE5212 = DAS5102
+INE5430 = DAS5341
+INE5432 = INE5616
+MTM3101 = MTM3110
+MTM5161 = MTM3110
+MTM5162 = MTM3103
+MTM5163 = MTM3103
+MTM5245 = MTM3121
+MTM5801 = MTM3110
+MTM5803 = MTM3120
+MTM5812 = MTM3121

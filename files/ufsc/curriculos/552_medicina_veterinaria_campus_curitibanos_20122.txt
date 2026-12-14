@@ -1,0 +1,337 @@
+# Medicina Veterinária [campus Curitibanos] (curso 552), currículo 20122
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=552&curriculo=20122
+#   (texto em files/ufsc/fontes/552_20122.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 552
+# curriculo: 20122
+# habilitacao: Bacharelado em Medicina Veterinária
+# situacao: automatico
+# ch_obrigatoria_pdf: 5292
+# ch_obrigatoria_grade: 5220
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - 1 obrigatória(s) fora das fases (títulos: estabelecida pelo Colegiado do Curso.); ficaram na fase 11
+#   - BSU7402: pré-requisito ilegível: (ABF7103 eh ABF7104 eh ABF7111 eh ABF7112 eh ABF7501 eh ABF7505 eh ABF7508 eh ABF7601 eh ABF7602 eh ABF7603 eh ABF7604 eh ABF7605 eh ABF7607 eh ABF7608 eh ABF7701 eh ABF7713 eh ABF7726 eh ABF7802 eh BSU7112 eh BSU7113 eh BSU7115 eh BSU7141 eh BSU7151 eh BSU7161 eh BSU7162 eh BSU7171 eh BSU7172 eh BSU7181 eh BSU7182 eh BSU7401 eh BSU7403 eh BSU7404 eh BSU7502 eh BSU7503 eh BSU7504 eh BSU7507 eh BSU7509 eh BSU7609 eh BSU7702 eh BSU7703 eh BSU7705 eh
+
+[Fase 1]
+ABF7104 | Bioquímica                                   | ha: 72
+ABF7601 | Anatomia Descritiva dos Animais Domésticos I | ha: 108
+ABF7604 | Histologia Veterinária I                     | ha: 72
+BSU7404 | Introdução à Medicina Veterinária            | ha: 36
+CBA7101 | Biologia Celular                             | ha: 72
+CNS7115 | Metodologia da Pesquisa                      | ha: 36
+
+[Fase 2]
+ABF7103 | Ecologia Geral                                | ha: 72
+ABF7602 | Anatomia Descritiva dos Animais Domésticos II | ha: 108 | pre: ABF7601
+ABF7605 | Histologia Veterinária II                     | ha: 72 | pre: ABF7604
+ABF7802 | Etologia e Bem Estar Animal                   | ha: 36
+BSU7112 | Genética Veterinária                          | ha: 72
+BSU7401 | Deontologia Veterinária                       | ha: 36 | pre: BSU7404
+CNS7215 | Sociologia Rural                              | ha: 54
+CNS7314 | Estatística Básica                            | ha: 72
+
+[Fase 3]
+ABF7112 | Fisiologia Veterinária I  | ha: 72 | pre: ABF7104, ABF7602, ABF7605, CBA7101
+ABF7508 | Parasitologia Veterinária | ha: 108
+BSU7113 | Imunologia Veterinária    | ha: 72 | pre: ABF7104, ABF7602, ABF7605, CBA7101
+BSU7506 | Epidemiologia Veterinária | ha: 72 | pre: CNS7314
+CBA7223 | Forragicultura            | ha: 54 | pre: ABF7104
+CNS7206 | Microbiologia Geral       | ha: 72 | pre: ABF7104, CBA7101
+CNS7416 | Estatística Experimental  | ha: 54 | pre: CNS7314
+
+[Fase 4]
+ABF7111 | Fisiologia Veterinária II                            | ha: 108 | pre: ABF7112
+ABF7603 | Anatomia Topográfica Aplicada dos Animais Domésticos | ha: 72 | pre: ABF7112, ABF7602
+BSU7115 | Nutrição Animal                                      | ha: 54 | pre: ABF7112
+BSU7141 | Farmacologia Veterinária I                           | ha: 54 | pre: ABF7112
+BSU7507 | Microbiologia Veterinária                            | ha: 90 | pre: CNS7206
+
+[Fase 5]
+ABF7607 | Patologia Veterinária Geral (EXT 18h-a) | ha: 72 | pre: ABF7111, BSU7113
+ABF7713 | Laboratório Clínico Veterinário         | ha: 72 | pre: ABF7111, ABF7112, BSU7113
+BSU7151 | Farmacologia Veterinária II             | ha: 54 | pre: BSU7141
+BSU7714 | Semiologia Veterinária                  | ha: 72 | pre: ABF7111, ABF7603
+BSU7806 | Suinocultura e Avicultura               | ha: 72 | pre: BSU7115
+BSU7809 | Equinocultura                           | ha: 36 | pre: BSU7115
+BSU7810 | Ovinocultura                            | ha: 36 | pre: BSU7115
+BSU7818 | Bovinocultura de Corte e Leite          | ha: 72 | pre: BSU7115, CBA7223
+
+[Fase 6]
+ABF7505 | Doenças Parasitárias dos Animais               | ha: 72 | pre: ABF7508
+ABF7608 | Patologia Veterinária Especial                 | ha: 126 | pre: ABF7607
+BSU7161 | Nutrição e Alimentação de Ruminantes           | ha: 36 | pre: BSU7115
+BSU7162 | Nutrição e Alimentação de Monogástricos        | ha: 36 | pre: BSU7115
+BSU7503 | Doenças Infecciosas dos Animais I              | ha: 72 | pre: BSU7507
+BSU7504 | Doenças Infecciosas dos Animais II             | ha: 72 | pre: BSU7507
+BSU7609 | Toxicologia Veterinária                        | ha: 72 | pre: ABF7607
+BSU7709 | Diagnóstico por Imagem em Medicina Veterinária | ha: 72 | pre: ABF7603
+
+[Fase 7]
+ABF7501 | Doenças das Aves Domésticas                   | ha: 72 | pre: ABF7508, ABF7607, BSU7507
+BSU7172 | Inspeção de Ovos, Leite, Mel e Seus Derivados | ha: 54 | pre: ABF7608
+BSU7702 | Anestesiologia Veterinária                    | ha: 90 | pre: BSU7714
+BSU7705 | Clínica Médica de Grandes Animais I           | ha: 72 | pre: ABF7603, ABF7608, ABF7713, BSU7714
+BSU7707 | Clínica Médica de Pequenos Animais I          | ha: 72 | pre: ABF7603, ABF7608, ABF7713, BSU7714
+BSU7711 | Ginecologia Veterinária                       | ha: 72 | pre: ABF7603, ABF7608, BSU7503, BSU7714
+BSU7715 | Técnica Cirúrgica Veterinária                 | ha: 108 | pre: ABF7603, BSU7714
+BSU7804 | Melhoramento Animal                           | ha: 36 | pre: BSU7112, CNS7416
+
+[Fase 8]
+ABF7701 | Andrologia Veterinária                             | ha: 72 | pre: ABF7603, ABF7608, BSU7714
+BSU7171 | Tecnologia de Ovos, Leite, Mel e Seus Derivados    | ha: 36 | pre: ABF7608
+BSU7181 | Tecnologia de Carnes e Pescado                     | ha: 36 | pre: ABF7608
+BSU7182 | Inspeção de Carnes e Pescado                       | ha: 54 | pre: ABF7608
+BSU7183 | Inspeção e Tecnologia de Produtos de Origem Animal | ha: 180 | pre: ABF7608
+BSU7502 | Doenças dos Suínos                                 | ha: 72 | pre: ABF7508, ABF7607, BSU7503, BSU7504
+BSU7706 | Clínica Médica de Grandes Animais II               | ha: 72 | pre: ABF7603, ABF7608, ABF7713, BSU7714
+BSU7708 | Clínica Médica de Pequenos Animais II              | ha: 72 | pre: ABF7603, ABF7608, ABF7713, BSU7714
+BSU7713 | Obstetrícia Veterinária                            | ha: 72 | pre: ABF7608, BSU7714, BSU7715
+
+[Fase 9]
+ABF7726 | Biotecnologia Aplicada à Reprodução Animal                     | ha: 36 | pre: ABF7111
+BSU7403 | Gestão em Medicina Veterinária                                 | ha: 36 | preCH: 3312
+BSU7509 | Saúde Pública                                                  | ha: 72 | pre: BSU7506
+BSU7703 | Clínica Cirúrgica de Grandes Animais                           | ha: 72 | pre: BSU7715
+BSU7704 | Clínica Cirúrgica de Pequenos Animais                          | ha: 108 | pre: BSU7715
+BSU7719 | Medicina de animais Selvagens e de companhia não convencionais | ha: 72 | pre: BSU7714
+# pre (CAGR): CBV7509 ou (BSU7509 e CBV7706)
+BSU7826 | Planejamento e Elaboração de TCC                               | ha: 36 | preCH: 3312
+CNS7716 | Extensão Rural (EXT 18h-a)                                     | ha: 54
+
+[Fase 10]
+# pre (CAGR): (ABF7103 eh ABF7104 eh ABF7111 eh ABF7112 eh ABF7501 eh ABF7505 eh ABF7508 eh ABF7601 eh ABF7602 eh ABF7603 eh ABF7604 eh ABF7605 eh ABF7607 eh ABF7608 eh ABF7701 eh ABF7713 eh ABF7726 eh ABF7802 eh BSU7112 eh BSU7113 eh BSU7115 eh BSU7141 eh BSU7151 eh BSU7161 eh BSU7162 eh BSU7171 eh BSU7172 eh BSU7181 eh BSU7182 eh BSU7401 eh BSU7403 eh BSU7404 eh BSU7502 eh BSU7503 eh BSU7504 eh BSU7507 eh BSU7509 eh BSU7609 eh BSU7702 eh BSU7703 eh BSU7705 eh
+BSU7402 | Estágio Curricular Obrigatório em Medicina Veterinária | ha: 540
+
+[Fase 11]
+BSU7000 | Atividades Complementares | ha: 108
+
+[Optativas Profissionalizantes]
+ABF7109 | Biologia do Parasitismo                                                     | ha: 72
+ABF7331 | Manejo de Fauna Silvestre                                                   | ha: 54
+ABF7610 | Anatomia de Animais Selvagens                                               | ha: 72
+ABF7611 | Medicina Veterinária Legal                                                  | ha: 54
+ABF7724 | Reprodução e Inseminação Artificial                                         | ha: 72
+ABF7803 | Instalações e Ambiência Animal                                              | ha: 54
+ABF7828 | Embriologia Veterinária                                                     | ha: 36
+ABF7829 | Práticas em Análises Clínicas Veterinárias                                  | ha: 36
+AGC7118 | Conservação e Uso da Biodiversidade                                         | ha: 54
+ANT7003 | Relações Inter-étnicas                                                      | ha: 72
+ANT7004 | Etnologia Indígena                                                          | ha: 72
+BSU7003 | Apicultura                                                                  | ha: 36
+BSU7004 | Endocanabinologia                                                           | ha: 36
+BSU7105 | Comunicação e Relações Interpessoais                                        | ha: 36
+BSU7106 | Tópicos Avançados em Saúde Pública                                          | ha: 72
+BSU7111 | Intercâmbio I
+BSU7114 | Biologia Molecular                                                          | ha: 72
+BSU7116 | Intercâmbio II
+BSU7117 | Intercâmbio III
+BSU7184 | Bases Teóricas Gerais para a Cinesioterapia                                 | ha: 36
+BSU7185 | Práticas Integrativas e Complementares em Saúde                             | ha: 72
+BSU7186 | Desenvolvimento, Saúde e Qualidade de Vida no Meio Rural                    | ha: 72
+BSU7187 | Odontologia Veterinária: inter-relação entre saúde bucal e bem-estar animal | ha: 36
+BSU7407 | Práticas Laboratóriais                                                      | ha: 18
+BSU7408 | Práticas Laboratoriais II                                                   | ha: 18
+BSU7409 | Práticas Laboratoriais III                                                  | ha: 18
+BSU7410 | Práticas Laboratoriais IV                                                   | ha: 18
+BSU7510 | Biossegurança na Produção Animal                                            | ha: 72
+BSU7716 | Especialidades em Clínica de Grandes Animais                                | ha: 72
+BSU7717 | Especialidades em Clínica de Pequenos Animais                               | ha: 72
+BSU7718 | Homeopatia e Fitoterapia Veterinária                                        | ha: 72
+BSU7720 | Práticas Hospitalares I                                                     | ha: 18
+BSU7721 | Práticas Hospitalares II                                                    | ha: 18
+BSU7722 | Práticas Hospitalares III                                                   | ha: 18
+BSU7723 | Práticas Hospitalares IV                                                    | ha: 18
+BSU7725 | Especialidades em Cirurgia de Pequenos Animais                              | ha: 72
+BSU7811 | Piscicultura                                                                | ha: 72
+BSU7812 | Práticas Zootécnicas I                                                      | ha: 36
+BSU7813 | Práticas Zootécnicas II                                                     | ha: 18
+BSU7814 | Práticas Zootécnicas III                                                    | ha: 18
+BSU7815 | Práticas Zootécnicas IV                                                     | ha: 18
+BSU7819 | Cuidados Paliativos em Medicina Veterinária                                 | ha: 36
+BSU7820 | Introdução às Modalidades Terapêuticas em Reabilitação                      | ha: 36
+CNS7001 | Análise de Regressão                                                        | ha: 54
+CNS7002 | Tecnologia de Bebidas Fermentadas                                           | ha: 54
+CNS7007 | Relações e Interações Humano-Animal: mudança de paradigma e novos desafios  | ha: 36
+CNS7010 | Gestão de Impactos Ambientais                                               | ha: 54
+CNS7015 | Cultura Brasileira                                                          | ha: 72
+CNS7016 | Relações Inter-étnicas                                                      | ha: 72
+CNS7017 | Etnologia Indígena                                                          | ha: 72
+CNS7018 | Educação Ambiental nas Ciências Agrárias                                    | ha: 36
+CNS7021 | Sistemas Agroalimentares                                                    | ha: 36
+CNS7200 | Ética e Filosofia da Ciência                                                | ha: 36
+CNS7406 | Informática Aplicada à Agropecuária                                         | ha: 36
+CNS7409 | Desenvolvimento Rural                                                       | ha: 54
+CNS7514 | Poluição Ambiental                                                          | ha: 54
+CNS7555 | Cooperativismo e Comercialização                                            | ha: 36
+CNS7613 | Fundamentos de Economia Rural                                               | ha: 54
+CNS7718 | Gestão dos Negócios Agroindustriais                                         | ha: 54
+DIR5933 | Direitos Humanos                                                            | ha: 36
+LLE9211 | Língua Espanhola I                                                          | ha: 36
+LLE9212 | Língua Espanhola II (PCC 12 horas-aula)                                     | ha: 36
+LSB7904 | Língua Brasileira de Sinais I (PCC 18horas- aula)                           | ha: 72
+
+[Equivalências]
+AGC7101 = CBA7101
+AGC7206 = CNS7206
+AGC7223 = CBA7223
+AGC7701 = CBA7223
+AGC7718 = CNS7718
+BSU7801 = BSU7818
+CBV7000 = BSU7000
+CBV7103 = ABF7103
+CBV7104 = ABF7104
+CBV7109 = ABF7109
+CBV7110 = ABF7112
+CBV7111 = ABF7111
+CBV7112 = BSU7112
+CBV7113 = BSU7113
+CBV7115 = BSU7111
+CBV7116 = BSU7116
+CBV7117 = BSU7117
+CBV7331 = ABF7331
+CBV7401 = BSU7401
+CBV7402 = BSU7402
+CBV7403 = BSU7403
+CBV7404 = BSU7404
+CBV7405 = CNS7115
+CBV7406 = CNS7406
+CBV7407 = BSU7407
+CBV7408 = BSU7408
+CBV7409 = BSU7409
+CBV7410 = BSU7410
+CBV7501 = ABF7501
+CBV7502 = BSU7502
+CBV7503 = BSU7503
+CBV7504 = BSU7504
+CBV7505 = ABF7505
+CBV7506 = BSU7506
+CBV7508 = ABF7508
+CBV7509 = BSU7509
+CBV7510 = BSU7510
+CBV7601 = ABF7601
+CBV7602 = ABF7602
+CBV7603 = ABF7603
+CBV7604 = ABF7604
+CBV7605 = ABF7605
+CBV7607 = ABF7607
+CBV7608 = ABF7608
+CBV7609 = BSU7609
+CBV7610 = ABF7610
+CBV7611 = ABF7611
+CBV7701 = ABF7701
+CBV7702 = BSU7702
+CBV7703 = BSU7703
+CBV7704 = BSU7704
+CBV7705 = BSU7705
+CBV7706 = BSU7706
+CBV7707 = BSU7707
+CBV7708 = BSU7708
+CBV7709 = BSU7709
+CBV7711 = BSU7711
+CBV7712 = ABF7713
+CBV7713 = BSU7713
+CBV7714 = BSU7714
+CBV7715 = BSU7715
+CBV7716 = BSU7716
+CBV7717 = BSU7717
+CBV7718 = BSU7718
+CBV7719 = BSU7719
+CBV7720 = BSU7720
+CBV7721 = BSU7721
+CBV7722 = BSU7722
+CBV7723 = BSU7723
+CBV7724 = ABF7724
+CBV7725 = BSU7725
+CBV7726 = ABF7726
+CBV7801 = BSU7818
+CBV7802 = ABF7802
+CBV7803 = ABF7803
+CBV7804 = BSU7804
+CBV7809 = BSU7809
+CBV7810 = BSU7810
+CBV7811 = BSU7811
+CBV7812 = BSU7812
+CBV7813 = BSU7813
+CBV7814 = BSU7814
+CBV7817 = BSU7804
+CBV7826 = BSU7826
+CRC7101 = ABF7103
+CRC7105 = CNS7115
+CRC7111 = ABF7103
+CRC7115 = CNS7115
+CRC7200 = CNS7200
+CRC7205 = CNS7215
+CRC7209 = CBA7101
+CRC7213 = ABF7104
+CRC7215 = CNS7215
+CRC7224 = CNS7409
+CRC7300 = CBA7101
+CRC7301 = ABF7104
+CRC7302 = CNS7613
+CRC7304 = CNS7314
+CRC7311 = BSU7112
+CRC7314 = CNS7314
+CRC7400 = CNS7613
+CRC7401 = CNS7206
+CRC7411 = CNS7206
+CRC7512 = AGC7118
+CRC7514 = CNS7514
+CRC7603 = BSU7112
+MVC7010 = BSU7811
+MVC7016 = BSU7716
+MVC7017 = ABF7726
+MVC7020 = BSU7510
+MVC7021 = ABF7724
+MVC7022 = BSU7719
+MVC7025 = BSU7111
+MVC7026 = BSU7116
+MVC7027 = BSU7117
+MVC7100 = CNS7115
+MVC7101 = BSU7404
+MVC7102 = ABF7601
+MVC7103 = ABF7604
+MVC7110 = BSU7402
+MVC7111 = BSU7000
+MVC7200 = ABF7602
+MVC7201 = ABF7605
+MVC7202 = ABF7802
+MVC7300 = ABF7109
+MVC7301 = ABF7112
+MVC7302 = ABF7603
+MVC7304 = BSU7804
+MVC7311 = BSU7112
+MVC7400 = BSU7507
+MVC7401 = ABF7111
+MVC7402 = ABF7508
+MVC7404 = ABF7607
+MVC7405 = BSU7113
+MVC7406 = BSU7506
+MVC7500 = ABF7608
+MVC7501 = ABF7713
+MVC7502 = BSU7714
+MVC7503 = BSU7709
+MVC7504 = BSU7503
+MVC7505 = BSU7115
+MVC7600 = ABF7505
+MVC7601 = BSU7504
+MVC7603 = BSU7818
+MVC7604 = BSU7115
+MVC7605 = BSU7806
+MVC7700 = BSU7702
+MVC7701 = BSU7502
+MVC7702 = ABF7501
+MVC7703 = BSU7715
+MVC7705 = BSU7707
+MVC7706 = BSU7705
+MVC7800 = BSU7708
+MVC7801 = BSU7706
+MVC7803 = BSU7609
+MVC7804 = BSU7711
+MVC7901 = BSU7401
+MVC7903 = BSU7509
+MVC7904 = BSU7403

@@ -1,0 +1,201 @@
+# Ciências Econômicas (curso 304), currículo 20092
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=304&curriculo=20092
+#   (texto em files/ufsc/fontes/304_20092.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 304
+# curriculo: 20092
+# habilitacao: Bacharelado em Ciências Econômicas
+# situacao: automatico
+# ch_obrigatoria_pdf: 3600
+# ch_obrigatoria_grade: 2736
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+
+[Fase 1]
+CNM7103 | Introdução à Economia    | ha: 72
+CNM7148 | Contabilidade Social     | ha: 72
+HST5147 | Historia Econômica Geral | ha: 72
+INE5113 | Introdução à Estatística | ha: 72
+MTM5126 | Matematica I             | ha: 72
+
+[Fase 2]
+CNM7126 | Economia Política I | ha: 72
+CNM7135 | Economia Matemática | ha: 72 | pre: MTM5126
+CNM7149 | Macroeconomia I     | ha: 72 | pre: CNM7148
+CNM7160 | Microeconomia I     | ha: 72
+SPO5111 | Sociologia          | ha: 72
+
+[Fase 3]
+CNM7150 | Macroeconomia II      | ha: 72 | pre: CNM7149
+CNM7161 | Microeconomia II      | ha: 72 | pre: CNM7160
+CNM7331 | Estatística Econômica | ha: 72 | pre: INE5113
+CNM7417 | Economia Política II  | ha: 72 | pre: CNM7126
+SPO5234 | Ciência Política      | ha: 72
+
+[Fase 4]
+CNM7104 | Metodologia Econômica | ha: 72
+CNM7154 | Macroeconomia III     | ha: 72 | pre: CNM7150
+CNM7162 | Microeconomia III     | ha: 72 | pre: CNM7161
+CNM7241 | Econometria           | ha: 72 | pre: CNM7331
+CNM7418 | Economia Política III | ha: 72 | pre: CNM7417
+
+[Fase 5]
+CNM7119 | Formação Econômica do Brasil I  | ha: 72
+CNM7223 | Economia Internacional I        | ha: 72 | pre: CNM7154
+CNM7266 | Economia Monetária              | ha: 72 | pre: CNM7154
+CNM7307 | Mercado de Capitais I           | ha: 72
+CNM7338 | Desenvolvimento Sócio-Econômico | ha: 72 | pre: CNM7154
+
+[Fase 6]
+CNM7120 | Formação Econômica do Brasil II | ha: 72 | pre: CNM7119
+CNM7136 | Economia Internacional II       | ha: 72 | pre: CNM7223
+CNM7208 | Economia do Setor Público       | ha: 72
+
+[Fase 7]
+CCN5190 | Contabilidade e Analise de Balanços I | ha: 72
+CNM7353 | Economia Brasileira Contemporânea     | ha: 72 | pre: CNM7120
+DIR7103 | Instituições de Direito Público       | ha: 36
+DIR7105 | Direito Econômico                     | ha: 36
+
+[Fase 8]
+CAD5103 | Administração I          | ha: 72
+CNM7105 | Metodologia Econômica II | ha: 72
+
+[Fase 9]
+CNM7106 | Evolução do Pensamento Econômico | ha: 72
+CNM7107 | Monografia                       | ha: 288 | pre: CNM7105
+OPT        | Optativas | ha: 300 | optativa
+
+[Optativas Profissionalizantes]
+CNM7611 | Atividades Complementares: Estágio Supervisionado I   | ha: 72
+CNM7612 | Atividades Complementares: Estágio Supervisionado II  | ha: 72
+CNM7619 | Atividades Complementares: Atividades Extraclasse I   | ha: 72
+CNM7620 | Atividades Complementares: Atividades Extraclasse II  | ha: 72
+CNM7621 | Atividades Complementares: Atividades Extraclasse III | ha: 72
+CNM7622 | Atividades Complementares: Atividades Extraclasse IV  | ha: 72
+CNM7623 | Atividades Complementares                             | ha: 288
+
+[Optativas Livres]
+CNM8003 | Economia Feminista                                                                      | ha: 72
+CNM7137 | Economia Matemática II                                                                  | ha: 72
+CNM7138 | Transformações Recentes do Capitalismo Contemporâneo                                    | ha: 72
+CNM7163 | Custos Industriais                                                                      | ha: 72
+CNM7164 | Teoria do Crescimento Econômico                                                         | ha: 72
+CNM7203 | Economia Agroindustrial                                                                 | ha: 72
+CNM7206 | Economia Regional e Urbana                                                              | ha: 72
+CNM7222 | Economia de Empresas                                                                    | ha: 72
+CNM7237 | Economia Popular e Solidária                                                            | ha: 72
+CNM7238 | Economia Ecológica                                                                      | ha: 72
+CNM7273 | Caio Prado e o Desenvolvimento Brasileiro                                               | ha: 72
+CNM7312 | Análise de Investimentos                                                                | ha: 72
+CNM7313 | Custos e Preços nos Negócios                                                            | ha: 72
+CNM7320 | Economia do Trabalho                                                                    | ha: 72
+CNM7321 | Mercado de Capitais II                                                                  | ha: 72
+CNM7322 | Finanças Empresariais                                                                   | ha: 72
+CNM7323 | Comércio Exterior                                                                       | ha: 72
+CNM7324 | Economia da Inovação e Tecnologia                                                       | ha: 72
+CNM7325 | Economia do Agronegócio                                                                 | ha: 72
+CNM7332 | Gestão Financeira Empresarial                                                           | ha: 72
+CNM7333 | Análise de Séries Temporais                                                             | ha: 72
+CNM7334 | Economia Comportamental                                                                 | ha: 72
+CNM7335 | Cooperativismo                                                                          | ha: 72
+CNM7337 | Teoria dos Jogos                                                                        | ha: 72
+CNM7339 | Economia da Energia                                                                     | ha: 72
+CNM7354 | Economia da América Latina                                                              | ha: 72
+CNM7358 | Economia Catarinense                                                                    | ha: 72
+CNM7360 | Gestão de Qualidade                                                                     | ha: 72
+CNM7361 | Análise de Conjuntura Internacional                                                     | ha: 72
+CNM7413 | Elaboração e Análise de Projetos                                                        | ha: 72
+CNM7414 | Avaliação Econômica de Políticas Públicas                                               | ha: 72
+CNM7425 | Econofísica                                                                             | ha: 72
+CNM7701 | Programa de Intercâmbio em Ciências Econômicas I (*) PRÉ-REQUISITO RESOLUÇÃO 007/CUN/97 | ha: 72
+CNM7702 | Programa de Intercâmbio em Ciências Econômicas II                                       | ha: 72
+CNM7801 | Tópicos Especiais - Área de Desenvolvimento                                             | ha: 72
+CNM7802 | Tópicos Especiais - Área de Empresas e Finanças                                         | ha: 72
+CNM7803 | Tópicos Especiais - Integração e Desenvolvimento                                        | ha: 72
+CNM7804 | Tópicos Especiais - Área de Relações Internacionais                                     | ha: 36
+CNM7805 | Teoria Econômica - Pós-Keynesiana                                                       | ha: 72
+CNM7806 | Tópicos Especiais em Meio Ambiente                                                      | ha: 72
+CNM7810 | Análise de Insumo Produto e de Equilíbrio                                               | ha: 72
+CNM7811 | Liberalismo Econômico                                                                   | ha: 72
+CNM7812 | Dinheiro e Magia                                                                        | ha: 72
+EGC5013 | Gestão do Conhecimento nas Organizações                                                 | ha: 72
+EGC5017 | Comércio Eletrônico                                                                     | ha: 72
+EGC5018 | Introdução a Gestão da Inovação                                                         | ha: 72
+EGC5019 | Ambientes Virtuais de Aprendizagem                                                      | ha: 72
+EGC5020 | Redes Sociais e Virtuais                                                                | ha: 72
+EGC5028 | Habitats de Inovação                                                                    | ha: 72
+EGC5030 | Raciocínio Lógico na Formação do Conhecimento                                           | ha: 72
+EGC5031 | Raciocínio Quantitativo na Formação do Conhecimento                                     | ha: 72
+EGC5032 | Raciocínio Quantitativo na Formação do Conhecimento II                                  | ha: 72
+EGC5263 | Finanças Pessoais                                                                       | ha: 72
+MTM5150 | Matemática Financeira                                                                   | ha: 72
+
+[Equivalências]
+CAD7001 = CAD5103
+CCN5189 = CCN5190
+CCN6118 = CCN5190
+CNM5103 = CNM7103
+CNM5119 = CNM7119
+CNM5120 = CNM7120
+CNM5126 = CNM7126
+CNM5136 = CNM7136
+CNM5148 = CNM7148
+CNM5149 = CNM7149
+CNM5150 = CNM7150
+CNM5160 = CNM7160
+CNM5161 = CNM7161
+CNM5162 = CNM7162
+CNM5163 = CNM7163
+CNM5206 = CNM7206
+CNM5208 = CNM7208
+CNM5223 = CNM7223
+CNM5241 = CNM7241
+CNM5266 = CNM7266
+CNM5305 = CNM7307
+CNM5307 = CNM7307
+CNM5312 = CNM7312
+CNM5331 = CNM7331
+CNM5338 = CNM7338
+CNM5353 = CNM7353
+CNM5413 = CNM7413
+CNM5417 = CNM7417
+CNM5418 = CNM7418
+CNM5420 = CNM7107
+CNM6002 = CNM7103
+CNM6004 = CNM7148
+CNM6005 = CNM7126
+CNM6006 = CNM7417
+CNM6007 = CNM7135
+CNM6008 = CNM7149
+CNM6011 = CNM7331
+CNM6012 = CNM7160
+CNM6013 = CNM7161
+CNM6014 = CNM7162
+CNM6015 = CNM7241
+CNM6016 = CNM7119
+CNM6017 = CNM7338
+CNM6019 = CNM7120
+CNM6020 = CNM7353
+CNM6035 = MTM5126
+CNM7102 = CNM7307
+CNM7211 = CNM7103
+CNM7240 = CNM7119
+CNM7245 = CNM7223
+CNM7251 = CNM7120
+CNM7252 = CNM7136
+CNM7263 = CNM7353
+DIR5925 = DIR7105
+DIR5953 = DIR7105
+DIR6011 = DIR7103
+DIR7100 = DIR7103
+HST5123 = CNM7106
+HST5148 = HST5147
+INE5116 = INE5113
+MTM3101 = MTM5126
+MTM5134 = MTM5126
+MTM5135 = CNM7135
+SPO5110 = SPO5111
+SPO7895 = SPO5234

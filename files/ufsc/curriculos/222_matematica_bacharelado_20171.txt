@@ -1,0 +1,137 @@
+# Matemática - Bacharelado (curso 222), currículo 20171
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=222&curriculo=20171
+#   (texto em files/ufsc/fontes/222_20171.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 222
+# curriculo: 20171
+# habilitacao: Bacharelado em Matemática
+# situacao: automatico
+# ch_obrigatoria_pdf: 3294
+# ch_obrigatoria_grade: 2790
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+
+[Fase 1]
+MTM3400 | Introdução ao Cálculo                    | ha: 108
+MTM3411 | Laboratório de Matemática I (PCC 72h-a)* | ha: 72
+MTM3450 | Fundamentos de Aritmética                | ha: 108
+MTM3471 | Geometria Quantitativa I                 | ha: 108
+
+[Fase 2]
+MTM3401 | Cálculo I                                 | ha: 108 | pre: MTM3400, MTM3411
+MTM3472 | Geometria Quantitativa II                 | ha: 72 | pre: MTM3471
+MTM3476 | Geometria Analítica                       | ha: 108 | pre: MTM3471
+MTM3510 | Introdução à Combinatória e Probabilidade | ha: 72 | pre: MTM3411
+
+[Fase 3]
+FSC5101 | Física I                                 | ha: 72 | pre: MTM3401
+MTM3402 | Cálculo II                               | ha: 108 | pre: MTM3401, MTM3476
+MTM3412 | Laboratório de Matemática II (PCC 72h-a) | ha: 72 | pre: MTM3400, MTM3450, MTM3472, MTM3476, MTM3510
+MTM3421 | Álgebra Linear I                         | ha: 108 | pre: MTM3400, MTM3476
+MTM3581 | Seminários I                             | ha: 72
+
+[Fase 4]
+FSC5002 | Física II         | ha: 72 | pre: FSC5101
+MTM3403 | Cálculo III       | ha: 108 | pre: MTM3402, MTM3421
+MTM3422 | Álgebra Linear II | ha: 72 | pre: MTM3421
+MTM3430 | Análise na Reta   | ha: 72 | pre: MTM3402, MTM3412
+MTM3451 | Álgebra I         | ha: 108 | pre: MTM3400, MTM3450
+
+[Fase 5]
+INE5405 | Probabilidade e Estatística             | ha: 90 | pre: MTM3402, MTM3510
+MTM3452 | Álgebra II                              | ha: 72 | pre: MTM3400, MTM3450
+MTM3490 | Introdução à Topologia                  | ha: 108 | pre: MTM3430
+MTM3501 | Equações Diferenciais Ordinárias        | ha: 72 | pre: MTM3402
+MTM3520 | Laboratório de Matemática Computacional | ha: 72 | pre: MTM3422
+
+[Fase 6]
+MTM3431 | Análise I             | ha: 72 | pre: MTM3403, MTM3422, MTM3490
+MTM3481 | Geometria Diferencial | ha: 108 | pre: MTM3403
+MTM3521 | Métodos Numéricos     | ha: 72 | pre: MTM3501, MTM3520
+
+[Fase 7]
+MTM3432 | Análise II        | ha: 72 | pre: MTM3431
+MTM3436 | Variável Complexa | ha: 108 | pre: MTM3403
+MTM3595 | TCC I             | ha: 108 | preCH: 2100
+
+[Fase 8]
+MTM3506 | Equações Diferenciais Parciais | ha: 108 | pre: MTM3431, MTM3501
+MTM3596 | TCC II                         | ha: 108 | pre: MTM3595
+
+[Optativas Profissionalizantes]
+MTM3441 | Medida e Integração                                                                 | ha: 108
+MTM3453 | Introdução à Teoria de Galois                                                       | ha: 108
+MTM3454 | Estruturas Algébricas                                                               | ha: 108
+MTM3483 | Variedades Diferenciáveis                                                           | ha: 108
+MTM3491 | Topologia                                                                           | ha: 108
+MTM3502 | Teoria Qualitativa de EDOs                                                          | ha: 108
+MTM3523 | Álgebra Linear Computacional                                                        | ha: 108
+MTM3525 | Computação Científica                                                               | ha: 108
+MTM3531 | Programação Linear                                                                  | ha: 108
+MTM3532 | Programação Não Linear                                                              | ha: 108
+MTM3541 | Cálculo Variacional                                                                 | ha: 108
+MTM7305 | História da Matemática                                                              | ha: 72
+FIL5631 | Lógica I (PCC - 18 horas/aula)                                                      | ha: 72
+FIL5632 | Lógica II (PCC - 18 horas/aula) Introdução aos fundamentos da teoria dos conjuntos. | ha: 72
+FIL5705 | Teoria dos Conjuntos                                                                | ha: 72
+FSC5113 | Física III                                                                          | ha: 72
+FSC5114 | Física IV                                                                           | ha: 72
+FSC5218 | Mecânica Geral                                                                      | ha: 72
+FSC5219 | Mecânica Analítica                                                                  | ha: 108
+LSB7904 | Língua Brasileira de Sinais I (PCC 18horas- aula)                                   | ha: 72
+MTM3474 | Geometria Euclidiana                                                                | ha: 72
+MTM3561 | Matemática Financeira                                                               | ha: 72
+MTM3582 | Seminários II (PCC 18h-a)                                                           | ha: 72
+MTM3586 | Atividades Extracurriculares                                                        | ha: 72
+MTM3587 | Aprendizado da Máquina                                                              | ha: 72
+
+[Equivalências]
+FSC5104 = FSC5002
+FSC5112 = FSC5002
+FSC5132 = FSC5002
+FSC5165 = FSC5002
+MTM5005 = MTM3450
+MTM5261 = MTM3451
+MTM5262 = MTM3452
+MTM5263 = MTM3453
+MTM5264 = MTM3454
+MTM5316 = MTM3490
+MTM5318 = MTM3491
+MTM5327 = MTM3436
+MTM5506 = MTM3471
+MTM5513 = MTM3476
+MTM5517 = MTM3481
+MTM5531 = MTM3521
+MTM5532 = MTM3525
+MTM5533 = MTM3523
+MTM5603 = MTM3595
+MTM5604 = MTM3596
+MTM5628 = MTM3501
+MTM5629 = MTM3506
+MTM5701 = MTM3510
+MTM5860 = MTM3400
+MTM5861 = MTM3401
+MTM5871 = MTM3421
+MTM5872 = MTM3422
+MTM7004 = MTM3561
+MTM7101 = MTM3450
+MTM7102 = MTM3510
+MTM7103 = MTM3451
+MTM7104 = MTM3452
+MTM7105 = MTM3421
+MTM7106 = MTM3422
+MTM7111 = MTM3471
+MTM7112 = MTM3472
+MTM7113 = MTM3474
+MTM7114 = MTM3476
+MTM7121 = MTM3411
+MTM7122 = MTM3412
+MTM7123 = MTM3581
+MTM7124 = MTM3582
+MTM7130 = MTM3400
+MTM7134 = MTM3521
+MTM7135 = MTM3490
+MTM7143 = MTM3595
+MTM7144 = MTM3596

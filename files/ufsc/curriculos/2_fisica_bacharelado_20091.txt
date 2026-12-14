@@ -1,0 +1,177 @@
+# Física - Bacharelado (curso 2), currículo 20091
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=2&curriculo=20091
+#   (texto em files/ufsc/fontes/2_20091.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 2
+# curriculo: 20091
+# habilitacao: Bacharelado em Física
+# situacao: automatico
+# ch_obrigatoria_pdf: 3264
+# ch_obrigatoria_grade: 2976
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - MTM3121 e MTM5245 são equivalentes na mesma fase; ficou MTM3121 (MTM5245 vira equivalência)
+#   - FSC5511 e FSC5917 são equivalentes na mesma fase; ficou FSC5511 (FSC5917 vira equivalência)
+#   - FSC5512 e FSC5918 são equivalentes na mesma fase; ficou FSC5512 (FSC5918 vira equivalência)
+#   - 1 obrigatória(s) fora das fases (títulos: Carga mínima obrigatória 200 horas (240 horas-aula)); ficaram na fase 9
+
+[Fase 1]
+FSC5106 | Introdução à Física Moderna                                          | ha: 36
+FSC5107 | Física Geral - I-A Conteúdos de Matemática básica para Física geral. | ha: 108
+FSC5911 | Tópicos de Matemática Básica para Física Geral                       | ha: 72
+MTM3110 | Cálculo 1                                                            | ha: 72
+QMC5138 | Química Geral                                                        | ha: 36
+
+[Fase 2]
+FSC5141 | Laboratório de Física I      | ha: 54
+FSC5165 | Física Geral II-A            | ha: 72 | pre: FSC5107, MTM3110
+FSC5166 | Física Geral II-B            | ha: 72 | pre: FSC5107, MTM3110
+MTM3120 | Cálculo 2                    | ha: 72 | pre: MTM3110
+MTM3121 | Álgebra Linear               | ha: 72
+QMC5125 | Química Geral Experimental A | ha: 36
+
+[Fase 3]
+FSC2193 | Física Geral III                  | ha: 108 | pre: FSC5165, MTM3120
+FSC5142 | Laboratório de Física II          | ha: 54 | pre: FSC5141
+FSC7114 | Introdução à Fisica Computacional | ha: 72 | pre: FSC5165, MTM3121
+# pre (CAGR): ((MTM3120 ou MTM3121) e (MTM3102 e MTM3121)) ou (MTM3121 e MTM5116)
+MTM3103 | Cálculo 3                         | ha: 72 | pre: MTM3121
+MTM3131 | Equações Diferenciais Ordinárias  | ha: 72 | pre: MTM3120, MTM3121
+
+[Fase 4]
+FSC2143 | Laboratório de Física III | ha: 54 | pre: FSC5141, FSC5165, FSC5166
+FSC2194 | Fisica Geral IV           | ha: 108 | pre: FSC2193, FSC5165
+FSC5218 | Mecânica Geral            | ha: 72 | pre: FSC5165, MTM3103, MTM3131
+FSC5705 | Física Computacional      | ha: 72 | pre: FSC7114
+MTM3104 | Cálculo 4                 | ha: 72 | pre: MTM3131
+
+[Fase 5]
+FSC2144 | Laboratório de Física IV       | ha: 54 | pre: FSC2143
+FSC5219 | Mecânica Analítica             | ha: 108 | pre: FSC5218
+FSC5428 | Métodos de Física-Matemática I | ha: 108 | pre: MTM3104, MTM3131
+FSC5506 | Estrutura da Matéria I         | ha: 108 | pre: FSC2194
+
+[Fase 6]
+FSC5131 | Termodinâmica                   | ha: 72 | pre: FSC5166, MTM3120
+FSC5421 | Teoria Eletromagnética I        | ha: 108 | pre: FSC2194, FSC5428
+FSC5429 | Métodos de Física-Matemática II | ha: 108 | pre: FSC5428
+# pre (CAGR): (FSC5506 e MTM3121) ou MTM5245
+FSC5511 | Mecânica Quântica I             | ha: 72 | pre: MTM3121
+
+[Fase 7]
+FSC5151 | Laboratório de Física Moderna I | ha: 72 | pre: FSC5506
+FSC5302 | Mecânica Estatística            | ha: 72 | pre: FSC5131
+FSC5422 | Teoria Eletromagnética II       | ha: 72 | pre: FSC2194, FSC5428
+FSC5512 | Mecânica Quântica II            | ha: 72 | pre: FSC5511
+
+[Fase 8]
+# pre (CAGR): FSC5539 ou FSC5917
+FSC5527 | Estado Sólido                              | ha: 72
+# pre (CAGR): FSC5539 ou FSC5917
+FSC5528 | Física Nuclear e de Partículas Elementares | ha: 72
+# pre (CAGR): FSC5506 ou FSC5539 ou FSC5917
+FSC5602 | Evolução dos Conceitos da Física           | ha: 72
+
+[Fase 9]
+FSC2920 | Atividades Acadêmico-Científico-Culturais | ha: 276
+
+[Optativas Profissionalizantes]
+CFS7001 | Biofísica Instrumental                                                         | ha: 36
+ECZ5102 | Conservação de Recursos Naturais                                               | ha: 36
+ECZ5211 | Educação e Problemática Ambiental                                              | ha: 36
+EED5187 | Organização Escolar (PCC 18h-a)                                                | ha: 72
+FIL5101 | Filosofia I Questões Clássicas da Teoria do Conhecimento.                      | ha: 54
+FIL5122 | Teoria do Conhecimento                                                         | ha: 72
+FIL5132 | Filosofia da Educação I                                                        | ha: 54
+FIL5195 | Teoria do Conhecimento e Filosofia da Ciência Abordagem filosófica da ciência. | ha: 54
+FIL5310 | Filosofia da Ciência                                                           | ha: 72
+FIL5680 | Filosofia da Educação (PCC - 54 horas/aula)                                    | ha: 108
+FSC5117 | Instrumentação para o Ensino de Física A (PCC 72h/a)                           | ha: 72
+FSC5118 | Instrumentação para o Ensino de Física B (PCC 72h/a)                           | ha: 72
+FSC5119 | Instrumentação para o Ensino de Física C (PCC 72h/a)                           | ha: 72
+FSC5152 | Laboratório de Física Moderna II                                               | ha: 72
+FSC5290 | Relatividade Restrita                                                          | ha: 72
+FSC5291 | Relatividade Geral                                                             | ha: 72
+FSC5510 | Teoria Clássica de Campos                                                      | ha: 108
+FSC5514 | Mecânica Ondulatória                                                           | ha: 72
+FSC5515 | Física das Mudanças Climáticas                                                 | ha: 36
+FSC5516 | Ensino e História da Física                                                    | ha: 72
+FSC5517 | Introdução à Mecânica dos Fluidos                                              | ha: 72
+FSC5530 | Caos em Sistemas Dinâmicos                                                     | ha: 72
+FSC5531 | Introdução a Física das Nanoestruturas                                         | ha: 72
+FSC5539 | Estrutura da Matéria II                                                        | ha: 72
+FSC5540 | Estrutura da Matéria III                                                       | ha: 72
+FSC5610 | Introdução à Teoria de Campo                                                   | ha: 108
+FSC5803 | Astrofísica I                                                                  | ha: 108
+FSC5804 | Astrofísica II Projeto de Pesquisa                                             | ha: 108
+FSC5901 | Projeto de Pesquisa Seminário de Física                                        | ha: 120
+FSC5902 | Seminário de Física                                                            | ha: 36
+FSC5906 | Origens Históricas da Teoria da Relatividade Restrita                          | ha: 72
+FSC5907 | Interações Fundamentais                                                        | ha: 72
+FSC5908 | Física Médica e Proteção Radiológica                                           | ha: 72
+FSC5909 | Introdução à Astronomia                                                        | ha: 54
+FSC5910 | Física com Java Script                                                         | ha: 72
+FSC5912 | Solução de Problemas Físicos em Computadores                                   | ha: 72
+FSC5921 | Programa de Intercâmbio I
+FSC5922 | Programa de Intercâmbio II
+FSC5923 | Programa de Intercâmbio III
+FSC5924 | Programa de Intercâmbio IV
+FSC7103 | Meteorologia Física I                                                          | ha: 72
+FSC7107 | Meteorologia Física II                                                         | ha: 72
+FSC7150 | Mecânica Estatística Computacional                                             | ha: 72
+FSC7152 | Computação Quântica I                                                          | ha: 72
+FSC9904 | Modelos Relativísticos e Aplicações                                            | ha: 72
+INE5108 | Estatística e Probabilidade para Ciências Exatas                               | ha: 54
+LLE5001 | Inglês Instrumental I-B                                                        | ha: 60
+LLE5105 | Inglês Instrumental I-B                                                        | ha: 72
+LLE5106 | Inglês Instrumental II-B                                                       | ha: 72
+LSB7904 | Língua Brasileira de Sinais I (PCC 18horas- aula)                              | ha: 72
+MEN5601 | Didática A - PCC 12 horas-aula                                                 | ha: 72
+MEN5911 | Introdução ao Uso de Tecnologias da                                            | ha: 72
+MTM5261 | Álgebra I                                                                      | ha: 108
+MTM5262 | Álgebra II                                                                     | ha: 108
+MTM5316 | Analise I                                                                      | ha: 108
+MTM5317 | Analise II                                                                     | ha: 108
+MTM5318 | Topologia                                                                      | ha: 108
+MTM5326 | Funções de Variável Complexa                                                   | ha: 90
+MTM5327 | Variável Complexa                                                              | ha: 90
+MTM5517 | Geometria Diferencial                                                          | ha: 108
+MTM5532 | Computação Científica                                                          | ha: 108
+MTM5628 | Equações Diferenciais Ordinarias                                               | ha: 108
+MTM5629 | Equações Diferenciais Parciais                                                 | ha: 108
+MTM5630 | Mecânica Clássica                                                              | ha: 108
+MTM5701 | Matemática Finita                                                              | ha: 108
+MTM5850 | Teoria da Relatividade de Einstein                                             | ha: 72
+MTM5865 | Calculo Variacional                                                            | ha: 108
+MTM5872 | B-Álgebra Linear II                                                            | ha: 108
+MTM5875 | Programação Linear                                                             | ha: 108
+MTM5876 | Programação Não Linear                                                         | ha: 108
+MTM5801 | H Cálculo I                                                                    | ha: 108
+MTM5802 | H Cálculo II                                                                   | ha: 108
+MTM5803 | H Cálculo III                                                                  | ha: 108
+MTM5804 | H-Cálculo IV                                                                   | ha: 108
+MTM5812 | H-Álgebra II                                                                   | ha: 108
+MTM5813 | H-Álgebra III                                                                  | ha: 108
+MTM5814 | H-Análise Linear                                                               | ha: 108
+MTM5822 | H-Analise Linear                                                               | ha: 144
+
+[Equivalências]
+FSC5101 = FSC5107
+FSC5143 = FSC2143
+FSC5144 = FSC2144
+FSC5193 = FSC2193
+FSC5194 = FSC2194
+FSC5917 = FSC5511
+FSC5918 = FSC5512
+INE5201 = FSC7114
+MTM3100 = FSC5911
+MTM3101 = MTM3110
+MTM5115 = MTM3110
+MTM5116 = MTM5701
+MTM5118 = MTM5326
+MTM5161 = MTM3110
+MTM5245 = MTM3121

@@ -1,0 +1,122 @@
+# Química - Licenciatura (Noturno) [campus Blumenau] (curso 752), currículo 20141
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=752&curriculo=20141
+#   (texto em files/ufsc/fontes/752_20141.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 752
+# curriculo: 20141
+# habilitacao: Licenciatura em Química
+# situacao: automatico
+# ch_obrigatoria_pdf: 3606
+# ch_obrigatoria_grade: 4092
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - BLU5602 e BLU7011 são equivalentes na mesma fase; ficou BLU5602 (BLU7011 vira equivalência)
+#   - 1 obrigatória(s) fora das fases (títulos: horas) de Atividades Técnico-científico-Culturais conforme as orientações do Colegiado do Curso.); ficaram na fase 10
+
+[Fase 1]
+BLU5100 | Seminários                                              | ha: 36
+BLU5101 | Química Geral                                           | ha: 108
+BLU5102 | Introdução ao Laboratório de Química (PCC18 horas/aula) | ha: 72
+BLU5103 | Pré-Cálculo                                             | ha: 72
+BLU7101 | Teorias da Educação (PCC 18 horas)                      | ha: 72
+
+[Fase 2]
+BLU5104 | Desenho Técnico Aplicado à Química       | ha: 72
+BLU5201 | Química Inorgânica I (PCC 18 horas/aula) | ha: 72 | pre: BLU5101
+BLU5202 | Estatística Aplicada à Química           | ha: 36
+BLU7110 | Geometria Analítica                      | ha: 72
+BLU7111 | Cálculo I                                | ha: 108 | pre: BLU5103
+
+[Fase 3]
+BLU5301 | Química Analítica                                      | ha: 72 | pre: BLU5101
+BLU5302 | Química Inorgânica Experimental                        | ha: 54 | pre: BLU5102, BLU5201
+BLU7102 | Psicologia Educacional: Desenvolvimento e Aprendizagem | ha: 54
+BLU7103 | Organização Escolar (PCC 18 horas/aula)                | ha: 72
+BLU7112 | Cálculo II                                             | ha: 108 | pre: BLU7111
+
+[Fase 4]
+BLU5401 | Química Orgânica I (PCC 18 horas/aula). | ha: 72 | pre: BLU5101
+BLU5402 | Química Analítica Experimental          | ha: 54 | pre: BLU5301
+BLU5403 | Termodinâmica Química                   | ha: 72 | pre: BLU5101, BLU7111
+BLU7106 | Didática (PCC 18 horas/aula)            | ha: 72
+BLU7115 | Física                                  | ha: 72 | pre: BLU7112
+
+[Fase 5]
+BLU5501 | Fundamentos de Química Quântica e Espectroscopia       | ha: 72 | pre: BLU7115
+BLU5502 | Química Orgânica II                                    | ha: 72 | pre: BLU5401
+BLU5505 | Física Experimental                                    | ha: 36 | pre: BLU7115
+BLU5603 | Análise Orgânica                                       | ha: 72 | pre: BLU5401
+BLU5604 | Fundamentos de Cinética e Catálise Química             | ha: 36 | pre: BLU5403
+BLU7108 | Metodologia para Ensino de Química (PCC 18 horas/aula) | ha: 72 | pre: BLU7106
+
+[Fase 6]
+BLU5503 | Soluções e Equilíbrio entre Fases (PCC 18 hora/aula)                            | ha: 72 | pre: BLU5403
+BLU5504 | Química Orgânica Experimental                                                   | ha: 54 | pre: BLU5603
+BLU5506 | Ambientes para Aula Experimental de Química no Ensino Médio (PCC 36 horas/aula) | ha: 36 | pre: BLU5102
+BLU5602 | Química Inorgânica II                                                           | ha: 72 | pre: BLU5201
+BLU5704 | Química Orgânica Biológica (PCC 18 horas/aula)                                  | ha: 54 | pre: BLU5403, BLU5502, BLU5603
+BLU7107 | Ensino de Química (PCC 72 horas/aula)                                           | ha: 72 | pre: BLU5101, BLU7108
+
+[Fase 7]
+BLU5601 | Físico-Química Experimental                                               | ha: 54 | pre: BLU5503, BLU5604
+BLU5700 | Estágio Supervisionado I                                                  | ha: 72 | pre: BLU7107
+BLU5701 | Estratégias e Instrumentos para o Ensino de Química I (PCC 54 horas/aula) | ha: 72 | pre: BLU7107
+BLU5702 | Métodos Instrumentais de Análise                                          | ha: 72 | pre: BLU5301
+BLU5705 | Química Ambiental (PCC 18 horas/aula)                                     | ha: 54 | pre: BLU5301, BLU5704
+BLU7015 | Estágio Supervisionado I - 126h-a                                         | ha: 126
+BLU7121 | Língua Brasileira de Sinais (PCC 18 horas- aula)                          | ha: 72
+BLU7197 | Educação, Direitos Humanos e Diversidade Sociocultural                    | ha: 36
+
+[Fase 8]
+BLU5706 | Métodos Instrumentais de Análise I                                       | ha: 36 | pre: BLU5301
+BLU5800 | Estágio Supervisionado II                                                | ha: 180 | pre: BLU5700
+BLU5801 | Trabalho de Conclusão de Curso I (PCC 18 horas/aula)                     | ha: 36 | pre: BLU5506, BLU5701, BLU7107
+BLU5802 | Estratégias e Instrumentos para Ensino de Química II (PCC 54 horas/aula) | ha: 72 | pre: BLU5701
+BLU7018 | Estágio Supervisionado II - 180h-a                                       | ha: 180
+BLU7198 | Educação Especial (PCC 18 horas-aula) -                                  | ha: 54
+
+[Fase 9]
+BLU5703 | Introdução à Ciências dos Polímeros                   | ha: 36 | pre: BLU5502
+BLU5707 | Métodos Instrumentais de Análise II                   | ha: 72 | pre: BLU5301
+BLU5900 | Estágio Supervisionado III                            | ha: 234 | pre: BLU5800
+BLU5902 | Trabalho de Conclusão de Curso II (PCC 54 horas/aula) | ha: 72 | pre: BLU5801
+BLU7020 | Estágio Supervisionado III - 180h-a                   | ha: 180
+
+[Fase 10]
+BLU5905 | Atividades Acadêmico-Científico-Culturais | ha: 240
+
+[Optativas Profissionalizantes]
+BLU5951 | Introdução à Química Medicinal          | ha: 72
+BLU5952 | Química de Produtos Naturais            | ha: 36
+BLU5953 | Química de Alimentos                    | ha: 72
+BLU5954 | Tópicos em Fármacos e Medicamentos      | ha: 36
+BLU5955 | Introdução à Química Computacional      | ha: 36
+BLU5956 | Fundamentos de Síntese Orgânica         | ha: 72
+BLU5957 | Catálise Enzimática                     | ha: 72
+BLU5958 | Laboratório de Métados Eletroanalíticos | ha: 36
+BLU5959 | Fundamentos de Produção de Cerveja      | ha: 72
+BLU5960 | Periodicidade                           | ha: 72
+BLU5961 | Introdução à Química Supramolecular     | ha: 36
+
+[Equivalências]
+BLU5106 = BLU5103
+BLU5108 = BLU5102
+BLU5404 = BLU5402
+BLU5507 = BLU5504
+BLU5605 = BLU5601
+BLU5708 = BLU5705
+BLU5772 = BLU5701
+BLU5794 = BLU5604
+BLU5873 = BLU5802
+BLU7011 = BLU5602
+BLU7122 = BLU7197
+BLU7191 = BLU7101
+BLU7192 = BLU7102
+BLU7194 = BLU7198
+BLU7195 = BLU7115
+BLU7196 = BLU7103
+BLU7199 = BLU7197

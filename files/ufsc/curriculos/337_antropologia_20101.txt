@@ -1,0 +1,141 @@
+# Antropologia (curso 337), currículo 20101
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=337&curriculo=20101
+#   (texto em files/ufsc/fontes/337_20101.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 337
+# curriculo: 20101
+# habilitacao: Bacharelado em Antropologia
+# situacao: automatico
+# ch_obrigatoria_pdf: 3060
+# ch_obrigatoria_grade: 1836
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+
+[Fase 1]
+ANT7101 | Introdução à Antropologia (PCC 36 horas- aula) | ha: 108
+ANT7202 | Introdução à Etnografia                        | ha: 72
+ANT7210 | Práticas de Escrita em Antropologia            | ha: 72
+
+[Fase 2]
+ANT7201 | Teoria Antropológica I - PCC 36h/a | ha: 108 | pre: ANT7101
+ANT7203 | Leituras Etnográficas I            | ha: 72 | pre: ANT7202
+
+[Fase 3]
+ANT7204 | Leituras Etnográficas II A escola sociológica francesa e o estruturalismo. | ha: 72 | pre: ANT7202
+ANT7301 | Teoria Antropológica II - PCC 18 horas/aula                                | ha: 72 | pre: ANT7101
+
+[Fase 4]
+ANT7110 | Metodologia da Pesquisa                      | ha: 72
+ANT7211 | Leituras Etnográficas III                    | ha: 72 | pre: ANT7202
+ANT7401 | Teoria Antropológica III - PCC 36 horas/aula | ha: 108 | pre: ANT7101
+
+[Fase 5]
+ANT7205 | Metodologia da Pesquisa II | ha: 72 | pre: ANT7101, ANT7201, ANT7202, ANT7203, ANT7204, ANT7210, ANT7211, ANT7301, ANT7401
+
+[Fase 6]
+ANT7206 | Seminário de Pesquisa (*) (Ver Regulamento do TCC ) | ha: 144 | pre: ANT7101, ANT7110, ANT7201, ANT7202, ANT7203, ANT7204, ANT7205, ANT7210, ANT7211, ANT7301, ANT7401
+
+[Fase 7]
+ANT7207 | TCC I Prática de Pesquisa | ha: 360 | pre: ANT7206
+
+[Fase 8]
+ANT7208 | TCC II - Trabalho de Conclusão de Curso (*) (Ver Regulamento do TCC ) Redação, leitura e discussão do texto da monografia. | ha: 360 | pre: ANT7207
+ANT7212 | Seminário de Escrita                                                                                                       | ha: 72 | pre: ANT7207
+
+[Optativas Profissionalizantes]
+ANT7001 | Cultura Brasileira                                                                  | ha: 72
+ANT7002 | Relações de Gênero                                                                  | ha: 72
+ANT7003 | Relações Inter-étnicas                                                              | ha: 72
+ANT7004 | Etnologia Indígena                                                                  | ha: 72
+ANT7005 | Organização Social e Parentesco                                                     | ha: 72
+ANT7006 | Antropologia Urbana                                                                 | ha: 72
+ANT7007 | Antropologia do Mundo Rural                                                         | ha: 72
+ANT7008 | Antropologia Visual                                                                 | ha: 72
+ANT7009 | Antropologia da Alimentação                                                         | ha: 72
+ANT7010 | Antropologia da Mídia                                                               | ha: 72
+ANT7011 | Antropologia e Esporte                                                              | ha: 72
+ANT7012 | Globalização Cultural                                                               | ha: 72
+ANT7013 | Etnomusicologia                                                                     | ha: 72
+ANT7014 | Antropologia da Arte                                                                | ha: 72
+ANT7016 | Individuo e Sociedade                                                               | ha: 72
+ANT7017 | Cultura e Meio Ambiente                                                             | ha: 72
+ANT7018 | Antropologia e História                                                             | ha: 72
+ANT7019 | Antropologia da Política                                                            | ha: 72
+ANT7020 | Família e Parentesco em Sociedades Complexas                                        | ha: 72
+ANT7021 | Antropologia Brasileira                                                             | ha: 72
+ANT7022 | Antropologia da Educação                                                            | ha: 72
+ANT7023 | Pessoa e Corporalidade                                                              | ha: 72
+ANT7024 | Violência e Conflitos Estudo de temas específicos na Antropologia.                  | ha: 72
+ANT7027 | Tópicos Especiais em Antropologia I Estudo de temas específicos na Antropologia.    | ha: 72
+ANT7028 | Tópicos Especiais em Antropologia II Estudo de temas específicos na Antropologia.   | ha: 72
+ANT7029 | Tópicos Especiais em Antropologia III Estudo de temas específicos na Antropologia.  | ha: 72
+ANT7030 | Tópicos Especiais em Antropologia IV Estudo de temas específicos na Antropologia.   | ha: 72
+ANT7031 | Tópicos Especiais em Antropologia V Estudo de temas específicos na Antropologia.    | ha: 72
+ANT7032 | Tópicos Especiais em Antropologia VI                                                | ha: 72
+ANT7033 | Tópicos Especiais em Antropologia VII Estudo de temas específicos na Antropologia.  | ha: 72
+ANT7034 | Tópicos Especiais em Antropologia VIII Estudo de temas específicos na Antropologia. | ha: 72
+ANT7035 | Tópicos Especiais em Antropologia IX Estudo de temas específicos na Antropologia.   | ha: 72
+ANT7036 | Tópicos Especiais em Antropologia X                                                 | ha: 72
+ANT7050 | Gênero e Sexualidade                                                                | ha: 72
+ANT7051 | Antropologia e Feminismo                                                            | ha: 72
+ANT7052 | Antropologia da Pessoa e Teorias do Sujeito                                         | ha: 72
+ANT7053 | Antropologia da Religião                                                            | ha: 72
+ANT7054 | Antropologia da Ciência e da Tecnologia                                             | ha: 72
+ANT7058 | Antropologia e Linguagem                                                            | ha: 72
+ANT7059 | Mito, Rito e Cosmologia                                                             | ha: 72
+ANT7060 | Representação e Imagem                                                              | ha: 72
+ANT7062 | Antropologia dos Objetos                                                            | ha: 72
+ANT7063 | Antropologia Simbólica                                                              | ha: 72
+ANT7065 | Introdução à Antropologia Econômica                                                 | ha: 72
+ANT7066 | Antropologia da Saúde                                                               | ha: 72
+ANT7067 | Do Rito à Performance                                                               | ha: 72
+ANT7068 | Identidades e Diversidade                                                           | ha: 72
+ANT7070 | Atividades Extraclasse                                                              | ha: 72
+ANT7071 | Programa de Intercâmbio I
+ANT7072 | Programa de Intercâmbio II
+ANT7073 | Programa de Intercâmbio III
+ANT7104 | Patrimônio Histórico e Cultural                                                     | ha: 72
+ANT7501 | Tutorial Optativa I                                                                 | ha: 36
+ANT7502 | Tutorial Optativa II                                                                | ha: 36
+ANT7503 | Tutorial Optativa III                                                               | ha: 36
+ANT7504 | Tutorial Optativa IV                                                                | ha: 36
+ANT7505 | Tutorial optativa V                                                                 | ha: 36
+ANT7701 | Estudos Afro-Brasileiros - PCC 18 horas/aula                                        | ha: 72
+LSB7904 | Língua Brasileira de Sinais I (PCC 18horas- aula)                                   | ha: 72
+MUS7305 | Pensamento Contemporâneo em                                                         | ha: 72
+MUS7306 | Comunicação Museológica                                                             | ha: 72
+MUS7403 | Preservação e Conservação de Bens                                                   | ha: 72
+MUS7505 | Preservação e Conservação de Bens                                                   | ha: 72
+MUS7506 | Expografia I                                                                        | ha: 72
+MUS7910 | Documentação Museológica                                                            | ha: 72
+MUS7912 | Introdução a Museologia                                                             | ha: 72
+MUS7913 | Ação Cultural e Educativa em Espaços                                                | ha: 72
+MUS7923 | Gestão de Museus                                                                    | ha: 72
+HST7101 | Introdução aos Estudos Históricos                                                   | ha: 72
+HST7103 | História da Antiguidade Ocidental (PCC 12h-a)                                       | ha: 72
+HST7104 | História da Arte (PCC 12h-a)                                                        | ha: 72
+HST7403 | História da América Independente (PCC 12h-a)                                        | ha: 72
+HST7502 | História do Brasil Republicano I (PCC 12h- a)                                       | ha: 72
+HST7603 | História de Santa Catarina (PCC 12h-a)                                              | ha: 72
+HST7900 | Memória e Museu                                                                     | ha: 72
+
+[Equivalências]
+ANT7102 = MUS7912
+ANT7103 = MUS7913
+ANT7105 = MUS7305
+ANT7106 = MUS7306
+ANT7107 = MUS7923
+HST7901 = MUS7403
+HST7902 = MUS7505
+HST7903 = MUS7910
+HST7906 = MUS7506
+MUS7101 = MUS7912
+MUS7104 = MUS7912
+MUS7201 = MUS7306
+MUS7202 = MUS7506
+MUS7302 = MUS7923
+MUS7304 = MUS7910
+MUS7404 = MUS7910
+MUS7608 = MUS7923

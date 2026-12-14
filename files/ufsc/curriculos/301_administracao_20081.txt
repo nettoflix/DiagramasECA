@@ -1,0 +1,252 @@
+# Administração (curso 301), currículo 20081
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=301&curriculo=20081
+#   (texto em files/ufsc/fontes/301_20081.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 301
+# curriculo: 20081
+# habilitacao: Bacharelado em Administração
+# situacao: automatico
+# ch_obrigatoria_pdf: 3600
+# ch_obrigatoria_grade: 3168
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+
+[Fase 1]
+CAD7001 | Introdução a Administração                                                                        | ha: 72
+CAD7105 | Formação Profissional Sustentabilidade, Responsabilidade Social Corporativa (RSC) e Ética Empres. | ha: 72
+CNM5145 | Teoria Econômica                                                                                  | ha: 72
+FIL7102 | Estudos Filosóficos                                                                               | ha: 36
+MTM3700 | Cálculo para Ciências Sociais                                                                     | ha: 72
+SPO7001 | Ciência Política                                                                                  | ha: 36
+
+[Fase 2]
+CAD7002 | Teorias da Administração               | ha: 72
+CCN7001 | Contabilidade Aplicada à Administração | ha: 72
+CIN7002 | Metodologia da Pesquisa Bibliográfica  | ha: 36
+DIR7001 | Direito Administrativo                 | ha: 36
+INE7001 | Estatística para Administradores I     | ha: 72
+
+[Fase 3]
+CAD7003 | Administração da Comunicação                  | ha: 36
+CAD7213 | Organização, Sistemas e Métodos               | ha: 72
+CAD7720 | Formação Profissional Inovação e Conhecimento | ha: 36
+DIR7002 | Direito Empresarial                           | ha: 72
+INE7002 | Estatística para Administradores II           | ha: 72
+MTM3561 | Matemática Financeira                         | ha: 72
+
+[Fase 4]
+CAD7004 | Cultura Empreendedora e Criatividade | ha: 72
+CAD7104 | Formação Profissional Governança     | ha: 36
+CCN7002 | Administração de Custos              | ha: 72
+EPS7042 | Introdução a Pesquisa Operacional    | ha: 72
+PSI7002 | Psicologia Organizacional            | ha: 72
+SPO7003 | Sociologia Aplicada                  | ha: 36
+
+[Fase 5]
+CAD7131 | Administração Financeira I                                      | ha: 72
+CAD7138 | Administração de Recursos Humanos I                             | ha: 72
+CAD7218 | Administração de Marketing                                      | ha: 72
+CAD7219 | Administração de Materiais                                      | ha: 72
+CAD7715 | Laboratório de Gestão - Administração Pública e Desenvolvimento | ha: 72
+
+[Fase 6]
+CAD7114 | Administração da Produção I                             | ha: 72
+CAD7132 | Administração Financeira II                             | ha: 72
+CAD7139 | Administração de Recursos Humanos II                    | ha: 72
+CAD7222 | Administração da Tecnologia da Informação e Comunicação | ha: 72
+CAD7826 | Laboratório de Gestão: Organização da Sociedade Civil   | ha: 72
+
+[Fase 7]
+CAD7122 | Administração da Produção II                | ha: 72
+CAD7225 | Pesquisa Mercadológica                      | ha: 72
+CAD7233 | Desenvolvimento de Recursos Humanos         | ha: 36
+CAD7303 | Laboratório de Gestão: Prática Profissional | ha: 72
+CNM7102 | Mercado de Capitais                         | ha: 72
+
+[Fase 8]
+CAD7220 | Logística e Cadeia de Suprimentos                   | ha: 72
+CAD7228 | Planejamento Financeiro e Orçamentário              | ha: 72
+CAD7231 | Administração de Projetos                           | ha: 72
+CAD7232 | Estratégia Mercadológica                            | ha: 72
+CAD7304 | Laboratório de Gestão: Projeto de Trabalho de Curso | ha: 36
+
+[Fase 9]
+CAD7226 | Processo Decisório                                                                    | ha: 72
+CAD7234 | Administração Estratégica                                                             | ha: 72
+CAD7235 | Empreendimentos e Modelos de Negociação Elaboração do Trabalho de Conclusão de Curso. | ha: 72
+CAD7305 | Laboratório de Gestão: Trabalho de Curso                                              | ha: 216
+
+[Optativas Profissionalizantes]
+CAD7824 | Módulo Internacional: Cross-Cultural Communication and Leadership     | ha: 36
+EGC5019 | Ambientes Virtuais de Aprendizagem                                    | ha: 72
+EGC5020 | Redes Sociais e Virtuais                                              | ha: 72
+CAD5000 | Programa de Intercâmbio I (*) Pré Requisito a Resolução 007/CUn/1999
+CAD5001 | Programa de Intercâmbio II (*) Pré Requisito a Resolução 007/CUn/1999
+CAD7727 | Gestão de Qualidade                                                   | ha: 36
+CAD7801 | Introdução a Administração Hospitalar                                 | ha: 36
+CAD7802 | Organização de Serviços da Saúde                                      | ha: 36
+CAD7803 | Empreendedorismo e Inovação Tecnológica                               | ha: 36
+CAD7804 | Sistemas de Excelência em gestão                                      | ha: 36
+CAD7806 | Sistema de Gestão Ambiental                                           | ha: 36
+CAD7807 | Gestão e Sustentabilidade em Sistemas Sociais                         | ha: 36
+CAD7809 | Introdução e Educação Corporativa                                     | ha: 36
+CAD7810 | Leitura e Redação Acadêmica em Administração                          | ha: 36
+CAD7811 | Administração de Cooperativas                                         | ha: 36
+CAD7812 | Gestão de Comércio Exterior                                           | ha: 36
+CAD7813 | Cenários Prospectivos                                                 | ha: 36
+CAD7814 | Finanças Pessoais                                                     | ha: 36
+CAD7815 | Antropologia Organizacional                                           | ha: 36
+CAD7816 | Ontopsicologia Aplicada à Gestão                                      | ha: 36
+CAD7817 | Seminário em Administração I                                          | ha: 36
+CAD7818 | Seminário em Administração II                                         | ha: 36
+CAD7819 | Seminário em Administração III                                        | ha: 36
+CAD7820 | Introdução à Gestão do Conhecimento                                   | ha: 36
+CAD7821 | Gestão Social                                                         | ha: 36
+CAD7822 | Introdução ao Orçamento Público                                       | ha: 36
+CAD7825 | Gestão de Políticas Públicas                                          | ha: 36
+LSB7904 | Língua Brasileira de Sinais I (PCC 18horas- aula)                     | ha: 72
+CAD7601 | Participação em projetos de Pesquisa
+CAD7602 | Bolsista de Iniciação Científica
+CAD7603 | Participação em Núcleo de Pesquisa do CAD
+CAD7604 | Participação em Eventos Acadêmicos
+CAD7605 | Apresentação de Trabalhos em Eventos Acadêmicos
+CAD7606 | Publicação de Artigo em Revista Acadêmica
+CAD7607 | Monitoria
+CAD7701 | Participação em projetos de Extensão do CAD
+CAD7702 | Realização de Estágio não Curricular
+CAD7704 | Oficinas de Gestão
+CAD7706 | Prestação de Serviços à Comunidade
+CAD7707 | Organização de Eventos Acadêmicos
+CAD7708 | Participação em Comissão de Formatura
+CAD7709 | Visitas Técnicas a Empresas
+CAD7710 | Viagens de Estudos
+CAD7711 | Cursos de Curta duração (presencial ou à distância)
+CAD7712 | Participação em Agências de Intercâmbio e Mobilidade Estudantil
+CAD7725 | Partiicipação em Empresa Júnior e/ou Centro Acadêmico e/ou Atlética
+CAD7730 | Representação Estudantil em Colegiados
+
+[Equivalências]
+CAD5103 = CAD7001
+CAD5106 = CAD7002
+CAD5114 = CAD7114
+CAD5122 = CAD7122
+CAD5131 = CAD7131
+CAD5132 = CAD7132
+CAD5138 = CAD7138
+CAD5139 = CAD7139
+CAD5213 = CAD7213
+CAD5216 = CAD7003
+CAD5218 = CAD7218
+CAD5219 = CAD7219
+CAD5222 = CAD7220
+CAD5225 = CAD7225
+CAD5228 = CAD7228
+CAD5232 = CAD7232
+CAD5235 = CAD7235
+CAD5236 = CAD7305
+CAD5400 = CAD7304
+CAD5610 = CAD7817
+CAD5620 = CAD7818
+CAD5630 = CAD7819
+CAD7103 = CAD7720
+CAD7301 = CAD7715
+CAD7302 = CAD7826
+CAD7703 = CAD7725
+CAD7705 = CAD7730
+CAD7808 = CAD7825
+CAD8000 = CAD7001
+CAD8001 = CAD7235
+CAD8003 = CAD7233
+CAD8004 = CAD7002
+CAD8007 = CAD7222
+CAD8008 = CAD7105
+CAD8009 = CAD7715
+CAD8010 = CAD7231
+CAD8012 = CAD7234
+CAD8014 = CAD7138
+CAD8015 = CAD7218
+CAD8018 = CAD7114
+CAD8019 = CAD7226
+CAD8020 = CAD7131
+CAD8021 = CAD7225
+CAD8022 = CAD7826
+CAD8023 = CAD7122
+CAD8024 = CAD7139
+CAD8025 = CAD7132
+CAD8026 = CAD7232
+CAD8028 = CAD7220
+CAD8029 = CAD7228
+CAD8030 = CAD7305
+CAD8033 = CAD7003
+CAD8045 = CAD7219
+CAD9102 = CIN7002
+CAD9106 = CAD7001
+CAD9108 = CAD7001
+CAD9111 = CAD7131
+CAD9112 = CAD7132
+CAD9113 = CAD7218
+CAD9116 = CAD7225
+CAD9117 = CAD7219
+CAD9118 = CAD7220
+CAD9121 = CAD7138
+CAD9122 = CAD7139
+CAD9124 = CIN7002
+CAD9128 = CAD7228
+CAD9129 = CAD7233
+CAD9134 = CAD7234
+CAD9149 = CAD7219
+CAD9150 = MTM3561
+CAD9154 = CAD7234
+CAD9156 = CAD7231
+CAD9213 = CAD7213
+CAD9214 = CAD7213
+CAD9227 = CAD7222
+CAD9233 = INE7002
+CCN5137 = CCN7002
+CCN5206 = CCN7001
+CCN5215 = CCN7002
+CCN6000 = CCN7001
+CCN7003 = CCN7001
+CCN7004 = CCN7002
+CCN9100 = CCN7001
+CCN9104 = CCN7002
+CIN5435 = CIN7002
+CNM5225 = CNM5145
+CNM5305 = CNM7102
+CNM7101 = CNM5145
+CNM9105 = CNM5145
+CNM9355 = CNM7102
+DIR5981 = DIR7001
+DIR6010 = DIR7002
+DIR6981 = DIR7002
+DIR9101 = DIR7001
+DIR9103 = DIR7002
+DIR9955 = DIR7001
+EPS5102 = EPS7042
+GMT7303 = CAD7303
+INE5113 = INE7002
+INE5121 = INE7001
+INE5122 = INE7002
+INE6010 = INE7002
+INE7013 = INE7001
+INE7014 = INE7002
+MTM3100 = MTM3700
+MTM5133 = MTM3561
+MTM5204 = MTM3700
+MTM7003 = MTM3700
+MTM7004 = MTM3561
+MTM9104 = MTM3700
+MTM9107 = MTM3561
+MTM9108 = MTM3700
+PSI5205 = PSI7002
+PSI9103 = PSI7002
+PSI9104 = PSI7002
+SPO5109 = SPO7003
+SPO5236 = SPO7001
+SPO7002 = SPO7001
+SPO7890 = SPO7003
+SPO7895 = SPO7001
+SPO9102 = SPO7003
+SPO9103 = SPO7003

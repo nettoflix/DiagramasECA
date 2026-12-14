@@ -1,0 +1,268 @@
+# Engenharia Têxtil [campus Blumenau] (curso 755), currículo 20141
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=755&curriculo=20141
+#   (texto em files/ufsc/fontes/755_20141.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 755
+# curriculo: 20141
+# habilitacao: Engenharia Têxtil
+# situacao: automatico
+# ch_obrigatoria_pdf: 4932
+# ch_obrigatoria_grade: 5598
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - BLU6000 e CAC6000 são equivalentes na mesma fase; ficou BLU6000 (CAC6000 vira equivalência)
+#   - BLU1101 e CEE1101 são equivalentes na mesma fase; ficou BLU1101 (CEE1101 vira equivalência)
+#   - BLU6003 e CEE6003 são equivalentes na mesma fase; ficou BLU6003 (CEE6003 vira equivalência)
+#   - BLU1100 e DET1100 são equivalentes na mesma fase; ficou BLU1100 (DET1100 vira equivalência)
+#   - BLU6001 e MAT2101 são equivalentes na mesma fase; ficou BLU6001 (MAT2101 vira equivalência)
+#   - BLU6905 e MAT2111 são equivalentes na mesma fase; ficou BLU6905 (MAT2111 vira equivalência)
+#   - BLU6001 e MAT2201 são equivalentes na mesma fase; ficou BLU6001 (MAT2201 vira equivalência)
+#   - BLU6002 e CAC6002 são equivalentes na mesma fase; ficou BLU6002 (CAC6002 vira equivalência)
+#   - BLU2400 e CEE2400 são equivalentes na mesma fase; ficou BLU2400 (CEE2400 vira equivalência)
+#   - BLU1305 e DET1205 são equivalentes na mesma fase; ficou BLU1305 (DET1205 vira equivalência)
+#   - BLU6013 e CAC6013 são equivalentes na mesma fase; ficou BLU6013 (CAC6013 vira equivalência)
+#   - BLU1221 e CEE1221 são equivalentes na mesma fase; ficou BLU1221 (CEE1221 vira equivalência)
+#   - BLU6109 e CEE6109 são equivalentes na mesma fase; ficou BLU6109 (CEE6109 vira equivalência)
+#   - BLU6209 e CEE6209 são equivalentes na mesma fase; ficou BLU6209 (CEE6209 vira equivalência)
+#   - BLU6008 e MAT2401 são equivalentes na mesma fase; ficou BLU6008 (MAT2401 vira equivalência)
+#   - BLU6011 e CAC6011 são equivalentes na mesma fase; ficou BLU6011 (CAC6011 vira equivalência)
+#   - BLU6110 e CEE6110 são equivalentes na mesma fase; ficou BLU6110 (CEE6110 vira equivalência)
+#   - BLU1406 e DET1306 são equivalentes na mesma fase; ficou BLU1406 (DET1306 vira equivalência)
+#   - BLU1405 e DET1405 são equivalentes na mesma fase; ficou BLU1405 (DET1405 vira equivalência)
+#   - BLU1401 e DET1501 são equivalentes na mesma fase; ficou BLU1401 (DET1501 vira equivalência)
+#   - BLU1402 e DET1502 são equivalentes na mesma fase; ficou BLU1402 (DET1502 vira equivalência)
+#   - BLU1403 e CAC1403 são equivalentes na mesma fase; ficou BLU1403 (CAC1403 vira equivalência)
+#   - BLU7000 e CAC7003 são equivalentes na mesma fase; ficou BLU7000 (CAC7003 vira equivalência)
+#   - BLU6310 e CEE6310 são equivalentes na mesma fase; ficou BLU6310 (CEE6310 vira equivalência)
+#   - BLU1508 e DET1408 são equivalentes na mesma fase; ficou BLU1508 (DET1408 vira equivalência)
+#   - BLU1506 e DET1506 são equivalentes na mesma fase; ficou BLU1506 (DET1506 vira equivalência)
+#   - BLU1507 e DET1507 são equivalentes na mesma fase; ficou BLU1507 (DET1507 vira equivalência)
+#   - BLU1509 e DET1607 são equivalentes na mesma fase; ficou BLU1509 (DET1607 vira equivalência)
+#   - BLU1608 e DET1608 são equivalentes na mesma fase; ficou BLU1608 (DET1608 vira equivalência)
+#   - BLU1609 e DET1609 são equivalentes na mesma fase; ficou BLU1609 (DET1609 vira equivalência)
+#   - BLU1610 e DET1610 são equivalentes na mesma fase; ficou BLU1610 (DET1610 vira equivalência)
+#   - BLU1611 e DET1611 são equivalentes na mesma fase; ficou BLU1611 (DET1611 vira equivalência)
+#   - BLU1613 e DET6000 são equivalentes na mesma fase; ficou BLU1613 (DET6000 vira equivalência)
+#   - BLU1500 e DET1600 são equivalentes na mesma fase; ficou BLU1500 (DET1600 vira equivalência)
+#   - BLU1703 e DET1703 são equivalentes na mesma fase; ficou BLU1703 (DET1703 vira equivalência)
+#   - BLU1805 e DET1805 são equivalentes na mesma fase; ficou BLU1805 (DET1805 vira equivalência)
+#   - BLU1806 e DET1806 são equivalentes na mesma fase; ficou BLU1806 (DET1806 vira equivalência)
+#   - BLU1807 e DET1943 são equivalentes na mesma fase; ficou BLU1807 (DET1943 vira equivalência)
+#   - BLU1803 e DET1803 são equivalentes na mesma fase; ficou BLU1803 (DET1803 vira equivalência)
+#   - BLU1905 e DET1808 são equivalentes na mesma fase; ficou BLU1905 (DET1808 vira equivalência)
+#   - BLU1812 e DET1812 são equivalentes na mesma fase; ficou BLU1812 (DET1812 vira equivalência)
+#   - BLU1813 e DET1813 são equivalentes na mesma fase; ficou BLU1813 (DET1813 vira equivalência)
+#   - BLU1900 e DET1900 são equivalentes na mesma fase; ficou BLU1900 (DET1900 vira equivalência)
+#   - BLU1002 e DET1002 são equivalentes na mesma fase; ficou BLU1002 (DET1002 vira equivalência)
+#   - 1 obrigatória(s) fora das fases (títulos: Atividades Acadêmico-Científico-Culturais); ficaram na fase 11
+#   - BLU1703: pré-requisito BLU1705 não está na grade desta habilitação; ficou de fora
+#   - BLU1806: pré-requisito BLU1705 não está na grade desta habilitação; ficou de fora
+#   - BLU1807: pré-requisito BLU1705 não está na grade desta habilitação; ficou de fora
+#   - BLU1809: pré-requisito BLU1705 não está na grade desta habilitação; ficou de fora
+
+[Fase 1]
+BLU1100 | Introdução à Engenharia Têxtil       | ha: 36
+BLU1101 | Química Experimental                 | ha: 54
+BLU6000 | Introdução à Ciência da Computação   | ha: 72
+BLU6001 | Cálculo I                            | ha: 108
+BLU6003 | Química Geral e Inorgânica           | ha: 72
+BLU6905 | Geometria Analítica e Álgebra Linear | ha: 108
+
+[Fase 2]
+BLU1202 | Ciência dos Materiais Têxteis    | ha: 72 | pre: BLU6003
+BLU2400 | Química Orgânica                 | ha: 72 | pre: BLU1101, BLU6003
+BLU2505 | Metodologia Científica (BLU2505) | ha: 36
+BLU6002 | Desenho Técnico para Engenharia  | ha: 72
+BLU6004 | Cálculo II                       | ha: 108 | pre: BLU6001
+BLU6106 | Física I (BLU6106)               | ha: 72 | pre: BLU6001
+BLU6206 | Física Experimental I (BLU6206)  | ha: 36 | pre: BLU6001
+CAC2505 | Metodologia Científica (CAC2505) | ha: 36
+CEE6106 | Física I (CEE6106)               | ha: 72
+CEE6206 | Física Experimental I (CEE6206)  | ha: 36
+DET1202 | Ciências dos Materiais Têxteis   | ha: 54
+MAT2301 | Cálculo 2                        | ha: 72
+
+[Fase 3]
+BLU1221 | Química Orgânica Experimental              | ha: 36 | pre: BLU2400
+# pre (CAGR): (MAT2111 e MAT2201) ou (BLU6905 e MAT2201) ou (BLU6005 e MAT2201) ou (BLU6001 e MAT2111) ou (BLU6001 e BLU6905) ou (BLU6001 e BLU6005)
+BLU1304 | Balanços de Massa e Energia                | ha: 54 | pre: BLU6001, BLU6905
+BLU1305 | Polímeros e Fibras I                       | ha: 72 | pre: BLU1202
+BLU6008 | Cálculo III                                | ha: 72 | pre: BLU6004
+BLU6013 | Estatística                                | ha: 72 | pre: BLU6001
+BLU6109 | Física II                                  | ha: 72 | pre: BLU6001
+BLU6209 | Física Experimental II                     | ha: 36
+BLU7005 | Sociedade, Tecnologia e História (BLU7005) | ha: 72
+DET1305 | Tecnologia de Fiação I                     | ha: 54
+
+[Fase 4]
+BLU1401 | Fenômenos de Transferência I | ha: 72 | pre: BLU1304, BLU6004, BLU6109
+BLU1402 | Termodinâmica                | ha: 72 | pre: BLU6004, BLU6109
+BLU1405 | Tecnologia de Fio            | ha: 108 | pre: BLU1305, BLU6001
+BLU1406 | Polímeros de Fibras II       | ha: 72 | pre: BLU1305, BLU2400
+BLU6011 | Mecânica dos Sólidos         | ha: 72 | pre: BLU6004, BLU6106
+BLU6110 | Física III                   | ha: 72 | pre: BLU6004
+
+[Fase 5]
+BLU1403 | Eletrotécnica                                  | ha: 72 | pre: BLU6004, BLU6110
+BLU1505 | Planejamento e Otimização de Processos Têxteis | ha: 36 | pre: BLU6013
+BLU1506 | Tecnologia de Tecelagem I                      | ha: 72 | pre: BLU1405, BLU6004
+BLU1507 | Tecnologia de Malharia I                       | ha: 90 | pre: BLU1405
+BLU1508 | Fenômenos de Superfície                        | ha: 36 | pre: BLU1402, BLU6003
+BLU1509 | Fenômenos de Transferência II                  | ha: 54 | pre: BLU1401
+BLU6310 | Ótica                                          | ha: 36 | pre: BLU6110
+BLU7000 | Ciência-Tecnologia-Sociedade                   | ha: 72
+DET7025 | Segurança do Trabalho                          | ha: 36 | preCH: 720
+
+[Fase 6]
+BLU1607 | Fenômenos de Transferência III              | ha: 54 | pre: BLU1401
+BLU1608 | Tecnologia do Beneficiamento I              | ha: 72 | pre: BLU1506, BLU1507
+BLU1609 | Tecnologia de Tecelagem II                  | ha: 90 | pre: BLU1506
+BLU1610 | Tecnologia de Tecidos Nãotecidos            | ha: 36 | pre: BLU1506, BLU1507
+BLU1611 | Tecnologia de Malharia II                   | ha: 54 | pre: BLU1507
+BLU1613 | Introdução ao Design e Moda (PIDRIS 36h- a) | ha: 90 | pre: BLU7000
+CAC7007 | Sociedade, Tecnologia e História (CAC7007)  | ha: 54
+# pre (CAGR): (CAC6000 e DET1501 e DET1607) ou (BLU1401 e BLU1607 e CAC6000) ou (BLU1509 e CAC6000 e DET1501) ou (BLU6000 e DET1501 e DET1607) ou (BLU1401 e BLU1607 e BLU6000) ou (BLU1509 e BLU6000 e DET1501)
+DET1804 | Modelagem e Simulação de Processos          | ha: 36 | pre: BLU1401, BLU6000
+
+[Fase 7]
+# pre (CAGR): BLU1502 ou BLU1509 ou BLU1607 ou DET1607
+BLU1407 | Laboratório de Fenômenos de Transferência      | ha: 54
+BLU1500 | Operações da Indústria Têxtil                  | ha: 72 | pre: BLU1509
+BLU1612 | Gestão Ambiental em Organização (PIDRIS 36h-a) | ha: 90
+BLU1706 | Engenharia da Qualidade (BLU1706)              | ha: 72 | pre: BLU6013
+BLU1904 | CAD/CAM Aplicado na Indústria Têxtil           | ha: 72 | pre: BLU1609, BLU1611
+DET1705 | Tecnologia de Beneficiamento II                | ha: 90
+DET7000 | Engenharia da Qualidade (DET7000)              | ha: 72
+DET7100 | Gestão Ambiental em Organizações               | ha: 90 | preCH: 720
+
+[Fase 8]
+# pre (CAGR): BLU1705 e BLU6310
+BLU1703 | Ciência das Cores                | ha: 54 | pre: BLU6310
+BLU1805 | Têxteis Técnicos                 | ha: 72 | pre: BLU1609, BLU1610, BLU1611
+# pre (CAGR): BLU1700 ou BLU1705
+BLU1806 | Tecnologia do Beneficiamento III | ha: 72
+# pre (CAGR): (BLU1500 e BLU1705) ou (BLU1500 e BLU1700)
+BLU1807 | Projeto da Indústria Têxtil      | ha: 72 | pre: BLU1500
+# pre (CAGR): BLU1700 ou BLU1705
+BLU1809 | Estamparia                       | ha: 54
+BLU1810 | Tecnologia da Confeccão          | ha: 72 | pre: BLU1904
+DET1800 | Projeto de Final de Curso I      | ha: 36 | preCH: 2130
+# pre (CAGR): (BLU1507 e BLU1609) ou (BLU1507 e DET1609) ou (BLU1609 e DET1507) ou (DET1507 e DET1609)
+DET7200 | CAD/CAM no Vestuário             | ha: 54 | pre: BLU1507, BLU1609
+
+[Fase 9]
+BLU1803 | Planejamento e Controle da Produção Têxtil  | ha: 72 | preCH: 2430
+BLU1812 | Administração                               | ha: 36
+BLU1813 | Microeconomia                               | ha: 36 | pre: BLU6004
+BLU1900 | Trabalho de Conclusão de Curso (TCC)        | ha: 72 | preCH: 3060
+BLU1905 | Tratamento de água e efluentes              | ha: 72 | pre: BLU1500
+BLU1906 | Higiene e sanitização de substratos Têxteis | ha: 36 | pre: BLU1508, BLU1609, BLU1611
+DET1704 | CAD/CAM no Vestuário (EXT 18h-a)            | ha: 54
+DET1809 | Tecnologia de Estamparia                    | ha: 54
+DET1906 | Conservação de Substratos Têxteis           | ha: 36
+DET8000 | Tecnologia de Confecção                     | ha: 72
+
+[Fase 10]
+BLU1002 | Estágio Supervisionado | ha: 450 | preCH: 3900
+
+[Fase 11]
+BLU1003 | Atividades Acadêmico-Científico-Culturais | ha: 324
+
+[Optativas Profissionalizantes]
+BLU1705 | Tecnologia do Beneficiamento II                                         | ha: 90
+BLU1814 | PIDRIS I                                                                | ha: 36
+BLU1815 | PIDRIS II                                                               | ha: 36
+BLU3034 | Programa de Intercâmbio I
+BLU3035 | Programa de Intercâmbio II
+BLU1021 | Tópicos Especiais em Engenharia Têxtil                                  | ha: 54
+BLU1022 | Ergonomia , Higiene e Segurança no Trabalho                             | ha: 72
+BLU1023 | Gestão, Reciclagem e Tratamento de Rejeitos Sólidos, Líquidos e Gasosos | ha: 72
+BLU1024 | Gestão da Inovação e Empreendedorismo                                   | ha: 72
+BLU1025 | Logística                                                               | ha: 72
+BLU1026 | Gestão de Projetos                                                      | ha: 72
+BLU1027 | Pesquisa Operacional                                                    | ha: 72
+BLU1029 | Custos Industriais                                                      | ha: 72
+BLU1040 | Representação Técnica do Vestuário                                      | ha: 54
+BLU7991 | Língua Brasileira de Sinais I                                           | ha: 36
+BLU7992 | Língua Brasileira de Sinais II                                          | ha: 36
+DET1023 | Gestão, Reciclagem e Tratamento de Rejeitos Sólidos, Líquidos e Gasosos | ha: 36
+DET1024 | Gestão da Inovação                                                      | ha: 36
+DET1025 | Empreendedorismo                                                        | ha: 36
+DET1029 | Custos Industriais                                                      | ha: 36
+DET1050 | Gestão de Projetos                                                      | ha: 72
+BLU1041 | Nanotecnologia Têxtil                                                   | ha: 54
+BLU1042 | Biotecnologia Têxtil                                                    | ha: 54
+BLU1043 | Dimensionamento da Indústria Têxtil                                     | ha: 54
+BLU1044 | CAD/CAM aplicado ao Vestuário                                           | ha: 54
+BLU1045 | Moda                                                                    | ha: 54
+DET1040 | Representação Gráfica do Vestuário                                      | ha: 36
+DET1041 | Nanotecnologia                                                          | ha: 36
+DET1042 | Biotecnologia Têxtil                                                    | ha: 36
+DET1043 | Tópicos Especiais em Engenharia Têxtil I                                | ha: 36
+DET1044 | Tópicos Especiais em Engenharia Têxtil II                               | ha: 36
+DET1045 | Moda                                                                    | ha: 36
+
+[Equivalências]
+BLU1017 = BLU1023
+BLU1301 = BLU1305
+BLU1404 = BLU1406
+BLU1502 = BLU1509
+BLU1504 = BLU1507
+BLU1601 = BLU1506
+BLU1603 = BLU1805
+BLU1604 = BLU1611
+BLU1606 = BLU1610
+BLU1702 = BLU1609
+BLU1901 = BLU1807
+BLU3706 = DET1050
+BLU6005 = BLU6905
+BLU6007 = BLU6013
+CAC1403 = BLU1403
+CAC6000 = BLU6000
+CAC6002 = BLU6002
+CAC6011 = BLU6011
+CAC6013 = BLU6013
+CAC7003 = BLU7000
+CEE1101 = BLU1101
+CEE1221 = BLU1221
+CEE2400 = BLU2400
+CEE6003 = BLU6003
+CEE6109 = BLU6109
+CEE6110 = BLU6110
+CEE6209 = BLU6209
+CEE6310 = BLU6310
+DET1002 = BLU1002
+DET1100 = BLU1100
+DET1205 = BLU1305
+DET1306 = BLU1406
+DET1405 = BLU1405
+DET1408 = BLU1508
+DET1413 = DET1045
+DET1501 = BLU1401
+DET1502 = BLU1402
+DET1506 = BLU1506
+DET1507 = BLU1507
+DET1600 = BLU1500
+DET1607 = BLU1509
+DET1608 = BLU1608
+DET1609 = BLU1609
+DET1610 = BLU1610
+DET1611 = BLU1611
+DET1703 = BLU1703
+DET1803 = BLU1803
+DET1805 = BLU1805
+DET1806 = BLU1806
+DET1808 = BLU1905
+DET1812 = BLU1812
+DET1813 = BLU1813
+DET1900 = BLU1900
+DET1943 = BLU1807
+DET6000 = BLU1613
+MAT2101 = BLU6001
+MAT2111 = BLU6905
+MAT2201 = BLU6001
+MAT2401 = BLU6008

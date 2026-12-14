@@ -1,0 +1,139 @@
+# Geologia (curso 336), currículo 20101
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=336&curriculo=20101
+#   (texto em files/ufsc/fontes/336_20101.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 336
+# curriculo: 20101
+# habilitacao: Bacharelado em Geologia
+# situacao: automatico
+# ch_obrigatoria_pdf: 4752
+# ch_obrigatoria_grade: 4302
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - 2 obrigatória(s) fora das fases (títulos: Carga Horária Mínima Obrigatória -72 horas/aula(60hora), a serem validadas de acordo com normas estabelecidas pelo Colegiado do Curso.; O aluno deve cumprir, para efeito de integralização curricular, 360 horas-aula de disciplinas optativas.); ficaram na fase 11
+
+[Fase 1]
+FSC5071 | Introdução à Física     | ha: 72
+GCN7110 | Cartografia Aplicada    | ha: 72
+GCN7111 | Fundamentos de Geologia | ha: 108
+GCN7113 | Mineralogia I           | ha: 108
+INE7302 | Introdução à Computação | ha: 36
+MTM5161 | Cálculo A               | ha: 72
+MTM5512 | Geometria Analítica     | ha: 72
+QMC5108 | Química Geral A         | ha: 72
+
+[Fase 2]
+ECV5131 | Topografia                                      | ha: 72 | pre: GCN7110
+GCN7112 | Geologia Instrumental                           | ha: 90 | pre: GCN7111
+GCN7114 | Mineralogia II                                  | ha: 108 | pre: GCN7113
+INE5120 | Estatística Básica e Fundamentos de Informática | ha: 72
+MTM5162 | Cálculo B                                       | ha: 72 | pre: MTM5161
+QMC5404 | Soluções e Equilíbrio entre Fases               | ha: 72 | pre: QMC5108
+
+[Fase 3]
+GCN7115 | Mineralogia III                    | ha: 72 | pre: GCN7113, GCN7114
+GCN7116 | Sedimentologia                     | ha: 72 | pre: GCN7111, GCN7112
+GCN7117 | Petrologia Ignea                   | ha: 108 | pre: GCN7112, GCN7113, GCN7114
+GCN7118 | Paleontologia                      | ha: 72 | pre: GCN7111, GCN7112
+GCN7119 | Geomorfologia                      | ha: 72 | pre: GCN7111, GCN7112
+GCN7124 | Sensoriamento Remoto               | ha: 72 | pre: FSC5071, INE5120
+GCN7180 | Estágio Supervisionado Obrigatório | ha: 126 | pre: GCN7112, GCN7114
+
+[Fase 4]
+GCN7120 | Ambientes de Sedimentação           | ha: 72 | pre: GCN7111, GCN7112, GCN7116
+GCN7121 | Petrologia Sedimentar               | ha: 108 | pre: GCN7113, GCN7114, GCN7117
+GCN7126 | Geologia Estrutural                 | ha: 72 | pre: GCN7111, GCN7112, GCN7119
+GCN7127 | Geoquímica Endógena                 | ha: 72 | pre: GCN7113, GCN7114, GCN7117, QMC5404
+GCN7142 | Sistemas de Informações Geográficas | ha: 72 | pre: GCN7110, GCN7112, INE7302
+
+[Fase 5]
+GCN7125 | Geologia de Engenharia   | ha: 72 | pre: GCN7111, GCN7112, GCN7119, GCN7126, MTM5161, MTM5162
+GCN7131 | Estratigrafia            | ha: 72 | pre: GCN7111, GCN7112, GCN7116, GCN7118, GCN7120, GCN7126
+GCN7133 | Petrologia Metamórfica   | ha: 108 | pre: GCN7117, GCN7121, GCN7127
+GCN7136 | Análise Tectônica        | ha: 72 | pre: GCN7111, GCN7112, GCN7119, GCN7126
+GCN7137 | Geoquímica de Superfície | ha: 72 | pre: GCN7113, GCN7114, GCN7117, GCN7127, QMC5404
+GCN7157 | Geoestatística           | ha: 72 | pre: FSC5071, INE5120, MTM5512
+
+[Fase 6]
+GCN7132 | Análise de Imagens Aéreas e Orbitais | ha: 108 | pre: GCN7110, GCN7124, GCN7142
+GCN7139 | Geologia Histórica                   | ha: 72 | pre: GCN7116, GCN7118, GCN7120, GCN7131
+GCN7140 | Recursos Naturais Energéticos        | ha: 36 | pre: GCN7116, GCN7120, GCN7131
+GCN7141 | Hidrogeologia                        | ha: 72 | pre: GCN7137, GCN7157
+GCN7143 | Geofísica                            | ha: 72 | pre: FSC5071, GCN7111
+GCN7144 | Geofísica Global e Geotectônica      | ha: 72 | pre: FSC5071, GCN7117, GCN7121, GCN7126, GCN7133, GCN7136
+GCN7150 | Geologia Econômica                   | ha: 72 | pre: GCN7115, GCN7121, GCN7126, GCN7133, GCN7137
+
+[Fase 7]
+GCN7151 | Geologia Ambiental     | ha: 72 | pre: GCN7137, GCN7140, GCN7141, GCN7157
+GCN7152 | Geologia do Brasil     | ha: 72 | pre: GCN7131, GCN7139, GCN7144
+GCN7155 | Mapeamento Geológico I | ha: 144 | pre: GCN7117, GCN7121, GCN7126, GCN7132, GCN7133, GCN7136, GCN7144
+GCN7158 | Prospecção Mineral     | ha: 72 | pre: GCN7137, GCN7150, GCN7157
+
+[Fase 8]
+GCN7156 | Mapeamento Geológico II       | ha: 144 | pre: GCN7155
+GCN7160 | Projeto de Conclusão de Curso | ha: 72 | pre: GCN7143, GCN7152, GCN7155
+
+[Fase 9]
+GCN7171 | Trabalho de Conclusão de Curso I (GCN7171) | ha: 180 | pre: GCN7160
+GCN7182 | Trabalho de Conclusão de Curso I (GCN7182) | ha: 90 | pre: GCN7160
+
+[Fase 10]
+GCN7172 | Trabalho de Conclusão de Curso II (GCN7172) | ha: 180 | pre: GCN7171
+GCN7183 | Trabalho de Conclusão de Curso II (GCN7183) | ha: 90 | pre: GCN7182
+
+[Fase 11]
+GCN7148 | Águas Subterrâneas, Contaminação e Remediação | ha: 54 | pre: GCN7141
+GCN7175 | Atividades Complementares                     | ha: 72
+
+[Optativas Profissionalizantes]
+DIR5555 | Direito Ambiental                                                     | ha: 36
+ECZ5102 | Conservação de Recursos Naturais                                      | ha: 36
+ENR5516 | Classificação dos Solos                                               | ha: 54
+GCN7004 | Geofísica Marinha                                                     | ha: 72
+GCN7012 | Geoquímica Orgânica                                                   | ha: 72
+GCN7014 | Recursos Minerais Marinhos                                            | ha: 72
+GCN7122 | Micropaleontologia                                                    | ha: 72
+GCN7123 | Rochas e Minerais Industriais                                         | ha: 72
+GCN7130 | História da Geologia                                                  | ha: 36
+GCN7135 | Geotécnica                                                            | ha: 72
+GCN7138 | Estratigrafia de Sequências                                           | ha: 72
+GCN7145 | Geologia Marinha e Costeira                                           | ha: 72
+GCN7146 | Estrutura e Estratigrafia de Sequências Vulcânicas                    | ha: 36
+GCN7147 | Geomorfologia do Quaternário                                          | ha: 72
+GCN7149 | Estabilidade de Taludes                                               | ha: 36
+GCN7154 | Introdução à Geocronologia                                            | ha: 36
+GCN7159 | Geologia de Minas e Cálculo de Reservas                               | ha: 72
+GCN7161 | Legislação e Política Mineral                                         | ha: 1
+GCN7162 | Geologia do Petróleo                                                  | ha: 36
+GCN7163 | Geologia do Carvão                                                    | ha: 36
+GCN7164 | Geologia Médica                                                       | ha: 36
+GCN7165 | Geodiversidade e Geoturismo                                           | ha: 54
+GCN7166 | Mapeamento Geológico de Áreas de Risco                                | ha: 180
+GCN7167 | Tópicos Especiais em Geologia                                         | ha: 36
+GCN7168 | Geologia de Campo                                                     | ha: 144
+GCN7173 | Estágio I                                                             | ha: 72
+GCN7174 | Estágio II                                                            | ha: 72
+GCN7176 | Tópicos Especiais em Geociências I                                    | ha: 72
+GCN7177 | Física para Geologia                                                  | ha: 72
+GCN7178 | Introdução à Petrofísica                                              | ha: 72
+GCN7179 | Métodos Elétricos e Eletromagnéticos Aplicados a Problemas Ambientais | ha: 72
+GCN7181 | Estágio Supervisionado                                                | ha: 126
+GCN7503 | Recursos Hídricos em Geografia - PCC 18 horas/aula                    | ha: 144
+GCN7700 | Análise Ambiental II                                                  | ha: 108
+GCN7915 | Geomorfologia do Quaternário e Mudanças Climáticas Globais            | ha: 108
+GCN7927 | Programa de Intercâmbio I (*) Res.007/CUn/99
+GCN7928 | Programa de Intercâmbio II
+GCN7939 | Programa de Intercâmbio III
+LSB7904 | Língua Brasileira de Sinais I (PCC 18horas- aula)                     | ha: 72
+QMC5206 | Química Orgânica Básica                                               | ha: 54
+
+[Equivalências]
+FSC5064 = FSC5071
+GCN7200 = GCN7110
+GCN7302 = GCN7119
+GCN7901 = INE5120
+INE5201 = INE7302

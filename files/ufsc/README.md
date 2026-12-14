@@ -8,6 +8,7 @@ com `situacao: revisado` no cabeçalho.
 | Arquivo ou pasta | O que é |
 |---|---|
 | `cursos.txt` | Códigos de curso que existem no CAGR (passo `descobrir`) |
+| `antigos.txt` | Currículos antigos (curso e currículo) que o passo `baixar` busca além do vigente (passo `antigos`) |
 | `fontes/<curso>_<currículo>.txt` | Texto do PDF do CAGR (`pdftotext -table`), a matéria-prima do passo `gerar` |
 | `pdf/` | Os PDFs baixados. Fica fora do git (`.gitignore`) |
 | `curriculos/<curso>_<nome>_<currículo>[_<habilitação>].txt` | Um currículo por habilitação, no formato do site (`web/README.md`) |
@@ -22,6 +23,11 @@ python ferramentas/baixar_curriculos.py baixar     # baixa de novo os cursos de 
 python ferramentas/baixar_curriculos.py gerar      # refaz curriculos/ e catalogo.txt (sem internet)
 node ferramentas/conferir_gerados.js               # refaz relatorio.md e revisao.md
 ```
+
+Para procurar currículos antigos que alunos ainda seguem:
+`python ferramentas/baixar_curriculos.py antigos` (para cada curso com
+currículo vigente de 2017 em diante, volta semestre a semestre no CAGR até
+achar o anterior; grava `antigos.txt`). Depois rode `baixar` e `gerar`.
 
 Para procurar cursos novos: `python ferramentas/baixar_curriculos.py descobrir`
 (varre os códigos de 1 a 1999, uma requisição por vez; leva uns 20 min).

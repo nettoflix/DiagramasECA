@@ -1,0 +1,171 @@
+# Ciências da Computação (curso 208), currículo 20071
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=208&curriculo=20071
+#   (texto em files/ufsc/fontes/208_20071.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 208
+# curriculo: 20071
+# habilitacao: Bacharelado em Ciências da Computação
+# situacao: automatico
+# ch_obrigatoria_pdf: 3840
+# ch_obrigatoria_grade: 3204
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - 1 obrigatória(s) fora das fases (títulos: Atividades Complementares); ficaram na fase 9
+
+[Fase 1]
+EEL5105 | Circuitos e Técnicas Digitais                      | ha: 90
+INE5401 | Introdução à Computação                            | ha: 36
+INE5402 | Programação Orientada a Objetos I                  | ha: 108
+INE5403 | Fundamentos de Matemática Discreta para Computação | ha: 108
+MTM3110 | Cálculo 1                                          | ha: 72
+
+[Fase 2]
+INE5404 | Programação Orientada a Objetos II | ha: 108 | pre: INE5402
+INE5406 | Sistemas Digitais                  | ha: 90 | pre: EEL5105
+INE5407 | Ciência, Tecnologia e Sociedade    | ha: 54
+MTM3120 | Cálculo 2                          | ha: 72 | pre: MTM3110
+MTM3121 | Álgebra Linear                     | ha: 72
+
+[Fase 3]
+INE5202 | Cálculo Numérico em Computadores | ha: 72 | pre: INE5402, MTM3120, MTM3121
+INE5408 | Estruturas de Dados              | ha: 108 | pre: INE5404
+INE5410 | Programação Concorrente          | ha: 72 | pre: INE5404
+INE5411 | Organização de Computadores I    | ha: 108 | pre: INE5406
+MTM3131 | Equações Diferenciais Ordinárias | ha: 72 | pre: MTM3120, MTM3121
+
+[Fase 4]
+INE5412 | Sistemas Operacionais I   | ha: 72 | pre: INE5410, INE5411
+INE5413 | Grafos                    | ha: 72 | pre: INE5403, INE5408
+INE5414 | Redes de Computadores I   | ha: 72 | pre: INE5404
+INE5415 | Teoria da Computação      | ha: 72 | pre: INE5403, INE5408
+INE5416 | Paradigmas de Programação | ha: 90 | pre: INE5408
+INE5417 | Engenharia de Software I  | ha: 90 | pre: INE5408
+
+[Fase 5]
+INE5405 | Probabilidade e Estatística       | ha: 90 | pre: MTM3110
+INE5418 | Computação Distribuída            | ha: 72 | pre: INE5412, INE5414
+INE5419 | Engenharia de Software II         | ha: 72 | pre: INE5417
+INE5420 | Computação Gráfica                | ha: 72 | pre: INE5408, MTM3120, MTM3121
+INE5421 | Linguagens Formais e Compiladores | ha: 72 | pre: INE5415
+INE5422 | Redes de Computadores II          | ha: 72 | pre: INE5414
+
+[Fase 6]
+INE5423 | Banco de Dados I                             | ha: 72 | pre: INE5408
+INE5424 | Sistemas Operacionais II                     | ha: 72 | pre: INE5412
+INE5425 | Modelagem e Simulação                        | ha: 72 | pre: INE5202, INE5405
+INE5426 | Construção de Compiladores                   | ha: 72 | pre: INE5421
+INE5427 | Planejamento e Gestão de Projetos            | ha: 72 | pre: INE5417
+INE5430 | Inteligência Artificial                      | ha: 72 | pre: INE5405, INE5413, INE5416
+INE5453 | Introdução ao Trabalho de Conclusão de Curso | ha: 18 | pre: INE5417
+
+[Fase 7]
+INE5428 | Informática e Sociedade                | ha: 72 | pre: INE5407
+INE5429 | Segurança em Computação                | ha: 72 | pre: INE5403, INE5414
+INE5431 | Sistemas Multimídia                    | ha: 72 | pre: INE5414
+INE5432 | Banco de Dados II                      | ha: 72 | pre: INE5423
+INE5433 | Trabalho de Conclusão de Curso I (TCC) | ha: 108 | pre: INE5427, INE5453
+
+[Fase 8]
+INE5434 | Trabalho de Conclusão de Curso II (TCC) | ha: 162 | pre: INE5433
+
+[Fase 9]
+INE7011 | Atividades Complementares 1 | ha: 36
+OPT        | Optativas | ha: 432 | optativa
+
+[Optativas Profissionalizantes]
+INE5461 | Programa de Intercâmbio I (*) Resolução 007/CUn/99
+INE5462 | Programa de Intercâmbio II
+INE5463 | Programa de Intercâmbio III
+CAD5146 | Marketing Pessoal em Informática                                        | ha: 36
+CAD5240 | Aspectos Comportamentais do Empreendedor                                | ha: 36
+CAD5241 | Recursos Humanos em Informática                                         | ha: 72
+EEL7123 | Tópico Avançado em Sistemas Digitais                                    | ha: 72
+INE5435 | Integração Software/Hardware                                            | ha: 72
+INE5436 | Arquitetura de Computadores I                                           | ha: 72
+INE5437 | Arquitetura de Computadores II                                          | ha: 72
+INE5438 | Laboratório de Microprocessadores e Lógica Programável                  | ha: 72
+INE5439 | Sistemas Embarcados                                                     | ha: 72
+INE5440 | Tópicos Especiais em Arquitetura de Computadores                        | ha: 72
+INE5441 | Sistemas de Tempo Real                                                  | ha: 72
+INE5442 | Circuitos e Sistemas Integrados                                         | ha: 72
+INE5443 | Reconhecimento de Padrões Estágio supervisionado na área de computação. | ha: 72
+INE5444 | Estágio Supervisionado I Estágio supervisionado na área de computação.  | ha: 72
+INE5445 | Estágio Supervisionado II                                               | ha: 72
+INE5446 | Tópicos Especiais em Sistemas de Infra- estrutura I                     | ha: 72
+INE5447 | Tópicos Especiais em Sistemas de Infra- estrutura II                    | ha: 72
+INE5448 | Tópicos Especiais em Aplicações Tecnológicas I                          | ha: 72
+INE5449 | Tópicos Especiais em Aplicações Tecnológicas II                         | ha: 72
+INE5450 | Tópicos Especiais em Aplicações Tecnológicas III                        | ha: 72
+INE5451 | Tópicos Especiais em Algoritmos I                                       | ha: 72
+INE5452 | Tópicos Especiais em Algoritmos II                                      | ha: 72
+INE5454 | Tópicos Especiais em Gerência de Dados                                  | ha: 72
+INE5455 | Testes de Software                                                      | ha: 72
+INE5456 | Desenvolvimento Orientado a Componentes com UML                         | ha: 72
+INE5457 | Big Data Management and Mining                                          | ha: 72
+INE5458 | Tecnologias Blockchain e Criptomoedas                                   | ha: 72
+INE5600 | Bancos de Dados III                                                     | ha: 36
+INE5619 | Administração e Gerência de Redes de Computadores                       | ha: 72
+INE5624 | Engenharia de Usabilidade                                               | ha: 72
+INE5628 | Sistemas Multiagentes                                                   | ha: 72
+INE5640 | Computação Móvel                                                        | ha: 72
+INE5643 | Data Warehouse                                                          | ha: 72
+INE5644 | Data Mining                                                             | ha: 72
+INE5646 | Programação para Web                                                    | ha: 72
+INE5653 | Introdução à Internacionalização e Localização de Software              | ha: 36
+INE5656 | Introdução à Lógica Simbólica                                           | ha: 36
+INE5658 | Lógica Simbólica II                                                     | ha: 36
+INE5664 | Aprendizado de Máquina                                                  | ha: 72
+INE5681 | Modelagem e Automação de Processos de Negócios                          | ha: 72
+INE7006 | Biologia Computacional e Computação Biológica                           | ha: 72
+MTM3100 | Pré-Cálculo                                                             | ha: 72
+INE7012 | Atividades Complementares 2
+
+[Equivalências]
+INE5101 = INE5425
+INE5312 = INE5413
+INE5317 = INE5421
+INE5318 = INE5426
+INE5319 = INE5417
+INE5322 = INE5419
+INE5323 = INE5423
+INE5324 = INE5414
+INE5327 = INE5433
+INE5328 = INE5434
+INE5336 = INE5432
+INE5341 = INE5420
+INE5344 = INE5422
+INE5346 = INE5435
+INE5355 = INE5412
+INE5356 = INE5410
+INE5357 = INE5424
+INE5371 = INE5430
+INE5372 = INE5415
+INE5381 = INE5403
+INE5382 = INE5402
+INE5383 = INE5404
+INE5384 = INE5408
+INE5385 = INE5428
+INE5386 = INE5429
+INE5409 = INE5202
+INE5603 = INE5402
+INE5605 = INE5404
+INE5609 = INE5408
+INE5613 = INE5423
+INE5614 = INE5419
+INE5617 = INE5427
+INE5639 = INE5431
+MTM3101 = MTM3110
+MTM3102 = MTM3120
+MTM3112 = MTM3121
+MTM5115 = MTM3110
+MTM5161 = MTM3110
+MTM5162 = MTM3120
+MTM5245 = MTM3121
+MTM5801 = MTM3110
+MTM5802 = MTM3120
+MTM5812 = MTM3121
+MTM5814 = MTM3131

@@ -1,0 +1,145 @@
+# Jornalismo (curso 415), currículo 20161
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=415&curriculo=20161
+#   (texto em files/ufsc/fontes/415_20161.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 415
+# curriculo: 20161
+# habilitacao: Bacharelado em Jornalismo
+# situacao: automatico
+# ch_obrigatoria_pdf: 3600
+# ch_obrigatoria_grade: 3384
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - 1 obrigatória(s) fora das fases (títulos: Atividades Acadêmico-Científico-Culturais); ficaram na fase 9
+
+[Fase 1]
+JOR6101 | Áudio e Radiojornalismo         | ha: 72
+JOR6103 | Fotografia e Fotojornalismo     | ha: 72
+JOR6104 | Estado e Políticas Públicas     | ha: 72
+JOR6105 | Iniciação ao Trabalho Acadêmico | ha: 72
+JOR6106 | Apuração, Redação e Edição I    | ha: 72
+JOR6107 | Fundamentos do Jornalismo       | ha: 72
+
+[Fase 2]
+JOR6201 | Apuração, Redação e Edição II          | ha: 72 | pre: JOR6106
+JOR6202 | Vídeo e Telejornalismo                 | ha: 72
+JOR6203 | Laboratório de Fotojornalismo          | ha: 72 | pre: JOR6103
+JOR6204 | História do Jornalismo                 | ha: 72 | pre: JOR6105
+JOR6208 | Produção Gráfica em Jornalismo         | ha: 72
+JOR6211 | Laboratório de Áudio e Radiojornalismo | ha: 72 | pre: JOR6101
+
+[Fase 3]
+JOR6301 | Apuração. Redação e Edição III        | ha: 72 | pre: JOR6201
+JOR6302 | Laboratório de Vídeo e Telejornalismo | ha: 72 | pre: JOR6202
+JOR6303 | Laboratório de Produção Gráfica       | ha: 72 | pre: JOR6208
+JOR6304 | Jornalismo em Assessoria              | ha: 72
+JOR6305 | Jornalismo e Cultura Brasileira       | ha: 72
+JOR6306 | Ética e Deontologia                   | ha: 72
+
+[Fase 4]
+JOR6401 | Apuração, Redação e Edição IV | ha: 72 | pre: JOR6301
+JOR6402 | Teoria do Jornalismo          | ha: 72 | pre: JOR6306
+JOR6403 | Problemas Sociais Brasileiros | ha: 72
+JOR6404 | Laboratório em Assessoria     | ha: 72 | pre: JOR6304
+JOR6405 | Estética e Cultura da Mídia   | ha: 72
+JOR6406 | WebDesign em Jornalismo       | ha: 72 | pre: JOR6303
+
+[Fase 5]
+JOR6501 | Apuração, Redação e Edição V            | ha: 72 | pre: JOR6401
+JOR6502 | Teoria da Comunicação                   | ha: 72
+JOR6503 | Jornalismo Impresso (Edição)            | ha: 72 | pre: JOR6303
+JOR6504 | Jornalismo, Cidade e Ambiente           | ha: 72
+JOR6505 | Jornalismo Online e Narrativas Digitais | ha: 72 | pre: JOR6406
+JOR6506 | Políticas de Comunicação                | ha: 72
+
+[Fase 6]
+JOR6602 | Laboratório de Jornalismo Impresso                            | ha: 72 | pre: JOR6501, JOR6503
+JOR6605 | Metodologia e Técnicas de Pesquisa em Jornalismo              | ha: 72 | pre: JOR6402, JOR6502
+JOR6606 | Empreendedorismo, Inovação e Gestão de Projetos em Jornalismo | ha: 72
+JOR6705 | Planejamento de Estágio Curricular Obrigatório                | ha: 36 | pre: JOR6506
+JOR7032 | Formação Histórica da Atualidade                              | ha: 72
+JOR7033 | Jornalismo Comunitário                                        | ha: 144 | pre: JOR6203, JOR6211, JOR6302, JOR6303, JOR6401, JOR6404
+
+[Fase 7]
+JOR6702 | Laboratório de Jornalismo Digital | ha: 72 | pre: JOR6505
+JOR6703 | Jornalismo e Economia             | ha: 72
+JOR6708 | Planejamento de TCC               | ha: 36 | pre: JOR6605, JOR6606
+JOR6801 | Estágio Curricular                | ha: 252 | pre: JOR6705 | preCH: 2250
+
+[Fase 8]
+JOR6802 | Trabalho de Conclusão de Curso | ha: 216 | pre: JOR6708
+
+[Fase 9]
+JOR7030 | Atividades Acadêmico-Científico-Culturais | ha: 108
+OPT        | Optativas | ha: 324 | optativa
+
+[Optativas Profissionalizantes]
+JOR6001 | Comunicação Pública                                                                      | ha: 72
+JOR6002 | Crítica do Jornalismo                                                                    | ha: 72
+JOR6003 | Jornalismo Cidadão                                                                       | ha: 72
+JOR6004 | Comunicação Organizacional Avançada                                                      | ha: 72
+JOR6005 | Design e Produção Gráfica Avançada                                                       | ha: 72
+JOR6006 | WebDesing e Jornalismo Digital Avançado Teoriaetécnicasdepesquisaemjornalismodedados.    | ha: 72
+JOR6007 | Jornalismo de Dados                                                                      | ha: 72
+JOR6008 | Estudos Avançados em Fotojornalismo I                                                    | ha: 72
+JOR6009 | Estudos Avançados em Fotojornalismo II                                                   | ha: 72
+JOR6010 | Fotojornalismo Multimídia                                                                | ha: 72
+JOR6011 | Áudio e Radiojornalismo Avançado I                                                       | ha: 72
+JOR6012 | Áudio e Radiojornalismo Avançado II (Radioteatro)                                        | ha: 72
+JOR6013 | Áudio e Radiojornalismo Avançado III (Grande Reportagem e Documentário em Áudio e Rádio) | ha: 72
+JOR6014 | Áudio e Radiojornalismo Avançado IV (Produção Avançada para Rádio Ponto UFSC)            | ha: 72
+JOR6015 | Áudio e Radiojornalismo Avançado V                                                       | ha: 72
+JOR6016 | Áudio e Radiojornalismo Avançado VI                                                      | ha: 72
+JOR6017 | Jornalismo Científico                                                                    | ha: 72
+JOR6018 | Infografia                                                                               | ha: 72
+JOR6019 | Documentários e Jornalismo                                                               | ha: 72
+JOR6020 | Vídeo e Telejornalismo Avançado I                                                        | ha: 72
+JOR6022 | Telejornalismo Público: Modelo de Produção                                               | ha: 72
+JOR6023 | Semiótica do Jornalismo                                                                  | ha: 72
+JOR6024 | Jornalismo Internacional                                                                 | ha: 72
+JOR6025 | Locução e Apresentação em Rádio e TV                                                     | ha: 72
+JOR6026 | Programa de Intercâmbio I
+JOR6027 | Programa de Intercâmbio II
+JOR6028 | Programa de Intercambio III
+JOR6029 | Jornalismo e Gênero                                                                      | ha: 72
+JOR6030 | Escrita Criativa                                                                         | ha: 72
+JOR6031 | Laboratório de Narrativas Digitais                                                       | ha: 72
+JOR6032 | Jornalismo Investigativo                                                                 | ha: 72
+JOR6052 | Grande Reportagem em Vídeo                                                               | ha: 72
+LSB7904 | Língua Brasileira de Sinais I (PCC 18horas- aula)                                        | ha: 72
+
+[Equivalências]
+JOR5008 = JOR6004
+JOR5011 = JOR6011
+JOR5019 = JOR6017
+JOR5025 = JOR6025
+JOR5027 = JOR6008
+JOR5052 = JOR6052
+JOR5091 = JOR6012
+JOR5101 = JOR6101
+JOR5103 = JOR6103
+JOR5104 = JOR6403
+JOR5206 = JOR6302
+JOR5211 = JOR6211
+JOR5301 = JOR6201
+JOR5303 = JOR6303
+JOR5305 = JOR6405
+JOR5401 = JOR6301
+JOR5402 = JOR6502
+JOR5403 = JOR6503
+JOR5406 = JOR6406
+JOR5502 = JOR6506
+JOR5503 = JOR6402
+JOR5504 = JOR6304
+JOR5601 = JOR6401
+JOR5602 = JOR6602
+JOR5609 = JOR6306
+JOR5708 = JOR6708
+JOR5711 = JOR6026
+JOR5712 = JOR6027
+JOR5713 = JOR6028
+JOR5808 = JOR6802

@@ -1,0 +1,256 @@
+# Educação do Campo - Licenciatura (curso 334), currículo 20092
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=334&curriculo=20092
+#   (texto em files/ufsc/fontes/334_20092.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 334
+# curriculo: 20092
+# habilitacao: Licenciatura em Educação do Campo
+# situacao: automatico
+# ch_obrigatoria_pdf: 3906
+# ch_obrigatoria_grade: 3762
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+
+[Fase 1]
+EDC1403 | Estado e Políticas de Educação do Campo I              | ha: 36
+EDC1407 | Fundamentos BIO                                        | ha: 54
+EDC1408 | Fundamentos MTM                                        | ha: 54
+EDC1411 | Estudo orientado e seminário de socialização I (PCC)** | ha: 54
+EDC1420 | Infância e Juventude no e do campo I                   | ha: 36
+EDC1429 | Introdução aos Processos de Pesquisa                   | ha: 36
+EDC1442 | Sujeitos do Campo                                      | ha: 36
+EDC1443 | Saberes e Fazeres I - processos metadológicos          | ha: 36
+EDC1455 | Vivência compartilhada I (PCC 72h-a)                   | ha: 72
+EDC1463 | Instrumentos Pedagogia da Alternância I (PCC 36h-a)    | ha: 36
+
+[Fase 2]
+EDC1401 | Campo e processos migratórios                           | ha: 36
+EDC1404 | Estado e Políticas de Educação do Campo II              | ha: 36
+EDC1409 | Fundamentos FIS                                         | ha: 54
+EDC1410 | Fundamentos QUI                                         | ha: 54
+EDC1412 | Estudo Orientado e Seminário de Socialização II (PCC)** | ha: 54
+EDC1421 | Infância e juventude no e do campo II                   | ha: 36
+EDC1441 | Questões Ambientais e Desenvolvimento Sustentável       | ha: 36
+EDC1456 | Vivência Compartilhada II (PCC 72h-a)                   | ha: 72
+EDC1464 | Instrumentos Pedagogia da Alternância II                | ha: 36
+EXR1438 | Introdução à Agroecologia                               | ha: 36
+
+[Fase 3]
+EDC1402 | Cultura escolar e organização coletiva                                                         | ha: 54
+EDC1413 | Estudo orientado e seminário de socialização III (PCC)**                                       | ha: 54
+EDC1423 | Fundamentos da Ciências da Natureza e Matemática na Educação Básica para as Escolas do Campo I | ha: 108
+EDC1430 | Pesquisa I                                                                                     | ha: 36
+EDC1444 | Saberes e Fazeres II - processos metodológicos                                                 | ha: 54
+EDC1449 | Teoria da Educação I                                                                           | ha: 54
+EDC1457 | Vivência Compartilhada III (PCC 72h-a)                                                         | ha: 72
+EDC1465 | Instrumentos Pedagogia da alternância III (PCC 54h-a)                                          | ha: 36
+
+[Fase 4]
+EDC1414 | Estudo Orientado e Seminário de Socialização IV (PCC)**            | ha: 54
+EDC1424 | Fundamentos das CNM na Educação Básica para as Escolas do Campo II | ha: 108
+EDC1431 | Pesquisa II                                                        | ha: 36
+EDC1439 | Organização dos Processos Educativos I                             | ha: 54
+EDC1450 | Teoria da Educação II                                              | ha: 54
+EDC1458 | Vivência Compartilhada IV (PCC 72h-a)                              | ha: 72
+EDC1466 | Instrumentos Pedagogia da Alternância IV                           | ha: 36
+EDC1467 | Aprofundamento Temático I - Etnias (ATPA)*                         | ha: 36
+EXR1434 | Manejo de Agroecossistemas I                                       | ha: 36
+
+[Fase 5]
+EDC1415 | Estudo Orientado de Estágio e Seminário de Sociaslização V (EST)***                              | ha: 54
+EDC1425 | Fundamentos das CNM na Educação                                                                  | ha: 108
+EDC1432 | Laboratório I                                                                                    | ha: 54
+EDC1440 | Organização dos Processos Educativos II                                                          | ha: 54
+EDC1445 | Saberes e Fazeres III                                                                            | ha: 36
+EDC1459 | Estágio Docência na àrea de CNM nas séries finais do Ensino Fund.nas Escolas do Campo I (EST)*** | ha: 90 | pre: EDC1402, EDC1423, EDC1424, EDC1439, EDC1457, EDC1458
+EDC1468 | Aprofundamento Temático II - Gênero (ATPA)*                                                      | ha: 36
+EXR1435 | Manejo de Agroecosssistemas II                                                                   | ha: 36
+
+[Fase 6]
+EDC1416 | Estudo Orientado de Estágio e Seminário de Socialização VI (EST)***                                | ha: 54
+EDC1419 | História da Produção Científica e Tecnologica Aplicada à Agricultura                               | ha: 36
+EDC1426 | Fundamentos das CNM na Educação Básica para Escolas do Campo IV                                    | ha: 90
+EDC1446 | Saberes e Fazeres IV                                                                               | ha: 36
+EDC1452 | Trabalho de Conclusão de Curso I                                                                   | ha: 36
+EDC1460 | Estágio Docência na área de CNM nas séries finais do Ensino Fund. nas Escolas do Campo II (EST)*** | ha: 90 | pre: EDC1425, EDC1445, EDC1459
+EDC1469 | Aprofundamento Temático III - Educação Especial (ATPA)*                                            | ha: 36
+LSB7244 | Língua Brasileira de Sinais - Libras I (PCC 18h-a)                                                 | ha: 72
+
+[Fase 7]
+EDC1405 | Desenvolvimento Sustentável e Territórios Rurais I                               | ha: 36
+EDC1417 | Estudo Orientado de Estágio e Seminário de Socialização VII (EST)***             | ha: 54
+EDC1427 | Fundamentos das CNM na Educação Básica para as Escolas do Campo V                | ha: 90
+EDC1433 | Laboratório II                                                                   | ha: 54
+EDC1447 | Saberes e Fazeres V                                                              | ha: 36
+EDC1453 | Trabalho de Conclusão II                                                         | ha: 36 | pre: EDC1452
+EDC1461 | Estágio Docência na área de CNM no Ensino Médio nas Escolas do CampoIII (EST)*** | ha: 90 | pre: EDC1426, EDC1446, EDC1460
+EDC1470 | Aprofundamento Temático IV - Etnias (ATPA)*                                      | ha: 36
+EXR1436 | Manejo de Agroecossistemas III                                                   | ha: 36
+
+[Fase 8]
+EDC1406 | Desenvolvimento Sustentável e Territórios Rurais II                              | ha: 36
+EDC1418 | Estudo Orientado de Estágio e seminário de Socialização VIII (EST)***            | ha: 54
+EDC1428 | Fundamentos das CNM na Educação Básica para Escolas do Campo VI                  | ha: 72
+EDC1434 | Metodologias Participativas de Trabalho em Desenvolvimento de Territórios Rurais | ha: 36
+EDC1448 | Saberes e Fazeres VI                                                             | ha: 36
+EDC1454 | Trabalho de Conclusão de Curso III                                               | ha: 54 | pre: EDC1453
+EDC1462 | Estágio Docência na área de CNM no Ensino Médio nas Escolas do Campo IV (EST)*** | ha: 90 | pre: EDC1427, EDC1447, EDC1461
+EDC1471 | Aprofundamento Temático V- Gênero (ATPA)*                                        | ha: 36
+EDC1472 | Participação em Projetos de Extensão e Pesquisa (ATPA)*                          | ha: 72
+EXR1437 | Manejo de Agroecossistemas IV                                                    | ha: 36
+
+[Optativas Profissionalizantes]
+EDC1451 | Noções Basicas de Computação e Internet                          | ha: 18
+EDC1473 | Apoio Pedagógico I (1ª)                                          | ha: 36
+EDC1474 | Apoio Pedagógico II (2º)                                         | ha: 36
+EDC1475 | Participação em eventos Científicos                              | ha: 72
+EDC1476 | Introdução a Permacultura                                        | ha: 72
+EDC7295 | Tópicos Especiais: questões da pandemia da COVID-19 e a educação | ha: 36
+
+[Equivalências]
+EDC7203 = EDC1423
+EDC7204 = EDC1424
+EDC7205 = EDC1425
+EDC7206 = EDC1426
+EDC7207 = EDC1419
+EDC7208 = EDC1432
+EDC7209 = EDC1433
+EDC7211 = EDC1441
+EDC7212 = EDC1441
+EDC7213 = EDC1443
+EDC7214 = EDC1444
+EDC7215 = EDC1445
+EDC7216 = EDC1446
+EDC7217 = EDC1447
+EDC7218 = EDC1448
+EDC7220 = EDC1420
+EDC7221 = EDC1421
+EDC7222 = EDC1442
+EDC7223 = EDC1442
+EDC7226 = EDC1401
+EDC7230 = EDC1403
+EDC7231 = EDC1404
+EDC7232 = EDC1405
+EDC7233 = EDC1406
+EDC7240 = EDC1402
+EDC7242 = EDC1439
+EDC7244 = EDC1440
+EDC7247 = EDC1449
+EDC7248 = EDC1450
+EDC7250 = EDC1455
+EDC7251 = EDC1456
+EDC7252 = EDC1457
+EDC7253 = EDC1458
+EDC7254 = EDC1459
+EDC7255 = EDC1460
+EDC7256 = EDC1461
+EDC7257 = EDC1462
+EDC7258 = EDC1427
+EDC7259 = EDC1428
+EDC7264 = EDC1415
+EDC7265 = EDC1416
+EDC7266 = EDC1417
+EDC7267 = EDC1418
+EDC7272 = EDC1429
+EDC7273 = EDC1430
+EDC7274 = EDC1452
+EDC7275 = EDC1453
+EDC7276 = EDC1454
+EDC7277 = EDC1431
+EDC7280 = EDC1467
+EDC7281 = EDC1468
+EDC7282 = EDC1469
+EDC7283 = EDC1470
+EDC7284 = EDC1471
+EDC7290 = EDC1473
+EDC7291 = EDC1474
+EDC7292 = EDC1472
+EDC7293 = EDC1475
+EDC7294 = EDC1451
+EED7207 = EDC1419
+EED7220 = EDC1420
+EED7221 = EDC1421
+EED7222 = EDC1442
+EED7223 = EDC1442
+EED7226 = EDC1401
+EED7230 = EDC1403
+EED7231 = EDC1404
+EED7232 = EDC1405
+EED7233 = EDC1406
+EED7241 = EDC1402
+EED7243 = EDC1439
+EED7245 = EDC1440
+EED7246 = EDC1447
+EED7247 = EDC1449
+EED7248 = EDC1450
+EED7250 = EDC1455
+EED7251 = EDC1456
+EED7252 = EDC1457
+EED7253 = EDC1458
+EED7258 = EDC1427
+EED7259 = EDC1428
+EED7264 = EDC1415
+EED7265 = EDC1416
+EED7272 = EDC1429
+EED7273 = EDC1430
+EED7274 = EDC1452
+EED7275 = EDC1453
+EED7276 = EDC1454
+EED7277 = EDC1431
+EED7280 = EDC1467
+EED7281 = EDC1468
+EED7290 = EDC1473
+EED7291 = EDC1474
+EED7292 = EDC1472
+EED7293 = EDC1475
+EED7294 = EDC1451
+EXR7234 = EXR1434
+EXR7235 = EXR1435
+EXR7236 = EXR1436
+EXR7237 = EXR1437
+EXR7238 = EXR1438
+LSB1404 = LSB7244
+LSB7904 = LSB7244
+MEN7203 = EDC1423
+MEN7204 = EDC1424
+MEN7206 = EDC1426
+MEN7207 = EDC1419
+MEN7208 = EDC1432
+MEN7209 = EDC1433
+MEN7211 = EDC1441
+MEN7212 = EDC1441
+MEN7213 = EDC1443
+MEN7214 = EDC1444
+MEN7215 = EDC1445
+MEN7216 = EDC1446
+MEN7217 = EDC1447
+MEN7218 = EDC1448
+MEN7254 = EDC1459
+MEN7255 = EDC1460
+MEN7256 = EDC1461
+MEN7257 = EDC1462
+MEN7258 = EDC1427
+MEN7259 = EDC1428
+MEN7264 = EDC1415
+MEN7265 = EDC1416
+MEN7266 = EDC1417
+MEN7267 = EDC1418
+MEN7270 = EDC1431
+MEN7275 = EDC1453
+MEN7276 = EDC1454
+MEN7280 = EDC1467
+MEN7281 = EDC1468
+MEN7282 = EDC1469
+MEN7283 = EDC1470
+MEN7284 = EDC1471
+ZOT7234 = EXR1434
+ZOT7235 = EXR1435
+ZOT7236 = EXR1436
+ZOT7237 = EXR1437
+ZOT7239 = EXR1438
+ZOT7256 = EDC1461
+ZOT7257 = EDC1462
+ZOT7266 = EDC1417
+ZOT7267 = EDC1418

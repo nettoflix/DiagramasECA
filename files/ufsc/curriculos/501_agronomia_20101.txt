@@ -1,0 +1,322 @@
+# Agronomia (curso 501), currículo 20101
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=501&curriculo=20101
+#   (texto em files/ufsc/fontes/501_20101.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 501
+# curriculo: 20101
+# habilitacao: Engenheiro Agrônomo
+# situacao: automatico
+# ch_obrigatoria_pdf: 4788
+# ch_obrigatoria_grade: 4680
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - 5 obrigatória(s) fora das fases (títulos: Disciplinas - Especiais de Estágio; NÚCLEO PROFISSIONALIZANTE ESPECÍFICO); ficaram na fase 11
+#   - AGR5043: pré-requisito AGR5041 está na mesma fase ou depois; ficou de fora
+#   - AGR5406: pré-requisito AGR5405 está na mesma fase ou depois; ficou de fora
+
+[Fase 1]
+AGR5104 | Introdução à Agronomia           | ha: 54
+BOT5120 | Morfologia e Sistemática Vegetal | ha: 90
+EGR5104 | Desenho Técnico Rural            | ha: 72
+EXR5404 | Sociologia Rural                 | ha: 36
+FIT5305 | Genética                         | ha: 72
+MTM3180 | Pré-Cálculo                      | ha: 72
+QMC5109 | Química Geral                    | ha: 36
+QMC5125 | Química Geral Experimental A     | ha: 36
+
+[Fase 2]
+ENR5203 | Agrometeorologia e Climatologia           | ha: 54 | pre: MTM3180
+ENR5205 | Mineralogia, Gênese e Morfologia de Solos | ha: 54 | pre: QMC5109, QMC5125
+EXR5200 | Agriculltura Familiar I                   | ha: 36 | pre: AGR5104
+FIT5204 | Ecologia Agrícola                         | ha: 54
+FIT5205 | Bioquímica Agrícola                       | ha: 72 | pre: QMC5109, QMC5125
+FSC7118 | Física para Ciências Agrárias             | ha: 72 | pre: MTM3180
+MIP5117 | Microbiologia Agrícola                    | ha: 72
+MTM3181 | Cálculo para Ciências Agrárias            | ha: 72 | pre: MTM3180
+
+[Fase 3]
+BOT5304 | Anatomia e Fisiologia Vegetal                                       | ha: 90 | pre: BOT5120
+ENR5204 | Topografia e Georeferenciamento                                     | ha: 72 | pre: MTM3181
+ENR5302 | Física do Solo                                                      | ha: 36 | pre: ENR5205
+ENR5303 | Química do Solo - Análise estatística na área de ciências agrárias. | ha: 36 | pre: QMC5109, QMC5125
+FIT5306 | Bioestatística e Experimentação Agricola                            | ha: 90
+FIT5307 | Entomologia Agrícola                                                | ha: 72 | pre: FIT5204
+MTM3182 | Álgebra Linear e Equações Diferenciais                              | ha: 72 | pre: MTM3181
+
+[Fase 4]
+AGR5400 | Estágio da Vivência em Agricultura Familiar | ha: 108 | pre: EXR5200
+AGR5404 | Pesquisa e Redação Científica               | ha: 18
+ENR5405 | Hidrologia                                  | ha: 36 | pre: ENR5203, ENR5204
+ENR5407 | Mecânica e Máquinas Agrícolas               | ha: 54 | pre: FSC7118
+EXR5400 | Agricultura Familiar II                     | ha: 36 | pre: EXR5200
+EXR5403 | Desenvolvimento Rural Sustentável           | ha: 54
+FIT5401 | Agroecologia                                | ha: 54 | pre: FIT5204
+ZOT5302 | Anatomia e Fisiologia Animal                | ha: 54
+ZOT5405 | Etologia e Bioclimatologia Animal           | ha: 36 | pre: FIT5204
+ZOT5504 | Melhoramento Animal                         | ha: 54 | pre: FIT5305, FIT5306, MTM3182
+
+[Fase 5]
+ENR5515 | Mecanização Agrícola                                         | ha: 54 | pre: ENR5407
+ENR5516 | Classificação dos Solos                                      | ha: 54 | pre: ENR5302, ENR5303
+EXR5500 | Elaboração e Gestão de Projetos para o Desenvolvimento Rural | ha: 36 | pre: AGR5400, EXR5400
+FIT5506 | Fitopatologia                                                | ha: 72 | pre: MIP5117
+FIT5507 | Biotecnologia I                                              | ha: 54 | pre: BOT5304, FIT5305
+FIT5508 | Horticultura                                                 | ha: 54 | pre: BOT5304
+ZOT5505 | Nutrição e Alimentação Animal I                              | ha: 54 | pre: ZOT5302
+ZOT5706 | Forragicultura                                               | ha: 54 | pre: BOT5304
+
+[Fase 6]
+CAL5604 | Tecnologia de Produtos Agropecuários | ha: 72 | pre: MIP5117
+ENR5613 | Hidráulica                           | ha: 36 | pre: ENR5405
+ENR5614 | Biologia e Fertilidade do Solo       | ha: 72 | pre: ENR5516
+ENR7309 | Construções Rurais                   | ha: 54 | pre: EGR5104
+FIT5609 | Melhoramento Genético Vegetal        | ha: 54 | pre: FIT5306, FIT5507
+FIT5610 | Manejo Integrado de Pragas           | ha: 54 | pre: FIT5307
+FIT5611 | Manejo de Doenças em Plantas         | ha: 54 | pre: FIT5506
+
+[Fase 7]
+ENR5714 | Manejo e Conservação dos Solos | ha: 54 | pre: ENR5516, ENR5614
+EXR5705 | Economia Rural                 | ha: 36
+FIT5701 | Plantas de Lavoura I           | ha: 72 | pre: ENR5515, ENR5614, FIT5610, FIT5611
+FIT5702 | Olericultura I                 | ha: 54 | pre: ENR5614, FIT5508, FIT5609, FIT5610, FIT5611
+ZOT5708 | Produção de Ruminantes         | ha: 72 | pre: ZOT5505, ZOT5706
+
+[Fase 8]
+ENR5902 | Irrigação e Drenagem            | ha: 54 | pre: ENR5613
+FIT5801 | Silvicultura e Manejo Florestal | ha: 72 | pre: ENR5614, FIT5508
+FIT5802 | Fruticultura I                  | ha: 54 | pre: ENR5614, FIT5508, FIT5610, FIT5611
+ZOT5810 | Suinocultura I                  | ha: 54 | pre: ZOT5504, ZOT5505
+ZOT5811 | Avicultura I                    | ha: 54 | pre: ZOT5504, ZOT5505
+
+[Fase 9]
+ENR5815 | Gestão e manejo Ambiental                             | ha: 54 | pre: ENR5714
+ENR5901 | Avaliação e Perícias no Imóvel Rural                  | ha: 36 | pre: ENR5204, FIT5306
+EXR5807 | Administração e Uso Integrado da Unidade Agropecuária | ha: 54 | pre: EXR5705
+EXR5905 | Extensão Rural                                        | ha: 54
+FIT5901 | Fisiologia e Tecnologia de Sementes                   | ha: 54 | pre: FIT5508, FIT5609
+FIT5902 | Paisagismo, Floricultura, Parques e Jardins           | ha: 36 | pre: FIT5508
+
+[Fase 10]
+AGR5003 | Trabalho de Conclusão de Curso - TCC | ha: 180 | pre: CAL5604, ENR5815, ENR5901, ENR5902, ENR7309, EXR5403, EXR5404, EXR5500, EXR5807, EXR5905, FIT5401, FIT5507, FIT5701, FIT5702, FIT5801, FIT5802, FIT5901, FIT5902, ZOT5302, ZOT5405, ZOT5708, ZOT5810, ZOT5811
+AGR5004 | Estágio Curricular Supervisionado    | ha: 360 | pre: CAL5604, ENR5815, ENR5901, ENR5902, ENR7309, EXR5403, EXR5404, EXR5500, EXR5807, EXR5905, FIT5401, FIT5507, FIT5701, FIT5702, FIT5801, FIT5802, FIT5901, FIT5902, ZOT5302, ZOT5405, ZOT5708, ZOT5810, ZOT5811
+
+[Fase 11]
+FIT5151 | Recursos Florrestais não Madereiros no Bioma Mata Atlântica | ha: 54
+AGR5041 | Estágio Curricular Supervisionado I                         | ha: 72 | pre: CAL5604, ENR5815, ENR5901, ENR5902, ENR7309, EXR5403, EXR5404, EXR5500, EXR5807, EXR5905, FIT5401, FIT5507, FIT5701, FIT5702, FIT5801, FIT5802, FIT5901, FIT5902, ZOT5302, ZOT5405, ZOT5708, ZOT5810, ZOT5811
+# pre (CAGR): AGR5041
+AGR5043 | Estágio Curricular Supervisionado II                        | ha: 288
+AGR5405 | Estágio de Vivência em Agricultura Familiar I               | ha: 54 | pre: EXR5200
+# pre (CAGR): AGR5405
+AGR5406 | Estágio de Vivência em Agricultura Familiar II              | ha: 54
+
+[Optativas Profissionalizantes]
+AGR5010 | Programa de Intercâmbio I
+AGR5011 | Programa de Intercâmbio II
+AGR5036 | Programa de Intercâmbio III
+LSB7244 | Língua Brasileira de Sinais - Libras I (PCC 18h-a)                                                           | ha: 72
+AQI5105 | Aquicultura e a Preservação Ambiental                                                                        | ha: 54
+AQI7803 | Introdução à Aquicultura                                                                                     | ha: 36
+AQI7807 | Ranicultura                                                                                                  | ha: 36
+AQI7811 | Piscicultura                                                                                                 | ha: 36
+AQI7812 | Carcinocultura                                                                                               | ha: 36
+AQI7813 | Malacocultura                                                                                                | ha: 36
+ENS7407 | Gestão de Subprodutos e Resíduos de Origem Animal                                                            | ha: 36
+EXR5012 | Políticas Públicas e Terrítórios                                                                             | ha: 54
+EXR5150 | História da Agricultura Brasileira                                                                           | ha: 54
+EXR5152 | Agronegócios: Mercado Internacional Global                                                                   | ha: 54
+EXR6000 | Ciência, Tecnologia e Saberes na Agricultura                                                                 | ha: 36
+EXR7402 | Legislação Agrária, Gestão e Planejamento Ambiental                                                          | ha: 36
+EXR7403 | Turismo Agropecuário                                                                                         | ha: 36
+EXR7607 | Cadeia Produtiva e Associativismo                                                                            | ha: 36
+EXR7610 | Gestão e Empreendedorismo Agropecuário                                                                       | ha: 36
+EXR7611 | Sistemas Alimentares Sustentáveis e Associativismo                                                           | ha: 54
+ZOT0001 | Meliponicultura                                                                                              | ha: 54
+ZOT5123 | Ovinocultura                                                                                                 | ha: 54
+ZOT7106 | Ciência da Carne                                                                                             | ha: 36
+ZOT7119 | Forragens Conservadas                                                                                        | ha: 54
+ZOT7204 | Plantas Tóxicas para Animais                                                                                 | ha: 36
+ZOT7205 | Fitoterapias na Produção Animal Sustentável                                                                  | ha: 36
+ZOT7504 | Manejo Sustentável de Pastagens                                                                              | ha: 54
+ZOT7703 | Análise e Avaliação de Alimentos                                                                             | ha: 54
+ZOT7804 | Apicultura                                                                                                   | ha: 54
+ZOT7806 | Animais Silvestres e Exóticos                                                                                | ha: 36
+ZOT7810 | Eqüinocultura                                                                                                | ha: 54
+ZOT7814 | Outras Aves de Importância Zootécnica                                                                        | ha: 54
+ZOT7815 | Bufalinocultura                                                                                              | ha: 36
+ZOT7818 | Ovinocultura e Caprinocultura                                                                                | ha: 54
+ZOT7819 | Tópicos Especiais em Bovinocultura de Corte                                                                  | ha: 36
+ZOT7820 | Tópicos Especiais em Bovinocultura de Leite Estudo de um tema atual de interesse na avicultura.              | ha: 36
+ZOT7821 | Tópicos Especiais em Avicultura Estudo de um tema atual de interesse na suinocultura.                        | ha: 36
+ZOT7822 | Tópicos Especiais em Suinocultura                                                                            | ha: 36
+ZOT7823 | Cunicultura e Chinchilicultura                                                                               | ha: 36
+ZOT7909 | Simulação de dados em Melhoramento Animal                                                                    | ha: 36
+CAL5001 | Tecnologia de Frutas e Hortaliças sob os Conceitos das Tecnologias Limpas                                    | ha: 54
+CAL5521 | Armazenagem de Grãos                                                                                         | ha: 54
+FIT5000 | Bioquímica dos Agrotóxicos                                                                                   | ha: 54
+FIT5021 | Viticultura e Enologia                                                                                       | ha: 54
+FIT5022 | Biologia Reprodutiva de Plantas e Polinização                                                                | ha: 54
+FIT5023 | Fruticultura II                                                                                              | ha: 54
+FIT5024 | Plantas de Lavoura II                                                                                        | ha: 72
+FIT5025 | Fisiologia Pós-colheita                                                                                      | ha: 54
+FIT5026 | Sistemas Agroflorestais                                                                                      | ha: 36
+FIT5027 | Plantas Condimentares, Aromáticas e                                                                          | ha: 54
+FIT5028 | Fundamentos de Técnicas de Laboratórios                                                                      | ha: 36
+FIT5031 | Ecofisiologia Agrícola                                                                                       | ha: 54
+FIT5032 | Insetos úteis                                                                                                | ha: 36
+FIT5033 | Pragas das Culturas                                                                                          | ha: 54
+FIT5050 | Diagnose de Doenças de Plantas                                                                               | ha: 54
+FIT5052 | Ecologia e Manejo de Florestas Secundárias                                                                   | ha: 72
+FIT5053 | Biologia e Manejo de Plantas Invasoras                                                                       | ha: 54
+FIT5066 | Sistemas Agroflorestais                                                                                      | ha: 54
+FIT5722 | Olericultura II                                                                                              | ha: 54
+FIT5812 | Floricultura                                                                                                 | ha: 54
+CAL5002 | Tecnologia das Fermentações                                                                                  | ha: 54
+ENR5002 | Agricultura Orgânica, Permacultura e Agricultura Urbana                                                      | ha: 54
+ENR5009 | Simbioses Plantas-microorganismos                                                                            | ha: 36
+ENR5813 | Ecologia do Solo                                                                                             | ha: 36
+FIT5037 | Conservação e Uso da Biodiversidade                                                                          | ha: 54
+FIT5040 | Ecologia de Comunidades                                                                                      | ha: 54
+FIT5042 | Manejo, Conservação e Uso da Agrobiodiversidade                                                              | ha: 54
+FIT5927 | Produtos Naturais de Origem Marinha                                                                          | ha: 54
+MIP5121 | Ecologia Microbiana                                                                                          | ha: 54
+ZOT5002 | Sistemas de Criação Animal Agroecológicos                                                                    | ha: 54
+ZOT5145 | Pastoreio Racional Voisin (PRV)                                                                              | ha: 54
+ZOT5404 | Bem-Estar Animal ÁREA 4: PLANEJAMENTO INTEGRADO DA PROPRIEDADE RURAL                                         | ha: 54
+EGR7490 | Desenho Técnico Aplicado para Aquicultura                                                                    | ha: 72
+ENR5001 | Prática de Máquinas Agrícolas                                                                                | ha: 72
+ENR5004 | Cultivo Protegido e Hidroponia                                                                               | ha: 54
+ENR5006 | Avaliação do Desempenho Ambiental no Uso de Terras                                                           | ha: 54
+ENR5007 | Avaliação da Fertilidade do Solo, Adubos e Adubações                                                         | ha: 54
+ENR5008 | Práticas em Topografia e Geodésia                                                                            | ha: 36
+ENR5015 | Nutrição Mineral de Plantas                                                                                  | ha: 54
+ENR5406 | Sensoriamento Remoto                                                                                         | ha: 36
+ENR7314 | Instalações Elétricas para fins Rurais                                                                       | ha: 54
+EXR5102 | Cadeia Produtiva da Agricultura Orgânica                                                                     | ha: 36
+EXR5901 | Planejamento Agrícola e Territorial                                                                          | ha: 54
+AGR5012 | Atividade de monitoria 1                                                                                     | ha: 18
+AGR5013 | Atividade de Monitoria 2                                                                                     | ha: 18
+AGR5014 | Atividade de Pesquisa 1                                                                                      | ha: 18
+AGR5015 | Atividade de Pesquisa 2                                                                                      | ha: 18
+AGR5016 | Atividade de Extensão 1                                                                                      | ha: 18
+AGR5017 | Atividade de Extensão 2                                                                                      | ha: 18
+AGR5018 | Estágio extracurricular 1                                                                                    | ha: 18
+AGR5019 | Estágio extracurricular 2                                                                                    | ha: 18
+AGR5020 | Curso de Língua Estrangeira 1                                                                                | ha: 18
+AGR5021 | Curso de Língua Estrangeira 2                                                                                | ha: 18
+AGR5022 | Participação em eventos técnico- científicos 1                                                               | ha: 18
+AGR5023 | Participação em eventos técnico- científicos 2                                                               | ha: 18
+AGR5024 | Participação em cursos ou mini-cursos técnicos extras curriculares 1                                         | ha: 18
+AGR5025 | Participação em cursos ou mini-cursos técnicos extras curriculares 2                                         | ha: 18
+AGR5026 | Representação Estudantil em Órgãos Colegiados 1                                                              | ha: 18
+AGR5027 | Representação Estudantil em Órgãos Colegiados 2                                                              | ha: 18
+AGR5028 | Organização de evento técnico-científico 1                                                                   | ha: 18
+AGR5029 | Organização de evento técnico - científico 2                                                                 | ha: 18
+AGR5030 | Atividade voluntária em projeto de pesquisa ou extensão 1                                                    | ha: 18
+AGR5031 | Atividade voluntária em projeto de pesquisa ou extensão 2                                                    | ha: 18
+AGR5032 | Participação de Apoio Padagógico 1                                                                           | ha: 18
+AGR5033 | Participação em Disciplinas de Apoio Pedagógico 2                                                            | ha: 18
+AGR5034 | Participação em Eventos Técnico- Científicos 3                                                               | ha: 18
+AGR5035 | Participação em Eventos Técnico- Científicos 4                                                               | ha: 18
+AGR5037 | Participação na Semana da Agronomia 1                                                                        | ha: 18
+AGR5038 | Participação na Semana da Agronomia 2                                                                        | ha: 18
+AGR5039 | elaboração de Material Didático em disciplina do Curso 1                                                     | ha: 18
+AGR5040 | Elaboração de Material didático em Disciplina do Curso 2 - 01 (hum ) resumo publicado em Anais de Congresso. | ha: 18
+AGR5045 | Publicação de Resumo em Anais de Congresso 1 - 01 (hum ) resumo publicado em Anais de Congresso.             | ha: 18
+AGR5046 | Publicação de Resumo em Anais de Ccongresso 2                                                                | ha: 18
+AGR5047 | Publicação de Artigo Científico 1                                                                            | ha: 18
+AGR5048 | Publicação de Artigo Científico 2                                                                            | ha: 18
+AGR5049 | Curso de Primeiros Socorros                                                                                  | ha: 18
+AGR5050 | Curso de Informática 1                                                                                       | ha: 18
+AGR5051 | Curso de Informática 2                                                                                       | ha: 18
+AGR5052 | Apresentação de Banner em Congresso Científico 1                                                             | ha: 18
+AGR5053 | Apresentação de Banner em Congresso Científico 2                                                             | ha: 18
+AGR5054 | Mandato em Diretoria de Empresa Júnior da UFSC 1                                                             | ha: 18
+AGR5055 | Mandato em Diretoria de Empresa Júnior da UFSC 2                                                             | ha: 18
+
+[Equivalências]
+AGR5001 = AGR5004
+AGR5002 = AGR5004
+AGR5102 = AGR5104
+AQI5207 = AQI7813
+BEG5403 = FIT5305
+BEG5438 = FIT5305
+BOT5303 = BOT5304
+BQA5114 = FIT5205
+BQA5121 = FIT5205
+CAL5901 = CAL5604
+EGR5615 = EGR5104
+ENR5105 = ENR5004
+ENR5202 = ENR5203
+ENR5401 = ENR5204
+ENR5402 = ENR5205
+ENR5507 = ENR5405
+ENR5605 = ENR5516
+ENR5608 = ENR5613
+ENR5706 = ENR7309
+ENR5711 = ENR5614
+ENR5712 = ENR5902
+ENR7000 = ENR5407
+ENR7003 = ENR5902
+ENR7004 = ENR5901
+ENR7005 = ENR5002
+ENR7006 = ENR5004
+EXR5501 = EXR5905
+EXR5502 = EXR5807
+EXR5703 = EXR5705
+EXR5805 = EXR5807
+EXR7000 = EXR5400
+EXR7001 = EXR5500
+EXR7002 = EXR5905
+EXR7005 = EXR5012
+EXR7606 = EXR5905
+EXR7608 = EXR5807
+FIT5036 = FIT5812
+FIT5303 = FIT5204
+FIT5603 = FIT5609
+FIT5708 = FIT5508
+FIT5806 = FIT5507
+FIT5811 = FIT5027
+FIT5816 = FIT5802
+FIT5817 = FIT5702
+FIT5916 = FIT5701
+FIT5918 = FIT5801
+FIT5919 = FIT5901
+FIT7000 = FIT5305
+FIT7001 = FIT5204
+FIT7002 = FIT5307
+FIT7003 = FIT5507
+FIT7005 = FIT5508
+FIT7006 = FIT5701
+FIT7008 = FIT5702
+FIT7009 = FIT5802
+FIT7010 = FIT5812
+FSC5061 = FSC7118
+FSC5064 = FSC7118
+FSC5071 = FSC7118
+FSC7303 = FSC7118
+LSB7904 = LSB7244
+MTM3100 = MTM3180
+MTM3101 = MTM3181
+MTM3111 = MTM3182
+MTM5104 = MTM3182
+MTM5512 = MTM3182
+ZOT5152 = EXR5152
+ZOT5402 = ZOT5302
+ZOT5503 = ZOT5504
+ZOT5605 = ZOT5505
+ZOT5809 = ZOT5708
+ZOT5908 = ZOT5811
+ZOT5909 = ZOT5810
+ZOT7000 = ZOT5708
+ZOT7502 = ZOT7703
+ZOT7510 = ZOT7810
+ZOT7708 = ZOT5706
+ZOT7807 = ZOT7806
+ZOT7808 = ZOT5811
+ZOT7809 = ZOT5810
+ZOT8000 = ZOT5811
+ZOT8001 = ZOT7810

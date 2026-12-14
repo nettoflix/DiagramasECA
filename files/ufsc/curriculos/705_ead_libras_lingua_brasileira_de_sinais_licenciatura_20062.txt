@@ -1,0 +1,165 @@
+# Ead Libras - Língua Brasileira de Sinais - Licenciatura (curso 705), currículo 20062
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=705&curriculo=20062
+#   (texto em files/ufsc/fontes/705_20062.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 705
+# curriculo: 20062
+# habilitacao: Licenciatura em Letras, habilitação em Língua Brasileira de Sinais - LIBRAS
+# situacao: automatico
+# ch_obrigatoria_pdf: 3816
+# ch_obrigatoria_grade: 3522
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - 3 obrigatória(s) fora das fases (títulos: Carga mínima obrigatória de 210 horas); ficaram na fase 9
+
+[Fase 1]
+LSB9101 | Introdução aos Estudos da Tradução   | ha: 72
+LSB9201 | Fundamentos da Educação de Surdos    | ha: 72
+LSB9301 | Estudos Linguísticos                 | ha: 72
+LSB9302 | Introdução aos Estudos da Literatura | ha: 72
+LSB9401 | Introdução a Educação a Distância    | ha: 72
+
+[Fase 2]
+LSB9102 | Lingüística Aplicada ao Ensino de Línguas PCC 36 Horas-Aula | ha: 72
+LSB9111 | Escrita de Sinais I                                         | ha: 72
+LSB9121 | Língua Brasileira de Sinais PCC36 Horas- Aula               | ha: 108
+LSB9303 | Fonética e Fonologia                                        | ha: 72
+LSB9304 | Morfologia                                                  | ha: 72
+
+[Fase 3]
+LSB9112 | Escrita de Sinais II                               | ha: 72
+LSB9122 | Língua Brasileira de Sinais II - PCC 30 Horas-Aula | ha: 108
+LSB9305 | Sintaxe                                            | ha: 72
+LSB9306 | Aquisição da Linguagem                             | ha: 72
+LSB9307 | Sociolinguística                                   | ha: 72
+
+[Fase 4]
+LSB9103 | Ensino de Língua Materna                            | ha: 72
+LSB9113 | Escrita de Sinais III                               | ha: 72
+LSB9123 | Língua Brasileira de Sinais III - PCC 30 Horas-Aula | ha: 108
+LSB9202 | Teoria da Educação e Estudos Surdos                 | ha: 72
+LSB9203 | História da Educação dos Surdos                     | ha: 72
+
+[Fase 5]
+LSB9104 | Literatura Surda                                   | ha: 72
+LSB9105 | Leitura e Produção de Textos                       | ha: 72
+LSB9124 | Língua Brasileira de Sinais IV - PCC 30 horas-aula | ha: 108
+LSB9204 | Educação de Surdos e Novas Tecnologias             | ha: 72
+LSB9308 | Semântica e Pragmática                             | ha: 72
+
+[Fase 6]
+LSB9106 | Análise do Discurso                               | ha: 72
+LSB9107 | Tradução e Interpretação da Língua de Sinais      | ha: 72
+LSB9125 | Língua Brasileira de Sinais V - PCC 30 Horas-Aula | ha: 108
+LSB9205 | Didática e educação de Surdos                     | ha: 72
+LSB9502 | Psicologia da Eduação de Surdos                   | ha: 72
+
+[Fase 7]
+LSB9126 | Língua Brasileira de Sinais VI - PCC 36 Horas-Aula                               | ha: 108
+LSB9130 | Metodologia de ensino em Literatura Visual - PCC 108 Horas-Aula                  | ha: 144
+LSB9131 | Metodologia de Ensino em Língua Brasileira de Sinais Como L1 - PCC 36 Horas-Aula | ha: 72
+LSB9132 | Metodologia de Ensino em Lígua Brasileira de Sinais como L2 - PCC 108 Horas-Aula | ha: 144
+
+[Fase 8]
+LSB9140 | Estágio em Literatura Visual                   | ha: 72
+LSB9141 | Estágio em Língua Brasileira de Sinais como L1 | ha: 216
+LSB9142 | Estágio em Língua Brasileira de Sinais como L2 | ha: 216
+
+[Fase 9]
+LSB7901 | Atividades de Extensão | ha: 80
+LSB7902 | Atividades de Pesquisa | ha: 80
+LSB7903 | Seminários             | ha: 50
+
+[Equivalências]
+EED9201 = LSB9201
+EED9202 = LSB9202
+EED9203 = LSB9203
+EED9204 = LSB9204
+EED9205 = LSB9205
+LLE9101 = LSB9101
+LLE9102 = LSB9102
+LLE9103 = LSB9103
+LLE9104 = LSB9104
+LLE9105 = LSB9105
+LLE9106 = LSB9106
+LLE9107 = LSB9107
+LLE9111 = LSB9111
+LLE9112 = LSB9112
+LLE9113 = LSB9113
+LLE9121 = LSB9121
+LLE9122 = LSB9122
+LLE9123 = LSB9123
+LLE9124 = LSB9124
+LLE9125 = LSB9125
+LLE9126 = LSB9126
+LLE9130 = LSB9130
+LLE9131 = LSB9131
+LLE9132 = LSB9132
+LLE9140 = LSB9140
+LLE9141 = LSB9141
+LLE9142 = LSB9142
+LLV9101 = LSB9301
+LLV9102 = LSB9302
+LLV9103 = LSB9303
+LLV9104 = LSB9304
+LLV9105 = LSB9305
+LLV9106 = LSB9306
+LLV9107 = LSB9307
+LLV9108 = LSB9308
+LSB7021 = LSB9111
+LSB7031 = LSB9301
+LSB7034 = LSB9502
+LSB7035 = LSB9306
+LSB7041 = LSB9303
+LSB7044 = LSB9105
+LSB7045 = LSB9205
+LSB7051 = LSB9112
+LSB7055 = LSB9302
+LSB7062 = LSB9113
+LSB7063 = LSB9106
+LSB7066 = LSB9103
+LSB7071 = LSB9104
+LSB7076 = LSB9131
+LSB7077 = LSB9132
+LSB7082 = LSB9130
+LSB7101 = LSB9201
+LSB7102 = LSB9101
+LSB7103 = LSB9301
+LSB7104 = LSB9302
+LSB7111 = LSB9111
+LSB7201 = LSB9203
+LSB7202 = LSB9303
+LSB7203 = LSB9304
+LSB7212 = LSB9112
+LSB7221 = LSB9121
+LSB7301 = LSB9305
+LSB7302 = LSB9204
+LSB7303 = LSB9308
+LSB7313 = LSB9113
+LSB7322 = LSB9122
+LSB7401 = LSB9306
+LSB7402 = LSB9307
+LSB7403 = LSB9202
+LSB7423 = LSB9123
+LSB7501 = LSB9106
+LSB7502 = LSB9205
+LSB7503 = LSB9105
+LSB7504 = LSB9102
+LSB7524 = LSB9124
+LSB7601 = LSB9107
+LSB7603 = LSB9103
+LSB7604 = LSB9104
+LSB7625 = LSB9125
+LSB7701 = LSB9131
+LSB7702 = LSB9132
+LSB7703 = LSB9130
+LSB7726 = LSB9126
+LSB7804 = LSB9140
+LSB7805 = LSB9141
+LSB7806 = LSB9142
+MEN9101 = LSB9401
+PSI9102 = LSB9502

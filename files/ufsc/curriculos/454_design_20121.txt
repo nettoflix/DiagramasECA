@@ -1,0 +1,354 @@
+# Design (curso 454), currículo 20121
+# Gerado por ferramentas/baixar_curriculos.py em 14/12/2026, a partir do PDF do CAGR:
+#   https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=454&curriculo=20121
+#   (texto em files/ufsc/fontes/454_20121.txt). Não oficial: confira sempre no CAGR.
+#
+# curso: 454
+# curriculo: 20121
+# habilitacao: Design
+# situacao: automatico
+# ch_obrigatoria_pdf: 3510
+# ch_obrigatoria_grade: 8118
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+#
+# Avisos (revisar à mão):
+#   - 55 obrigatória(s) fora das fases (títulos: As disciplinas EGR 7156, EGR 7157, EGR 7158 e EGR 7159 formam um bloco, devendo ser cursadas simultaneamente.; As disciplinas EGR7132, EGR7133, EGR7134, e EGR7135 formam um bloco, devendo ser cursadas simultaneamente.; As disciplinas EGR7136, EGR7137, EGR7138 e EGR7139 formam um bloco, devendo ser cursadas simultaneamente.; As disciplinas EGR7140, EGR7141, EGR7142 e EGR 7143 formam um bloco, devendo ser cursadas simultaneamente.; As disciplinas EGR7168, EGR7169, EGR7170, EGR7171 formam um bloco, devendo ser cursadas simultaneamente.; As disciplinas EGR7172, EGR7173, EGR7174, EGR7175 formam um bloco, devendo ser cursadas simultaneamente.; As disciplinas EGR7821, EGR7822, EGR7823 e EGR7824 formam um bloco, devendo ser cursadas simultaneamente.; Módulo de Projeto - Embalagem; Módulo de Projeto - Gráfico Ambiental; O aluno deve cumprir, para efeito de integralização curricular, 252h-a (veja observação); O aluno deve cumprir, para efeito de integralização curricular, 450 HA (veja observação); O aluno deve cumprir, para efeito de integralização curricular, 522 HA (veja observação).; Portaria nº 114/2025/PROGRAD.); ficaram na fase 9
+#   - EGR7728: pré-requisito EGR7728 está na mesma fase ou depois; ficou de fora
+#   - EGR7606: pré-requisito EGR7199 não está na grade desta habilitação; ficou de fora
+#   - EGR7197: pré-requisito EGR7196 está na mesma fase ou depois; ficou de fora
+#   - EGR7822: pré-requisito EGR7199 não está na grade desta habilitação; ficou de fora
+#   - EGR7823: pré-requisito ilegível: (EGR7104 eh EGR7105 eh EGR7107 eh EGR7108 eh EGR7109 eh
+#   - EGR7824: pré-requisito EGR7199 não está na grade desta habilitação; ficou de fora
+#   - EGR7304: pré-requisito ilegível: (EGR7104 eh EGR7105 eh EGR7107 eh EGR7108 eh EGR7109 eh EGR7112 eh EGR7114 eh EGR7115 eh
+#   - EGR7306: pré-requisito ilegível: (EGR7104 eh EGR7105 eh EGR7107 eh EGR7108 eh EGR7109 eh EGR7112 eh EGR7114 eh EGR7115 eh EGR7118 eh EGR7185 eh EGR7186 eh
+#   - EGR7313: pré-requisito ilegível: (EGR7104 eh EGR7105 eh EGR7107 eh EGR7108 eh EGR7109 eh EGR7112 eh EGR7114 eh EGR7115 eh EGR7118 eh EGR7185 eh EGR7186 eh
+#   - EGR7272: pré-requisito EGR7106 não está na grade desta habilitação; ficou de fora
+#   - EGR7272: pré-requisito SPB5113 não está na grade desta habilitação; ficou de fora
+#   - EGR7325: pré-requisito ilegível: (EGR7104 eh EGR7105 eh EGR7107 eh EGR7108 eh EGR7109 eh EGR7112 eh EGR7114 eh EGR7115 eh EGR7118 eh EGR7185 eh EGR7186 eh EGR7190 eh EGR7192 eh EGR7234 eh EGR7506 eh EGR7510 eh EGR7511 eh EGR7513 eh
+#   - EGR7326: pré-requisito ilegível: (EGR7104 eh EGR7105 eh EGR7107 eh EGR7108 eh EGR7109 eh EGR7112 eh EGR7114 eh EGR7115 eh EGR7118 eh EGR7185 eh EGR7186 eh EGR7190 eh EGR7192 eh EGR7234 eh EGR7506 eh EGR7510 eh EGR7511 eh EGR7513 eh EGR7516 eh
+#   - EGR7193: pré-requisito EGR7106 não está na grade desta habilitação; ficou de fora
+#   - GMT7189: pré-requisito ilegível: (EGR7104 eh EGR7105 eh EGR7107 eh EGR7108 eh EGR7109 eh EGR7115 eh EGR7118 eh EGR7185 eh EGR7186 eh
+
+[Fase 1]
+EGR7104 | Criatividade           | ha: 72
+EGR7105 | Desenho de Observação  | ha: 72
+EGR7107 | História da Arte       | ha: 54
+EGR7109 | Teoria da Cor          | ha: 54
+EGR7118 | Design e Cultura       | ha: 36
+EGR7506 | Desenho Técnico Básico | ha: 54
+EGR7510 | Modelagem              | ha: 72
+EGR7511 | Introdução ao Design   | ha: 36
+
+[Fase 2]
+EGR7108 | Desenho Aplicado              | ha: 72
+EGR7115 | História e Evolução do Design | ha: 54
+EGR7185 | InfoDesign                    | ha: 36
+EGR7186 | Design e Sustentabilidade     | ha: 54
+EGR7190 | Ilustração Digital            | ha: 72
+EGR7513 | Semiótica Aplicada            | ha: 54
+EGR7516 | Teoria da Forma e Composição  | ha: 54
+SPO5113 | Sociologia e Cultura          | ha: 36
+
+[Fase 3]
+EGR7112 | Metodologia de Projeto                 | ha: 54
+EGR7114 | Comportamento do Consumidor e Economia | ha: 36
+EGR7192 | Tratamento de Imagem I                 | ha: 54
+EGR7234 | Tipografia                             | ha: 72
+EGR7587 | Fundamentos da Ergonomia               | ha: 54
+# pre (CAGR): EGR5514 ou EGR7184 ou EGR7728
+EGR7728 | Materiais                              | ha: 36
+
+[Fase 8]
+EGR7596 | PCC- Projeto de Conclusão de Curso | ha: 486 | preCH: 2340
+# pre (CAGR): EGR7304 ou EGR7305 ou EGR7306 ou EGR7310 ou EGR7313 ou EGR7314 ou EGR7325 ou EGR7326 ou EGR7327 ou EGR7328 ou EGR7820
+EGR7198 | Estágio                            | ha: 360
+
+[Fase 9]
+EGR7605 | Atividade Complementar-Representação Discente (EGR7605)     | ha: 72
+# pre (CAGR): EGR7199
+EGR7606 | Atividade Complementar-Representação Discente (EGR7606)     | ha: 36
+EGR7196 | PCC 1                                                       | ha: 90 | preCH: 2340
+# pre (CAGR): EGR7196
+EGR7197 | PCC 2                                                       | ha: 450
+EGR7820 | Módulo de Projeto - Projeto de Design para Inovação Digital | ha: 288 | pre: EGR7104, EGR7105, EGR7107, EGR7108, EGR7109, EGR7112, EGR7114, EGR7115, EGR7118, EGR7185, EGR7186, EGR7190, EGR7192, EGR7234, EGR7506, EGR7510, EGR7511, EGR7513, EGR7516, EGR7587, EGR7728, SPO5113
+EGR7821 | Projeto de Design para Inovação Digital                     | ha: 72 | pre: EGR7104, EGR7105, EGR7107, EGR7108, EGR7109, EGR7112, EGR7114, EGR7115, EGR7118, EGR7185, EGR7186, EGR7190, EGR7192, EGR7234, EGR7506, EGR7510, EGR7511, EGR7513, EGR7516, EGR7587, EGR7728, SPO5113
+# pre (CAGR): EGR7199
+EGR7822 | Design de Negócios Digitais                                 | ha: 72
+# pre (CAGR): (EGR7104 eh EGR7105 eh EGR7107 eh EGR7108 eh EGR7109 eh
+EGR7823 | Design para Ambientes Digitais                              | ha: 72
+# pre (CAGR): EGR7104 e EGR7105 e EGR7107 e EGR7108 e EGR7109 e EGR7112 e EGR7114 e EGR7115 e EGR7118 e EGR7185 e EGR7186 e EGR7190 e EGR7192 e EGR7199 e EGR7234 e EGR7506 e EGR7510 e EGR7511 e EGR7513 e EGR7516 e EGR7587 e SPO5113
+EGR7824 | Design de Conteúdo                                          | ha: 72 | pre: EGR7104, EGR7105, EGR7107, EGR7108, EGR7109, EGR7112, EGR7114, EGR7115, EGR7118, EGR7185, EGR7186, EGR7190, EGR7192, EGR7234, EGR7506, EGR7510, EGR7511, EGR7513, EGR7516, EGR7587, SPO5113
+# conjunto (CAGR): EGR7133 EGR7134 EGR7135
+EGR7132 | Projeto - Branding                                          | ha: 72 | pre: EGR7104, EGR7105, EGR7107, EGR7108, EGR7109, EGR7112, EGR7114, EGR7115, EGR7118, EGR7185, EGR7186, EGR7190, EGR7192, EGR7234, EGR7506, EGR7510, EGR7511, EGR7513, EGR7516, EGR7587, EGR7728, SPO5113
+# conjunto (CAGR): EGR7132 EGR7134 EGR7135
+EGR7133 | Branding Emocional                                          | ha: 72
+# conjunto (CAGR): EGR7132 EGR7133 EGR7135
+EGR7134 | Identidade de Marca                                         | ha: 72
+# conjunto (CAGR): EGR7132 EGR7133 EGR7134
+EGR7135 | Estratégias de Aplicações SIM - Branding                    | ha: 72
+# pre (CAGR): (EGR7104 eh EGR7105 eh EGR7107 eh EGR7108 eh EGR7109 eh EGR7112 eh EGR7114 eh EGR7115 eh
+EGR7304 | Módulo de Projetos - Branding                               | ha: 288
+# conjunto (CAGR): EGR7137 EGR7138 EGR7139
+EGR7136 | Projeto - Editorial                                         | ha: 72 | pre: EGR7104, EGR7105, EGR7107, EGR7108, EGR7109, EGR7112, EGR7114, EGR7115, EGR7118, EGR7185, EGR7186, EGR7190, EGR7192, EGR7234, EGR7506, EGR7510, EGR7511, EGR7513, EGR7516, EGR7587, EGR7728, SPO5113
+# conjunto (CAGR): EGR7136 EGR7138 EGR7139
+EGR7137 | Produção Gráfica                                            | ha: 72
+# conjunto (CAGR): EGR7136 EGR7137 EGR7139
+EGR7138 | Planejamento Gráfico-Editorial                              | ha: 72
+# conjunto (CAGR): EGR7136 EGR7137 EGR7138
+EGR7139 | Tipografia Aplicada Editorial                               | ha: 72
+EGR7305 | Módulo de Projetos - Editorial                              | ha: 288 | pre: EGR7104, EGR7105, EGR7107, EGR7108, EGR7109, EGR7112, EGR7114, EGR7115, EGR7118, EGR7185, EGR7186, EGR7190, EGR7192, EGR7234, EGR7506, EGR7510, EGR7511, EGR7513, EGR7516, EGR7587, EGR7728, SPO5113 | preCH: 216
+# conjunto (CAGR): EGR7141 EGR7142 EGR7143
+EGR7140 | Projeto - Digital                                           | ha: 72 | pre: EGR7104, EGR7105, EGR7107, EGR7108, EGR7109, EGR7112, EGR7114, EGR7115, EGR7118, EGR7185, EGR7186, EGR7190, EGR7192, EGR7234, EGR7506, EGR7510, EGR7511, EGR7513, EGR7516, EGR7587, EGR7728, SPO5113
+# conjunto (CAGR): EGR7140 EGR7142 EGR7143
+EGR7141 | Interfaces Digitais e Hipermídia                            | ha: 72
+# conjunto (CAGR): EGR7140 EGR7141 EGR7143
+EGR7142 | Tecnologia Digital                                          | ha: 72
+# conjunto (CAGR): EGR7140 EGR7141 EGR7142
+EGR7143 | Ergonomia e Usabilidade Digital                             | ha: 72
+# pre (CAGR): (EGR7104 eh EGR7105 eh EGR7107 eh EGR7108 eh EGR7109 eh EGR7112 eh EGR7114 eh EGR7115 eh EGR7118 eh EGR7185 eh EGR7186 eh
+EGR7306 | Módulo de Projetos - Digital                                | ha: 288
+# conjunto (CAGR): EGR7157 EGR7158 EGR7159
+EGR7156 | Projeto - Experiencial                                      | ha: 72 | pre: EGR7104, EGR7105, EGR7107, EGR7108, EGR7109, EGR7112, EGR7114, EGR7115, EGR7118, EGR7185, EGR7186, EGR7190, EGR7192, EGR7234, EGR7506, EGR7510, EGR7511, EGR7513, EGR7516, EGR7587, EGR7728, SPO5113
+# conjunto (CAGR): EGR7156 EGR7158 EGR7159
+EGR7157 | Design Experiencial                                         | ha: 72
+# conjunto (CAGR): EGR7156 EGR7157 EGR7159
+EGR7158 | Design Emocional                                            | ha: 72
+# conjunto (CAGR): EGR7156 EGR7157 EGR7158
+EGR7159 | Design de Interação                                         | ha: 72
+EGR7310 | Módulo de Projetos - Experiencial                           | ha: 288
+# conjunto (CAGR): EGR7169 EGR7170 EGR7171
+EGR7168 | Projeto - Promocional                                       | ha: 72 | pre: EGR7104, EGR7105, EGR7107, EGR7108, EGR7109, EGR7112, EGR7114, EGR7115, EGR7118, EGR7185, EGR7186, EGR7190, EGR7192, EGR7234, EGR7506, EGR7510, EGR7511, EGR7513, EGR7516, EGR7587, EGR7728, SPO5113
+# conjunto (CAGR): EGR7168 EGR7170 EGR7171
+EGR7169 | Direção de Criação                                          | ha: 72
+# conjunto (CAGR): EGR7168 EGR7169 EGR7171
+EGR7170 | Produção Publicitária                                       | ha: 72
+# conjunto (CAGR): EGR7168 EGR7169 EGR7170
+EGR7171 | Planejamento de Mídia Promocional                           | ha: 72
+# pre (CAGR): (EGR7104 eh EGR7105 eh EGR7107 eh EGR7108 eh EGR7109 eh EGR7112 eh EGR7114 eh EGR7115 eh EGR7118 eh EGR7185 eh EGR7186 eh
+EGR7313 | Módulo de Projetos - Promocional                            | ha: 288
+# conjunto (CAGR): EGR7173 EGR7174 EGR7175
+EGR7172 | Projeto - Tendência                                         | ha: 72 | pre: EGR7104, EGR7105, EGR7107, EGR7108, EGR7109, EGR7112, EGR7114, EGR7115, EGR7118, EGR7185, EGR7186, EGR7190, EGR7192, EGR7234, EGR7506, EGR7510, EGR7511, EGR7513, EGR7516, EGR7587, EGR7728, SPO5113
+# conjunto (CAGR): EGR7172 EGR7174 EGR7175
+EGR7173 | Tendências                                                  | ha: 72
+# conjunto (CAGR): EGR7172 EGR7173 EGR7175
+EGR7174 | Sistema de Moda                                             | ha: 72
+# conjunto (CAGR): EGR7172 EGR7173 EGR7174
+EGR7175 | Oficina de Materialização                                   | ha: 72
+EGR7314 | Módulo de Projetos - Tendência                              | ha: 288
+# pre (CAGR): EGR7104 e EGR7105 e EGR7106 e EGR7107 e EGR7108 e EGR7109 e EGR7112 e EGR7114 e EGR7115 e EGR7118 e EGR7185 e EGR7186 e EGR7190 e EGR7192 e EGR7234 e EGR7510 e EGR7511 e EGR7513 e EGR7516 e EGR7587 e EGR7728 e SPB5113
+EGR7272 | Projeto - Design de Embalagem                               | ha: 72 | pre: EGR7104, EGR7105, EGR7107, EGR7108, EGR7109, EGR7112, EGR7114, EGR7115, EGR7118, EGR7185, EGR7186, EGR7190, EGR7192, EGR7234, EGR7510, EGR7511, EGR7513, EGR7516, EGR7587, EGR7728
+EGR7273 | Fundamentos da Embalagem                                    | ha: 72
+EGR7274 | Layout e Processos                                          | ha: 72
+EGR7275 | Modelos, protótipos e mock-ups                              | ha: 72
+# pre (CAGR): (EGR7104 eh EGR7105 eh EGR7107 eh EGR7108 eh EGR7109 eh EGR7112 eh EGR7114 eh EGR7115 eh EGR7118 eh EGR7185 eh EGR7186 eh EGR7190 eh EGR7192 eh EGR7234 eh EGR7506 eh EGR7510 eh EGR7511 eh EGR7513 eh
+EGR7325 | Módulo de Projetos - Embalagem                              | ha: 288
+EGR7276 | Projeto - Gráfico Ambiental                                 | ha: 72 | pre: EGR7104, EGR7105, EGR7107, EGR7108, EGR7109, EGR7112, EGR7114, EGR7115, EGR7118, EGR7185, EGR7186, EGR7190, EGR7192, EGR7234, EGR7506, EGR7510, EGR7511, EGR7513, EGR7516, EGR7587, EGR7728, SPO5113
+EGR7277 | Sinalética                                                  | ha: 72
+EGR7278 | Ambientação                                                 | ha: 72
+EGR7279 | Design e Exibição                                           | ha: 72
+# pre (CAGR): (EGR7104 eh EGR7105 eh EGR7107 eh EGR7108 eh EGR7109 eh EGR7112 eh EGR7114 eh EGR7115 eh EGR7118 eh EGR7185 eh EGR7186 eh EGR7190 eh EGR7192 eh EGR7234 eh EGR7506 eh EGR7510 eh EGR7511 eh EGR7513 eh EGR7516 eh
+EGR7326 | Módulo de Projetos - Gráfico AmbientaI                      | ha: 288
+# pre (CAGR): EGR7104 e EGR7105 e EGR7106 e EGR7107 e EGR7108 e EGR7109 e EGR7115 e EGR7118 e EGR7185 e EGR7186 e EGR7190 e EGR7510 e EGR7511 e EGR7513 e EGR7516 e SPO5113
+EGR7193 | Pesquisa em Design                                          | ha: 36 | pre: EGR7104, EGR7105, EGR7107, EGR7108, EGR7109, EGR7115, EGR7118, EGR7185, EGR7186, EGR7190, EGR7510, EGR7511, EGR7513, EGR7516, SPO5113
+EGR7194 | Comunicação Publicitária                                    | ha: 36 | pre: EGR7104, EGR7105, EGR7107, EGR7108, EGR7109, EGR7115, EGR7118, EGR7185, EGR7186, EGR7190, EGR7506, EGR7510, EGR7511, EGR7513, EGR7516, SPO5113
+# pre (CAGR): (EGR7104 eh EGR7105 eh EGR7107 eh EGR7108 eh EGR7109 eh EGR7115 eh EGR7118 eh EGR7185 eh EGR7186 eh
+GMT7189 | Gestão do Design                                            | ha: 36
+GMT7191 | Marketing                                                   | ha: 54
+GMT7195 | Empreendedorismo                                            | ha: 54
+DIR5999 | Ética Profissional e Legislação                             | ha: 36
+
+[Optativas Profissionalizantes]
+EGR5803 | Programa de Intercâmbio III                                                                             | ha: 32
+EGR7188 | Fotografia Digital                                                                                      | ha: 72
+EGR7229 | Design Thinkng                                                                                          | ha: 72
+EGR5027 | Experimentos em Cerâmica I                                                                              | ha: 72
+EGR5028 | Experimentos em Cerâmica II                                                                             | ha: 72
+EGR5053 | Design e Exposição em Museus                                                                            | ha: 72
+EGR5190 | Gestão Estratégica do Conhecimento                                                                      | ha: 72
+EGR5192 | O Design na Realidade Virtual                                                                           | ha: 72
+EGR5193 | Fotografia no Design Gráfico                                                                            | ha: 72
+EGR5315 | Captura de Movimentos                                                                                   | ha: 72
+EGR5518 | Fotografia e Tratamento de Imagem                                                                       | ha: 72
+EGR5519 | Sketeh e Rendering                                                                                      | ha: 72
+EGR5520 | Projeto Suplementar                                                                                     | ha: 288
+EGR5680 | Atividade Complementar de Pesquisa                                                                      | ha: 60
+EGR5681 | Atividade Complementar de Extensão                                                                      | ha: 72
+EGR5682 | Atividade Complementar de Monitoria                                                                     | ha: 60
+EGR5683 | Atividade Complementar de Estágio                                                                       | ha: 60
+EGR5684 | Atividade Complementar de Produção Científica e Acadêmica                                               | ha: 60
+EGR5685 | Atividade Complementar - UIPI                                                                           | ha: 60
+EGR5686 | Atividade Complementar - Eventos e Cursos Extracurriculares Exposição / prêmios.                        | ha: 72
+EGR5687 | Atividades Complementar - Exposição/Prêmios                                                             | ha: 72
+EGR5688 | Atividades Complementar - Voluntariado                                                                  | ha: 72
+EGR5701 | Tópicos Especiais em Comunicação e Expressão I                                                          | ha: 36
+EGR5702 | Tópicos Especiais em Comunicação e Expressão II Introdução aos diversos campos de aplicação do direito. | ha: 72
+EGR5703 | Tópicos Especiais em Ciências Jurídicas I Os diversos campos de aplicação do direito.                   | ha: 36
+EGR5704 | Tópicos Especiais em Ciências Jurídicas II                                                              | ha: 72
+EGR5705 | Tópicos Especiais em Administração e Economia I                                                         | ha: 36
+EGR5706 | Tópicos Especiais em Administração e Economia II                                                        | ha: 72
+EGR5707 | Tópicos Especiais em Filosofia e Ciências Humanas I                                                     | ha: 36
+EGR5708 | Tópicos Especiais em Filosofia e Ciências Humanas II                                                    | ha: 72
+EGR5709 | Tópicos Especiais em Educação I                                                                         | ha: 36
+EGR5710 | Tópicos Especiais em Educação II                                                                        | ha: 72
+EGR5711 | Tópicos Especiais em Ciência e Tecnologia I                                                             | ha: 36
+EGR5712 | Tópicos Especiais em Ciência e Tecnologia II                                                            | ha: 72
+EGR5713 | Tópicos Especiais em Comunicação e Expressão III                                                        | ha: 72
+EGR5714 | Tópicos Especiais em Comunicação e Expressão IV                                                         | ha: 72
+EGR5721 | Tópicos Especiais em Design de Animação I                                                               | ha: 36
+EGR5722 | Tópicos Especiais em Design de Animação II                                                              | ha: 72
+EGR5723 | Tópicos Especiais em Design de Animação III                                                             | ha: 36
+EGR5724 | Tópicos Especiais em Design de Animação IV                                                              | ha: 72
+EGR5731 | Tópicos Especiais em Design Gráfico I                                                                   | ha: 36
+EGR5732 | Tópicos Especiais em Design Gráfico II                                                                  | ha: 72
+EGR5733 | Tópicos Especiais em Design Gráfico III                                                                 | ha: 36
+EGR5734 | Tópicos Especiais em Design Gráfico IV                                                                  | ha: 72
+EGR5741 | Tópicos Especiais em Design de Produto I                                                                | ha: 36
+EGR5742 | Tópicos Especiais em Design de Produto II                                                               | ha: 72
+EGR5743 | Tópicos Especiais em Design de Produto III                                                              | ha: 36
+EGR5744 | Tópicos Especiais em Design de Produto IV                                                               | ha: 72
+EGR5801 | Programa de Intercâmbio I                                                                               | ha: 32
+EGR5802 | Programa de Intercâmbio II                                                                              | ha: 32
+EGR7200 | Monitorias                                                                                              | ha: 1
+EGR7201 | Acessibilidade e Adaptabilidade                                                                         | ha: 72
+EGR7202 | Análise do Ciclo de Vida                                                                                | ha: 36
+EGR7203 | Desenho de Personagem 2D                                                                                | ha: 72
+EGR7204 | Desenho de Personagem 3D                                                                                | ha: 72
+EGR7205 | Design de Superfície                                                                                    | ha: 54
+EGR7206 | Vídeo                                                                                                   | ha: 72
+EGR7207 | Fotografia Avançada                                                                                     | ha: 72
+EGR7208 | Fotografia de Produto                                                                                   | ha: 72
+EGR7209 | Rendering                                                                                               | ha: 72
+EGR7210 | Sinalização                                                                                             | ha: 72
+EGR7211 | Pós Produção II                                                                                         | ha: 72
+EGR7212 | Animação e Cinema                                                                                       | ha: 72
+EGR7213 | Tecnologia e Legislação da Embalagem                                                                    | ha: 72
+EGR7214 | Tratamento de Imagem II                                                                                 | ha: 72
+EGR7215 | Branding de Moda                                                                                        | ha: 54
+EGR7216 | CAD/CAM                                                                                                 | ha: 72
+EGR7217 | História da indumentária                                                                                | ha: 36
+EGR7218 | Desenho de Moda                                                                                         | ha: 54
+EGR7219 | Operacionalização da Moda                                                                               | ha: 54
+EGR7220 | Produção de Eventos                                                                                     | ha: 36
+EGR7221 | Branding Estratégico                                                                                    | ha: 54
+EGR7222 | Edição de Som e Vídeo                                                                                   | ha: 72
+EGR7223 | Design Têxtil                                                                                           | ha: 72
+EGR7224 | Caricatura e Charge Animada                                                                             | ha: 54
+EGR7225 | Metodologia de Projeto de Interiores - DNA de Projeto                                                   | ha: 72
+EGR7227 | Aquarela II                                                                                             | ha: 72
+EGR7228 | Roteiro Animado para Série Televisiva                                                                   | ha: 36
+EGR7230 | Tópicos Especiais em Animação 2D I                                                                      | ha: 72
+EGR7231 | Tópicos Especiais em Animação 2D II                                                                     | ha: 72
+EGR7233 | Design de Publicações                                                                                   | ha: 72
+EGR7235 | Criatividade de Discussões de Gênero                                                                    | ha: 36
+EGR7236 | Seminários: Design Social, Economia e Cultura                                                           | ha: 54
+EGR7237 | Gestão de Design de Serviço                                                                             | ha: 72
+EGR7238 | Gestão Visual de Projetos Aplicados a Inovação Digital                                                  | ha: 54
+EGR7239 | Normativa e Design                                                                                      | ha: 54
+EGR7280 | Gestão de Projetos                                                                                      | ha: 72
+EGR7290 | Inovação e Tendência                                                                                    | ha: 72
+EGR7509 | Emoção e novas tecnologias                                                                              | ha: 72
+EGR7815 | Design Audiovisual                                                                                      | ha: 72
+EGR7816 | História do Brasil                                                                                      | ha: 72
+EGR7600 | Atividade Complementar de Pesquisa                                                                      | ha: 72
+EGR7601 | Atividade Complementar de Monitoria                                                                     | ha: 72
+EGR7602 | Atividade Complementar de Estágio                                                                       | ha: 72
+EGR7603 | Atividade Complementar de Produção Científica e Acadêmica                                               | ha: 72
+EGR7604 | Atividade Complementar - UIPI                                                                           | ha: 72
+EGR7825 | Publicações Digitais                                                                                    | ha: 72
+GMT7226 | Aquarela I                                                                                              | ha: 72
+LSB7244 | Língua Brasileira de Sinais - Libras I (PCC 18h-a)                                                      | ha: 72
+EGR7327 | Projeto - Comunicação e Produção de Moda                                                                | ha: 72
+EGR7328 | Módulo de Projetos - Comunicação e Produção de Moda                                                     | ha: 288
+EGR7561 | Produção e Comunicação da Moda                                                                          | ha: 72
+EGR7562 | Modelagem Plana do Vestuário                                                                            | ha: 72
+EGR7575 | Fundamentos da Tecnologia Têxtil                                                                        | ha: 72
+
+[Equivalências]
+EGR5001 = EGR7506
+EGR5003 = EGR7137
+EGR5004 = EGR7135
+EGR5007 = EGR7198
+EGR5008 = EGR7214
+EGR5013 = EGR7223
+EGR5015 = EGR7205
+EGR5016 = EGR7215
+EGR5023 = EGR7210
+EGR5024 = EGR7203
+EGR5031 = EGR7511
+EGR5032 = EGR7112
+EGR5033 = EGR7506
+EGR5034 = EGR7105
+EGR5035 = EGR7107
+EGR5037 = EGR7115
+EGR5038 = EGR7587
+EGR5040 = EGR7186
+EGR5041 = EGR7510
+EGR5044 = EGR7185
+EGR5045 = EGR7193
+EGR5047 = EGR7196
+EGR5048 = EGR7197
+EGR5049 = EGR7198
+EGR5051 = EGR7188
+EGR5052 = EGR7511
+EGR5055 = EGR7108
+EGR5057 = EGR7192
+EGR5100 = EGR7107
+EGR5101 = EGR7513
+EGR5110 = EGR7109
+EGR5119 = EGR7511
+EGR5120 = EGR7105
+EGR5122 = EGR7192
+EGR5123 = EGR7139
+EGR5133 = EGR7140
+EGR5134 = EGR7141
+EGR5135 = EGR7132
+EGR5141 = EGR7104
+EGR5159 = EGR7115
+EGR5161 = EGR7185
+EGR5167 = EGR7186
+EGR5170 = EGR7510
+EGR5180 = EGR7193
+EGR5312 = EGR7212
+EGR5403 = EGR7132
+EGR5404 = EGR7136
+EGR5405 = EGR7140
+EGR5410 = EGR7142
+EGR5411 = EGR7139
+EGR5412 = EGR7138
+EGR5413 = EGR7141
+EGR5414 = EGR7143
+EGR5515 = EGR7209
+EGR7106 = EGR7506
+EGR7110 = EGR7510
+EGR7111 = EGR7511
+EGR7113 = EGR7513
+EGR7116 = EGR7516
+EGR7160 = EGR7327
+EGR7161 = EGR7561
+EGR7162 = EGR7562
+EGR7187 = EGR7587
+EGR7189 = GMT7189
+EGR7191 = GMT7191
+EGR7199 = EGR7728
+EGR7226 = GMT7226
+EGR7311 = EGR7328
+EGR7700 = EGR7108
+EGR7701 = EGR7104
+EGR7702 = EGR7516
+EGR7703 = EGR7109
+EGR7704 = EGR7105
+EGR7705 = EGR7112
+EGR7706 = EGR7510
+EGR7707 = EGR7587
+EGR7708 = EGR7115
+EGR7709 = EGR7186
+EGR7710 = EGR7192
+EGR7711 = EGR7185
+EGR7713 = EGR7506
+EGR7714 = EGR7234
+EGR7727 = EGR7114
+LSB7904 = LSB7244
+SPO7003 = SPO5113
+SPO7890 = SPO5113
