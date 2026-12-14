@@ -330,6 +330,7 @@ button.lista-alternar { align-self: flex-start; display: inline-flex; align-item
 .lista .cod { font-family: var(--fonte-mono); white-space: nowrap; }
 .lista .cod i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 8px; vertical-align: -1px; }
 .lista .tu-cod { font-family: var(--fonte-mono); white-space: nowrap; }
+.lista .sala { white-space: nowrap; }
 .lista .vazio { color: var(--cor-texto-2); }
 /* disciplina sob o mouse: acendem todas as referências a ela (grade, lista e coluna da esquerda),
  * cada uma com a cor da própria disciplina (--df fundo, --dt forte); as outras da grade e da lista esmaecem */
@@ -539,7 +540,7 @@ details.mais > div { display: flex; flex-direction: column; gap: 7px; }
   <h2 id="mp-titulo">Adicionar matéria</h2>
   <div class="campos">
     <label for="mp-nome">Nome</label><input id="mp-nome" maxlength="60" placeholder="Ex.: Estágio, Inglês">
-    <label for="mp-local">Local</label><input id="mp-local" maxlength="30" placeholder="opcional">
+    <label for="mp-local">Sala</label><input id="mp-local" maxlength="30" placeholder="opcional">
     <label for="mp-prof">Professor</label><input id="mp-prof" maxlength="80" placeholder="opcional">
     <label for="mp-tipo">Conta como</label><select id="mp-tipo">
       <option value="">não conta (só ocupa o horário)</option>
@@ -661,7 +662,7 @@ details.mais > div { display: flex; flex-direction: column; gap: 7px; }
     <!-- lista da grade aberta: matéria, turma e professor -->
     <button id="lista-alternar" class="leve lista-alternar" aria-expanded="true" aria-controls="lista" hidden>Lista<svg viewBox="0 0 10 10" width="10" height="10" aria-hidden="true"><path d="M1.5 3.5 5 7l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
     <table id="lista" class="lista" aria-label="Matérias da grade" hidden>
-      <thead><tr><th>Código</th><th>Matéria</th><th>Turma</th><th>Professor</th></tr></thead>
+      <thead><tr><th>Código</th><th>Matéria</th><th>Turma</th><th>Sala</th><th>Professor</th></tr></thead>
       <tbody id="lista-corpo"></tbody>
     </table>
     <!-- grades geradas: embaixo da semana, para a semana não mudar de lugar quando a lista cresce -->
@@ -1785,6 +1786,8 @@ $('desfazer').addEventListener('click', desfazer);
 
 // grade semanal
 const DIAS = [2, 3, 4, 5, 6, 7];
+// salas de uma turma, sem repetir: cada horário pode ser numa sala
+const salasDe = t => [...new Set(t.horarios.map(h => (h.sala || '').trim()).filter(Boolean))].join(', ');
 // quem ocupa cada casa na combinação c: casa -> [{codigo, sala, turma, bim, fora}]
 // (as que não cabem aparecem também, listradas, dividindo a casa com quem choca)
 function ocupacao(c) {
@@ -1896,6 +1899,7 @@ function desenharLista(c) {
       el('td', { class: 'cod' }, el('i', { style: `background:${(corPor[e.codigo] || {}).f}` }), e.codigo),
       el('td', {}, d.nome),
       el('td', { class: 'tu-cod' }, linhas(t => t.codigo)),
+      el('td', { class: 'sala' }, linhas(t => salasDe(t) || el('span', { class: 'vazio' }, '—'))),
       el('td', {}, linhas(t => t.professores.length ? t.professores.join(', ') : el('span', { class: 'vazio' }, SEM_PROF)))));
   });
 }
@@ -2106,14 +2110,19 @@ async function imagemDaGrade(c) {
   };
 
   // lista: mede antes, para saber a altura da imagem
-  const TW = W - 2 * PAD, CC = 92, CT = 72, CM = Math.round((TW - CC - CT) * .44), CP = TW - CC - CT - CM;
+  const TW = W - 2 * PAD, CC = 92, CT = 72, CS = 96, CM = Math.round((TW - CC - CT - CS) * .44), CP = TW - CC - CT - CS - CM;
   const PX = 10, PY = 7, LH = 17, CABT = 28;
   fonte(400, 13, SANS);
   const tabela = c.escolha.map(e => {
     const d = turmas.disciplinas[e.codigo] || { nome: '' };
-    const profs = e.grupo.turmas.map(t => ({ t, ls: quebrar(t.professores.length ? t.professores.join(', ') : SEM_PROF, CP - 2 * PX) }));
+    // cada turma ocupa as linhas do que for mais alto: professores ou salas
+    const profs = e.grupo.turmas.map(t => {
+      const ls = quebrar(t.professores.length ? t.professores.join(', ') : SEM_PROF, CP - 2 * PX);
+      const ss = salasDe(t) ? quebrar(salasDe(t), CS - 2 * PX) : ['—'];
+      return { t, ls, ss, n: Math.max(ls.length, ss.length) };
+    });
     const nome = quebrar(d.nome, CM - 2 * PX);
-    const n = Math.max(nome.length, profs.reduce((s, x) => s + x.ls.length, 0));
+    const n = Math.max(nome.length, profs.reduce((s, x) => s + x.n, 0));
     return { e, nome, profs, h: n * LH + 2 * PY };
   });
   const altGrade = h1 < 0 ? 0 : CAB + (h1 - h0 + 1) * (LIN + GAP) + [5, 10].filter(q => q > h0 && q <= h1).length * QUEBRA;
@@ -2207,12 +2216,12 @@ async function imagemDaGrade(c) {
   }
 
   // lista
-  const xs = [PAD, PAD + CC, PAD + CC + CM, PAD + CC + CM + CT];
+  const xs = [PAD, PAD + CC, PAD + CC + CM, PAD + CC + CM + CT, PAD + CC + CM + CT + CS];
   ctx.save();
   ctx.beginPath(); ctx.roundRect(PAD, y, TW, altTab, 6); ctx.clip();
   ctx.fillStyle = K.cab; ctx.fillRect(PAD, y, TW, CABT);
   ctx.fillStyle = K.suave; fonte(600, 12, SANS);
-  ['Código', 'Matéria', 'Turma', 'Professor'].forEach((t, j) => ctx.fillText(t, xs[j] + PX, y + 8));
+  ['Código', 'Matéria', 'Turma', 'Sala', 'Professor'].forEach((t, j) => ctx.fillText(t, xs[j] + PX, y + 8));
   let ty = y + CABT;
   tabela.forEach(r => {
     ctx.fillStyle = K.divisor; ctx.fillRect(PAD, ty, TW, 1);
@@ -2223,10 +2232,13 @@ async function imagemDaGrade(c) {
     fonte(400, 13, SANS);
     r.nome.forEach((l, j) => ctx.fillText(l, xs[1] + PX, ty + PY + j * LH));
     let j = 0;
-    r.profs.forEach(({ t, ls }) => {
+    r.profs.forEach(({ t, ls, ss, n }) => {
       ctx.fillStyle = K.texto; fonte(500, 12, MONO); ctx.fillText(t.codigo, xs[2] + PX, ty + PY + j * LH + 1);
-      ctx.fillStyle = t.professores.length ? K.texto : K.suave; fonte(400, 13, SANS);
-      ls.forEach(l => { ctx.fillText(l, xs[3] + PX, ty + PY + j * LH); j++; });
+      ctx.fillStyle = salasDe(t) ? K.texto : K.suave; fonte(400, 13, SANS);
+      ss.forEach((l, i) => ctx.fillText(l, xs[3] + PX, ty + PY + (j + i) * LH));
+      ctx.fillStyle = t.professores.length ? K.texto : K.suave;
+      ls.forEach((l, i) => ctx.fillText(l, xs[4] + PX, ty + PY + (j + i) * LH));
+      j += n;
     });
     ty += r.h;
   });
