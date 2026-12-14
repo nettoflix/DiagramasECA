@@ -11,3 +11,4 @@ engenharia_de_controle_e_automacao_20241.txt | Engenharia de Controle e Automaç
 engenharia_de_controle_e_automacao_19911.txt | Engenharia de Controle e Automação (1991)
 ciencias_da_computacao_20071.txt             | Ciências da Computação (2007)
 psicologia_20101.txt                         | Psicologia (2010)
+farmacia_20221.txt                           | Farmácia (2022)
