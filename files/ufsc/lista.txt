@@ -32,7 +32,6 @@
 203_engenharia_mecanica_20251.txt | Engenharia Mecânica (2025) | Florianópolis
 216_engenharia_quimica_20271.txt | Engenharia Química (2027) | Florianópolis
 211_engenharia_sanitaria_e_ambiental_20151.txt | Engenharia Sanitária e Ambiental (2015) | Florianópolis
-102_farmacia_20221.txt | Farmácia (2022) | Florianópolis
 329_filosofia_noturno_20191.txt | Filosofia (Noturno) (2019) | Florianópolis
 323_filosofia_bacharelado_noturno_20191.txt | Filosofia - Bacharelado (Noturno) (2019) | Florianópolis
 307_filosofia_licenciatura_20191.txt | Filosofia - Licenciatura (2019) | Florianópolis
