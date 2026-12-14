@@ -294,7 +294,13 @@ main { --col-dia: 112px; }
 .cel.ocupada:not(.dividida):hover .tirar, .cel .parte:hover .tirar, .cel .tirar:focus-visible { display: block; z-index: 2; }
 .cel.dupla .tirar { top: 50%; transform: translateY(-50%); height: 15px; line-height: 15px; }
 .cel .tirar:hover { background: var(--cor-perigo); color: var(--cor-sobre-acento); }
-.cel .previa { position: absolute; inset: 0; border: 2px dashed var(--suave); border-radius: 4px; pointer-events: none; }
+/* prévia do horário sob o mouse: a cor da matéria, esmaecida e tracejada (a escolhida é cheia, com borda contínua) */
+.cel .previa { position: absolute; inset: 0; z-index: 1; padding: 2px 5px; border-radius: 4px; pointer-events: none;
+  --pm: color-mix(in srgb, var(--pt) 55%, var(--vazio));
+  background: color-mix(in srgb, var(--pf) 55%, var(--vazio)); color: var(--pm); border: 1.5px dashed var(--pm);
+  font-size: 12px; line-height: 1.2; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+/* cairia em cima de outra matéria: metade da casa, como um choque, com a borda de erro */
+.cel .previa.choca { left: 50%; border-color: var(--erro); }
 .rodape { display: flex; gap: 6px 16px; flex-wrap: wrap; align-items: center; color: var(--suave); font-size: 13px; }
 .rodape .dir { margin-left: auto; display: flex; gap: 6px; }
 .legenda-risco { display: inline-flex; gap: 6px; align-items: center; }
@@ -689,7 +695,7 @@ let arquivo = '';       // '20271_FLO.json'
 let estado = null;      // salvo no localStorage, por arquivo
 let combos = { combinacoes: [], total: 0 };
 let abertas = new Set();  // disciplinas com a lista de turmas aberta
-let previa = null;      // turma sob o mouse (mostra tracejada na grade)
+let previa = null;      // horário sob o mouse, {codigo, casas}: aparece esmaecido na grade
 
 const chave = () => 'fluxograma-eca:grade:v1:' + arquivo.replace('.json', '');
 const plano = () => estado.planos[estado.plano];
@@ -1195,7 +1201,7 @@ function listaTurmas(p, d, naGrade) {
       t.cursos.length ? 'Reservada a: ' + t.cursos.join(', ') : '', t.marcas].filter(Boolean).join('\n');
     const row = el('label', { class: 'tu' + (atuais.includes(t.codigo) ? ' atual' : '') + (t.cancelada ? ' cancelada' : '') + (okProf ? '' : ' sem-prof'),
       title: okProf ? dica : 'Professor desmarcado na janela Professores\n' + dica,
-      onmouseenter: () => { previa = t; desenharSemana(); }, onmouseleave: () => { previa = null; desenharSemana(); } },
+      onmouseenter: () => { previa = { codigo: d.codigo, casas: t.casas }; desenharSemana(); }, onmouseleave: () => { previa = null; desenharSemana(); } },
       cb, el('span', { class: 'cod' }, t.codigo),
       t.propria ? el('span', { class: 'vagas' }, 'própria')
       : t.pos ? el('span', { class: 'vagas', title: 'A pós não publica as vagas no site; veja no CAPG' }, 'vagas: CAPG')
@@ -1335,11 +1341,11 @@ function desenharDetalhe() {
     const [cls, st] = motivos.every(Boolean) ? ['nao', '✕ ' + motivos[0]]
       : ch ? ['choca', '⚠ ' + textoChoqueCom(ch)] : ['ok', c && c.escolha.some(e => e.codigo !== d.codigo) ? '✓ cabe na grade' : '✓ livre'];
     const vagas = t => t.propria ? (t.horarios[0] && t.horarios[0].sala || 'matéria própria') : t.pos ? 'vagas: CAPG' : t.vagas ? `${t.saldo}/${t.vagas} vagas` : 'sem vagas';
-    const mostrar = () => { previa = g; desenharSemana(); }, esconder = () => { previa = null; desenharSemana(); };
+    const mostrar = () => { previa = { codigo: d.codigo, casas: g.casas }; desenharSemana(); }, esconder = () => { previa = null; desenharSemana(); };
     box.append(el('button', { class: 'opcao', 'aria-pressed': String(escolhido),
       title: 'Usar este horário' + (g.horarios.length ? '\n' + g.horarios.map(h => textoHorario(h) + ' ' + h.sala).join('\n') : ''),
       onmouseenter: mostrar, onmouseleave: esconder, onfocus: mostrar, onblur: esconder,
-      onclick: () => usarHorario(d.codigo, g) },
+      onclick: () => { previa = null; usarHorario(d.codigo, g); } },
       el('span', { class: 'op-cab' }, el('b', {}, `Opção ${i + 1}`),
         escolhido ? el('span', { class: 'tag-esc' }, 'escolhida') : null,
         agora ? el('span', { class: 'tag-agora' }, 'na grade agora') : null),
@@ -1712,6 +1718,9 @@ function desenharSemana() {
   const corPor = {};
   plano().disciplinas.forEach(p => { corPor[p.codigo] = corDe(p); });
   const prev = new Set(previa ? previa.casas : []);
+  // cor da prévia: a da matéria, se já está na lista; senão, a que ela vai ganhar
+  const pl = previa && plano().disciplinas.find(p => p.codigo === previa.codigo);
+  const corPrev = previa ? corDe(pl || { cor: proximaCor() }) : null;
   const risc = new Set(estado.riscados);
   Grade.HORARIOS.forEach((hh, i) => {
     const quebra = i === 5 || i === 10;
@@ -1748,7 +1757,10 @@ function desenharSemana() {
           });
         }
       }
-      if (prev.has(k)) filhos.push(el('span', { class: 'previa' }));
+      // a prévia não cobre a própria matéria já posta ali (é o horário que ela já tem)
+      if (prev.has(k) && !(o && o.some(a => a.codigo === previa.codigo)))
+        filhos.push(el('span', { class: 'previa' + (o ? ' choca' : ''), style: `--pf:${corPrev.f};--pt:${corPrev.t}`, 'aria-hidden': 'true' },
+          rotuloDisc(previa.codigo)));
       box.append(el('div', { class: cls.join(' '), style, 'data-casa': k, 'data-disc': disc, title: (o ? o.map(x => `${x.codigo} · turma ${x.turma}${x.bim ? ` (${x.bim}º bimestre)` : ''}${x.fora ? ' · não cabe (choque)' : ''}`).join('\n') + '\n' : '') + 'Clique ou arraste para marcar "não posso"' }, filhos));
     });
   });
