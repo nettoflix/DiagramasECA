@@ -3012,8 +3012,10 @@ function iniciar(DADOS, extra) {
       pop.style.cssText = `position: fixed; left: ${Math.max(8, r.left)}px; top: ${r.bottom + 6}px;`;
       ul.style.maxHeight = Math.max(160, innerHeight - r.bottom - 80) + 'px';
     }
+    let larguraAoAbrir = innerWidth;
     function abrir() {
       posicionar();
+      larguraAoAbrir = innerWidth;
       pop.hidden = false;
       bt.setAttribute('aria-expanded', 'true');
       busca.value = '';
@@ -3044,7 +3046,8 @@ function iniciar(DADOS, extra) {
         fechar(true);
       }
     });
-    addEventListener('resize', () => { if (!naJanela()) fechar(false); });
+    // só a largura conta: no celular o teclado que sobe com a busca muda a altura e fecharia a lista
+    addEventListener('resize', () => { if (!naJanela() && innerWidth !== larguraAoAbrir) fechar(false); });
 
     // primeira visita (nada salvo): a mesma lista, dentro da janela "Qual é o seu curso?"
     if (extra.primeiraVisita) {
