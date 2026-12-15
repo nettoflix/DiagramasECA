@@ -26,7 +26,9 @@
 #   - EEL7805 pede 2370 h/a, a regra que vale hoje para todos (antes,
 #     3000 h/a).
 #   - Produção Textual Acadêmica (LLV7801) era obrigatória no CAGR até 2025,
-#     mas não está na matriz de 2026/2: ficou fora.
+#     mas não está na matriz de 2026/2: ficou fora. Quem cursou a grade com
+#     LLV7801 e os Cálculos antigos usa a versão de 2016 a 2025
+#     (engenharia_eletronica_versao_2016_2025_20092.txt).
 #   - Atividades complementares (144 h/a) ficam fora da grade, como na
 #     matriz; estão no rol de optativas livres.
 #

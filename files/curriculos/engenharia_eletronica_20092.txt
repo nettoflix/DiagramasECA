@@ -33,7 +33,9 @@
 #   - Atividades complementares (144 h/a) ficam fora da grade, como na
 #     matriz; estão no rol de optativas livres.
 #   - Quem entrou até 2023.2 segue a grade antiga: use a versão de 2026/2
-#     (engenharia_eletronica_versao_2026_2_20092.txt).
+#     (engenharia_eletronica_versao_2026_2_20092.txt) ou, para quem cursou
+#     LLV7801, Pré-Cálculo e os Cálculos antigos, a de 2016 a 2025
+#     (engenharia_eletronica_versao_2016_2025_20092.txt).
 #   - Dispensas por ano de ingresso: EEL7094 para quem entrou até 2025.1;
 #     EEL7098 e EEL7125 para quem entrou até 2023.2.
 #   - As trocas das portarias viraram equivalências (no fim do arquivo). A
