@@ -1453,7 +1453,16 @@ function desenharDetalhe() {
 // index.html grava em 'fluxograma-eca:para-grade:v1' o que está disponível no
 // currículo aberto lá (ponteGrade): disponíveis, quanto destravam, optativas do rol.
 function lerPonte() {
-  try { return JSON.parse(localStorage.getItem('fluxograma-eca:para-grade:v1') || 'null'); } catch (e) { return null; }
+  let p;
+  try { p = JSON.parse(localStorage.getItem('fluxograma-eca:para-grade:v1') || 'null'); } catch (e) { return null; }
+  // código da caixa sem turma (ex.: DAS5310 do currículo 1991, que virou DAS5318):
+  // usa o código equivalente que tem turma neste semestre
+  if (p && turmas) (p.disponiveis || []).forEach(d => {
+    if (turmas.disciplinas[d.codigo]) return;
+    const outro = (d.equivalentes || []).find(c => turmas.disciplinas[c]);
+    if (outro) { d.valePor = d.codigo; d.codigo = outro; }
+  });
+  return p;
 }
 function itemSugestao(d, sub, dica, ja, fora) {
   // choque: das escolhidas, as que ficaram fora; das outras, as que não cabem na grade aberta
@@ -1497,7 +1506,8 @@ function desenharSugestoes() {
   const faltam = ordem.filter(d => !escolhidas.has(d.codigo));
   ordem.forEach(d => lista.append(itemSugestao(turmas.disciplinas[d.codigo],
     '',
-    `${d.fase}ª fase · ${turmas.disciplinas[d.codigo].creditos} créditos` + (d.quebrada ? ' · pré-requisito quebrado' : ''),
+    `${d.fase}ª fase · ${turmas.disciplinas[d.codigo].creditos} créditos` + (d.valePor ? ` · vale pela ${d.valePor}` : '')
+      + (d.quebrada ? ' · pré-requisito quebrado' : ''),
     escolhidas.has(d.codigo), fora)));
   $('n-pegar').textContent = faltam.length;
   vazio.hidden = comTurma.length > 0;

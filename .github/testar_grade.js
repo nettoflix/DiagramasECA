@@ -234,6 +234,20 @@ if (fs.existsSync(real)) {
     assert.deepStrictEqual(ruins, []);
     assert.ok(t.disciplinas.DAS5334);
   });
+
+  // a grade troca o código da caixa sem turma pelo equivalente que tem turma
+  // (lerPonte em grade.html); no currículo 1991, DAS5310, DAS5411 e DAS5312
+  // só aparecem assim, porque as turmas vêm com DAS5318, DAS5412 e DAS5320
+  teste('arquivo real (2027/1, FLO): caixas de código antigo do 1991 acham turma pela equivalência', () => {
+    const Curriculo = require('../web/curriculo.js');
+    const t = Grade.lerTurmas(fs.readFileSync(real, 'utf8'));
+    const c = Curriculo.ler(fs.readFileSync(path.join(__dirname, '../files/curriculos/engenharia_de_controle_e_automacao_19911.txt'), 'utf8'));
+    for (const [caixa, nova] of [['DAS_5310', 'DAS5318'], ['DAS_5411', 'DAS5412'], ['DAS_5312', 'DAS5320']]) {
+      const eqs = c.equivalencias.filter(e => e.para === caixa).map(e => e.de);
+      assert.ok(!t.disciplinas[caixa.replace('_', '')], caixa + ' passou a ter turma: o teste perdeu o sentido');
+      assert.strictEqual(eqs.find(x => t.disciplinas[x]), nova, caixa);
+    }
+  });
 }
 
 if (falhas) { console.log(`\n${falhas} teste(s) falharam`); process.exit(1); }

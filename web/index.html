@@ -1419,9 +1419,17 @@ function iniciar(DADOS, extra) {
       while (pilha.length) { const x = pilha.pop(); if (!visto.has(x)) { visto.add(x); pilha.push(...(filhos.get(x) || [])); } }
       return [...visto].filter(x => !feitas.has(x)).length;
     };
+    // códigos que valem pela caixa (seção [Equivalências] do currículo aberto): quando o
+    // código mudou (DAS5310 -> DAS5318), a turma do semestre vem só com o código novo
+    const equivalentes = new Map();
+    try {
+      for (const e of Curriculo.ler(extra.texto || '').equivalencias || [])
+        (equivalentes.get(e.para) || equivalentes.set(e.para, []).get(e.para)).push(e.de);
+    } catch (e) {}
     const disponiveis = DADOS.disciplinas
       .filter(d => d.ob && d.codigo && !feitas.has(d.id) && (aberta(d) || quebrada(d)))
-      .map(d => ({ codigo: d.codigo, nome: d.nome, fase: d.fase, ha: d.ha, destrava: destrava(d), quebrada: quebrada(d) }));
+      .map(d => ({ codigo: d.codigo, nome: d.nome, fase: d.fase, ha: d.ha, destrava: destrava(d), quebrada: quebrada(d),
+                   equivalentes: equivalentes.get(d.id) || [] }));
     const cursadasLista = new Set(listaOpt.map(o => o.codigo));
     const optativas = [...catalogo().values()].filter(o => !cursadasLista.has(o.codigo) && /^[A-Z]{3}(\d{4}|\d{6})$/.test(o.codigo))
       .map(o => ({ codigo: o.codigo, nome: o.nome, tipo: o.tipo }));
