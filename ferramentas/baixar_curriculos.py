@@ -74,7 +74,7 @@ ARQ_LISTA = os.path.join(PASTA, 'lista.txt')
 
 # currículos que já têm versão revisada à mão em files/curriculos/ (curso, currículo):
 # o gerado não entra na lista do site
-REVISADOS = {('220', '20241'), ('319', '20101'), ('102', '20221'), ('202', '20051')}
+REVISADOS = {('220', '20241'), ('319', '20101'), ('102', '20221'), ('202', '20051'), ('235', '20092')}
 ORDEM_GRUPOS = ['Florianópolis', 'Araranguá', 'Blumenau', 'Curitibanos', 'Joinville', 'EaD', 'Currículos antigos']
 
 URL = 'https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso={}'

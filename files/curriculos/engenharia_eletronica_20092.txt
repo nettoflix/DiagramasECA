@@ -1,0 +1,220 @@
+# Engenharia Eletrônica (curso 235), currículo 20092, versão de 2027/1
+# Revisado à mão a partir de duas fontes:
+#   - o PDF do CAGR (10/12/2026), texto em files/ufsc/fontes/235_20092.txt:
+#     https://cagr.sistemas.ufsc.br/relatorios/curriculoCurso?curso=235
+#   - a matriz extraoficial "versão de 2027/1" e o guia "Ajustes curriculares
+#     2027.1" da coordenação do curso:
+#     https://geltro.ufsc.br/ajustes-curriculares-2027-1-engenharia-eletronica-ufsc/
+# Não oficial: confira sempre no CAGR.
+#
+# curso: 235
+# curriculo: 20092
+# habilitacao: Engenharia Eletrônica
+# situacao: revisado
+#
+# Por que foi revisado:
+#   - O curso tem um currículo só, o 2009.2, alterado por portarias (as
+#     últimas: 148/2025, 151/2026 e 162/2026/PROGRAD). O PDF do CAGR lista
+#     juntas as disciplinas antigas (para quem entrou antes) e as novas. O
+#     gerado tinha 52 obrigatórias; a matriz de 2027/1 tem 46.
+#   - Saíram da grade: EEL7011, EEL7013, EEL7045, EEL7051, EEL7061,
+#     FSC5114, FSC5506, INE5406 e EEL7322. Entraram EEL7091 a EEL7098 e
+#     EEL7125 (que era optativa).
+#   - Fases como na matriz de 2027/1: EGR5619 na 2ª, ECZ5102 na 4ª, EEL7303
+#     e EEL7610 na 7ª, EEL7802 na 8ª, EEL7805 na 8ª.
+#   - Optativas (720 h/a: 576 profissionalizantes e 144 livres) nas fases
+#     que a matriz indica: 72 na 7ª, 288 + 72 livres na 8ª, 216 + 72 livres
+#     na 9ª. O rol é o da matriz de 2027/1.
+#
+# O que este arquivo não mostra (confira com a coordenação):
+#   - Estágio obrigatório (360 h/a: EEL7901 + EEL7902, ou EEL7903) e
+#     atividades complementares (144 h/a) ficam fora da grade, como na
+#     matriz. As atividades complementares e o intercâmbio estão no rol de
+#     optativas livres.
+#   - Dispensas por ano de ingresso: EEL7094 para quem entrou até 2025.1;
+#     EEL7098 e EEL7125 para quem entrou até 2023.2.
+#   - As trocas das portarias viraram equivalências (no fim do arquivo). A
+#     portaria põe prazo: aprovação na antiga até 2026.2 (EEL7061 até
+#     2027.1).
+#   - A conta da matriz não fecha com a do CAGR: as fases somam 4032 h/a
+#     (obrigatórias + optativas), a matriz diz 4068 e o CAGR diz 4644 com
+#     estágio e TCC.
+#
+# As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
+# com "ou". Em "pre:" ficam só os códigos exigidos em todas as alternativas.
+
+[Fase 1]
+EEL7014 | Introdução às Engenharias Elétrica e Eletrônica               | ha: 36
+EEL7091 | Laboratório de Eletricidade Básica, Eletrônica e Transdutores | ha: 36
+FSC5101 | Física I                                                      | ha: 72
+INE5201 | Introdução à Ciência da Computação                            | ha: 54
+MTM3110 | Cálculo 1                                                     | ha: 72
+QMC5125 | Química Geral Experimental A                                  | ha: 36
+QMC5138 | Química Geral                                                 | ha: 36
+
+[Fase 2]
+EEL5105 | Circuitos e Técnicas Digitais            | ha: 90 | pre: INE5201
+EGR5619 | Desenho Técnico para Engenharia Elétrica | ha: 72
+FSC5002 | Física II                                | ha: 72 | pre: FSC5101, MTM3110
+FSC5122 | Física Experimental I                    | ha: 54 | pre: FSC5101
+MTM3120 | Cálculo 2                                | ha: 72 | pre: MTM3110
+MTM3121 | Álgebra Linear                           | ha: 72 | pre: MTM3110
+
+[Fase 3]
+EEL7092 | Sistemas Digitais                                  | ha: 72 | pre: EEL5105
+FSC5113 | Física III                                         | ha: 72 | pre: FSC5002
+INE5118 | Probabilidade Estatística e Processos Estocásticos | ha: 72 | pre: MTM3120
+INE5202 | Cálculo Numérico em Computadores                   | ha: 72 | pre: INE5201, MTM3120, MTM3121
+MTM3103 | Cálculo 3                                          | ha: 72 | pre: MTM3120
+MTM3131 | Equações Diferenciais Ordinárias                   | ha: 72 | pre: MTM3120, MTM3121
+
+[Fase 4]
+ECZ5102 | Conservação de Recursos Naturais                                                  | ha: 36 | preCH: 700
+EEL7035 | Microprocessadores e Microcontroladores                                           | ha: 72 | pre: EEL7092
+# pre (CAGR): FSC5113 ou MTM3103
+EEL7041 | Eletromagnetismo                                                                  | ha: 72
+EEL7093 | Circuitos Elétricos                                                               | ha: 72 | pre: EEL7091, FSC5113, MTM3131
+EEL7094 | Metodologia Científica e Processo de Design Tecnológico e Universal em Engenharia | ha: 36 | preCH: 700
+EPS7019 | Engenharia Econômica                                                              | ha: 54 | preCH: 900
+MTM3104 | Cálculo 4                                                                         | ha: 72 | pre: MTM3131
+
+[Fase 5]
+EEL7052 | Sistemas Lineares                    | ha: 90 | pre: EEL7093, MTM3104, MTM3121
+EEL7053 | Ondas Eletromagnéticas               | ha: 72 | pre: EEL7041, EEL7093
+EEL7095 | Laboratório de Medidas               | ha: 36 | pre: EEL7093
+EEL7096 | Materiais e Dispositivos Eletrônicos | ha: 108 | pre: EEL7041, QMC5125, QMC5138
+EEL7801 | Projeto em Eletrônica I              | ha: 54 | pre: EEL7092
+
+[Fase 6]
+# pre (CAGR): (EEL7052 e INE5118) ou (EEL7052 e INE5108)
+EEL7062 | Princípios de Sistemas de Comunicação | ha: 90 | pre: EEL7052
+EEL7097 | Eletrônica                            | ha: 90 | pre: EEL7093, EEL7096
+EEL7522 | Processamento Digital de Sinais       | ha: 72 | pre: EEL7052
+EEL7885 | Fundamentos de Engenharia Biomédica   | ha: 72 | pre: EEL7096
+INE5411 | Organização de Computadores I         | ha: 108 | pre: EEL7035
+
+[Fase 7]
+EEL7098 | Circuitos Eletrônicos Realimentados | ha: 72 | pre: EEL7052
+EEL7125 | Instrumentação Biomédica            | ha: 72 | pre: EEL7097, EEL7885
+EEL7303 | Circuitos Eletrônicos Analógicos    | ha: 90 | pre: EEL7052, EEL7097
+EEL7319 | Circuitos RF                        | ha: 72 | pre: EEL7053, EEL7062, EEL7097
+EEL7417 | Fundamentos de Comunicação Digital  | ha: 72 | pre: EEL7062
+EEL7610 | Tópico Especial em Gestão           | ha: 54 | pre: EPS7019
+OPT_PROF7 | Optativas Profissionalizantes (7ª fase) | ha: 72 | optativa
+
+[Fase 8]
+EEL7802 | Projeto em Eletrônica II | ha: 54 | pre: EEL7097, EEL7801
+EEL7805 | Anteprojeto TCC          | ha: 72 | preCH: 2370
+OPT_PROF8 | Optativas Profissionalizantes (8ª fase) | ha: 288 | optativa
+OPT_LIVR8 | Optativa Livre (8ª fase)                | ha: 72  | optativa
+
+[Fase 9]
+INE5407 | Ciência, Tecnologia e Sociedade | ha: 54
+OPT_PROF9 | Optativas Profissionalizantes (9ª fase) | ha: 216 | optativa
+OPT_LIVR9 | Optativa Livre (9ª fase)                | ha: 72  | optativa
+
+[Fase 10]
+EEL7806 | Projeto Final TCC | ha: 288 | pre: EEL7805
+
+[Optativas Profissionalizantes]
+# Comunicações e Processamento de Sinais
+EEL7403 | Comunicações Móveis                            | ha: 72
+EEL7416 | Introdução à Codificação                       | ha: 72
+EEL7418 | Engenharia de Antenas                          | ha: 72
+EEL7514 | Tópico Avançado em Processamento de Sinais     | ha: 72
+EEL7617 | Aprendizado de Máquina                         | ha: 72
+# Engenharia Biomédica
+EEL7124 | Tópico Avançado em Engenharia Biomédica        | ha: 72
+EEL7307 | Introdução a Informática Médica                | ha: 72
+EEL7324 | Engenharia Clínica para Uso Médico             | ha: 72
+EEL7613 | Tópico Especial em Engenharia Biomédica        | ha: 72
+# Sistemas Eletrônicos
+EEL7120 | Introdução à Microeletrônica                   | ha: 72
+EEL7121 | Tópico Avançado em Sistemas Eletrônicos        | ha: 72
+EEL7320 | Optoeletrônica                                 | ha: 72
+EEL7616 | Circuitos Eletrônicos para Processamento de Energia | ha: 72
+# Sistemas Digitais
+EEL7323 | Programação C++ para Sistemas Embarcados       | ha: 72
+EEL7614 | Circuitos Aritméticos                          | ha: 72
+EEL7615 | Tópico Especial em Sistemas Embarcados         | ha: 72
+INE5442 | Circuitos e Sistemas Integrados                | ha: 72
+
+[Optativas Livres]
+# Optativas gerais
+ANT7002 | Relações de Gênero                               | ha: 72
+ANT7003 | Relações Inter-étnicas                           | ha: 72
+DAS5306 | Programação Concorrente e Sistemas de Tempo Real | ha: 72
+EEL7063 | Sistemas de Controle (Teoria e Laboratório)      | ha: 108
+EEL7074 | Eletrônica de Potência I                         | ha: 90
+EEL7127 | Circuitos e Sistemas Integrados de RF            | ha: 72
+EEL7212 | Introdução à Compatibilidade Eletromagnética     | ha: 72
+EEL7300 | Instrumentação Eletrônica                        | ha: 90
+EEL7304 | Filtros Analógicos                               | ha: 72
+EEL7406 | Engenharia de Microondas                         | ha: 72
+EEL7600 | Fundamentos de Gestão Empresarial                | ha: 72
+EEL7803 | Tópico Especial em Sistemas Eletrônicos I        | ha: 72
+EEL7804 | Tópico Especial em Sistemas Eletrônicos II       | ha: 72
+EPS5211 | Programação Econômica e Financeira               | ha: 54
+EPS5227 | Planejamento Industrial                          | ha: 54
+EPS5240 | Gerenciamento de Projetos                        | ha: 54
+EPS7013 | Empreendedorismo                                 | ha: 54
+EPS7023 | Gestão e Avaliação da Qualidade                  | ha: 54
+EPS7028 | Planejamento Estratégico                         | ha: 54
+LSB7904 | Língua Brasileira de Sinais I                    | ha: 72
+# Atividades complementares e intercâmbio
+EEL7701 | Programa de Intercâmbio I
+EEL7702 | Programa de Intercâmbio II
+EEL7703 | Programa de Intercâmbio III
+EEL7704 | Programa de Intercâmbio IV
+EEL7853 | Atividade Complementar - Monitoria I    | ha: 18
+EEL7854 | Atividade Complementar - Monitoria II   | ha: 36
+EEL7855 | Atividade Complementar - Monitoria III  | ha: 54
+EEL7856 | Atividade Complementar - Monitoria IV   | ha: 72
+EEL7873 | Atividade Complementar Pesquisa I       | ha: 18
+EEL7874 | Atividade Complementar Pesquisa II      | ha: 36
+EEL7875 | Atividade Complementar Pesquisa III     | ha: 54
+EEL7876 | Atividade Complementar Pesquisa IV      | ha: 72
+EEL7877 | Atividade Complementar Extensão I       | ha: 18
+EEL7878 | Atividade Complementar Extensão II      | ha: 36
+EEL7879 | Atividade Complementar Extensão III     | ha: 54
+EEL7880 | Atividade Complementar Extensão IV      | ha: 72
+
+[Equivalências]
+# Trocas das Portarias 151/2026 e 162/2026 (disciplina antiga = nova).
+# EEL7045 dispensa EEL7093 e EEL7095. Como a simples só pode aparecer uma
+# vez, a segunda vai como composta com EEL7013, que é pré-requisito de
+# EEL7045 (quem tem EEL7045 tem EEL7013).
+EEL7013 = EEL7091
+EEL7045 = EEL7093
+EEL7013 + EEL7045 = EEL7095
+EEL7061 = EEL7097
+EEL7322 = EEL7096
+INE5406 = EEL7092
+# Equivalências do CAGR
+DAS5317 = EEL7063
+EEL7020 = EEL5105
+EEL7021 = INE5201
+EEL7030 = EEL7035
+EEL7031 = INE5202
+EEL7308 = EEL7885
+EPS5209 = EPS7019
+FSC5112 = FSC5002
+FSC5421 = EEL7041
+FSC5422 = EEL7053
+MTM3101 = MTM3110
+MTM3102 = MTM3131
+MTM3112 = MTM3121
+MTM5163 = MTM3103
+MTM5164 = MTM3104
+MTM5183 = MTM3110
+MTM5184 = MTM3120
+MTM5185 = MTM3103
+MTM5186 = MTM3104
+MTM5245 = MTM3121
+MTM5247 = MTM3121
+MTM5801 = MTM3110
+MTM5802 = MTM3120
+MTM5803 = MTM3103
+MTM5804 = MTM3104
+MTM5812 = MTM3121
+QMC5150 = QMC5138
