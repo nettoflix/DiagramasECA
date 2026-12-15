@@ -96,6 +96,19 @@ teste('histórico: optativa (Op), extracurso (Ex) e disciplina em curso (sem not
   assert.strictEqual(r.registros[2].ha, 72);
 });
 
+teste('histórico: "V" ou "R" no lugar da nota, com FS → aprovada sem nota', () => {
+  const r = Historico.ler(CAB
+    + 'Semestre 2019/1\nPré-Cálculo 72\nV FS Ob\nMTM3100\nPrograma de Intercâmbio I V FS Op\nEEL7701\n'
+    + 'Dispensa 36\nR FS Ob\nDEF0001\nOutra 36\nV FI Ob\nDEF0002\n'
+    + 'Semestre 2019/2\nCálculo V 72\n8.0 FS Ob\nMTM9999\n');
+  assert.deepStrictEqual(r.registros.map(x => [x.codigo, x.nome, x.nota, x.semNota, x.situacao]), [
+    ['MTM3100', 'Pré-Cálculo', null, 'V', 'aprovada'],
+    ['EEL7701', 'Programa de Intercâmbio I', null, 'V', 'aprovada'],
+    ['DEF0001', 'Dispensa', null, 'R', 'aprovada'],
+    ['DEF0002', 'Outra', null, 'V', 'reprovada'],
+    ['MTM9999', 'Cálculo V', 8, null, 'aprovada']]);
+});
+
 teste('histórico: sem nota num semestre que não é o último → ignorada', () => {
   const r = Historico.ler(CAB + 'Semestre 2024/1\nGrafos 72\nINE5413\nSemestre 2024/2\nB 72\n7.0 FS Ob\nDAS5103\n');
   assert.strictEqual(r.registros[0].situacao, 'ignorada');
@@ -150,7 +163,7 @@ teste('documento desconhecido: sem registros e com aviso', () => {
 });
 
 teste('o resultado não traz dados pessoais (só os campos previstos)', () => {
-  const campos = ['codigo', 'nome', 'semestre', 'nota', 'ha', 'creditos', 'frequencia', 'tipo', 'revalidada', 'situacao', 'origem'];
+  const campos = ['codigo', 'nome', 'semestre', 'nota', 'ha', 'creditos', 'frequencia', 'tipo', 'revalidada', 'semNota', 'situacao', 'origem'];
   for (const r of [hist, capg]) {
     assert.deepStrictEqual(Object.keys(r).sort(), ['avisos', 'curriculo', 'curso', 'documento', 'registros']);
     for (const x of r.registros) assert.deepStrictEqual(Object.keys(x).sort(), campos.slice().sort());

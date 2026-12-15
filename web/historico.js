@@ -31,6 +31,7 @@
  *       nota: 6.5 | null, ha: 72 | null, creditos: 2 | null,
  *       frequencia: 'FS' | 'FI' | null, tipo: 'Ob' | 'Op' | 'Ex' | null,
  *       revalidada: true | false,
+ *       semNota: 'V' | 'R' | null,  // aprovada sem nota (só no histórico)
  *       situacao: 'aprovada' | 'reprovada' | 'em curso' | 'ignorada',
  *       origem: 'grad' | 'pos'
  *     }],
@@ -39,6 +40,8 @@
  *
  * Regras de aprovação (impressas nos próprios documentos):
  *   graduação: FS e nota >= 6.0;  pós: FS e nota >= 7.
+ *   "V" ou "R" no lugar da nota, com FS: aprovada sem nota (o histórico
+ *   usa para proficiência, atividade complementar e dispensa EFC).
  * "ignorada": códigos ZZ (ENADE) e registros sem nota nem frequência
  * que não são de um semestre em curso.
  *
@@ -96,7 +99,7 @@ var Historico = (function () {
     // Partes de uma disciplina, em qualquer ordem, a partir das palavras.
     function montarGrad(codigo, palavras, semestre) {
         var r = {codigo: codigo, nome: '', semestre: semestre, nota: null, ha: null, creditos: null,
-                 frequencia: null, tipo: null, revalidada: false, situacao: null, origem: 'grad'};
+                 frequencia: null, tipo: null, revalidada: false, semNota: null, situacao: null, origem: 'grad'};
         var nome = [];
         for (var i = 0; i < palavras.length; i++) {
             var p = palavras[i];
@@ -105,6 +108,11 @@ var Historico = (function () {
             else if (p === 'FS' || p === 'FI') r.frequencia = p;
             else if (p === 'Ob' || p === 'Op' || p === 'Ex') r.tipo = p;
             else if (/^\d{1,2}\.\d$/.test(p) && r.nota === null) r.nota = +p;
+            // "V" ou "R" no lugar da nota, logo antes da frequência: aprovada
+            // sem nota (proficiência, atividade complementar, dispensa EFC).
+            // Só antes de FS/FI, para não pegar um "V" do fim do nome.
+            else if ((p === 'V' || p === 'R') && (palavras[i + 1] === 'FS' || palavras[i + 1] === 'FI')
+                     && r.nota === null && !r.semNota) r.semNota = p;
             else if (/^\d{2,3}$/.test(p) && r.ha === null) r.ha = +p;
             else if (/^\([IRVS]\)$/.test(p)) { /* marcas da legenda: só informativas */ }
             else nome.push(p);
@@ -115,6 +123,7 @@ var Historico = (function () {
 
     function situacaoGrad(r, ultimoSemestre) {
         if (/^ZZ/.test(r.codigo)) return 'ignorada';
+        if (r.nota === null && r.semNota) return r.frequencia === 'FS' ? 'aprovada' : 'reprovada';
         if (r.nota === null) return r.semestre === ultimoSemestre ? 'em curso' : 'ignorada';
         return r.frequencia === 'FS' && r.nota >= NOTA_MIN_GRAD ? 'aprovada' : 'reprovada';
     }
@@ -204,7 +213,7 @@ var Historico = (function () {
     function montarPos(trecho, semestre, avisos) {
         var codigo = COD_POS.exec(trecho)[1];
         var r = {codigo: codigo, nome: '', semestre: semestre, nota: null, ha: null, creditos: null,
-                 frequencia: null, tipo: null, revalidada: false, situacao: null, origem: 'pos'};
+                 frequencia: null, tipo: null, revalidada: false, semNota: null, situacao: null, origem: 'pos'};
         var linhas = trecho.split('\n');
         var nome = [], noNome = false;
         for (var i = 0; i < linhas.length; i++) {
