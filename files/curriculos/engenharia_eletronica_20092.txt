@@ -26,18 +26,21 @@
 #     que a matriz indica: 72 na 7ª, 288 + 72 livres na 8ª, 216 + 72 livres
 #     na 9ª. O rol é o da matriz de 2027/1.
 #
-# O que este arquivo não mostra (confira com a coordenação):
-#   - Estágio obrigatório (360 h/a: EEL7901 + EEL7902, ou EEL7903) e
-#     atividades complementares (144 h/a) ficam fora da grade, como na
-#     matriz. As atividades complementares e o intercâmbio estão no rol de
-#     optativas livres.
+# Notas (confira com a coordenação):
+#   - Estágio obrigatório (360 h/a) é a caixa EEL7903 na 9ª fase: vale o
+#     Estágio Longo, ou o ECC I + ECC II juntos (equivalência composta).
+#     A matriz não põe o estágio numa fase; o CAGR pede 3000 h/a antes.
+#   - Atividades complementares (144 h/a) ficam fora da grade, como na
+#     matriz; estão no rol de optativas livres.
+#   - Quem entrou até 2023.2 segue a grade antiga: use a versão de 2026/2
+#     (engenharia_eletronica_versao_2026_2_20092.txt).
 #   - Dispensas por ano de ingresso: EEL7094 para quem entrou até 2025.1;
 #     EEL7098 e EEL7125 para quem entrou até 2023.2.
 #   - As trocas das portarias viraram equivalências (no fim do arquivo). A
 #     portaria põe prazo: aprovação na antiga até 2026.2 (EEL7061 até
 #     2027.1).
 #   - A conta da matriz não fecha com a do CAGR: as fases somam 4032 h/a
-#     (obrigatórias + optativas), a matriz diz 4068 e o CAGR diz 4644 com
+#     (obrigatórias + optativas, sem o estágio), a matriz diz 4068 e o CAGR diz 4644 com
 #     estágio e TCC.
 #
 # As linhas "# pre (CAGR): ..." guardam o pré-requisito completo do CAGR,
@@ -109,7 +112,8 @@ OPT_PROF8 | Optativas Profissionalizantes (8ª fase) | ha: 288 | optativa
 OPT_LIVR8 | Optativa Livre (8ª fase)                | ha: 72  | optativa
 
 [Fase 9]
-INE5407 | Ciência, Tecnologia e Sociedade | ha: 54
+EEL7903 | Estágio Curricular (ECL, ou ECC I + ECC II) | ha: 360 | preCH: 3000
+INE5407 | Ciência, Tecnologia e Sociedade              | ha: 54
 OPT_PROF9 | Optativas Profissionalizantes (9ª fase) | ha: 216 | optativa
 OPT_LIVR9 | Optativa Livre (9ª fase)                | ha: 72  | optativa
 
@@ -180,6 +184,8 @@ EEL7879 | Atividade Complementar Extensão III     | ha: 54
 EEL7880 | Atividade Complementar Extensão IV      | ha: 72
 
 [Equivalências]
+# Estágio: ECC I + ECC II valem o Estágio Longo
+EEL7901 + EEL7902 = EEL7903
 # Trocas das Portarias 151/2026 e 162/2026 (disciplina antiga = nova).
 # EEL7045 dispensa EEL7093 e EEL7095. Como a simples só pode aparecer uma
 # vez, a segunda vai como composta com EEL7013, que é pré-requisito de
@@ -203,6 +209,9 @@ FSC5421 = EEL7041
 FSC5422 = EEL7053
 MTM3101 = MTM3110
 MTM3102 = MTM3131
+# Cálculo 2 antigo: MTM3102 sozinho vale EDO; junto com MTM3111 vale
+# Cálculo 2 (como no currículo de ECA)
+MTM3102 + MTM3111 = MTM3120
 MTM3112 = MTM3121
 MTM5163 = MTM3103
 MTM5164 = MTM3104
