@@ -9,12 +9,11 @@
 # habilitacao: Engenharia Elétrica
 # situacao: revisado
 #
-# Por que existem duas Elétrica 2005:
+# Por que não é o PDF do CAGR:
 #   - O CAGR mantém o código 20051, mas troca as disciplinas sempre que elas
-#     são substituídas (MTM5183 -> MTM3110, EEL7020 -> EEL5105 etc.). O
-#     arquivo engenharia_eletrica_20051.txt é essa regra de hoje, que vale
-#     para quem entrou no 20051 nos últimos anos. Este é a grade como ela
-#     era em 2005, com os códigos da época.
+#     são substituídas (MTM5183 -> MTM3110, EEL7020 -> EEL5105 etc.). A
+#     versão de lá é a regra de hoje, não a grade de 2005. Esta usa a grade
+#     do Projeto Pedagógico, com os códigos da época.
 #   - Em 2005 não existia EDO (MTM3131): o conteúdo estava em Cálculo II
 #     (EDO de variáveis separáveis e lineares) e Cálculo IV (EDO de 2ª
 #     ordem, Frobenius). A matemática era Cálculo I a IV, Geometria
@@ -278,7 +277,7 @@ EEL7870 | Projeto Nível II em Gestão Empresarial III                    | ha: 
 
 [Equivalências]
 # As disciplinas que, segundo o CAGR, substituíram as de 2005 marcam a
-# caixa antiga (o inverso das equivalências do engenharia_eletrica_20051.txt).
+# caixa antiga (o inverso das equivalências do PDF do CAGR, files/ufsc/fontes/202_20051.txt).
 ECZ5102 = ECZ7101
 EEL5105 = EEL7020
 EEL7013 = FSC5164
