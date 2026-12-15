@@ -1,0 +1,316 @@
+# Engenharia Elétrica (curso 202), currículo 20051: a grade ORIGINAL de 2005
+# Montado à mão a partir do Projeto Pedagógico do curso (setembro de 2004),
+# seção 6.9 "Disciplinas por semestre":
+#   https://geel.ufsc.br/files/2018/03/ProjetoPedag_2005_1.pdf
+# Não oficial: confira sempre no documento.
+#
+# curso: 202
+# curriculo: 20051
+# habilitacao: Engenharia Elétrica
+# situacao: revisado
+#
+# Por que existem duas Elétrica 2005:
+#   - O CAGR mantém o código 20051, mas troca as disciplinas sempre que elas
+#     são substituídas (MTM5183 -> MTM3110, EEL7020 -> EEL5105 etc.). O
+#     arquivo engenharia_eletrica_20051.txt é essa regra de hoje, que vale
+#     para quem entrou no 20051 nos últimos anos. Este é a grade como ela
+#     era em 2005, com os códigos da época.
+#   - Em 2005 não existia EDO (MTM3131): o conteúdo estava em Cálculo II
+#     (EDO de variáveis separáveis e lineares) e Cálculo IV (EDO de 2ª
+#     ordem, Frobenius). A matemática era Cálculo I a IV, Geometria
+#     Analítica e Álgebra Linear.
+#
+# Cargas (Projeto Pedagógico, seção 6.8):
+#   - Fases 1 a 8: 3192 h/a de obrigatórias. Cálculo I, Cálculo III,
+#     Física I e Física II pedem mais 36 h/a de estudo dirigido cada uma
+#     (144 h/a no total), que não entram nas caixas.
+#   - Estágio: 360 h, num estágio longo (EEL7872) ou em dois curtos
+#     (EEL7830 + EEL7871). Ficou numa caixa só, a do longo; os dois curtos
+#     juntos marcam essa caixa (equivalência composta, no fim).
+#   - Projetos: 216 h/a, 2 de nível I (em áreas distintas) e 1 de nível II,
+#     "em fases de livre escolha". Viraram a caixa PROJ na 8ª fase; os 42
+#     projetos estão no rol de Optativas Livres.
+#   - Optativas: 288 h/a na 8ª fase (fundamentais ou optativas de quatro
+#     áreas) e 432 h/a na 9ª e 10ª (288 h/a das áreas + 144 h/a livres,
+#     que podem ser atividades complementares). Viraram OPT_PROF8 (288),
+#     OPT_PROF9 (288) e OPT_LIVRE (144).
+#   - TCC (Projeto final): 360 h/a. Pede as disciplinas de projeto e
+#     EEL7080; em "pre:" ficou só EEL7080.
+#   - Total: 3192 + 360 (estágio) + 360 (TCC) + 216 (projetos)
+#     + 720 (optativas) = 4848 h/a, mais as 144 de estudo dirigido = 4992,
+#     que bate com os percentuais do documento.
+#
+# A tabela das fases 5 a 8 sai desalinhada do PDF (código uma linha acima
+# do nome). A ordem foi conferida com os códigos e nomes da versão do CAGR.
+
+[Fase 1]
+MTM5183 | Cálculo I                           | ha: 72
+MTM5512 | Geometria Analítica                 | ha: 72
+EEL7010 | Introdução à Engenharia Elétrica    | ha: 72
+EEL7011 | Eletricidade Básica                 | ha: 36
+EGR5619 | Desenho Técnico p/ Engenharia Elétrica | ha: 72
+QMC5106 | Química Geral                       | ha: 72
+
+[Fase 2]
+MTM5184 | Cálculo II                     | ha: 72  | pre: MTM5183
+MTM5247 | Álgebra Linear                 | ha: 72  | pre: MTM5512
+FSC5161 | Física I (teoria e lab.)       | ha: 126 | pre: MTM5183, MTM5512
+EEL7020 | Sistemas Digitais              | ha: 72  | pre: EEL7010, EEL7011
+EEL7021 | Computação Científica I        | ha: 72
+LLV5603 | Produção Textual Acadêmica I   | ha: 60
+
+[Fase 3]
+MTM5185 | Cálculo III                       | ha: 72  | pre: MTM5184
+FSC5162 | Física II (teoria e lab.)         | ha: 108 | pre: MTM5184, FSC5161
+EEL7030 | Microprocessadores                | ha: 72  | pre: EEL7020
+EEL7031 | Computação Científica II          | ha: 90  | pre: EEL7021, MTM5184, MTM5247
+FSC5164 | Mecânica para Engenharia Elétrica | ha: 72  | pre: MTM5184, FSC5161
+
+[Fase 4]
+MTM5186 | Cálculo IV                           | ha: 72  | pre: MTM5185
+FSC5163 | Física III                           | ha: 72  | pre: FSC5162
+EMC5125 | Mecânica dos Sólidos                 | ha: 72  | pre: MTM5185, FSC5164
+EEL7040 | Circuitos Elétricos I (teoria e lab.) | ha: 108 | pre: FSC5162
+EEL7041 | Eletromagnetismo                     | ha: 72  | pre: MTM5185, FSC5162
+
+[Fase 5]
+EEL7050 | Circuitos Elétricos II (teoria e lab.)             | ha: 108 | pre: EEL7040, MTM5185
+INE5118 | Probabilidade Estatística e Processos Estocásticos | ha: 72  | pre: MTM5186
+EEL7051 | Materiais Elétricos                                | ha: 72  | pre: EEL7041, QMC5106
+EEL7052 | Sistemas Lineares                                  | ha: 90  | pre: EEL7040, MTM5186
+EEL7053 | Ondas e Propagação                                 | ha: 72  | pre: EEL7041, FSC5163
+EPS5209 | Economia e Organização Industrial                  | ha: 54  | preCH: 1200
+
+[Fase 6]
+EEL7064 | Conversão Eletromecânica de Energia A (teoria e lab.) | ha: 72  | pre: EEL7040, EEL7051
+EEL7061 | Eletrônica Básica (teoria e lab.)                     | ha: 108 | pre: EEL7050, EEL7051
+EEL7062 | Princípios de Sistemas de Comunicação                 | ha: 72  | pre: EEL7052, INE5118
+EEL7063 | Sistemas de Controle (teoria e lab.)                  | ha: 108 | pre: EEL7052
+EEL7065 | Sinais e Sistemas Discretos                           | ha: 72  | pre: EEL7052
+
+[Fase 7]
+EEL7074 | Eletrônica de Potência I                              | ha: 90 | pre: EEL7061
+EEL7071 | Introdução a Sistemas de Energia Elétrica             | ha: 72 | pre: EEL7064, EEL7053, EEL7031
+EEL7072 | Projeto de Instalações Elétricas                      | ha: 72 | pre: EEL7064, EEL7051
+EMC5425 | Fenômenos de Transportes                              | ha: 72 | pre: FSC5163
+EEL7073 | Conversão Eletromecânica de Energia B (teoria e lab.) | ha: 72 | pre: EEL7064
+EEL7300 | Eletrônica Aplicada                                   | ha: 90 | pre: EEL7061, EEL7020
+
+[Fase 8]
+ECZ7101 | Desenvolvimento, Tecnologia e Meio Ambiente | ha: 36  | preCH: 2300
+DIR5998 | Legislação e Ética em Engenharia Elétrica   | ha: 36  | preCH: 2000
+EEL7080 | Seminários de Engenharia Elétrica           | ha: 36  | pre: LLV5603, EEL7050
+EEL7081 | Aspectos de Segurança                       | ha: 36  | pre: EEL7072
+OPT_PROF8 | Fundamentais ou Optativas Profissionalizantes (8ª fase) | ha: 288 | optativa
+PROJ    | Disciplinas de Projetos (2 de nível I e 1 de nível II) | ha: 216 | optativa
+
+[Fase 9]
+OPT_PROF9 | Optativas Profissionalizantes (9ª e 10ª fases) | ha: 288 | optativa
+OPT_LIVRE | Optativas Livres                              | ha: 144 | optativa
+
+[Fase 10]
+EEL7872 | Estágio Curricular (360 h)       | ha: 360 | preCH: 2000
+# pre (Projeto Pedagógico): disciplinas de projeto e EEL7080
+EEL7890 | Projeto Final (TCC)              | ha: 360 | pre: EEL7080
+
+[Optativas Profissionalizantes]
+# Fundamentais das áreas de especialização (8ª fase)
+EEL7100 | Operação de Sistemas de Energia Elétrica | ha: 72 | pre: EEL7071
+EEL7200 | Eletrônica de Potência II                | ha: 72 | pre: EEL7073, EEL7074
+EEL7303 | Circuitos Eletrônicos Analógicos         | ha: 90 | pre: EEL7061, EEL7052
+EEL7400 | Telecomunicações: Teoria e Fundamentos   | ha: 72 | pre: EEL7062, EEL7053
+EEL7520 | Fundamentos de Processamento de Sinais   | ha: 36 | pre: EEL7065
+EEL7530 | Fundamentos de Controle                  | ha: 36 | pre: EEL7063
+EEL7600 | Fundamentos de Gestão Empresarial        | ha: 72 | pre: EPS5209
+# Sistemas de Energia
+EEL7083 | Conservação de Energia                                   | ha: 72 | pre: FSC5163
+EEL7101 | Dinâmica e Controle de Sistemas Elétricos de Potência    | ha: 72 | pre: EEL7100
+EEL7102 | Sistemas de Distribuição de Energia Elétrica             | ha: 72 | pre: EEL7100
+EEL7103 | Instalações Elétricas Industriais                        | ha: 72 | pre: EEL7100
+EEL7104 | Planejamento e Regulação de Mercados de Energia Elétrica | ha: 72 | pre: EEL7100
+EEL7105 | Planejamento da Operação de Sistemas de Energia Elétrica | ha: 72 | pre: EEL7100
+EEL7106 | Proteção de Sistemas Elétricos                           | ha: 72 | pre: EEL7100
+EEL7107 | Transmissão de Energia Elétrica                          | ha: 72 | pre: EEL7100
+EEL7108 | T.E. Sistemas de Energia Elétrica I                      | ha: 18
+EEL7109 | T.E. Sistemas de Energia Elétrica II                     | ha: 36
+EEL7110 | T.E. Sistemas de Energia Elétrica III                    | ha: 54
+EEL7111 | T.E. Sistemas de Energia Elétrica IV                     | ha: 72
+EEL7112 | T.A. Sistemas de Energia Elétrica I                      | ha: 18
+EEL7113 | T.A. Sistemas de Energia Elétrica II                     | ha: 36
+EEL7114 | T.A. Sistemas de Energia Elétrica III                    | ha: 54
+EEL7115 | T.A. Sistemas de Energia Elétrica IV                     | ha: 72
+# Eletrônica de Potência
+EEL7201 | Aspectos Construtivos e Análise de Máquinas Elétricas | ha: 72 | pre: EEL7073
+EEL7202 | Acionamentos Elétricos e Eletrônicos                  | ha: 72 | pre: EEL7200
+EEL7203 | Projeto de Fontes Chaveadas                           | ha: 36 | pre: EEL7200
+EEL7210 | Modelagem Eletromagnética                             | ha: 72 | pre: EEL7053
+EEL7212 | Introdução à Compatibilidade Eletromagnética          | ha: 72 | pre: EEL7074
+EEL7213 | T.E. Eletrônica de Potência e Acionamentos I          | ha: 18
+EEL7214 | T.E. Eletrônica de Potência e Acionamentos II         | ha: 36
+EEL7215 | T.E. Eletrônica de Potência e Acionamentos III        | ha: 54
+EEL7216 | T.E. Eletrônica de Potência e Acionamentos IV         | ha: 72
+EEL7217 | T.A. Eletrônica de Potência e Acionamentos I          | ha: 18
+EEL7218 | T.A. Eletrônica de Potência e Acionamentos II         | ha: 36
+EEL7219 | T.A. Eletrônica de Potência e Acionamentos III        | ha: 54
+EEL7220 | T.A. Eletrônica de Potência e Acionamentos IV         | ha: 72
+# Eletrônica (a tabela sai desalinhada no PDF: h/a das que existem na
+# versão do CAGR; pré-requisitos de fora)
+EEL7301 | Circuitos Eletrônicos Digitais      | ha: 72 | pre: EEL7020
+EEL7302 | Projeto de Sistemas Digitais em PLDs | ha: 72
+EEL7304 | Filtros Analógicos                  | ha: 72 | pre: EEL7061
+EEL7307 | Introdução à Informática Médica     | ha: 72
+EEL7308 | Fundamentos de Engenharia Biomédica | ha: 72
+EEL7317 | Projeto VLSI                        | ha: 72
+EEL7318 | Projeto de Circuitos Integrados     | ha: 72
+EEL7319 | Circuitos RF                        | ha: 72
+EEL7320 | Optoeletrônica                      | ha: 72
+EEL7309 | T.E. Eletrônica I                   | ha: 18
+EEL7310 | T.E. Eletrônica II                  | ha: 36
+EEL7311 | T.E. Eletrônica III                 | ha: 54
+EEL7312 | T.E. Eletrônica IV                  | ha: 72
+EEL7313 | T.A. Eletrônica I                   | ha: 18
+EEL7314 | T.A. Eletrônica II                  | ha: 36
+EEL7315 | T.A. Eletrônica III                 | ha: 54
+EEL7316 | T.A. Eletrônica IV                  | ha: 72
+# Telecomunicações
+EEL7401 | Teoria da Informação                | ha: 72 | pre: EEL7400
+EEL7402 | Redes de Comunicação de Computadores | ha: 72 | pre: EEL7400
+EEL7403 | Comunicações Móveis                 | ha: 72 | pre: EEL7400
+EEL7404 | Sistemas de Comunicações Ópticas    | ha: 72 | pre: EEL7400
+EEL7405 | Comunicação Digital                 | ha: 72 | pre: EEL7400
+EEL7406 | Engenharia de Microondas            | ha: 72 | pre: EEL7400
+EEL7407 | Engenharia de Antenas               | ha: 72 | pre: EEL7400
+EEL7408 | T.E. Telecomunicações I             | ha: 18
+EEL7409 | T.E. Telecomunicações II            | ha: 36
+EEL7410 | T.E. Telecomunicações III           | ha: 54
+EEL7411 | T.E. Telecomunicações IV            | ha: 72
+EEL7412 | T.A. Telecomunicações I             | ha: 18
+EEL7413 | T.A. Telecomunicações II            | ha: 36
+EEL7414 | T.A. Telecomunicações III           | ha: 54
+EEL7415 | T.A. Telecomunicações IV            | ha: 72
+# Controle e Processamento de Sinais
+EEL7502 | Técnicas Avançadas de Controle              | ha: 72 | pre: EEL7530
+EEL7504 | Processamento Adaptativo de Sinais          | ha: 72 | pre: EEL7520
+DAS5141 | Sistemas Não Lineares                       | ha: 54 | pre: EEL7530
+DAS5131 | Controle Multivariável                      | ha: 72 | pre: EEL7530
+EMC5247 | Dispositivos de Manipulação: Robótica       | ha: 54 | pre: EEL7530
+EEL7521 | Processamento Digital de Sinais             | ha: 72 | pre: EEL7520
+EEL7022 | Processamento Digital Multi-Taxas           | ha: 72 | pre: EEL7520
+EEL7023 | Processamento Digital de Imagens            | ha: 72 | pre: EEL7520
+EEL7506 | T.E. Controle e Processamento de Sinais I   | ha: 18
+EEL7507 | T.E. Controle e Processamento de Sinais II  | ha: 36
+EEL7508 | T.E. Controle e Processamento de Sinais III | ha: 54
+EEL7509 | T.E. Controle e Processamento de Sinais IV  | ha: 72
+EEL7510 | T.A. Controle e Processamento de Sinais I   | ha: 18
+EEL7511 | T.A. Controle e Processamento de Sinais II  | ha: 36
+EEL7512 | T.A. Controle e Processamento de Sinais III | ha: 54
+EEL7513 | T.A. Controle e Processamento de Sinais IV  | ha: 72
+# Gestão Empresarial
+EEL7601 | Telecomunicações: Gerência e Negócios       | ha: 72 | pre: EEL7400
+EPS5220 | Gerência da Produção                        | ha: 72 | pre: EEL7600
+EPS5241 | Planejamento Estratégico                    | ha: 54 | pre: EEL7600
+EPS5324 | Gestão Ambiental                            | ha: 54 | pre: EEL7600
+EPS5240 | Gerência de Projetos                        | ha: 54 | pre: EEL7600
+EPS5320 | Gestão da Tecnologia e da Inovação          | ha: 36 | pre: EEL7600
+EEL7602 | T.E. Gestão Empresarial I                   | ha: 18
+EEL7603 | T.E. Gestão Empresarial II                  | ha: 36
+EEL7604 | T.E. Gestão Empresarial III                 | ha: 54
+EEL7605 | T.E. Gestão Empresarial IV                  | ha: 72
+
+[Optativas Livres]
+# Atividades complementares (valem como optativa livre, até 144 h/a)
+EEL7853 | Atividade Complementar - Monitoria I   | ha: 18
+EEL7854 | Atividade Complementar - Monitoria II  | ha: 36
+EEL7855 | Atividade Complementar - Monitoria III | ha: 54
+EEL7856 | Atividade Complementar - Monitoria IV  | ha: 72
+EEL7873 | Atividade Complementar - Pesquisa I    | ha: 18
+EEL7874 | Atividade Complementar - Pesquisa II   | ha: 36
+EEL7875 | Atividade Complementar - Pesquisa III  | ha: 54
+EEL7876 | Atividade Complementar - Pesquisa IV   | ha: 72
+EEL7877 | Atividade Complementar - Extensão I    | ha: 18
+EEL7879 | Atividade Complementar - Extensão II   | ha: 36
+EEL7880 | Atividade Complementar - Extensão III  | ha: 54
+EEL7881 | Atividade Complementar - Extensão IV   | ha: 72
+# As 42 disciplinas de projeto (o aluno faz 3; veja o cabeçalho). Ficam
+# aqui para encherem a caixa PROJ.
+EEL7810 | Projeto Nível I em Área Básica I                              | ha: 72
+EEL7811 | Projeto Nível I em Sistemas de Energia I                      | ha: 72
+EEL7812 | Projeto Nível I em Eletrônica de Potência e Acionamentos I    | ha: 72
+EEL7813 | Projeto Nível I em Eletrônica I                               | ha: 72
+EEL7814 | Projeto Nível I em Telecomunicações I                         | ha: 72
+EEL7815 | Projeto Nível I em Controle e Processamento de Sinais I       | ha: 72
+EEL7816 | Projeto Nível I em Gestão Empresarial I                       | ha: 72
+EEL7820 | Projeto Nível II em Área Básica I                             | ha: 72
+EEL7821 | Projeto Nível II em Sistemas de Energia I                     | ha: 72
+EEL7822 | Projeto Nível II em Eletrônica de Potência e Acionamentos I   | ha: 72
+EEL7823 | Projeto Nível II em Eletrônica I                              | ha: 72
+EEL7824 | Projeto Nível II em Telecomunicações I                        | ha: 72
+EEL7825 | Projeto Nível II em Controle e Processamento de Sinais I      | ha: 72
+EEL7826 | Projeto Nível II em Gestão Empresarial I                      | ha: 72
+EEL7831 | Projeto Nível I em Área Básica II                             | ha: 72
+EEL7832 | Projeto Nível I em Área Básica III                            | ha: 72
+EEL7833 | Projeto Nível I em Sistemas de Energia II                     | ha: 72
+EEL7834 | Projeto Nível I em Sistemas de Energia III                    | ha: 72
+EEL7835 | Projeto Nível I em Eletrônica de Potência e Acionamentos II   | ha: 72
+EEL7836 | Projeto Nível I em Eletrônica de Potência e Acionamentos III  | ha: 72
+EEL7837 | Projeto Nível I em Eletrônica II                              | ha: 72
+EEL7838 | Projeto Nível I em Eletrônica III                             | ha: 72
+EEL7839 | Projeto Nível I em Telecomunicações II                        | ha: 72
+EEL7841 | Projeto Nível I em Telecomunicações III                       | ha: 72
+EEL7842 | Projeto Nível I em Controle e Processamento de Sinais II      | ha: 72
+EEL7843 | Projeto Nível I em Controle e Processamento de Sinais III     | ha: 72
+EEL7844 | Projeto Nível I em Gestão Empresarial II                      | ha: 72
+EEL7845 | Projeto Nível I em Gestão Empresarial III                     | ha: 72
+EEL7846 | Projeto Nível II em Área Básica II                            | ha: 72
+EEL7847 | Projeto Nível II em Área Básica III                           | ha: 72
+EEL7848 | Projeto Nível II em Sistemas de Energia II                    | ha: 72
+EEL7849 | Projeto Nível II em Sistemas de Energia III                   | ha: 72
+EEL7861 | Projeto Nível II em Eletrônica de Potência e Acionamentos II  | ha: 72
+EEL7862 | Projeto Nível II em Eletrônica de Potência e Acionamentos III | ha: 72
+EEL7863 | Projeto Nível II em Eletrônica II                             | ha: 72
+EEL7864 | Projeto Nível II em Eletrônica III                            | ha: 72
+EEL7865 | Projeto Nível II em Telecomunicações II                       | ha: 72
+EEL7866 | Projeto Nível II em Telecomunicações III                      | ha: 72
+EEL7867 | Projeto Nível II em Controle e Processamento de Sinais II     | ha: 72
+EEL7868 | Projeto Nível II em Controle e Processamento de Sinais III    | ha: 72
+EEL7869 | Projeto Nível II em Gestão Empresarial II                     | ha: 72
+EEL7870 | Projeto Nível II em Gestão Empresarial III                    | ha: 72
+
+[Equivalências]
+# As disciplinas que, segundo o CAGR, substituíram as de 2005 marcam a
+# caixa antiga (o inverso das equivalências do engenharia_eletrica_20051.txt).
+ECZ5102 = ECZ7101
+EEL5105 = EEL7020
+EEL7013 = FSC5164
+EEL7014 = EEL7010
+EEL7035 = EEL7030
+EEL7045 = EEL7040
+EEL7055 = EEL7050
+EEL7522 = EEL7065
+EPS7019 = EPS5209
+FSC5002 = FSC5163
+FSC5112 = FSC5163
+FSC5113 = FSC5162
+FSC5114 = EMC5125
+INE5201 = EEL7021
+INE5202 = EEL7031
+MTM3101 = MTM5183
+MTM3102 = MTM5184
+MTM3103 = MTM5185
+MTM3104 = MTM5186
+MTM3110 = MTM5183
+MTM3111 = MTM5512
+MTM3112 = MTM5247
+MTM3121 = MTM5247
+MTM5163 = MTM5185
+MTM5164 = MTM5186
+MTM5245 = MTM5247
+MTM5801 = MTM5183
+MTM5803 = MTM5185
+MTM5804 = MTM5186
+MTM5812 = MTM5247
+# Compostas: só valem com as duas aprovadas
+EEL7830 + EEL7871 = EEL7872
+FSC5101 + FSC5122 = FSC5161
+MTM3120 + MTM3131 = MTM5184
+QMC5125 + QMC5138 = QMC5106
