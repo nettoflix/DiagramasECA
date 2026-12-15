@@ -3242,8 +3242,11 @@ const essencia = texto => { const l = Curriculo.ler(texto); return JSON.stringif
     lista = lerLista(await baixar(PASTA + 'lista.txt'), PASTA, '');
     // os gerados do CAGR (files/ufsc/), depois dos revisados; sem eles, a lista segue
     try {
-      const nomes = new Set(lista.map(c => c.arquivo));
-      lista.push(...lerLista(await baixar('../files/ufsc/lista.txt'), PASTA_UFSC, 'Outros').filter(c => !nomes.has(c.arquivo)));
+      // os gerados levam o código do curso na frente ("220_..."): sem ele, o
+      // nome é o mesmo do revisado, e o revisado vale
+      const semCodigo = a => a.replace(/^\d+_/, '');
+      const nomes = new Set(lista.map(c => semCodigo(c.arquivo)));
+      lista.push(...lerLista(await baixar('../files/ufsc/lista.txt'), PASTA_UFSC, 'Outros').filter(c => !nomes.has(semCodigo(c.arquivo))));
     } catch (e) { /* sem a lista da UFSC: só os revisados */ }
     gravar(CHAVE_LISTA, lista);
   } catch (e) {
